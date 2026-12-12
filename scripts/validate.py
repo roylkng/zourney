@@ -1,0 +1,486 @@
+#!/usr/bin/env python3
+"""Read-only integrity gate for acquired sources, passages, and the offline reader.
+
+Run after scripts/build.py. Uses only the Python standard library and does not
+import build functions, so source preservation is checked independently.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import re
+import sys
+import xml.etree.ElementTree as ET
+from collections import Counter, defaultdict
+from html.parser import HTMLParser
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+RV_WORK = "rigveda-samhita-sakala"
+RV_SOURCE = "vedaweb-rigveda"
+KATHA_LENGTHS = (29, 25, 17, 15, 15, 18)
+TEI = {"t": "http://www.tei-c.org/ns/1.0"}
+
+
+class InvalidCollection(ValueError):
+    """An actionable collection-integrity failure."""
+
+
+def require(condition, message):
+    if not condition:
+        raise InvalidCollection(message)
+
+
+def read_json(path):
+    require(path.is_file(), f"Missing {path}. Run python scripts/build.py first.")
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def keyed(items, label):
+    result = {}
+    for item in items:
+        identifier = item.get("id")
+        require(isinstance(identifier, str) and identifier, f"Missing {label} ID")
+        require(identifier not in result, f"Duplicate {label} ID: {identifier}")
+        result[identifier] = item
+    return result
+
+
+def local_path(root, relative):
+    require(isinstance(relative, str) and relative, "Empty registered file path")
+    path = Path(relative)
+    require(not path.is_absolute() and ".." not in path.parts,
+            f"Expected a repository-relative path: {relative}")
+    resolved = (root / path).resolve()
+    require(resolved.is_relative_to(root.resolve()), f"Path leaves repository: {relative}")
+    return resolved
+
+
+def validate_sources(root, sources, works, config):
+    registered = {}
+    for source_id, source in sources.items():
+        for work_id in source.get("work_ids", []):
+            require(work_id in works, f"{source_id}: unknown work_id {work_id}")
+        if source.get("local_files"):
+            require(source.get("license") and source.get("rights_evidence"),
+                    f"{source_id}: acquired files need explicit rights evidence")
+        for info in source.get("local_files", []):
+            relative = info["path"]
+            path = local_path(root, relative)
+            require(relative.startswith("corpus/vendor/"),
+                    f"Registered source file is outside corpus/vendor: {relative}")
+            require(path.is_file(), f"Missing acquired source: {relative}")
+            content = path.read_bytes()
+            digest = hashlib.sha256(content).hexdigest()
+            require(digest == info["sha256"], f"SHA256 mismatch: {relative}")
+            if "bytes" in info:
+                require(len(content) == info["bytes"], f"Byte count mismatch: {relative}")
+            blob = info.get("upstream_blob_sha")
+            if blob:
+                actual = hashlib.sha1(b"blob " + str(len(content)).encode("ascii")
+                                      + b"\0" + content).hexdigest()
+                require(actual == blob, f"Upstream Git blob mismatch: {relative}")
+            if relative in registered:
+                require(registered[relative] == digest, f"Conflicting source records: {relative}")
+            registered[relative] = digest
+    present = {p.relative_to(root).as_posix() for p in (root / "corpus/vendor").rglob("*")
+               if p.is_file()}
+    require(present == set(registered),
+            f"Vendor inventory differs from source register. Unregistered: {sorted(present - set(registered))}")
+    for source_id, work_id in config["source_to_work"].items():
+        require(source_id in sources, f"Configured source ID does not exist: {source_id}")
+        require(work_id in works, f"Configured work ID does not exist: {work_id}")
+        declared = sources[source_id].get("work_ids", [])
+        require(not declared or work_id in declared,
+                f"Configured work contradicts {source_id}.work_ids")
+    return len(registered)
+
+
+def validate_catalogue(works):
+    for work_id, work in works.items():
+        require(work.get("title"), f"{work_id}: missing catalogue title")
+        for relation in work.get("relationships", []):
+            require(relation.get("target_id") in works,
+                    f"{work_id}: unknown relationship target {relation.get('target_id')}")
+            require(relation.get("type") and relation.get("source_url"),
+                    f"{work_id}: relationship needs a type and source URL")
+
+
+def load_passages(root, works, sources):
+    directory = root / "corpus/normalized"
+    paths = [directory / "rigveda.jsonl"]
+    paths.extend(p for p in sorted(directory.glob("*.jsonl")) if p.name != "rigveda.jsonl")
+    records = []
+    for path in paths:
+        require(path.is_file(), f"Missing {path}. Run python scripts/build.py first.")
+        for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+            require(line.strip(), f"Blank normalized record: {path.name}:{number}")
+            try:
+                record = json.loads(line)
+            except json.JSONDecodeError as error:
+                raise InvalidCollection(f"{path.name}:{number}: {error}") from error
+            require(record.get("work_id") in works,
+                    f"{record.get('id')}: unknown normalized work_id")
+            require(record.get("source_id") in sources,
+                    f"{record.get('id')}: unknown normalized source_id")
+            source = sources[record["source_id"]]
+            require(source.get("local_files"), f"{record.get('id')}: source has no acquired files")
+            require(not source.get("work_ids") or record["work_id"] in source["work_ids"],
+                    f"{record.get('id')}: source is registered to a different work")
+            records.append(record)
+    return records, keyed(records, "normalized passage")
+
+
+def validate_rigveda(root, records, config):
+    stanzas = [r for r in records if r["work_id"] == RV_WORK]
+    refs = [r["source_ref"] for r in stanzas]
+    require(len(set(refs)) == len(refs), "Duplicate normalized Rigveda reference")
+    counts = {"books": len({ref[:2] for ref in refs}),
+              "hymns": len({ref[:6] for ref in refs}), "verses": len(refs)}
+    require(counts == {"books": 10, "hymns": 1028, "verses": 10552},
+            f"Pinned Rigveda witness coverage differs: {counts}")
+    expected = config["rigveda_expected"]
+    require(all(expected[k] == v for k, v in counts.items()), "Configured Rigveda counts differ")
+    require(refs == sorted(refs), "Normalized Rigveda passages are out of received order")
+    require(refs[0] == expected["first_reference"] == "01.001.01"
+            and refs[-1] == expected["last_reference"] == "10.191.04",
+            "Rigveda witness boundary references differ")
+    for stanza in stanzas:
+        ref = stanza["source_ref"]
+        require(re.fullmatch(r"\d{2}\.\d{3}\.\d{2}", ref), f"Invalid Rigveda reference: {ref}")
+        book, hymn, verse = map(int, ref.split("."))
+        require(stanza["id"] == f"rv.{ref}" and stanza["source_id"] == RV_SOURCE,
+                f"Incorrect Rigveda provenance or ID: {ref}")
+        require(stanza["location"] == {"book": book, "hymn": hymn, "verse": verse},
+                f"Incorrect Rigveda location: {ref}")
+        require(stanza["reference"] == f"Ṛgveda {book}.{hymn}.{verse}",
+                f"Incorrect Rigveda display reference: {ref}")
+        require(set(stanza["versions"]) == {"aufrecht", "eichler"},
+                f"Missing or unverified Rigveda version: {ref}")
+    audits, issues = [], []
+    for edition, script in (("aufrecht", "IAST"), ("eichler", "Devanagari")):
+        relative = f"corpus/vendor/vedaweb/rigveda/versions/{edition}.csv"
+        raw = (root / relative).read_bytes()
+        raw_rows = raw.decode("utf-8").split("\n")
+        if raw_rows[-1] == "":
+            raw_rows.pop()
+        raw_rows = [row[:-1] if row.endswith("\r") else row for row in raw_rows]
+        require(len(raw_rows) == expected["edition_rows"][edition],
+                f"{edition}: unexpected source row count")
+        reconstructed, keys, source_refs = {}, set(), set()
+        for stanza in stanzas:
+            version = stanza["versions"][edition]
+            require(version["script"] == script and version["source_id"] == RV_SOURCE,
+                    f"{stanza['id']}/{edition}: incorrect version metadata")
+            segments = version["segments"]
+            require(segments, f"{stanza['id']}/{edition}: empty segments")
+            require([p["source_line"] for p in segments] == sorted(p["source_line"] for p in segments),
+                    f"{stanza['id']}/{edition}: source segments reordered")
+            for segment in segments:
+                number = segment["source_line"]
+                require(type(number) is int and 1 <= number <= len(raw_rows),
+                        f"{stanza['id']}/{edition}: invalid source_line")
+                require(number not in reconstructed, f"{edition}: source line {number} duplicated")
+                key = stanza["source_ref"], segment["label"]
+                require(key not in keys, f"{edition}: duplicate reference/segment {key}")
+                keys.add(key)
+                source_refs.add(key[0])
+                extras = segment.get("extra_fields", [])
+                require(isinstance(extras, list) and all(isinstance(x, str) for x in extras),
+                        f"{edition}:{number}: invalid extra_fields")
+                reconstructed[number] = "\t".join([key[0], key[1], segment["text"], *extras])
+                require(reconstructed[number] == raw_rows[number - 1],
+                        f"{edition}:{number}: normalized row does not exactly reconstruct source")
+                if extras:
+                    issues.append({"type": "extra_tsv_fields", "edition": edition,
+                                   "source_line": number, "reference": key[0],
+                                   "segment": key[1], "fields_preserved": extras})
+        require(set(reconstructed) == set(range(1, len(raw_rows) + 1)),
+                f"{edition}: source rows omitted during normalization")
+        require(source_refs == set(refs), f"{edition}: stanza reference set differs")
+        audits.append({"edition": edition, "path": relative,
+                       "sha256": hashlib.sha256(raw).hexdigest(),
+                       "rows": len(raw_rows), "stanzas": len(source_refs)})
+    disagreements = []
+    for stanza in stanzas:
+        labels = {edition: [p["label"] for p in stanza["versions"][edition]["segments"]]
+                  for edition in ("aufrecht", "eichler")}
+        if labels["aufrecht"] != labels["eichler"]:
+            disagreements.append({"reference": stanza["source_ref"], "segment_labels": labels})
+    audit = read_json(root / "data/import-audit.json")
+    for name, value in {"counts": counts, "editions": audits, "extra_field_issues": issues,
+                        "segmentation_disagreements": disagreements,
+                        "segmentation_disagreement_count": len(disagreements)}.items():
+        require(audit.get(name) == value, f"Import audit is stale or incorrect: {name}")
+    return counts
+
+
+def validate_katha(root, records, sources):
+    passages = [r for r in records if r["work_id"] == "katha-upanishad"]
+    expected = [(section, verse) for section, length in enumerate(KATHA_LENGTHS, 1)
+                for verse in range(1, length + 1)]
+    require(len(passages) == 119, "Pinned Katha digital witness must contain 119 verses")
+    require([r["id"] for r in passages] == [f"katha.{s:02}.{v:02}" for s, v in expected],
+            "Katha IDs, section counts, or received order differ")
+    relative = "corpus/vendor/gretil/sa_kathopaniSad.xml"
+    raw = (root / relative).read_bytes()
+    document = ET.fromstring(raw)
+    lines = ["".join(line.itertext()) for line in document.findall(".//t:body//t:l", TEI)]
+    require(lines, "Katha source contains no TEI verse lines")
+    require("\n".join(r["source_text"] for r in passages) == "\n".join(lines),
+            "Katha normalization lost, duplicated, reordered, or changed source fragments")
+    licence = "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    require(any(node.get("target") == licence for node in document.findall(".//t:licence", TEI)),
+            "Katha source licence declaration differs")
+    for record, (section, verse) in zip(passages, expected):
+        ref = f"KaU_{section}.{verse}"
+        require(record["source_id"] == "gretil-katha" and record["source_ref"] == ref,
+                f"{record['id']}: Katha source ID/reference differs")
+        require(re.findall(r"\bKaU_\d+\.\d+\b", record["source_text"]) == [ref],
+                f"{record['id']}: ambiguous or misplaced Katha source marker")
+        text = re.sub(rf"\b{re.escape(ref)}\s*//\s*$", "", record["source_text"])
+        require(record["text"] == " ".join(text.split()),
+                f"{record['id']}: display text is not the declared whitespace normalization")
+        require(record["source_path"] == relative
+                and record["source_sha256"] == hashlib.sha256(raw).hexdigest(),
+                f"{record['id']}: Katha file provenance differs")
+        require(record["license"] == sources["gretil-katha"]["license"]
+                and record["license_url"] == licence and record["text_type"] == "primary",
+                f"{record['id']}: Katha rights or text type differs")
+    split = next(r for r in passages if r["source_ref"] == "KaU_2.15")
+    require("om ity etat // KaU_2.15 //" in split["source_text"]
+            and "sarve vedā yat padam āmananti" in split["text"]
+            and "tat te padaṃ saṃgraheṇa bravīmi" in split["text"],
+            "Katha 2.15 must include its separately stored final line")
+
+
+def validate_readings(root, passages):
+    annotations, documents = {}, []
+    for path in sorted((root / "data/readings").glob("*.json")):
+        reading = read_json(path)
+        documents.append(reading)
+        for verse in reading.get("verses", []):
+            identifier = verse["id"]
+            require(identifier in passages, f"Unknown reading passage: {identifier}")
+            require(identifier not in annotations, f"Duplicate reading passage: {identifier}")
+            words = verse.get("words", [])
+            require([w.get("position") for w in words] == list(range(1, len(words) + 1)),
+                    f"{identifier}: pedagogical entry positions are not contiguous")
+            if verse.get("status") == "independently_reviewed":
+                require(verse.get("reviewer"), f"{identifier}: independent review has no reviewer")
+            if "padapatha_reference" in verse:
+                units = [unit.strip() for unit in verse["padapatha_reference"].split("|")]
+                require(all(units), f"{identifier}: empty source Padapatha unit")
+                require(verse.get("source_pada_unit_count") == len(units),
+                        f"{identifier}: source Padapatha count differs")
+                require(verse.get("pedagogical_entry_count") == len(words),
+                        f"{identifier}: pedagogical entry count differs")
+                covered = set()
+                for word in words:
+                    position = word.get("source_pada_unit_position")
+                    require(type(position) is int and 1 <= position <= len(units),
+                            f"{identifier}: pedagogical entry has no valid source-unit mapping")
+                    require(word.get("source_pada_unit") == units[position - 1],
+                            f"{identifier}: source Padapatha unit text differs")
+                    covered.add(position)
+                require(covered == set(range(1, len(units) + 1)),
+                        f"{identifier}: source Padapatha units omitted from analysis")
+            annotations[identifier] = {**verse, "reading_id": reading["id"],
+                                      "source_refs": reading.get("source_refs", []),
+                                      "review_note": reading.get("review_note", "Provisional project reading")}
+        verses = reading.get("verses", [])
+        actual = {"verses": len(verses),
+                  "source_pada_units": sum(v.get("source_pada_unit_count", 0) for v in verses),
+                  "pedagogical_entries": sum(len(v.get("words", [])) for v in verses),
+                  "first_verse_entries": len(verses[0].get("words", [])) if verses else 0}
+        for name, count in reading.get("counts", {}).items():
+            if name in actual:
+                require(count == actual[name], f"{reading['id']}: declared {name} differs from records")
+    reading_ids = keyed(documents, "reading document")
+    require("rv.01.001" in reading_ids, "Initial Rigveda hymn reading is missing")
+    seed = reading_ids["rv.01.001"]
+    require([v["id"] for v in seed["verses"]] == [f"rv.01.001.{i:02}" for i in range(1, 10)],
+            "Initial Rigveda hymn must retain its nine verse readings")
+    require(sum(len(v["words"]) for v in seed["verses"]) == 89
+            and sum(v["source_pada_unit_count"] for v in seed["verses"]) == 88
+            and len(seed["verses"][0]["words"]) == 8,
+            "Initial hymn must retain 89 pedagogical entries mapped to 88 source units, with eight in verse 1")
+    split = [w for w in seed["verses"][-1]["words"] if w["source_pada_unit_position"] == 3]
+    require([w["surface"] for w in split] == ["pitā", "iva"]
+            and all(w["source_pada_unit"] == "pitāiva" for w in split),
+            "RV 1.1.9 pitā + iva must remain mapped to the one source unit pitāiva")
+    return annotations, documents
+
+
+def validate_generated_data(root, config, works, sources, records, passages, readings, documents, rv_counts):
+    by_work = Counter(record["work_id"] for record in records)
+    completed = {key for key, value in readings.items() if value.get("translation")}
+    read_counts = Counter(passages[key]["work_id"] for key in completed)
+    independent = sum(1 for value in readings.values()
+                      if value.get("status") == "independently_reviewed" and value.get("reviewer"))
+    acquired = defaultdict(list)
+    for source_id, source in sources.items():
+        work_id = config["source_to_work"].get(source_id)
+        if work_id and source.get("local_files"):
+            acquired[work_id].append(source_id)
+    expected = {"schema_version": 1, "as_of": config["as_of"],
+                "catalogued_works": len(works), "acquired_work_records": len(acquired),
+                "structured_passages": len(records), "first_pass_passages": len(completed),
+                "word_annotations": sum(len(v.get("words", [])) for v in readings.values()),
+                "source_padapatha_units_annotated": sum(v.get("source_pada_unit_count", 0) for v in readings.values()),
+                "independently_reviewed_passages": independent,
+                "rigveda": {**rv_counts, "editions": 2, "first_pass_passages": read_counts[RV_WORK]},
+                "structured_by_work": dict(by_work), "scope_note": config["scope_note"]}
+    progress = read_json(root / "data/progress.json")
+    for name, value in expected.items():
+        require(progress.get(name) == value, f"Progress differs from actual data: {name}")
+    index = read_json(root / "data/collection-index.json")["works"]
+    indexed = keyed(index, "collection-index work")
+    require(list(indexed) == list(works), "Generated collection index differs from catalogue IDs/order")
+    for work_id, original in works.items():
+        projected = {**original, "source_ids": acquired.get(work_id, []),
+                     "structured_passages": by_work[work_id], "first_pass_passages": read_counts[work_id],
+                     "availability": "structured" if by_work[work_id] else
+                     "acquired, segmentation pending" if acquired.get(work_id) else "catalogued",
+                     "reading_status": "in progress" if read_counts[work_id] else "unstarted"}
+        require(indexed[work_id] == projected, f"Stale generated catalogue entry: {work_id}")
+    checkpoint = read_json(root / "data/reading-checkpoint.json")
+    next_rv = next((r["id"] for r in records if r["work_id"] == RV_WORK and r["id"] not in completed), None)
+    checks = {"as_of": config["as_of"], "next_passage": next_rv,
+              "completed_first_pass": sorted(completed), "independent_review_count": independent,
+              "unresolved": [{"passage_id": key, "questions": value["open_questions"]}
+                             for key, value in readings.items() if value.get("open_questions")],
+              "hymn_open_questions": [{"id": d["id"], "questions": d["open_questions"]}
+                                      for d in documents if d.get("open_questions")]}
+    for name, value in checks.items():
+        require(checkpoint.get(name) == value, f"Reading checkpoint differs from actual readings: {name}")
+    graph = read_json(root / "data/knowledge-graph.json")
+    nodes = keyed(graph["nodes"], "graph node")
+    require(set(works) <= set(nodes), "Graph omits catalogue nodes")
+    for edge in graph["edges"]:
+        require(edge["source"] in nodes and edge["target"] in nodes,
+                f"Graph edge has a missing endpoint: {edge}")
+    edges = Counter((e["source"], e["target"], e["type"]) for e in graph["edges"])
+    for work_id, work in works.items():
+        for relation in work.get("relationships", []):
+            require(edges[(work_id, relation["target_id"], relation["type"])],
+                    f"Graph omits catalogue relationship for {work_id}")
+    expected_terms = Counter()
+    for identifier, reading in readings.items():
+        require(edges[(passages[identifier]["work_id"], identifier, "contains")] == 1,
+                f"Graph has incorrect containment for {identifier}")
+        for word in reading.get("words", []):
+            lemma = word.get("lemma") or word.get("surface", "")
+            term_id = "lexeme:" + hashlib.sha256(lemma.encode("utf-8")).hexdigest()[:16]
+            expected_terms[(identifier, term_id, "annotated_with_lemma")] += 1
+            require(nodes.get(term_id, {}).get("label") == lemma, f"Graph lemma label differs: {lemma}")
+    require(Counter({k: v for k, v in edges.items() if k[2] == "annotated_with_lemma"}) == expected_terms,
+            "Graph lexical edges differ from actual word entries")
+    return progress, index, graph
+
+
+class ReaderHTML(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=False)
+        self.scripts, self.styles, self.ids = [], [], []
+        self.active = None
+        self.parts = []
+
+    def handle_starttag(self, tag, attrs):
+        attributes = dict(attrs)
+        if attributes.get("id"):
+            self.ids.append(attributes["id"])
+        if tag in ("script", "style"):
+            self.active, self.parts = tag, []
+
+    def handle_endtag(self, tag):
+        if tag == self.active:
+            (self.scripts if tag == "script" else self.styles).append("".join(self.parts))
+            self.active = None
+
+    def handle_data(self, data):
+        if self.active:
+            self.parts.append(data)
+
+
+def validate_html(root, config, sources, records, readings, progress, index, graph):
+    path = root / "docs/collection.html"
+    require(path.is_file(), "Offline reader is missing. Run python scripts/build.py first.")
+    html = path.read_text(encoding="utf-8")
+    require(not any(marker in html for marker in ("__STYLE__", "__DATA__", "__SCRIPT__")),
+            "Offline reader contains unresolved build markers")
+    reader = ReaderHTML()
+    reader.feed(html)
+    require(len(reader.ids) == len(set(reader.ids)), "Offline reader contains duplicate HTML IDs")
+    require({"reader-results", "desk-content", "collection-tree", "work-detail"} <= set(reader.ids),
+            "Offline reader is missing required UI containers")
+    data_scripts = [s.strip() for s in reader.scripts if s.strip().startswith("window.ZOURNEY =")]
+    require(len(data_scripts) == 1, "Offline reader must embed exactly one collection data bundle")
+    payload = data_scripts[0].split("=", 1)[1].lstrip()
+    bundle, end = json.JSONDecoder().raw_decode(payload)
+    require(payload[end:].strip() in ("", ";"), "Unexpected code after embedded collection data")
+    for name, value in {"meta": {"date": config["as_of"], "scope_note": config["scope_note"]},
+                        "sources": list(sources.values()), "works": index, "progress": progress,
+                        "readings": readings, "graph": graph}.items():
+        require(bundle.get(name) == value, f"Offline reader embeds stale {name}")
+    displayed = keyed(bundle.get("passages", []), "embedded passage")
+    require(list(displayed) == [r["id"] for r in records], "Offline reader passages differ in IDs/order")
+    for record in records:
+        shown = displayed[record["id"]]
+        require(shown.get("work_id") == record["work_id"] and shown.get("source_id") == record["source_id"],
+                f"Offline reader provenance differs: {record['id']}")
+        if record["work_id"] == RV_WORK:
+            iast = "\n".join(p["text"] for p in record["versions"]["aufrecht"]["segments"])
+            deva = "\n".join(p["text"] for p in record["versions"]["eichler"]["segments"])
+        else:
+            iast, deva = record["text"], ""
+        require(shown.get("text_iast") == iast and shown.get("text_deva") == deva,
+                f"Offline reader changed source passage text: {record['id']}")
+    app = (root / "web/app.js").read_text(encoding="utf-8").strip()
+    style = (root / "web/styles.css").read_text(encoding="utf-8").strip()
+    require(app in [s.strip() for s in reader.scripts], "Offline reader JavaScript is stale or absent")
+    require(style in [s.strip() for s in reader.styles], "Offline reader stylesheet is stale or absent")
+
+
+def validate(root):
+    config = read_json(root / "data/collection-config.json")
+    catalogue = read_json(root / "data/text-catalogue.json")
+    register = read_json(root / "data/source-register.json")
+    for name, document in (("config", config), ("catalogue", catalogue), ("source register", register)):
+        require(document.get("schema_version") == 1, f"Unsupported {name} schema version")
+    works, sources = keyed(catalogue["works"], "catalogue work"), keyed(register["sources"], "source")
+    validate_catalogue(works)
+    files = validate_sources(root, sources, works, config)
+    records, passages = load_passages(root, works, sources)
+    rv_counts = validate_rigveda(root, records, config)
+    validate_katha(root, records, sources)
+    readings, documents = validate_readings(root, passages)
+    progress, index, graph = validate_generated_data(root, config, works, sources, records,
+                                                    passages, readings, documents, rv_counts)
+    validate_html(root, config, sources, records, readings, progress, index, graph)
+    return {"vendored_files_verified": files, "catalogue_records": len(works),
+            "normalized_passages": len(records), "rigveda": rv_counts, "katha_verses": 119,
+            "first_pass_passages": progress["first_pass_passages"],
+            "pedagogical_entries": progress["word_annotations"],
+            "source_padapatha_units": progress["source_padapatha_units_annotated"],
+            "independent_reviews": progress["independently_reviewed_passages"],
+            "reader_data_matches": True}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root", type=Path, default=ROOT, help="Repository root (default: this checkout)")
+    args = parser.parse_args()
+    try:
+        result = validate(args.root.resolve())
+    except (InvalidCollection, OSError, KeyError, TypeError, ValueError, ET.ParseError) as error:
+        print(f"VALIDATION FAILED: {error}", file=sys.stderr)
+        return 1
+    print("Collection integrity checks passed.")
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

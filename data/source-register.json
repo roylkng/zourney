@@ -1,0 +1,440 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "vedaweb-rigveda",
+      "label": "VedaWeb Rigveda, Aufrecht and Eichler Sanskrit editions",
+      "repository": "https://github.com/VedaWebProject/vedaweb-data",
+      "commit": "d3eb8af7324338161520d2d35eae8f7e985a19a5",
+      "url": "https://github.com/VedaWebProject/vedaweb-data/tree/d3eb8af7324338161520d2d35eae8f7e985a19a5/rigveda/versions",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://github.com/VedaWebProject/vedaweb-data/blob/d3eb8af7324338161520d2d35eae8f7e985a19a5/rigveda/TEI/vedaweb_corpus.tei",
+          "local_path": "corpus/vendor/vedaweb/rigveda/TEI/vedaweb_corpus.tei",
+          "selector": "biblFull[@xml:id=\"aufrecht\"] and biblFull[@xml:id=\"eichler\"] / fileDesc / publicationStmt / availability / licence",
+          "statement": "Each imported Sanskrit edition is explicitly distributed under CC BY-NC-SA 4.0. Other resources described in the header have their own terms."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/vedaweb/README.md",
+          "sha256": "a5e5e14a8e6f19a8cd075b4373d80ea560cda04851613babc8f692308e0985e6",
+          "upstream_blob_sha": "ea2b7d0642ba3092cdfddaecddf718e8250a5d5e",
+          "bytes": 619
+        },
+        {
+          "path": "corpus/vendor/vedaweb/rigveda/TEI/README.md",
+          "sha256": "8f7b06fe7f660f89a3dedc6d83ac4a971e1e5fc80be474553b8c47cd1accfcbc",
+          "upstream_blob_sha": "50921c8dbb82a082ce00ca511e40d6012f166419",
+          "bytes": 743
+        },
+        {
+          "path": "corpus/vendor/vedaweb/rigveda/TEI/vedaweb_corpus.tei",
+          "sha256": "7ba145d984d5a669318e144fbd1b7154adf982827a5385f323ea7ef4e797a15b",
+          "upstream_blob_sha": "741738f7d476ff08f8a0ec17096834e65bf257c2",
+          "bytes": 111892
+        },
+        {
+          "path": "corpus/vendor/vedaweb/rigveda/versions/aufrecht.csv",
+          "sha256": "7b99eb3da956b54bc45a0c77ba825b22599aec35cde794a3a3fe21fedaf21c10",
+          "upstream_blob_sha": "7d3f787a0f305ad5e401395d891902bea05a6968",
+          "bytes": 1734119
+        },
+        {
+          "path": "corpus/vendor/vedaweb/rigveda/versions/eichler.csv",
+          "sha256": "76728d05ab4f400efe0379f25479358f6cc35b4f6f7f396678a19bc01fa1c0e5",
+          "upstream_blob_sha": "e3b6ec77d11477a694af35c9ea1bb92b16a00c18",
+          "bytes": 3405905
+        }
+      ],
+      "status": "imported",
+      "retrieved_at": "2026-12-12T19:16:29+00:00",
+      "work_ids": [
+        "rigveda-samhita-sakala"
+      ],
+      "attribution": "VedaWeb, Cologne Center for eHumanities, University of Cologne. Retain the source-specific contributors recorded in the TEI header, including Detlef Eichler, Dieter Gunkel, Kevin M. Ryan, Daniel Kölligan, GRETIL, and the earlier electronic-text contributors.",
+      "editions": [
+        {
+          "id": "aufrecht",
+          "path": "corpus/vendor/vedaweb/rigveda/versions/aufrecht.csv",
+          "language": "sa",
+          "script": "Latn",
+          "accented": true,
+          "format": "UTF-8 TSV without header, despite .csv suffix",
+          "columns": [
+            "stanza_id",
+            "segment_label",
+            "text"
+          ],
+          "rows": 21097,
+          "unique_stanzas": 10552,
+          "hymns": 1028,
+          "books": 10,
+          "first": "01.001.01",
+          "last": "10.191.04"
+        },
+        {
+          "id": "eichler",
+          "path": "corpus/vendor/vedaweb/rigveda/versions/eichler.csv",
+          "language": "sa",
+          "script": "Deva",
+          "accented": true,
+          "format": "UTF-8 TSV without header, despite .csv suffix",
+          "columns": [
+            "stanza_id",
+            "segment_label",
+            "text"
+          ],
+          "rows": 21035,
+          "unique_stanzas": 10552,
+          "hymns": 1028,
+          "books": 10,
+          "first": "01.001.01",
+          "last": "10.191.04"
+        }
+      ],
+      "notes": [
+        "Exact source bytes were read with git show from the pinned upstream commit. All five Git blob hashes were independently recomputed and matched.",
+        "Both edition files contain the same 10552 stanza identifiers. This is coverage of these digital witnesses, not every Rigvedic recension or the whole Hindu corpus.",
+        "Rows have different segmentation between editions. Keep segment labels, including the dash label, and never align by physical line number.",
+        "Eichler line 27, 01.002.05 segment a, has five TSV fields. The first three contain the expected ID, label, and text. The extra fields are a and an empty string. Preserve the original bytes and record any parsing decision.",
+        "The combined TEI header describes other files and translations that are not imported here. Its presence does not mean those works or languages were acquired.",
+        "Preserve accent marks and Unicode spelling. Generated search forms and transliterations must be separate transformations.",
+        "Attribution, noncommercial use, and share-alike conditions apply to redistributed source text and adaptations. These conditions do not automatically become a licence for project software."
+      ]
+    },
+    {
+      "id": "gretil-chandogya",
+      "label": "GRETIL Chāndogya Upaniṣad with commentary ascribed to Śaṃkara",
+      "repository": null,
+      "commit": null,
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_chAndogyopaniSad-comm.xml",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_chAndogyopaniSad-comm.xml",
+          "local_path": "corpus/vendor/gretil/sa_chAndogyopaniSad-comm.xml",
+          "selector": "TEI / teiHeader / fileDesc / publicationStmt / availability / licence",
+          "statement": "The source header explicitly grants CC BY-NC-SA 4.0 and retains a copyright-claim notice."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/gretil/sa_chAndogyopaniSad-comm.xml",
+          "sha256": "f0ca5abef022a3ae52f193c4379fb3fc70f33b3c888ce95ab63ad8bdce7856f9",
+          "upstream_blob_sha": null,
+          "bytes": 665394,
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_chAndogyopaniSad-comm.xml"
+        },
+        {
+          "path": "corpus/vendor/gretil/transformations/html/sa_chAndogyopaniSad-comm.htm",
+          "sha256": "05d4895f5e824841506ca4aebe2d3bfd1b336621e831868b616bda88a1719c93",
+          "upstream_blob_sha": null,
+          "bytes": 859874,
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_chAndogyopaniSad-comm.htm"
+        }
+      ],
+      "status": "imported",
+      "retrieved_at": "2026-12-12T19:16:29+00:00",
+      "source_version": "2020-07-31",
+      "work_ids": [
+        "chandogya-upanishad"
+      ],
+      "attribution": "Göttingen Register of Electronic Texts in Indian Languages (GRETIL), SUB Göttingen. Retain the data-entry, source-edition, conversion, and revision credits in the source TEI header.",
+      "coverage": {
+        "state": "acquired_segmentation_pending",
+        "primary_markers": 623,
+        "chapters": 8,
+        "sections": 154,
+        "first": "ChUp_1,1.1",
+        "last": "ChUp_8,15.1",
+        "identifier_gaps": [
+          "ChUp_3,15.5",
+          "ChUp_4,7.1",
+          "ChUp_4,7.2"
+        ],
+        "completeness": "unverified"
+      },
+      "notes": [
+        "The complete downloaded XML and its HTML transformation are retained. Acquisition is complete for these files, while primary-text completeness remains unverified.",
+        "This is a mixed primary-text and commentary source. ChUp_n,n.n marks the primary text and ChUpBh_n,n.n marks the commentary.",
+        "Data entry was by members of the Sansknet Project. The header says the primary text was checked against Limaye and Vadekar, Eighteen Principal Upanisads, volume 1, 1958, and TITUS. The commentary is not proofread.",
+        "623 distinct explicit primary-text markers were found across eight chapters and 154 sections. Identifier gaps occur at ChUp_3,15.5, ChUp_4,7.1, and ChUp_4,7.2. Do not silently fill these or infer that file acquisition proves full textual coverage.",
+        "Bold-only extraction misses 43 primary markers. Smallest containing TEI p or l elements contain the markers. Three p elements contain two primary markers each. Some START labels share a p with the Sanskrit text.",
+        "No normalized reader edition is claimed for this witness yet. Preserve raw data while segmentation and external collation remain pending.",
+        "Apply CC BY-NC-SA 4.0 to any project extraction or adaptation of this text."
+      ]
+    },
+    {
+      "id": "gretil-brihadaranyaka-kanva",
+      "label": "GRETIL Bṛhadāraṇyaka Upaniṣad, Kāṇva recension, with commentary ascribed to Śaṃkara",
+      "repository": null,
+      "commit": null,
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bRhadAraNyakopaniSadkANva-recension-comm.xml",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bRhadAraNyakopaniSadkANva-recension-comm.xml",
+          "local_path": "corpus/vendor/gretil/sa_bRhadAraNyakopaniSadkANva-recension-comm.xml",
+          "selector": "TEI / teiHeader / fileDesc / publicationStmt / availability / licence",
+          "statement": "The source header explicitly grants CC BY-NC-SA 4.0 and retains a copyright-claim notice."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/gretil/sa_bRhadAraNyakopaniSadkANva-recension-comm.xml",
+          "sha256": "ab3212651fc7206e0fbb1b28ee6dfd15cfc94524309cb0f0c4a7c90d99ea18b2",
+          "upstream_blob_sha": null,
+          "bytes": 1014226,
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bRhadAraNyakopaniSadkANva-recension-comm.xml"
+        },
+        {
+          "path": "corpus/vendor/gretil/transformations/html/sa_bRhadAraNyakopaniSadkANva-recension-comm.htm",
+          "sha256": "5259fffaf8647e65a8dc0c7eda25fc46d798810fda53953416367fe659eaa6c2",
+          "upstream_blob_sha": null,
+          "bytes": 1254411,
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bRhadAraNyakopaniSadkANva-recension-comm.htm"
+        }
+      ],
+      "status": "imported",
+      "retrieved_at": "2026-12-12T19:16:29+00:00",
+      "source_version": "2020-07-31",
+      "work_ids": [
+        "brihadaranyaka-upanishad"
+      ],
+      "attribution": "Göttingen Register of Electronic Texts in Indian Languages (GRETIL), SUB Göttingen. Retain the data-entry, source-edition, conversion, and revision credits in the source TEI header.",
+      "coverage": {
+        "state": "acquired_segmentation_pending",
+        "primary_markers": 442,
+        "canonical_numeric_addresses": 435,
+        "chapters": 6,
+        "sections": 47,
+        "first": "BrhUp_1,1.1",
+        "last": "BrhUp_6,5.4",
+        "internal_numeric_identifier_gaps": [],
+        "completeness": "numbering_continuous_independent_collation_pending"
+      },
+      "notes": [
+        "The complete downloaded XML and its HTML transformation are retained. These are the Kāṇva witness, not a conflation of Kāṇva and Mādhyandina recensions.",
+        "Data entry was by members of the Sansknet Project. The header records checking the primary text against Limaye and Vadekar, Eighteen Principal Upanisads, volume 1, 1958, and TITUS. The commentary is not proofread.",
+        "442 distinct explicit primary markers cover six chapters and 47 sections with no internal numeric identifier gaps. There are 435 distinct chapter.section.paragraph numeric addresses because BrhUp_3,9.28 is subdivided as :1 through :8. Preserve those suffixes.",
+        "Bold-only extraction misses 34 primary markers. Smallest containing TEI p or l elements give 442 marker-bearing blocks, one marker in each block. Eleven of these blocks start with a START label that is not scripture.",
+        "At BrhUp_3,8.9, additional textual material follows the apparent end marker. Preserve it in the raw source and record a reviewed boundary decision before a normalized edition is treated as complete. BrhUp_2,5.14 has trailing slash punctuation.",
+        "Raw acquisition and continuous source numbering are verified. Source segmentation, independent textual collation, and reading remain pending.",
+        "Apply CC BY-NC-SA 4.0 to any project extraction or adaptation of this text."
+      ]
+    },
+    {
+      "id": "gretil-katha",
+      "label": "GRETIL Kaṭha Upaniṣad, Sanskrit text",
+      "repository": null,
+      "commit": null,
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kathopaniSad.xml",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kathopaniSad.xml",
+          "local_path": "corpus/vendor/gretil/sa_kathopaniSad.xml",
+          "selector": "TEI / teiHeader / fileDesc / publicationStmt / availability / licence",
+          "statement": "The source header explicitly grants CC BY-NC-SA 4.0 and retains a copyright-claim notice."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/gretil/sa_kathopaniSad.xml",
+          "sha256": "ac31945118366350dfed03e90d6c605e8d9750a5677afc8ae36f9260d9769dc7",
+          "upstream_blob_sha": null,
+          "bytes": 31362,
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kathopaniSad.xml"
+        },
+        {
+          "path": "corpus/vendor/gretil/transformations/html/sa_kathopaniSad.htm",
+          "sha256": "8bf44a4e3597abe9c199145515caa3c328c6ee2d722e4f23df9ca248dd6420a7",
+          "upstream_blob_sha": null,
+          "bytes": 35107,
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kathopaniSad.htm"
+        }
+      ],
+      "status": "imported",
+      "retrieved_at": "2026-12-12T19:16:29+00:00",
+      "source_version": "2020-07-31",
+      "work_ids": [
+        "katha-upanishad"
+      ],
+      "attribution": "Göttingen Register of Electronic Texts in Indian Languages (GRETIL), SUB Göttingen. Retain the data-entry, source-edition, conversion, and revision credits in the source TEI header.",
+      "coverage": {
+        "state": "source_numbering_verified",
+        "primary_markers": 119,
+        "sections": 6,
+        "section_verse_counts": [
+          29,
+          25,
+          17,
+          15,
+          15,
+          18
+        ],
+        "first": "KaU_1.1",
+        "last": "KaU_6.18",
+        "identifier_gaps": [],
+        "completeness": "numbered_digital_witness_verified_not_all_recensions"
+      },
+      "notes": [
+        "The source header names Patrick Olivelle, The Early Upaniṣads, 1998, pages 374 to 402 as the Sanskrit base. Data entry and proofreading are credited to the Vienna University Student Team, summer 2016. No English translation is imported.",
+        "All 119 explicit verse identifiers are present in order. The six source vallīs have 29, 25, 17, 15, 15, and 18 verses. This verifies the numbered digital witness, not all editions or recensions.",
+        "KaU_2.15 ends in a standalone TEI l after its preceding lg. Accumulating l elements until the source reference preserves both parts.",
+        "The source header says the anusvāra and anunāsika distinction was dropped for GRETIL search normalization. The project does not reconstruct that lost distinction.",
+        "scripts/import_gretil.py preserves source_text, retains raw XML, and produces corpus/normalized/katha-upanishad.jsonl. The displayed text changes whitespace and removes source-reference labels only.",
+        "The normalized text retains CC BY-NC-SA 4.0. Parsing does not mark any verse as read, translated, or independently verified."
+      ]
+    },
+    {
+      "id": "dcs",
+      "label": "Digital Corpus of Sanskrit, annotations and Vedic text data",
+      "repository": "https://github.com/OliverHellwig/sanskrit",
+      "commit": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359",
+      "url": "https://github.com/OliverHellwig/sanskrit/tree/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights_evidence": [
+        {
+          "url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/readme.md",
+          "statement": "The maintainer explicitly licenses dcs/data and child directories under CC BY 4.0. Do not extend this grant to sibling corpus/VPC or other source collections."
+        }
+      ],
+      "local_files": [],
+      "status": "unimported",
+      "checked_at": "2026-12-12T19:16:29+00:00",
+      "notes": [
+        "The maintainer explicitly licenses dcs/data and child directories under CC BY 4.0. Do not extend this grant to sibling corpus/VPC or other source collections.",
+        "The separate dcs/data/rigveda/pada-and-analysis.dat is unaccented, automatically mapped, and has 10551 unique stanza IDs. In this file the final stanza 10.191.04 is absent. Do not call it a complete Rigveda.",
+        "The current CoNLL-U directories contain 47 Bṛhadāraṇyaka, 153 Chāndogya, and 31 Taittirīya .conllu files plus parsed variants. These file counts are not independent proof of text completeness.",
+        "CoNLL-U uses DCS sentence IDs and token-oriented unsandhied text. The Chāndogya opening has an underscore in the surface text where oṃ appears in the lemma column. It is an annotation candidate, not an unchanged reading-text witness.",
+        "Kauṣītakyupaniṣad has only two current CoNLL-U chapter files. No DCS data is vendored in this repository."
+      ]
+    },
+    {
+      "id": "titus",
+      "label": "TITUS Vedic and Sanskrit text collection",
+      "repository": null,
+      "commit": null,
+      "url": "https://titus.uni-frankfurt.de/texte/texte2.htm",
+      "license": "Custom scholarly noncommercial terms",
+      "license_url": "https://titus.uni-frankfurt.de/texte/texte2.htm",
+      "rights_evidence": [
+        {
+          "url": "https://titus.uni-frankfurt.de/texte/texte2.htm",
+          "statement": "The institutional notice permits accessible HTTP texts for scholarly use with editor and revision-date attribution and excludes commercial use."
+        }
+      ],
+      "local_files": [],
+      "status": "reference_only",
+      "checked_at": "2026-12-12T19:16:29+00:00",
+      "notes": [
+        "The institutional notice permits accessible HTTP texts for scholarly use with editor and revision-date attribution and excludes commercial use.",
+        "Some plain-text retrieval is restricted to TITUS members. Public HTML includes Saṃhitā, padapāṭha, and restored Rigveda views plus many later Vedic layers.",
+        "No bulk redistribution grant is inferred from public visibility. No TITUS source text is imported here."
+      ]
+    },
+    {
+      "id": "sanskrit-documents",
+      "label": "Sanskrit Documents volunteer collection",
+      "repository": null,
+      "commit": null,
+      "url": "https://sanskritdocuments.org/",
+      "license": "Permission required for bulk ingestion",
+      "license_url": "https://sanskritdocuments.org/faq/",
+      "rights_evidence": [
+        {
+          "url": "https://sanskritdocuments.org/faq/",
+          "statement": "The FAQ restricts automated scraping, bulk downloading, database extraction, and ingestion into external sites, apps, or AI systems without prior written permission."
+        }
+      ],
+      "local_files": [],
+      "status": "reference_only",
+      "checked_at": "2026-12-12T19:16:29+00:00",
+      "notes": [
+        "The FAQ restricts automated scraping, bulk downloading, database extraction, and ingestion into external sites, apps, or AI systems without prior written permission.",
+        "Personal study access is not a blanket permission to republish the collection. No Sanskrit Documents files are imported."
+      ]
+    },
+    {
+      "id": "vedic-heritage",
+      "label": "IGNCA Vedic Heritage Portal",
+      "repository": null,
+      "commit": null,
+      "url": "https://vedicheritage.gov.in/",
+      "license": "Permission required for reproduction",
+      "license_url": "https://vedicheritage.gov.in/copyright-policy/",
+      "rights_evidence": [
+        {
+          "url": "https://vedicheritage.gov.in/copyright-policy/",
+          "statement": "Use as an institutional reference for Vedic textual families, recensions, learning traditions, and recorded recitation links."
+        }
+      ],
+      "local_files": [],
+      "status": "reference_only",
+      "checked_at": "2026-12-12T19:16:29+00:00",
+      "notes": [
+        "Use as an institutional reference for Vedic textual families, recensions, learning traditions, and recorded recitation links.",
+        "The copyright policy requires written permission from IGNCA or the contributor for partial or full reproduction. No text, PDF, audio, or video files from this portal are imported."
+      ]
+    },
+    {
+      "id": "sarit",
+      "label": "SARIT TEI corpus",
+      "repository": "https://github.com/sarit/SARIT-corpus",
+      "commit": null,
+      "url": "https://github.com/sarit/SARIT-corpus",
+      "license": "Source-specific, corpus default CC-BY-SA-3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "rights_evidence": [
+        {
+          "url": "https://github.com/sarit/SARIT-corpus/blob/master/saritcorpus.xml",
+          "statement": "The corpus header gives CC BY-SA 3.0 as a default unless an included file specifies otherwise. Verify every target file header before import."
+        }
+      ],
+      "local_files": [],
+      "status": "unimported",
+      "checked_at": "2026-12-12T19:16:29+00:00",
+      "notes": [
+        "The corpus header gives CC BY-SA 3.0 as a default unless an included file specifies otherwise. Verify every target file header before import.",
+        "Useful later-stage sources include philosophical, medical, dharma, epic, and Purāṇic material. It is not a complete Vedic or Hindu canon.",
+        "No SARIT text is imported."
+      ]
+    },
+    {
+      "id": "ambuda",
+      "label": "Ambuda text library and downloadable TEI",
+      "repository": "https://github.com/ambuda-org/texts",
+      "commit": null,
+      "url": "https://ambuda.org/texts/downloads/",
+      "license": "Source-specific",
+      "license_url": "https://ambuda.org/texts/downloads/",
+      "rights_evidence": [
+        {
+          "url": "https://ambuda.org/texts/downloads/",
+          "statement": "Maintainers provide bulk XML, plain text, metadata.json, and tei-headers.xml downloads with dates and checksums."
+        }
+      ],
+      "local_files": [],
+      "status": "unimported",
+      "checked_at": "2026-12-12T19:16:29+00:00",
+      "notes": [
+        "Maintainers provide bulk XML, plain text, metadata.json, and tei-headers.xml downloads with dates and checksums.",
+        "The downloads page says explicit licence metadata is incomplete. The texts repository directs users to each TEI header and says upstream terms remain in effect.",
+        "Ambuda modifications to its GRETIL snapshots are released to the public domain, while the source texts retain their original licences. The website code licence is not a blanket text licence.",
+        "No Ambuda text is imported."
+      ]
+    }
+  ]
+}

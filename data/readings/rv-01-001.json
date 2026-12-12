@@ -1,0 +1,1740 @@
+{
+  "id": "rv.01.001",
+  "title": "Rigveda 1.1: Agni, the opening hymn",
+  "status": "first_pass",
+  "source_refs": [
+    {
+      "label": "A. A. Macdonell, A Vedic Reader for Students (Oxford, 1917), RV 1.1, printed pp. 3–10, with grammatical notes and introduction",
+      "url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read"
+    },
+    {
+      "label": "GRETIL: Rigveda, Mandala 1. Based on Theodor Aufrecht, Die Hymnen des Rig Veda, second edition, Bonn, 1877. Digitization credited to B. A. van Nooten and G. B. Holland, revision to D. Eichler",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm"
+    },
+    {
+      "label": "GRETIL: Rigveda-Samhita, Padapatha text, Mandala 1. Input by members of the Sansknet project",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm"
+    },
+    {
+      "label": "Macdonell 1917, OLL ebook. Edition and public-domain declaration on PDF pages 2–3",
+      "url": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1780/Macdonell_0562_EBk_v6.0.pdf"
+    },
+    {
+      "label": "Monier-Williams Sanskrit-English Dictionary, ratnadhā and ratnadhātama. University of Hyderabad mirror of the Cologne digitization",
+      "url": "https://sanskrit.uohyd.ac.in/SKT/MW/215.html"
+    }
+  ],
+  "verses": [
+    {
+      "id": "rv.01.001.01",
+      "translation": "I praise Agni, the priest placed at the front, the divine officiant of the sacrifice, the invoking priest, the foremost giver of treasures.",
+      "status": "first_pass",
+      "words": [
+        {
+          "position": 1,
+          "surface": "agnim",
+          "lemma": "agni",
+          "grammar": "Noun, masculine accusative singular. Object of īḷe.",
+          "gloss": "Agni, the fire deity",
+          "alternatives": [
+            "The common noun also means fire. The personal divine name is appropriate in this hymn."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 1,
+          "source_pada_unit": "agnim"
+        },
+        {
+          "position": 2,
+          "surface": "īḷe",
+          "lemma": "īḍ",
+          "grammar": "Verb, first person singular present indicative middle.",
+          "gloss": "I praise",
+          "alternatives": [
+            "I laud. The form expresses the speaker's act of praise. It is not an imperative.",
+            "The Vedic retroflex lateral is written ḷ here. Some editions use ḻ or normalize the root's consonant to ḍ."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 2,
+          "source_pada_unit": "īḷe"
+        },
+        {
+          "position": 3,
+          "surface": "purohitam",
+          "lemma": "purohita",
+          "grammar": "Compound adjective used as a noun, masculine accusative singular. puras + hita, with hita the past participle of dhā.",
+          "gloss": "the priest placed at the front",
+          "alternatives": [
+            "A household or domestic priest. The literal formation is 'placed in front'.",
+            "The Padapāṭha records puraḥ-hitam. This internal compound division is not an extra independent word in the eight-entry count."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 3,
+          "source_pada_unit": "puraḥ-hitam"
+        },
+        {
+          "position": 4,
+          "surface": "yajñasya",
+          "lemma": "yajña",
+          "grammar": "Noun, masculine genitive singular.",
+          "gloss": "of the sacrifice",
+          "alternatives": [
+            "Of the ritual worship.",
+            "Macdonell connects this genitive with ṛtvijam. He reports Sāyaṇa connecting it with purohitam. The rendering follows the former without declaring the issue closed."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 4,
+          "source_pada_unit": "yajñasya"
+        },
+        {
+          "position": 5,
+          "surface": "devam",
+          "lemma": "deva",
+          "grammar": "Adjective or noun, masculine accusative singular, agreeing with Agni and the priestly epithets.",
+          "gloss": "divine, a god",
+          "alternatives": [
+            "The divine officiant, taking devam adjectivally with ṛtvijam.",
+            "The god, taking it as an appositional noun. The English choice does not establish a separate deity."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 5,
+          "source_pada_unit": "devam"
+        },
+        {
+          "position": 6,
+          "surface": "ṛtvijam",
+          "lemma": "ṛtvij",
+          "grammar": "Agent noun, masculine accusative singular. Historically ṛtu + ij, with the second member related to yaj.",
+          "gloss": "the officiating priest",
+          "alternatives": [
+            "One who performs sacrifice at the appointed time or season.",
+            "The Padapāṭha leaves ṛtvijam undivided. Its first element is ṛtu, not ṛta."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 6,
+          "source_pada_unit": "ṛtvijam"
+        },
+        {
+          "position": 7,
+          "surface": "hotāram",
+          "lemma": "hotṛ",
+          "grammar": "Agent noun, masculine accusative singular.",
+          "gloss": "the invoking priest",
+          "alternatives": [
+            "The priest who makes offerings and recites invocations.",
+            "This is another description of Agni in the sentence, not a second object of praise separate from him."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 7,
+          "source_pada_unit": "hotāram"
+        },
+        {
+          "position": 8,
+          "surface": "ratnadhātamam",
+          "lemma": "ratnadhātama",
+          "grammar": "Superlative adjective, masculine accusative singular. ratna + dhā + tama, with the accusative ending.",
+          "gloss": "the foremost giver of treasures",
+          "alternatives": [
+            "Most lavish in distributing valued goods or rewards.",
+            "The Padapāṭha divides ratna-dhātamam. The deeper analysis also recognizes the superlative suffix -tama.",
+            "Macdonell warns against importing the later narrow sense 'jewel' into ratna here."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 8,
+          "source_pada_unit": "ratna-dhātamam"
+        }
+      ],
+      "notes": [
+        "Eight pedagogical word entries cover this verse. Compound analysis adds internal structure, not extra omitted words.",
+        "All the accusative descriptions refer to Agni. īḷe supplies the first-person speaker. yajñasya is genitive.",
+        "The preferred attachment of yajñasya is to ṛtvijam, following Macdonell. The Sāyaṇa alternative is retained in the word entry.",
+        "Accented IAST for orientation: agním īḷe puróhitaṃ / yajñásya devám ṛtvíjam / hótāraṃ ratnadhā́tamam. This acute-accent display is not a complete recitation notation."
+      ],
+      "open_questions": [
+        "What additional evidence best distinguishes the attachment of yajñasya to ṛtvijam from the attachment to purohitam?",
+        "How do the three priestly descriptions overlap and differ within the Rigveda, before importing later ritual-system definitions?"
+      ],
+      "samhita_unaccented_reference": "agnim īḷe purohitaṃ yajñasya devam ṛtvijam | hotāraṃ ratnadhātamam ||",
+      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
+      "padapatha_reference": "agnim | īḷe | puraḥ-hitam | yajñasya | devam | ṛtvijam | hotāram | ratna-dhātamam",
+      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
+      "source_pada_unit_count": 8,
+      "pedagogical_entry_count": 8,
+      "witness_comparison": {
+        "type": "assistant_segmental_text_comparison",
+        "status": "aligned_after_declared_notation_normalization",
+        "witness_names": [
+          "aufrecht",
+          "eichler"
+        ],
+        "checked_storage_segments": [
+          "a",
+          "c"
+        ],
+        "differences": [],
+        "accent_validation": "not_claimed_from_unaccented_reference"
+      }
+    },
+    {
+      "id": "rv.01.001.02",
+      "translation": "Agni is worthy of praise by the seers of earlier times and by those of the present. May he bring the gods here.",
+      "status": "first_pass",
+      "words": [
+        {
+          "position": 1,
+          "surface": "agniḥ",
+          "lemma": "agni",
+          "grammar": "Noun, masculine nominative singular.",
+          "gloss": "Agni",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 1,
+          "source_pada_unit": "agniḥ"
+        },
+        {
+          "position": 2,
+          "surface": "pūrvebhiḥ",
+          "lemma": "pūrva",
+          "grammar": "Adjective, masculine instrumental plural, agreeing with ṛṣibhiḥ.",
+          "gloss": "by earlier",
+          "alternatives": [
+            "By former or ancient."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 2,
+          "source_pada_unit": "pūrvebhiḥ"
+        },
+        {
+          "position": 3,
+          "surface": "ṛṣibhiḥ",
+          "lemma": "ṛṣi",
+          "grammar": "Noun, masculine instrumental plural.",
+          "gloss": "seers",
+          "alternatives": [
+            "Poet-seers. The Padapāṭha marks the ending separately as ṛṣi-bhiḥ."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 3,
+          "source_pada_unit": "ṛṣi-bhiḥ"
+        },
+        {
+          "position": 4,
+          "surface": "īḍyaḥ",
+          "lemma": "īḍya",
+          "grammar": "Gerundive adjective from īḍ, masculine nominative singular, qualifying Agni.",
+          "gloss": "worthy of praise",
+          "alternatives": [
+            "To be praised. The English 'is' is supplied.",
+            "The expression embraces praise by earlier seers and praise due from present seers."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 4,
+          "source_pada_unit": "īḍyaḥ"
+        },
+        {
+          "position": 5,
+          "surface": "nūtanaiḥ",
+          "lemma": "nūtana",
+          "grammar": "Adjective, masculine instrumental plural. The noun seers is understood from ṛṣibhiḥ.",
+          "gloss": "by present ones",
+          "alternatives": [
+            "By new or recent seers."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 5,
+          "source_pada_unit": "nūtanaiḥ"
+        },
+        {
+          "position": 6,
+          "surface": "uta",
+          "lemma": "uta",
+          "grammar": "Indeclinable coordinating particle.",
+          "gloss": "and also",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 6,
+          "source_pada_unit": "uta"
+        },
+        {
+          "position": 7,
+          "surface": "saḥ",
+          "lemma": "tad",
+          "grammar": "Demonstrative pronoun, masculine nominative singular.",
+          "gloss": "he",
+          "alternatives": [
+            "That one, referring to Agni."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 7,
+          "source_pada_unit": "saḥ"
+        },
+        {
+          "position": 8,
+          "surface": "devān",
+          "lemma": "deva",
+          "grammar": "Noun, masculine accusative plural.",
+          "gloss": "the gods",
+          "alternatives": [
+            "The continuous text has a nasalized sandhi form. This analysis retains the separated accusative devān."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 8,
+          "source_pada_unit": "devān"
+        },
+        {
+          "position": 9,
+          "surface": "ā",
+          "lemma": "ā",
+          "grammar": "Verbal preverb, separated from its verb in Vedic syntax.",
+          "gloss": "hither",
+          "alternatives": [
+            "Toward this place, with vakṣati."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 9,
+          "source_pada_unit": "ā"
+        },
+        {
+          "position": 10,
+          "surface": "iha",
+          "lemma": "iha",
+          "grammar": "Indeclinable adverb.",
+          "gloss": "here",
+          "alternatives": [
+            "ā + iha appears as eha in the continuous text."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 10,
+          "source_pada_unit": "iha"
+        },
+        {
+          "position": 11,
+          "surface": "vakṣati",
+          "lemma": "vah",
+          "grammar": "Verb, third person singular active, sigmatic aorist subjunctive.",
+          "gloss": "may bring",
+          "alternatives": [
+            "May convey. A prospective 'will bring' is another possible English expression of the subjunctive here.",
+            "This is not identified as a Sanskrit future merely because its spelling contains kṣ."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 11,
+          "source_pada_unit": "vakṣati"
+        }
+      ],
+      "notes": [
+        "The instrumental phrases identify earlier and present seers as the people praising Agni. The later clause presents Agni as bringing other gods.",
+        "ā and iha are separate in the Padapāṭha although the continuous text contracts them as eha.",
+        "Macdonell identifies vakṣati as an aorist subjunctive. The English 'may' represents that choice of mood."
+      ],
+      "open_questions": [
+        "How should the subjunctive vakṣati be represented in context: a wish, expectation, or both?",
+        "What does the pairing of earlier and present seers imply about the poem's self-understood tradition? It does not supply an absolute date."
+      ],
+      "samhita_unaccented_reference": "agniḥ pūrvebhir ṛṣibhir īḍyo nūtanair uta | sa devāṃ eha vakṣati ||",
+      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
+      "padapatha_reference": "agniḥ | pūrvebhiḥ | ṛṣi-bhiḥ | īḍyaḥ | nūtanaiḥ | uta | saḥ | devān | ā | iha | vakṣati",
+      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
+      "source_pada_unit_count": 11,
+      "pedagogical_entry_count": 11,
+      "witness_comparison": {
+        "type": "assistant_segmental_text_comparison",
+        "status": "aligned_with_explicit_differences",
+        "witness_names": [
+          "aufrecht",
+          "eichler"
+        ],
+        "checked_storage_segments": [
+          "a",
+          "c"
+        ],
+        "differences": [
+          {
+            "witness": "aufrecht",
+            "storage_segment": "c",
+            "kind": "nasal_notation_difference",
+            "reference": "devāṃ",
+            "witness_form": "devā́m̐",
+            "explanation": "The reference uses anusvara where both acquired witnesses preserve candrabindu-type nasal notation. Treat this as a disclosed information loss in the unaccented reference, not proof that the two signs are interchangeable in recitation."
+          },
+          {
+            "witness": "eichler",
+            "storage_segment": "c",
+            "kind": "nasal_notation_difference",
+            "reference": "devāṃ",
+            "witness_form": "देवाँ",
+            "explanation": "The reference uses anusvara where both acquired witnesses preserve candrabindu-type nasal notation. Treat this as a disclosed information loss in the unaccented reference, not proof that the two signs are interchangeable in recitation."
+          }
+        ],
+        "accent_validation": "not_claimed_from_unaccented_reference"
+      }
+    },
+    {
+      "id": "rv.01.001.03",
+      "translation": "Through Agni may one gain wealth and, indeed, prosperity day after day, bringing renown and most abundant in heroic men.",
+      "status": "first_pass",
+      "words": [
+        {
+          "position": 1,
+          "surface": "agninā",
+          "lemma": "agni",
+          "grammar": "Noun, masculine instrumental singular.",
+          "gloss": "through Agni",
+          "alternatives": [
+            "By means of Agni."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 1,
+          "source_pada_unit": "agninā"
+        },
+        {
+          "position": 2,
+          "surface": "rayim",
+          "lemma": "rayi",
+          "grammar": "Noun, masculine accusative singular.",
+          "gloss": "wealth",
+          "alternatives": [
+            "Resources or possessions."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 2,
+          "source_pada_unit": "rayim"
+        },
+        {
+          "position": 3,
+          "surface": "aśnavat",
+          "lemma": "aś",
+          "grammar": "Verb, third person singular active present subjunctive.",
+          "gloss": "may one attain",
+          "alternatives": [
+            "May acquire or gain. The indefinite subject 'one' is supplied from the third person verb."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 3,
+          "source_pada_unit": "aśnavat"
+        },
+        {
+          "position": 4,
+          "surface": "poṣam",
+          "lemma": "poṣa",
+          "grammar": "Noun, masculine accusative singular.",
+          "gloss": "prosperity, flourishing",
+          "alternatives": [
+            "Growth or nourishment.",
+            "Macdonell takes rayim and poṣam as coordinated nouns without an expressed conjunction. Appositional English is also possible."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 4,
+          "source_pada_unit": "poṣam"
+        },
+        {
+          "position": 5,
+          "surface": "eva",
+          "lemma": "eva",
+          "grammar": "Indeclinable particle.",
+          "gloss": "indeed",
+          "alternatives": [
+            "An emphatic function is used here. The restrictive sense 'only' is not automatically appropriate."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 5,
+          "source_pada_unit": "eva"
+        },
+        {
+          "position": 6,
+          "surface": "dive-dive",
+          "lemma": "div",
+          "grammar": "Repeated dative singular used distributively. The source Padapāṭha writes dive--dive.",
+          "gloss": "day after day",
+          "alternatives": [
+            "For each day. Both repeated members are accounted for in this one pedagogical entry."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 6,
+          "source_pada_unit": "dive--dive"
+        },
+        {
+          "position": 7,
+          "surface": "yaśasam",
+          "lemma": "yaśas",
+          "grammar": "Adjective, masculine accusative singular.",
+          "gloss": "bringing renown",
+          "alternatives": [
+            "Glorious or conferring fame.",
+            "This adjectival form must be distinguished from the neuter noun yaśas, fame."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 7,
+          "source_pada_unit": "yaśasam"
+        },
+        {
+          "position": 8,
+          "surface": "vīravattamam",
+          "lemma": "vīravat-tama",
+          "grammar": "Superlative possessive adjective, masculine accusative singular. vīra + vat + tama.",
+          "gloss": "richest in heroic men",
+          "alternatives": [
+            "Most abundant in heroes or strong sons.",
+            "The family and martial range of vīra needs comparison across passages. 'Spiritual energy' is not a literal substitute established by this verse."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 8,
+          "source_pada_unit": "vīravat-tamam"
+        }
+      ],
+      "notes": [
+        "The desired benefits include wealth, flourishing, renown and heroic people or sons. These are objects of the hymn's request, not externally verified promises.",
+        "The conjunction 'and' between wealth and prosperity is supplied on Macdonell's interpretation of asyndetic coordination.",
+        "Both the noun and adjective attachments remain visible in the word ledger. A fluent English sentence necessarily selects among possibilities."
+      ],
+      "open_questions": [
+        "Do yaśasam and vīravattamam qualify both coordinated nouns, or chiefly the nearer poṣam?",
+        "What contextual balance between men, warriors and sons best captures vīra in this verse?"
+      ],
+      "samhita_unaccented_reference": "agninā rayim aśnavat poṣam eva dive-dive | yaśasaṃ vīravattamam ||",
+      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
+      "padapatha_reference": "agninā | rayim | aśnavat | poṣam | eva | dive--dive | yaśasam | vīravat-tamam",
+      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
+      "source_pada_unit_count": 8,
+      "pedagogical_entry_count": 8,
+      "witness_comparison": {
+        "type": "assistant_segmental_text_comparison",
+        "status": "aligned_after_declared_notation_normalization",
+        "witness_names": [
+          "aufrecht",
+          "eichler"
+        ],
+        "checked_storage_segments": [
+          "a",
+          "c"
+        ],
+        "differences": [],
+        "accent_validation": "not_claimed_from_unaccented_reference"
+      }
+    },
+    {
+      "id": "rv.01.001.04",
+      "translation": "Agni, the worship and ritual that you encompass on every side, that indeed reaches the gods.",
+      "status": "first_pass",
+      "words": [
+        {
+          "position": 1,
+          "surface": "agne",
+          "lemma": "agni",
+          "grammar": "Noun, masculine vocative singular.",
+          "gloss": "O Agni",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 1,
+          "source_pada_unit": "agne"
+        },
+        {
+          "position": 2,
+          "surface": "yam",
+          "lemma": "yad",
+          "grammar": "Relative pronoun, masculine accusative singular.",
+          "gloss": "which",
+          "alternatives": [
+            "That ... which, introducing the relative clause."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 2,
+          "source_pada_unit": "yam"
+        },
+        {
+          "position": 3,
+          "surface": "yajñam",
+          "lemma": "yajña",
+          "grammar": "Noun, masculine accusative singular.",
+          "gloss": "worship, sacrifice",
+          "alternatives": [
+            "Ritual offering or worship."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 3,
+          "source_pada_unit": "yajñam"
+        },
+        {
+          "position": 4,
+          "surface": "adhvaram",
+          "lemma": "adhvara",
+          "grammar": "Noun, masculine accusative singular.",
+          "gloss": "ritual, sacrificial rite",
+          "alternatives": [
+            "Macdonell coordinates yajñam and adhvaram, with 'and' unexpressed in Sanskrit.",
+            "An appositional rendering, 'the sacrificial ritual', is another syntactic presentation. Do not derive a claim of universal nonviolence from the word here."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 4,
+          "source_pada_unit": "adhvaram"
+        },
+        {
+          "position": 5,
+          "surface": "viśvataḥ",
+          "lemma": "viśvatas",
+          "grammar": "Indeclinable adverb formed with -tas.",
+          "gloss": "on every side",
+          "alternatives": [
+            "From all sides."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 5,
+          "source_pada_unit": "viśvataḥ"
+        },
+        {
+          "position": 6,
+          "surface": "paribhūḥ",
+          "lemma": "paribhū",
+          "grammar": "Agent noun or adjectival substantive, masculine nominative singular, predicate with asi.",
+          "gloss": "one who encompasses",
+          "alternatives": [
+            "One who surrounds or protects.",
+            "The Padapāṭha has pari-bhūḥ. The continuous text has paribhūr before asi."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 6,
+          "source_pada_unit": "pari-bhūḥ"
+        },
+        {
+          "position": 7,
+          "surface": "asi",
+          "lemma": "as",
+          "grammar": "Verb, second person singular present indicative active.",
+          "gloss": "you are",
+          "alternatives": [
+            "Combined with paribhūḥ, rendered naturally as 'you encompass'."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 7,
+          "source_pada_unit": "asi"
+        },
+        {
+          "position": 8,
+          "surface": "saḥ",
+          "lemma": "tad",
+          "grammar": "Demonstrative pronoun, masculine nominative singular, correlating with yam.",
+          "gloss": "that",
+          "alternatives": [
+            "That ritual or worship."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 8,
+          "source_pada_unit": "saḥ"
+        },
+        {
+          "position": 9,
+          "surface": "it",
+          "lemma": "it",
+          "grammar": "Indeclinable emphatic particle.",
+          "gloss": "indeed",
+          "alternatives": [
+            "Just that. Appears as id before deveṣu through sandhi."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 9,
+          "source_pada_unit": "it"
+        },
+        {
+          "position": 10,
+          "surface": "deveṣu",
+          "lemma": "deva",
+          "grammar": "Noun, masculine locative plural. The locative expresses the attained destination.",
+          "gloss": "among the gods",
+          "alternatives": [
+            "To the gods."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 10,
+          "source_pada_unit": "deveṣu"
+        },
+        {
+          "position": 11,
+          "surface": "gacchati",
+          "lemma": "gam",
+          "grammar": "Verb, third person singular present indicative active.",
+          "gloss": "goes, reaches",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 11,
+          "source_pada_unit": "gacchati"
+        }
+      ],
+      "notes": [
+        "The relative-correlative construction is yam ... saḥ, 'which ... that'.",
+        "paribhūḥ asi is literally a predicate nominal, approximately 'you are an encompasser'.",
+        "The two ritual nouns are rendered separately to preserve their presence. Their precise relationship deserves comparison with other passages."
+      ],
+      "open_questions": [
+        "Are yajñam and adhvaram coordinated descriptions or apposition in this particular construction?",
+        "How much of the protective sense should be assigned to paribhūḥ rather than merely the encompassing sense?"
+      ],
+      "samhita_unaccented_reference": "agne yaṃ yajñam adhvaraṃ viśvataḥ paribhūr asi | sa id deveṣu gacchati ||",
+      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
+      "padapatha_reference": "agne | yam | yajñam | adhvaram | viśvataḥ | pari-bhūḥ | asi | saḥ | it | deveṣu | gacchati",
+      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
+      "source_pada_unit_count": 11,
+      "pedagogical_entry_count": 11,
+      "witness_comparison": {
+        "type": "assistant_segmental_text_comparison",
+        "status": "aligned_with_explicit_differences",
+        "witness_names": [
+          "aufrecht",
+          "eichler"
+        ],
+        "checked_storage_segments": [
+          "a",
+          "c"
+        ],
+        "differences": [
+          {
+            "witness": "aufrecht",
+            "storage_segment": "c",
+            "kind": "consonant_spelling_difference",
+            "reference": "gacchati",
+            "witness_form": "gachati",
+            "explanation": "Aufrecht writes ch here where the reference and Eichler गच्छति write cch. The same present form of gam is read. This spelling difference is recorded explicitly and no base text is altered."
+          }
+        ],
+        "accent_validation": "not_claimed_from_unaccented_reference"
+      }
+    },
+    {
+      "id": "rv.01.001.05",
+      "translation": "May Agni, the invoking priest with a seer's resolve, true and most brilliant in fame, a god, come here with the gods.",
+      "status": "first_pass",
+      "words": [
+        {
+          "position": 1,
+          "surface": "agniḥ",
+          "lemma": "agni",
+          "grammar": "Noun, masculine nominative singular.",
+          "gloss": "Agni",
+          "alternatives": [
+            "Appears as agnir before hotā in continuous recitation."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 1,
+          "source_pada_unit": "agniḥ"
+        },
+        {
+          "position": 2,
+          "surface": "hotā",
+          "lemma": "hotṛ",
+          "grammar": "Agent noun, masculine nominative singular.",
+          "gloss": "the invoking priest",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 2,
+          "source_pada_unit": "hotā"
+        },
+        {
+          "position": 3,
+          "surface": "kavikratuḥ",
+          "lemma": "kavikratu",
+          "grammar": "Possessive compound adjective, masculine nominative singular. kavi + kratu.",
+          "gloss": "having a seer's resolve",
+          "alternatives": [
+            "Possessing a sage's intelligence or inspired purpose.",
+            "The semantic range of kratu includes intention, insight and effective power. One English gloss does not exhaust it."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 3,
+          "source_pada_unit": "kavi-kratuḥ"
+        },
+        {
+          "position": 4,
+          "surface": "satyaḥ",
+          "lemma": "satya",
+          "grammar": "Adjective, masculine nominative singular.",
+          "gloss": "true",
+          "alternatives": [
+            "Real or reliable. 'Effective' is a contextual interpretation, not a replacement for every occurrence."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 4,
+          "source_pada_unit": "satyaḥ"
+        },
+        {
+          "position": 5,
+          "surface": "citraśravastamaḥ",
+          "lemma": "citraśravastama",
+          "grammar": "Superlative possessive compound adjective, masculine nominative singular. citra + śravas + tama.",
+          "gloss": "most brilliant in fame",
+          "alternatives": [
+            "Of most distinguished renown.",
+            "The Padapāṭha gives citraśravaḥ-tamaḥ, treating the underlying compound as a unit before the superlative suffix."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 5,
+          "source_pada_unit": "citraśravaḥ-tamaḥ"
+        },
+        {
+          "position": 6,
+          "surface": "devaḥ",
+          "lemma": "deva",
+          "grammar": "Noun, masculine nominative singular, in apposition to Agni.",
+          "gloss": "a god",
+          "alternatives": [
+            "The god."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 6,
+          "source_pada_unit": "devaḥ"
+        },
+        {
+          "position": 7,
+          "surface": "devebhiḥ",
+          "lemma": "deva",
+          "grammar": "Noun, masculine instrumental plural used sociatively.",
+          "gloss": "with the gods",
+          "alternatives": [
+            "This use is accompaniment, not an assertion that the gods are the instrument."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 7,
+          "source_pada_unit": "devebhiḥ"
+        },
+        {
+          "position": 8,
+          "surface": "ā",
+          "lemma": "ā",
+          "grammar": "Verbal preverb.",
+          "gloss": "hither",
+          "alternatives": [
+            "Toward us, with gamat."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 8,
+          "source_pada_unit": "ā"
+        },
+        {
+          "position": 9,
+          "surface": "gamat",
+          "lemma": "gam",
+          "grammar": "Verb, third person singular active root-aorist subjunctive.",
+          "gloss": "may come",
+          "alternatives": [
+            "A wish for arrival. It is not a past-tense assertion in this reading."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 9,
+          "source_pada_unit": "gamat"
+        }
+      ],
+      "notes": [
+        "The epithets describe one Agni. devaḥ and devebhiḥ explicitly distinguish the single god addressed from the gods accompanying him.",
+        "gamat is analyzed as a subjunctive wish, not as a statement that arrival already happened.",
+        "kavi, kratu, satya and śravas each require contextual study beyond one English equivalent."
+      ],
+      "open_questions": [
+        "What range of purpose, intelligence and power is active in kratu here?",
+        "Does satya emphasize truthfulness, reality or reliable effectiveness in this context?"
+      ],
+      "samhita_unaccented_reference": "agnir hotā kavikratuḥ satyaś citraśravastamaḥ | devo devebhir ā gamat ||",
+      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
+      "padapatha_reference": "agniḥ | hotā | kavi-kratuḥ | satyaḥ | citraśravaḥ-tamaḥ | devaḥ | devebhiḥ | ā | gamat",
+      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
+      "source_pada_unit_count": 9,
+      "pedagogical_entry_count": 9,
+      "witness_comparison": {
+        "type": "assistant_segmental_text_comparison",
+        "status": "aligned_after_declared_notation_normalization",
+        "witness_names": [
+          "aufrecht",
+          "eichler"
+        ],
+        "checked_storage_segments": [
+          "a",
+          "c"
+        ],
+        "differences": [],
+        "accent_validation": "not_claimed_from_unaccented_reference"
+      }
+    },
+    {
+      "id": "rv.01.001.06",
+      "translation": "Whatever good you will indeed do for the giver of offerings, Agni, that of yours is assuredly real, O Aṅgiras.",
+      "status": "first_pass",
+      "words": [
+        {
+          "position": 1,
+          "surface": "yat",
+          "lemma": "yad",
+          "grammar": "Relative pronoun, neuter accusative singular, with bhadram.",
+          "gloss": "whatever",
+          "alternatives": [
+            "What good ... that."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 1,
+          "source_pada_unit": "yat"
+        },
+        {
+          "position": 2,
+          "surface": "aṅga",
+          "lemma": "aṅga",
+          "grammar": "Indeclinable particle with an emphatic or address-marking function.",
+          "gloss": "indeed",
+          "alternatives": [
+            "Now or surely, depending on how the address is rendered. It is not the noun aṅga, limb, here."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 2,
+          "source_pada_unit": "aṅga"
+        },
+        {
+          "position": 3,
+          "surface": "dāśuṣe",
+          "lemma": "dāśvāṃs",
+          "grammar": "Substantivized perfect active participle of dāś, masculine dative singular.",
+          "gloss": "for the giver of offerings",
+          "alternatives": [
+            "For the worshipper who gives. The perfect participle lacks the ordinary reduplication in this form."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 3,
+          "source_pada_unit": "dāśuṣe"
+        },
+        {
+          "position": 4,
+          "surface": "tvam",
+          "lemma": "tvad",
+          "grammar": "Second person pronoun, nominative singular.",
+          "gloss": "you",
+          "alternatives": [
+            "The metrical reading may resolve the syllables as tu-am. This does not replace the preserved written form."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 4,
+          "source_pada_unit": "tvam"
+        },
+        {
+          "position": 5,
+          "surface": "agne",
+          "lemma": "agni",
+          "grammar": "Noun, masculine vocative singular.",
+          "gloss": "O Agni",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 5,
+          "source_pada_unit": "agne"
+        },
+        {
+          "position": 6,
+          "surface": "bhadram",
+          "lemma": "bhadra",
+          "grammar": "Adjective used substantivally, neuter accusative singular.",
+          "gloss": "good, benefit",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 6,
+          "source_pada_unit": "bhadram"
+        },
+        {
+          "position": 7,
+          "surface": "kariṣyasi",
+          "lemma": "kṛ",
+          "grammar": "Verb, second person singular future indicative active.",
+          "gloss": "you will do",
+          "alternatives": [
+            "You will bring about."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 7,
+          "source_pada_unit": "kariṣyasi"
+        },
+        {
+          "position": 8,
+          "surface": "tava",
+          "lemma": "tvad",
+          "grammar": "Second person pronoun, genitive singular.",
+          "gloss": "of yours",
+          "alternatives": [
+            "Your."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 8,
+          "source_pada_unit": "tava"
+        },
+        {
+          "position": 9,
+          "surface": "it",
+          "lemma": "it",
+          "grammar": "Indeclinable emphatic particle.",
+          "gloss": "assuredly",
+          "alternatives": [
+            "Indeed. tava + it is represented by tavet in the continuous text."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 9,
+          "source_pada_unit": "it"
+        },
+        {
+          "position": 10,
+          "surface": "tat",
+          "lemma": "tad",
+          "grammar": "Demonstrative pronoun, neuter nominative singular.",
+          "gloss": "that",
+          "alternatives": [
+            "Correlative of yat."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 10,
+          "source_pada_unit": "tat"
+        },
+        {
+          "position": 11,
+          "surface": "satyam",
+          "lemma": "satya",
+          "grammar": "Adjective, neuter nominative singular, predicate of tat.",
+          "gloss": "is real, is true",
+          "alternatives": [
+            "The verb 'is' is supplied.",
+            "'Comes true' makes explicit an interpretation of the promise or intention expressed by the preceding clause."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 11,
+          "source_pada_unit": "satyam"
+        },
+        {
+          "position": 12,
+          "surface": "aṅgiraḥ",
+          "lemma": "aṅgiras",
+          "grammar": "Masculine vocative singular, an epithet or name used to address Agni.",
+          "gloss": "O Aṅgiras",
+          "alternatives": [
+            "Its relationship to the Aṅgiras seers and their traditions requires separate investigation. The name is retained rather than silently replaced by an explanatory story."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 12,
+          "source_pada_unit": "aṅgiraḥ"
+        }
+      ],
+      "notes": [
+        "The relative yat and correlative tat organize the statement about the good Agni will do.",
+        "The words 'is' or 'comes' in an English rendering of the final clause are supplied. Macdonell interprets the passage in terms of a beneficent intention coming true.",
+        "The spelling aṅga is an emphatic particle here. aṅgiraḥ is a separate vocative name or epithet."
+      ],
+      "open_questions": [
+        "How should the elliptical final clause be rendered without silently supplying more than its grammar warrants?",
+        "What precise force does the epithet Aṅgiras carry here?"
+      ],
+      "samhita_unaccented_reference": "yad aṅga dāśuṣe tvam agne bhadraṃ kariṣyasi | tavet tat satyam aṅgiraḥ ||",
+      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
+      "padapatha_reference": "yat | aṅga | dāśuṣe | tvam | agne | bhadram | kariṣyasi | tava | it | tat | satyam | aṅgiraḥ",
+      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
+      "source_pada_unit_count": 12,
+      "pedagogical_entry_count": 12,
+      "witness_comparison": {
+        "type": "assistant_segmental_text_comparison",
+        "status": "aligned_after_declared_notation_normalization",
+        "witness_names": [
+          "aufrecht",
+          "eichler"
+        ],
+        "checked_storage_segments": [
+          "a",
+          "c"
+        ],
+        "differences": [],
+        "accent_validation": "not_claimed_from_unaccented_reference"
+      }
+    },
+    {
+      "id": "rv.01.001.07",
+      "translation": "Day after day we approach you, Agni, with thoughtful prayer, bringing homage, O illuminator of darkness.",
+      "status": "first_pass",
+      "words": [
+        {
+          "position": 1,
+          "surface": "upa",
+          "lemma": "upa",
+          "grammar": "Indeclinable preposition or verbal preverb.",
+          "gloss": "toward",
+          "alternatives": [
+            "Macdonell takes it most naturally with tvā. It can also be construed with the compound motion verb upa-ā-i."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 1,
+          "source_pada_unit": "upa"
+        },
+        {
+          "position": 2,
+          "surface": "tvā",
+          "lemma": "tvad",
+          "grammar": "Enclitic second person pronoun, accusative singular.",
+          "gloss": "you",
+          "alternatives": [
+            "Full form tvām."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 2,
+          "source_pada_unit": "tvā"
+        },
+        {
+          "position": 3,
+          "surface": "agne",
+          "lemma": "agni",
+          "grammar": "Noun, masculine vocative singular.",
+          "gloss": "O Agni",
+          "alternatives": [
+            "tvā + agne appears as tvāgne in the continuous text."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 3,
+          "source_pada_unit": "agne"
+        },
+        {
+          "position": 4,
+          "surface": "dive-dive",
+          "lemma": "div",
+          "grammar": "Repeated dative singular with distributive force. The source writes dive--dive.",
+          "gloss": "day after day",
+          "alternatives": [
+            "Both repeated forms belong to this one pedagogical entry."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 4,
+          "source_pada_unit": "dive--dive"
+        },
+        {
+          "position": 5,
+          "surface": "doṣāvastaḥ",
+          "lemma": "doṣāvastṛ (disputed)",
+          "grammar": "Unresolved analysis. Macdonell takes this as masculine vocative singular of a compound agent noun. Continuous form doṣāvastar before dhiyā.",
+          "gloss": "O illuminator of darkness",
+          "alternatives": [
+            "Macdonell reports Sāyaṇa's alternative 'by night and day'. This changes both the syntax and the English sense.",
+            "The vocative analysis is only the working reading used here. The alternative adverbial analysis remains open and needs direct comparison with Sāyaṇa and modern scholarship."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 5,
+          "source_pada_unit": "doṣāvastaḥ"
+        },
+        {
+          "position": 6,
+          "surface": "dhiyā",
+          "lemma": "dhī",
+          "grammar": "Noun, feminine instrumental singular.",
+          "gloss": "with thought, with prayer",
+          "alternatives": [
+            "With inspired or thoughtful prayer. 'Prayer' is a contextual interpretation of thought."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 6,
+          "source_pada_unit": "dhiyā"
+        },
+        {
+          "position": 7,
+          "surface": "vayam",
+          "lemma": "asmad",
+          "grammar": "First person pronoun, nominative plural.",
+          "gloss": "we",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 7,
+          "source_pada_unit": "vayam"
+        },
+        {
+          "position": 8,
+          "surface": "namaḥ",
+          "lemma": "namas",
+          "grammar": "Noun, neuter accusative singular, object of bharantaḥ.",
+          "gloss": "homage",
+          "alternatives": [
+            "Reverence or a bow."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 8,
+          "source_pada_unit": "namaḥ"
+        },
+        {
+          "position": 9,
+          "surface": "bharantaḥ",
+          "lemma": "bhṛ",
+          "grammar": "Present active participle, masculine nominative plural, agreeing with vayam.",
+          "gloss": "bringing, bearing",
+          "alternatives": [
+            "The continuous text has bharanta before emasi through sandhi."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 9,
+          "source_pada_unit": "bharantaḥ"
+        },
+        {
+          "position": 10,
+          "surface": "ā",
+          "lemma": "ā",
+          "grammar": "Verbal preverb.",
+          "gloss": "hither",
+          "alternatives": [
+            "Combines with imasi as emasi in the continuous text."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 10,
+          "source_pada_unit": "ā"
+        },
+        {
+          "position": 11,
+          "surface": "imasi",
+          "lemma": "i",
+          "grammar": "Verb, first person plural present indicative active, with the Vedic ending -masi.",
+          "gloss": "we come, we go",
+          "alternatives": [
+            "With upa and ā, the rendering is 'we approach'."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 11,
+          "source_pada_unit": "imasi"
+        }
+      ],
+      "notes": [
+        "This verse is deliberately not marked resolved. doṣāvastar has materially different possible analyses.",
+        "The main rendering follows Macdonell's vocative interpretation. A rendering following the alternative he attributes to Sāyaṇa would include 'by night and day' instead of the additional address 'O illuminator of darkness'.",
+        "The multiple joins tvāgne, namo, bharanta and emasi show why whitespace in the continuous text does not give a reliable word count.",
+        "Verse 8 continues the syntax of this verse, describing the 'you' whom the speakers approach."
+      ],
+      "open_questions": [
+        "Resolve, or carefully retain, the competing vocative and adverbial analyses of doṣāvastar using direct commentary, accent, parallel passages and modern scholarship.",
+        "Does dhiyā here emphasize thought, a formulated prayer or inspired poetic attention?"
+      ],
+      "samhita_unaccented_reference": "upa tvāgne dive-dive doṣāvastar dhiyā vayam | namo bharanta emasi ||",
+      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
+      "padapatha_reference": "upa | tvā | agne | dive--dive | doṣāvastaḥ | dhiyā | vayam | namaḥ | bharantaḥ | ā | imasi",
+      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
+      "source_pada_unit_count": 11,
+      "pedagogical_entry_count": 11,
+      "witness_comparison": {
+        "type": "assistant_segmental_text_comparison",
+        "status": "aligned_after_declared_notation_normalization",
+        "witness_names": [
+          "aufrecht",
+          "eichler"
+        ],
+        "checked_storage_segments": [
+          "a",
+          "c"
+        ],
+        "differences": [],
+        "accent_validation": "not_claimed_from_unaccented_reference"
+      }
+    },
+    {
+      "id": "rv.01.001.08",
+      "translation": "(We approach you) ruling over the rites, the radiant guardian of ṛta, growing in your own dwelling.",
+      "status": "first_pass",
+      "words": [
+        {
+          "position": 1,
+          "surface": "rājantam",
+          "lemma": "rāj",
+          "grammar": "Present active participle, masculine accusative singular, agreeing with tvā in verse 7.",
+          "gloss": "ruling",
+          "alternatives": [
+            "Reigning or shining. The reading 'ruling over the rites' takes the following genitive with it."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 1,
+          "source_pada_unit": "rājantam"
+        },
+        {
+          "position": 2,
+          "surface": "adhvarāṇām",
+          "lemma": "adhvara",
+          "grammar": "Noun, masculine genitive plural.",
+          "gloss": "over the rites",
+          "alternatives": [
+            "Of the sacrifices. The relationship 'over' is supplied with ruling."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 2,
+          "source_pada_unit": "adhvarāṇām"
+        },
+        {
+          "position": 3,
+          "surface": "gopām",
+          "lemma": "gopā",
+          "grammar": "Agent noun, masculine accusative singular.",
+          "gloss": "guardian",
+          "alternatives": [
+            "Protector. This is the Vedic long-ā stem, not an accusative plural."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 3,
+          "source_pada_unit": "gopām"
+        },
+        {
+          "position": 4,
+          "surface": "ṛtasya",
+          "lemma": "ṛta",
+          "grammar": "Substantivized adjective or noun, neuter genitive singular.",
+          "gloss": "of ṛta, ordered rightness",
+          "alternatives": [
+            "Of truth, right order or properly ordered ritual.",
+            "The range of ṛta crosses ritual, truthful and regular order. This occurrence alone does not establish a complete cosmology or moral theory."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 4,
+          "source_pada_unit": "ṛtasya"
+        },
+        {
+          "position": 5,
+          "surface": "dīdivim",
+          "lemma": "dīdivi",
+          "grammar": "Adjective, masculine accusative singular, associated with the verbal root dī, shine.",
+          "gloss": "radiant",
+          "alternatives": [
+            "Shining. The more detailed derivational history remains to be checked."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 5,
+          "source_pada_unit": "dīdivim"
+        },
+        {
+          "position": 6,
+          "surface": "vardhamānam",
+          "lemma": "vṛdh",
+          "grammar": "Present middle participle, masculine accusative singular.",
+          "gloss": "growing",
+          "alternatives": [
+            "Increasing or thriving."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 6,
+          "source_pada_unit": "vardhamānam"
+        },
+        {
+          "position": 7,
+          "surface": "sve",
+          "lemma": "sva",
+          "grammar": "Possessive adjective, masculine locative singular, agreeing with dame.",
+          "gloss": "in your own",
+          "alternatives": [
+            "The possessive sva is not inherently restricted to the third person. Here it refers to the addressed Agni."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 7,
+          "source_pada_unit": "sve"
+        },
+        {
+          "position": 8,
+          "surface": "dame",
+          "lemma": "dama",
+          "grammar": "Noun, masculine locative singular.",
+          "gloss": "dwelling, home",
+          "alternatives": [
+            "The ritual-fire setting supports an interpretation involving Agni's place in the household or altar. The noun itself is not 'altar'."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 8,
+          "source_pada_unit": "dame"
+        }
+      ],
+      "notes": [
+        "The accusatives continue tvā in verse 7. The parenthetical English opening makes this dependency visible and is not a repeated Sanskrit clause.",
+        "Agni is described as guardian of ṛta. 'Ordered rightness' is an aid to reading, not an exhaustive definition.",
+        "The dwelling and growth language can be read in the ritual-fire setting. A household, altar and metaphysical interior are different interpretive claims and need separate evidence."
+      ],
+      "open_questions": [
+        "How should rājantam balance the senses of ruling and shining in this context?",
+        "What scope of ṛta is justified by this context and by a controlled comparison with other hymns?"
+      ],
+      "samhita_unaccented_reference": "rājantam adhvarāṇāṃ gopām ṛtasya dīdivim | vardhamānaṃ sve dame ||",
+      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
+      "padapatha_reference": "rājantam | adhvarāṇām | gopām | ṛtasya | dīdivim | vardhamānam | sve | dame",
+      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
+      "source_pada_unit_count": 8,
+      "pedagogical_entry_count": 8,
+      "witness_comparison": {
+        "type": "assistant_segmental_text_comparison",
+        "status": "aligned_after_declared_notation_normalization",
+        "witness_names": [
+          "aufrecht",
+          "eichler"
+        ],
+        "checked_storage_segments": [
+          "a",
+          "c"
+        ],
+        "differences": [],
+        "accent_validation": "not_claimed_from_unaccented_reference"
+      }
+    },
+    {
+      "id": "rv.01.001.09",
+      "translation": "So, Agni, be readily approachable for us, as a father is for a son. Stay with us for well-being.",
+      "status": "first_pass",
+      "words": [
+        {
+          "position": 1,
+          "surface": "saḥ",
+          "lemma": "tad",
+          "grammar": "Demonstrative pronoun, masculine nominative singular, used anaphorically.",
+          "gloss": "so, as such",
+          "alternatives": [
+            "The demonstrative resumes the described Agni. The second-person address continues with bhava."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 1,
+          "source_pada_unit": "saḥ"
+        },
+        {
+          "position": 2,
+          "surface": "naḥ",
+          "lemma": "asmad",
+          "grammar": "Enclitic first person pronoun, dative plural.",
+          "gloss": "for us",
+          "alternatives": [
+            "This first naḥ differs in syntactic case from the naḥ after sacasva."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 2,
+          "source_pada_unit": "naḥ"
+        },
+        {
+          "position": 3,
+          "surface": "pitā",
+          "lemma": "pitṛ",
+          "grammar": "Noun, masculine nominative singular.",
+          "gloss": "a father",
+          "alternatives": [
+            "Split for teaching from the source Padapāṭha's single unit pitāiva."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 3,
+          "source_pada_unit": "pitāiva"
+        },
+        {
+          "position": 4,
+          "surface": "iva",
+          "lemma": "iva",
+          "grammar": "Indeclinable comparative particle.",
+          "gloss": "as, like",
+          "alternatives": [
+            "Split for teaching from the source Padapāṭha's single unit pitāiva. The continuous form is piteva."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 3,
+          "source_pada_unit": "pitāiva"
+        },
+        {
+          "position": 5,
+          "surface": "sūnave",
+          "lemma": "sūnu",
+          "grammar": "Noun, masculine dative singular.",
+          "gloss": "for a son",
+          "alternatives": [
+            "For his son. 'His' is inferred from the comparison, not a separate Sanskrit pronoun."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 4,
+          "source_pada_unit": "sūnave"
+        },
+        {
+          "position": 6,
+          "surface": "agne",
+          "lemma": "agni",
+          "grammar": "Noun, masculine vocative singular.",
+          "gloss": "O Agni",
+          "alternatives": [
+            "The unaccented Saṃhitā reference writes 'gne after sūnave. The initial a is explicit in the Padapāṭha and restored in metrical reading."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 5,
+          "source_pada_unit": "agne"
+        },
+        {
+          "position": 7,
+          "surface": "sūpāyanaḥ",
+          "lemma": "sūpāyana",
+          "grammar": "Compound adjective, masculine nominative singular. su + upāyana.",
+          "gloss": "readily approachable",
+          "alternatives": [
+            "Easy of access. The Padapāṭha divides su-upāyanaḥ."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 6,
+          "source_pada_unit": "su-upāyanaḥ"
+        },
+        {
+          "position": 8,
+          "surface": "bhava",
+          "lemma": "bhū",
+          "grammar": "Verb, second person singular present imperative active.",
+          "gloss": "be",
+          "alternatives": [
+            "Become."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 7,
+          "source_pada_unit": "bhava"
+        },
+        {
+          "position": 9,
+          "surface": "sacasva",
+          "lemma": "sac",
+          "grammar": "Verb, second person singular present imperative middle.",
+          "gloss": "stay with, accompany",
+          "alternatives": [
+            "Attend us or be associated with us.",
+            "The Saṃhitā lengthens the final vowel to sacasvā. The Padapāṭha records sacasva."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 8,
+          "source_pada_unit": "sacasva"
+        },
+        {
+          "position": 10,
+          "surface": "naḥ",
+          "lemma": "asmad",
+          "grammar": "Enclitic first person pronoun, accusative plural, object of sacasva.",
+          "gloss": "us",
+          "alternatives": [
+            "Unlike the first naḥ in the verse, this one is taken as accusative in Macdonell's analysis."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 9,
+          "source_pada_unit": "naḥ"
+        },
+        {
+          "position": 11,
+          "surface": "svastaye",
+          "lemma": "svasti",
+          "grammar": "Noun, feminine dative singular, expressing purpose.",
+          "gloss": "for well-being",
+          "alternatives": [
+            "For welfare or a good state.",
+            "The historical formation su + asti is not divided by this Padapāṭha. Metrical analysis can resolve su-astaye."
+          ],
+          "status": "provisional",
+          "source_url": "https://staging.oll.libertyfund.org/titles/macdonell-a-vedic-reader-for-students/read",
+          "source_pada_unit_position": 10,
+          "source_pada_unit": "svastaye"
+        }
+      ],
+      "notes": [
+        "The source Padapāṭha has pitāiva as one separator-delimited unit. This ledger splits it into two pedagogical entries, pitā and iva. The source line remains intact below.",
+        "The two identical forms naḥ have different analyzed cases, first dative and then accusative.",
+        "The comparison invokes a father's accessibility to a son and asks for welfare. It does not itself provide a full theology of fatherhood.",
+        "Final-vowel lengthening in sacasvā and the metrical resolution of svastaye are transmission and prosody issues, not reasons to change the preserved base text."
+      ],
+      "open_questions": [
+        "What nuance of accompaniment or assistance does sacasva convey in its wider Rigvedic usage?",
+        "How much relational meaning can be drawn from the father-son simile without importing later doctrine?"
+      ],
+      "samhita_unaccented_reference": "sa naḥ piteva sūnave 'gne sūpāyano bhava | sacasvā naḥ svastaye ||",
+      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
+      "padapatha_reference": "saḥ | naḥ | pitāiva | sūnave | agne | su-upāyanaḥ | bhava | sacasva | naḥ | svastaye",
+      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
+      "source_pada_unit_count": 10,
+      "pedagogical_entry_count": 11,
+      "witness_comparison": {
+        "type": "assistant_segmental_text_comparison",
+        "status": "aligned_after_declared_notation_normalization",
+        "witness_names": [
+          "aufrecht",
+          "eichler"
+        ],
+        "checked_storage_segments": [
+          "a",
+          "c"
+        ],
+        "differences": [],
+        "accent_validation": "not_claimed_from_unaccented_reference"
+      }
+    }
+  ],
+  "open_questions": [
+    "No claim is made that RV 1.1 is the earliest individual hymn to have been composed. We are starting with canonical order in the received collection.",
+    "The significant doṣāvastar problem in 1.1.7 remains open. Sāyaṇa's alternative is currently known here through Macdonell's report, not a direct check of Sāyaṇa's Sanskrit commentary.",
+    "A specialist should review the complete morphology and the interpretive choices before the annotation is treated as an authoritative philological edition.",
+    "Compare the provisional renderings with independently named scholarly and traditional readings while keeping each interpreter's decisions separate."
+  ],
+  "review_note": "Prepared first-pass reading material, not a record that the user has read, recalled or mastered it. All English renderings and word explanations are newly composed provisional study aids. They use the cited text and Macdonell's published notes but are not expert-certified or a verbatim reuse of his translation. Each word-level source_url points to the main reference work, not a claim that every supplied grammatical label appears there verbatim. An empty alternatives array means no additional alternative is recorded in this pass, not that no alternative exists.",
+  "tokenization_note": "The source Padapāṭha lines contain 88 separator-delimited units across nine verses. This teaching ledger contains 89 entries because the source unit pitāiva in 1.1.9 is split into pitā and iva. Both occurrences of dive--dive remain single distributive entries, and compounds are analyzed inside their entries. These counts are representation-specific. They are neither whitespace counts of a Saṃhitā nor a universal count of Sanskrit words or morphemes.",
+  "text_policy": "The unaccented reference text is a reading aid and does not replace the repository's preserved accented base edition. Word surface forms are pedagogical separated forms, generally with compound hyphens removed. Raw Padapāṭha segmentation is retained in each verse. No modern restored-text edition is silently substituted for the transmitted text. The ancient Sanskrit and the 1917 print work are public-domain sources. No blanket license is asserted for the entire GRETIL, Sansknet, University of Texas or dictionary electronic editions.",
+  "morphology_review": "Assistant parsing audited again across all 89 entries, with targeted checking of repeated forms and agreement against Macdonell's notes. Agni and deva case changes, tvam/tvā/tava, the two different cases of naḥ in 1.1.9, namaḥ with bharantaḥ, and the accusatives continuing from 1.1.7 into 1.1.8 were rechecked. No remaining material inflectional error was identified in this pass. This is not specialist or independent human review. The uncertain doṣāvastar analysis, detailed etymology, prosody, accent and the scope of lexical meanings remain open.",
+  "counts": {
+    "verses": 9,
+    "source_pada_units": 88,
+    "pedagogical_entries": 89,
+    "first_verse_entries": 8
+  },
+  "witness_comparison": {
+    "type": "assistant_segmental_text_comparison",
+    "scope": "All nine Saṃhitā reference mantras checked separately against each of the two acquired VedaWeb witness files, including both stored segments a and c in every verse.",
+    "status": "aligned_except_explicit_nasal_and_consonant_notation_differences",
+    "witnesses": [
+      {
+        "name": "aufrecht",
+        "path": "corpus/vendor/vedaweb/rigveda/versions/aufrecht.csv",
+        "sha256": "7b99eb3da956b54bc45a0c77ba825b22599aec35cde794a3a3fe21fedaf21c10",
+        "checked_verses": 9,
+        "checked_storage_segments": 18
+      },
+      {
+        "name": "eichler",
+        "path": "corpus/vendor/vedaweb/rigveda/versions/eichler.csv",
+        "sha256": "76728d05ab4f400efe0379f25479358f6cc35b4f6f7f396678a19bc01fa1c0e5",
+        "checked_verses": 9,
+        "checked_storage_segments": 18
+      }
+    ],
+    "normalization_for_comparison_only": [
+      "NFC Unicode normalization, followed by removal of pitch accents in the Roman text. Phonemic diacritics, including ś, ṣ, ṅ, ñ and vowel length, are retained.",
+      "The Roman syllabic-r notation r plus combining ring below is compared with ṛ. ṁ and ṃ are treated as alternate transliteration signs for anusvara.",
+      "Eichler Devanāgarī is transliterated for segmental comparison after removing its Vedic pitch marks. Consonants, vowel length, virāma, anusvara, candrabindu, visarga and avagraha are retained.",
+      "Spaces, source hyphens and verse separators are ignored only for comparing continuous segmental strings. Avagraha is retained and represented as an apostrophe.",
+      "The candrabindu difference in 1.1.2 and the ch/cch difference in 1.1.4 are handled only as the explicitly recorded verse-specific exceptions, not by an unrestricted global replacement."
+    ],
+    "storage_segments": "These witness files label the stored portions a and c. In this Gāyatrī hymn the a portion contains the first two metrical pādas, and c contains the third. The absence of a separate b storage record is not an omitted metrical pāda.",
+    "limitations": "This comparison establishes the stated segmental alignment with documented representation differences. It does not validate pitch-accent equivalence from an unaccented reference, establish independent manuscript agreement, certify recitation, or constitute specialist or independent human review. Both witnesses are digital files acquired through VedaWeb, and their historical source dependence has not been investigated here.",
+    "source_text_changed": false
+  },
+  "morphology_audit": {
+    "type": "assistant_first_pass_audit",
+    "status": "provisional_retained",
+    "coverage_entries": 89,
+    "targeted_checks": [
+      {
+        "forms": "agnim / agniḥ / agninā / agne",
+        "result": "Accusative singular / nominative singular / instrumental singular / vocative singular. All masculine."
+      },
+      {
+        "forms": "devam / devān / deveṣu / devaḥ / devebhiḥ",
+        "result": "Accusative singular / accusative plural / locative plural / nominative singular / instrumental plural. All masculine."
+      },
+      {
+        "forms": "tvam / tvā / tava",
+        "result": "Nominative / accusative / genitive singular of the second-person pronoun."
+      },
+      {
+        "forms": "naḥ in 1.1.9, teaching positions 2 and 10",
+        "result": "First occurrence dative plural, for us. Second occurrence accusative plural, object of sacasva, us."
+      },
+      {
+        "forms": "namaḥ / bharantaḥ in 1.1.7",
+        "result": "Neuter accusative singular object / masculine nominative plural present participle agreeing with vayam."
+      },
+      {
+        "forms": "rājantam / gopām / dīdivim / vardhamānam in 1.1.8",
+        "result": "Masculine accusative singular descriptions agreeing with tvā in the preceding verse. gopām is not a plural."
+      },
+      {
+        "forms": "yaśasam / vīravattamam in 1.1.3",
+        "result": "Masculine accusative singular adjectives. Their exact attachment to rayim and poṣam remains an interpretation question."
+      },
+      {
+        "forms": "yajñasya / ṛtasya",
+        "result": "Genitive singular, respectively masculine and neuter. Attachment and semantic scope are recorded separately."
+      },
+      {
+        "forms": "vakṣati / aśnavat / gamat / kariṣyasi",
+        "result": "The first three are analyzed as Vedic subjunctives, whereas kariṣyasi is a future indicative. Their English modal force remains contextual."
+      }
+    ],
+    "changes_this_pass": [
+      {
+        "passage": "rv.01.001.03",
+        "field": "translation",
+        "before": "Through Agni may one gain wealth and, indeed, prosperity day after day, bringing renown and richest in heroic men.",
+        "after": "Through Agni may one gain wealth and, indeed, prosperity day after day, bringing renown and most abundant in heroic men.",
+        "reason": "Clarified the English superlative to describe abundance rather than using the less natural richest in heroic men. The Sanskrit and morphological analyses are unchanged."
+      }
+    ],
+    "unresolved": [
+      "doṣāvastar in 1.1.7",
+      "The attachment of yajñasya in 1.1.1",
+      "The noun and adjective relationships in 1.1.3 and 1.1.4",
+      "The elliptical final clause of 1.1.6",
+      "The range of ṛta and kratu"
+    ]
+  }
+}

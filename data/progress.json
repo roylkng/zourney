@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "catalogued_works": 50,
+  "acquired_work_records": 4,
+  "structured_passages": 10671,
+  "first_pass_passages": 9,
+  "word_annotations": 89,
+  "source_padapatha_units_annotated": 88,
+  "independently_reviewed_passages": 0,
+  "rigveda": {
+    "books": 10,
+    "hymns": 1028,
+    "verses": 10552,
+    "editions": 2,
+    "first_pass_passages": 9
+  },
+  "structured_by_work": {
+    "rigveda-samhita-sakala": 10552,
+    "katha-upanishad": 119
+  },
+  "scope_note": "An extensible Hindu textual collection. Counts describe identified digital witnesses and project reading records, not all Hindu literature or all surviving manuscripts.",
+  "unit_note": "Sanskrit verses, prose divisions, and pedagogical word units are different units. First-pass analysis is provisional, and acquired does not mean read."
+}

@@ -1,0 +1,913 @@
+{
+  "schema_version": 1,
+  "counts": {
+    "books": 10,
+    "hymns": 1028,
+    "verses": 10552
+  },
+  "editions": [
+    {
+      "edition": "aufrecht",
+      "path": "corpus/vendor/vedaweb/rigveda/versions/aufrecht.csv",
+      "sha256": "7b99eb3da956b54bc45a0c77ba825b22599aec35cde794a3a3fe21fedaf21c10",
+      "rows": 21097,
+      "stanzas": 10552
+    },
+    {
+      "edition": "eichler",
+      "path": "corpus/vendor/vedaweb/rigveda/versions/eichler.csv",
+      "sha256": "76728d05ab4f400efe0379f25479358f6cc35b4f6f7f396678a19bc01fa1c0e5",
+      "rows": 21035,
+      "stanzas": 10552
+    }
+  ],
+  "extra_field_issues": [
+    {
+      "type": "extra_tsv_fields",
+      "edition": "eichler",
+      "source_line": 27,
+      "reference": "01.002.05",
+      "segment": "a",
+      "fields_preserved": [
+        "a",
+        ""
+      ]
+    }
+  ],
+  "segmentation_disagreements": [
+    {
+      "reference": "01.127.06",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "d",
+          "f",
+          "h"
+        ],
+        "eichler": [
+          "a",
+          "d",
+          "f"
+        ]
+      }
+    },
+    {
+      "reference": "01.130.10",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c"
+        ],
+        "eichler": [
+          "a",
+          "b"
+        ]
+      }
+    },
+    {
+      "reference": "01.135.07",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "d",
+          "f"
+        ],
+        "eichler": [
+          "a",
+          "d"
+        ]
+      }
+    },
+    {
+      "reference": "01.135.08",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "d",
+          "f"
+        ],
+        "eichler": [
+          "a",
+          "d"
+        ]
+      }
+    },
+    {
+      "reference": "01.191.10",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "01.191.11",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "01.191.12",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "01.191.13",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "d"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "02.022.01",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e",
+          "g"
+        ],
+        "eichler": [
+          "a",
+          "e"
+        ]
+      }
+    },
+    {
+      "reference": "02.022.02",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e",
+          "f"
+        ],
+        "eichler": [
+          "a",
+          "e"
+        ]
+      }
+    },
+    {
+      "reference": "02.022.03",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e",
+          "f"
+        ],
+        "eichler": [
+          "a",
+          "e"
+        ]
+      }
+    },
+    {
+      "reference": "02.043.02",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "04.013.05",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "b"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "04.027.05",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "05.005.11",
+      "segment_labels": {
+        "aufrecht": [
+          "a"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "06.002.11",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "06.014.06",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "06.015.03",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "06.015.06",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "d"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "06.015.15",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.036.01",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.036.02",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.036.03",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.036.04",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.036.05",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.036.06",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.037.01",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "d"
+        ],
+        "eichler": [
+          "a",
+          "d"
+        ]
+      }
+    },
+    {
+      "reference": "08.039.01",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.039.02",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.039.03",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.039.04",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.039.05",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.039.06",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.039.07",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.039.08",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.039.09",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.046.24",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.062.01",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.062.02",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.062.03",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.062.04",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.062.05",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.062.06",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.062.10",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.062.11",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.062.12",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.097.10",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "b",
+          "c"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "08.097.13",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "09.111.03",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "d",
+          "f"
+        ],
+        "eichler": [
+          "a",
+          "d",
+          "f"
+        ]
+      }
+    },
+    {
+      "reference": "10.133.01",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "f"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "10.133.02",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "f"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "10.133.03",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "f"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "10.133.04",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "10.133.05",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "10.133.06",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "10.134.01",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "f"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "10.134.02",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "f"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "10.134.03",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "f"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "10.134.04",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "f"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "10.134.05",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "f"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "10.134.06",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "f"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    },
+    {
+      "reference": "10.164.05",
+      "segment_labels": {
+        "aufrecht": [
+          "a",
+          "c",
+          "e"
+        ],
+        "eichler": [
+          "a",
+          "c"
+        ]
+      }
+    }
+  ],
+  "segmentation_disagreement_count": 62,
+  "note": "Witnesses retain their own segment labels. Different segmentation is not automatically a textual omission. No source text was silently corrected."
+}

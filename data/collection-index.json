@@ -1,0 +1,1682 @@
+{
+  "schema_version": 1,
+  "works": [
+    {
+      "id": "rigveda-samhita-sakala",
+      "title": "Rigveda Samhita, Shakala",
+      "title_iast": "Ṛgveda Saṃhitā, Śākala",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Rigveda"
+      ],
+      "kind": "samhita_recension",
+      "description": "Main starting corpus. Preserve its received order without treating hymn order as chronology.",
+      "chronology": {
+        "traditional": "Regarded as sruti in Vedic traditions. Sacred status is distinct from historical dating.",
+        "historical": "Oral composition in the later second millennium BCE, approximately 1500 to 1000 BCE. This does not date every hymn or the surviving recension.",
+        "certainty": "approximate"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/rigveda/",
+          "label": "IGNCA Vedic Heritage, Rigveda"
+        },
+        {
+          "url": "https://academic.oup.com/book/33632",
+          "label": "Jamison and Brereton, The Rigveda, Oxford University Press, 2020"
+        },
+        {
+          "url": "https://academic.oup.com/book/33632/chapter-abstract/288152909",
+          "label": "Jamison and Brereton, Dating and Authorship, 2020"
+        }
+      ],
+      "source_ids": [
+        "vedaweb-rigveda"
+      ],
+      "structured_passages": 10552,
+      "first_pass_passages": 9,
+      "availability": "structured",
+      "reading_status": "in progress"
+    },
+    {
+      "id": "vajasaneyi-samhita-madhyandina",
+      "title": "Vajasaneyi Samhita, Madhyandina",
+      "title_iast": "Vājasaneyi Saṃhitā, Mādhyandina",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "samhita_recension",
+      "description": "Shukla Yajurveda recension. Its final chapter is the Isha Upanishad.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic school tradition.",
+        "historical": "Vedic corpus. Relative layers overlap. A work-specific absolute date is not assigned.",
+        "certainty": "relative_only"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/yajurveda/",
+          "label": "IGNCA Vedic Heritage, Yajurveda"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "vajasaneyi-samhita-kanva",
+      "title": "Vajasaneyi Samhita, Kanva",
+      "title_iast": "Vājasaneyi Saṃhitā, Kāṇva",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "samhita_recension",
+      "description": "Shukla Yajurveda recension. Keep its readings distinct from Madhyandina.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic school tradition.",
+        "historical": "Vedic corpus. Relative layers overlap. A work-specific absolute date is not assigned.",
+        "certainty": "relative_only"
+      },
+      "relationships": [
+        {
+          "type": "parallel_recension_of",
+          "target_id": "vajasaneyi-samhita-madhyandina",
+          "source_url": "https://vedicheritage.gov.in/samhitas/yajurveda/",
+          "note": "A distinct recension of the same Vedic collection, not an identical duplicate."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/yajurveda/",
+          "label": "IGNCA Vedic Heritage, Yajurveda"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "taittiriya-samhita",
+      "title": "Taittiriya Samhita",
+      "title_iast": "Taittirīya Saṃhitā",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "samhita_recension",
+      "description": "Krishna Yajurveda collection combining mantras with explanatory prose.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic school tradition.",
+        "historical": "Vedic corpus. Relative layers overlap. A work-specific absolute date is not assigned.",
+        "certainty": "relative_only"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/yajurveda/",
+          "label": "IGNCA Vedic Heritage, Yajurveda"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "maitrayani-samhita",
+      "title": "Maitrayani Samhita",
+      "title_iast": "Maitrāyaṇī Saṃhitā",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "samhita_recension",
+      "description": "Krishna Yajurveda collection of the Maitrayani school.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic school tradition.",
+        "historical": "Vedic corpus. Relative layers overlap. A work-specific absolute date is not assigned.",
+        "certainty": "relative_only"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/yajurveda/",
+          "label": "IGNCA Vedic Heritage, Yajurveda"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "kathaka-samhita",
+      "title": "Kathaka Samhita",
+      "title_iast": "Kāṭhaka Saṃhitā",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "samhita_recension",
+      "description": "Krishna Yajurveda collection. Distinguish this from the Katha Upanishad.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic school tradition.",
+        "historical": "Vedic corpus. Relative layers overlap. A work-specific absolute date is not assigned.",
+        "certainty": "relative_only"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/yajurveda/",
+          "label": "IGNCA Vedic Heritage, Yajurveda"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "kapisthala-katha-samhita",
+      "title": "Kapisthala-Katha Samhita",
+      "title_iast": "Kapiṣṭhala-Kaṭha Saṃhitā",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "samhita_recension",
+      "description": "Krishna Yajurveda witness preserved incompletely. Do not label it a complete recovered corpus.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic school tradition.",
+        "historical": "Vedic corpus. Relative layers overlap. A work-specific absolute date is not assigned.",
+        "certainty": "relative_only"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/yajurveda/",
+          "label": "IGNCA Vedic Heritage, Yajurveda"
+        },
+        {
+          "url": "https://www.ms.uky.edu/~sohum/sanskrit/vedica.pdf",
+          "label": "Stephanie Jamison and Michael Witzel, Vedic Hinduism, 1992"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "samaveda-samhita-kauthuma",
+      "title": "Samaveda Samhita, Kauthuma",
+      "title_iast": "Sāmaveda Saṃhitā, Kauthuma",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "samhita_recension",
+      "description": "Samaveda recension. Verse text and chant traditions need separate representations.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic school tradition.",
+        "historical": "Vedic corpus. Relative layers overlap. A work-specific absolute date is not assigned.",
+        "certainty": "relative_only"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/samaveda-samhitas/",
+          "label": "IGNCA Vedic Heritage, Samaveda"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "samaveda-samhita-ranayaniya",
+      "title": "Samaveda Samhita, Ranayaniya",
+      "title_iast": "Sāmaveda Saṃhitā, Rāṇāyanīya",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "samhita_recension",
+      "description": "Samaveda recension with its own transmission tradition.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic school tradition.",
+        "historical": "Vedic corpus. Relative layers overlap. A work-specific absolute date is not assigned.",
+        "certainty": "relative_only"
+      },
+      "relationships": [
+        {
+          "type": "parallel_recension_of",
+          "target_id": "samaveda-samhita-kauthuma",
+          "source_url": "https://vedicheritage.gov.in/samhitas/samaveda-samhitas/",
+          "note": "Both belong to the Samaveda. Recension and performance differences remain meaningful."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/samaveda-samhitas/",
+          "label": "IGNCA Vedic Heritage, Samaveda"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "samaveda-samhita-jaiminiya",
+      "title": "Samaveda Samhita, Jaiminiya",
+      "title_iast": "Sāmaveda Saṃhitā, Jaiminīya",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "samhita_recension",
+      "description": "Samaveda recension associated with the Jaiminiya school.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic school tradition.",
+        "historical": "Vedic corpus. Relative layers overlap. A work-specific absolute date is not assigned.",
+        "certainty": "relative_only"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/samaveda-samhitas/",
+          "label": "IGNCA Vedic Heritage, Samaveda"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "atharvaveda-samhita-saunaka",
+      "title": "Atharvaveda Samhita, Shaunaka",
+      "title_iast": "Atharvaveda Saṃhitā, Śaunaka",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "samhita_recension",
+      "description": "One of the two principal surviving Atharvaveda recensions.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic school tradition.",
+        "historical": "Vedic corpus. Relative layers overlap. A work-specific absolute date is not assigned.",
+        "certainty": "relative_only"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/atharvaveda-samhitas/",
+          "label": "IGNCA Vedic Heritage, Atharvaveda"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "atharvaveda-samhita-paippalada",
+      "title": "Atharvaveda Samhita, Paippalada",
+      "title_iast": "Atharvaveda Saṃhitā, Paippalāda",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "samhita_recension",
+      "description": "Distinct Atharvaveda recension with an active critical-edition project.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic school tradition.",
+        "historical": "Vedic corpus. Relative layers overlap. A work-specific absolute date is not assigned.",
+        "certainty": "relative_only"
+      },
+      "relationships": [
+        {
+          "type": "parallel_recension_of",
+          "target_id": "atharvaveda-samhita-saunaka",
+          "source_url": "https://vedicheritage.gov.in/samhitas/atharvaveda-samhitas/",
+          "note": "Related Atharvaveda recensions. Their textual differences should not be flattened."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/atharvaveda-samhitas/",
+          "label": "IGNCA Vedic Heritage, Atharvaveda"
+        },
+        {
+          "url": "https://www.atharvavedapaippalada.uzh.ch/en.html",
+          "label": "University of Zurich, Paippalada critical-edition project"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "aitareya-brahmana",
+      "title": "Aitareya Brahmana",
+      "title_iast": "Aitareya Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Rigveda"
+      ],
+      "kind": "brahmana",
+      "description": "Rigvedic ritual exposition.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic school tradition.",
+        "historical": "Vedic corpus. Relative layers overlap. A work-specific absolute date is not assigned.",
+        "certainty": "relative_only"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/",
+          "label": "IGNCA Vedic Heritage, Brahmanas"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "kausitaki-brahmana",
+      "title": "Kaushitaki Brahmana",
+      "title_iast": "Kauṣītaki Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Rigveda"
+      ],
+      "kind": "brahmana",
+      "description": "Also known as Shankhayana Brahmana. Distinguish work names from school names.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic school tradition.",
+        "historical": "Vedic corpus. Relative layers overlap. A work-specific absolute date is not assigned.",
+        "certainty": "relative_only"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/",
+          "label": "IGNCA Vedic Heritage, Brahmanas"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "shatapatha-brahmana-madhyandina",
+      "title": "Shatapatha Brahmana, Madhyandina",
+      "title_iast": "Śatapatha Brāhmaṇa, Mādhyandina",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "brahmana_recension",
+      "description": "Shukla Yajurveda recension containing the Brihadaranyaka material.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic school tradition.",
+        "historical": "Vedic corpus. Relative layers overlap. A work-specific absolute date is not assigned.",
+        "certainty": "relative_only"
+      },
+      "relationships": [
+        {
+          "type": "school_association",
+          "target_id": "vajasaneyi-samhita-madhyandina",
+          "source_url": "https://vedicheritage.gov.in/brahmanas/shatapatha-brahmana/",
+          "note": "Shared Madhyandina affiliation does not make this Brahmana part of the Samhita."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/shatapatha-brahmana/",
+          "label": "IGNCA Vedic Heritage, Madhyandina Shatapatha"
+        },
+        {
+          "url": "https://vedicheritage.gov.in/upanishads/brihadaranyakopanishad/",
+          "label": "IGNCA Vedic Heritage, Brihadaranyaka Upanishad"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "shatapatha-brahmana-kanva",
+      "title": "Shatapatha Brahmana, Kanva",
+      "title_iast": "Śatapatha Brāhmaṇa, Kāṇva",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "brahmana_recension",
+      "description": "Shukla Yajurveda recension. Its internal numbering differs from Madhyandina.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic school tradition.",
+        "historical": "Vedic corpus. Relative layers overlap. A work-specific absolute date is not assigned.",
+        "certainty": "relative_only"
+      },
+      "relationships": [
+        {
+          "type": "school_association",
+          "target_id": "vajasaneyi-samhita-kanva",
+          "source_url": "https://vedicheritage.gov.in/brahmanas/kanva-shatapatha-brahmanas/",
+          "note": "Kanva school association."
+        },
+        {
+          "type": "parallel_recension_of",
+          "target_id": "shatapatha-brahmana-madhyandina",
+          "source_url": "https://vedicheritage.gov.in/brahmanas/",
+          "note": "Distinct Shatapatha recensions require separate passage identifiers."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/kanva-shatapatha-brahmanas/",
+          "label": "IGNCA Vedic Heritage, Kanva Shatapatha"
+        },
+        {
+          "url": "https://vedicheritage.gov.in/upanishads/brihadaranyakopanishad/",
+          "label": "IGNCA Vedic Heritage, Brihadaranyaka Upanishad"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "taittiriya-brahmana",
+      "title": "Taittiriya Brahmana",
+      "title_iast": "Taittirīya Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "brahmana",
+      "description": "Brahmana of the Taittiriya school of Krishna Yajurveda.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic school tradition.",
+        "historical": "Vedic corpus. Relative layers overlap. A work-specific absolute date is not assigned.",
+        "certainty": "relative_only"
+      },
+      "relationships": [
+        {
+          "type": "school_association",
+          "target_id": "taittiriya-samhita",
+          "source_url": "https://vedicheritage.gov.in/brahmanas/",
+          "note": "School association, not textual containment."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/",
+          "label": "IGNCA Vedic Heritage, Brahmanas"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "tandya-brahmana",
+      "title": "Tandya Brahmana",
+      "title_iast": "Tāṇḍya Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "brahmana",
+      "description": "Also called Panchavimsha Brahmana, a major Samavedic ritual text.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic school tradition.",
+        "historical": "Vedic corpus. Relative layers overlap. A work-specific absolute date is not assigned.",
+        "certainty": "relative_only"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/",
+          "label": "IGNCA Vedic Heritage, Brahmanas"
+        },
+        {
+          "url": "https://www.ms.uky.edu/~sohum/sanskrit/vedica.pdf",
+          "label": "Stephanie Jamison and Michael Witzel, Vedic Hinduism, 1992"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "chandogya-brahmana",
+      "title": "Chandogya Brahmana",
+      "title_iast": "Chāndogya Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "brahmana",
+      "description": "Ten-chapter work whose chapters 3 to 10 form the Chandogya Upanishad.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic school tradition.",
+        "historical": "Vedic corpus. Relative layers overlap. A work-specific absolute date is not assigned.",
+        "certainty": "relative_only"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/chandogyopanishad-brahmana/",
+          "label": "IGNCA Vedic Heritage, Chandogya Brahmana"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "jaiminiya-brahmana",
+      "title": "Jaiminiya Brahmana",
+      "title_iast": "Jaiminīya Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "brahmana",
+      "description": "Samavedic Brahmana. Distinct from the Jaiminiya Upanishad Brahmana.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic school tradition.",
+        "historical": "Vedic corpus. Relative layers overlap. A work-specific absolute date is not assigned.",
+        "certainty": "relative_only"
+      },
+      "relationships": [
+        {
+          "type": "school_association",
+          "target_id": "samaveda-samhita-jaiminiya",
+          "source_url": "https://vedicheritage.gov.in/brahmanas/",
+          "note": "Jaiminiya school association."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/",
+          "label": "IGNCA Vedic Heritage, Brahmanas"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "gopatha-brahmana",
+      "title": "Gopatha Brahmana",
+      "title_iast": "Gopatha Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "brahmana",
+      "description": "Surviving Atharvavedic Brahmana. Its school history needs separate treatment.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic school tradition.",
+        "historical": "Vedic corpus. Relative layers overlap. A work-specific absolute date is not assigned.",
+        "certainty": "relative_only"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/",
+          "label": "IGNCA Vedic Heritage, Brahmanas"
+        },
+        {
+          "url": "https://www.ms.uky.edu/~sohum/sanskrit/vedica.pdf",
+          "label": "Stephanie Jamison and Michael Witzel, Vedic Hinduism, 1992"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "aitareya-aranyaka",
+      "title": "Aitareya Aranyaka",
+      "title_iast": "Aitareya Āraṇyaka",
+      "family": "Vedic Aranyakas",
+      "veda_association": [
+        "Rigveda"
+      ],
+      "kind": "aranyaka",
+      "description": "Includes the Aitareya Upanishad and material on ritual and recitation.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic school tradition.",
+        "historical": "Vedic corpus. Relative layers overlap. A work-specific absolute date is not assigned.",
+        "certainty": "relative_only"
+      },
+      "relationships": [
+        {
+          "type": "school_association",
+          "target_id": "rigveda-samhita-sakala",
+          "source_url": "https://vedicheritage.gov.in/aranyakas/aitareyaranyaka/",
+          "note": "Affiliated with the Shakala Rigvedic tradition."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/aranyakas/aitareyaranyaka/",
+          "label": "IGNCA Vedic Heritage, Aitareya Aranyaka"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "sankhayana-aranyaka",
+      "title": "Shankhayana Aranyaka",
+      "title_iast": "Śāṅkhāyana Āraṇyaka",
+      "family": "Vedic Aranyakas",
+      "veda_association": [
+        "Rigveda"
+      ],
+      "kind": "aranyaka",
+      "description": "Also called Kaushitaki Aranyaka. Includes the Kaushitaki Upanishad.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic school tradition.",
+        "historical": "Vedic corpus. Relative layers overlap. A work-specific absolute date is not assigned.",
+        "certainty": "relative_only"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/aranyakas/sankhyayana-aranyaka/",
+          "label": "IGNCA Vedic Heritage, Shankhayana Aranyaka"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "taittiriya-aranyaka",
+      "title": "Taittiriya Aranyaka",
+      "title_iast": "Taittirīya Āraṇyaka",
+      "family": "Vedic Aranyakas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "aranyaka",
+      "description": "Includes Taittiriya Upanishad and Mahanarayana material. Internal layers differ.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic school tradition.",
+        "historical": "Vedic corpus. Relative layers overlap. A work-specific absolute date is not assigned.",
+        "certainty": "relative_only"
+      },
+      "relationships": [
+        {
+          "type": "school_association",
+          "target_id": "taittiriya-brahmana",
+          "source_url": "https://vedicheritage.gov.in/aranyakas/taittiriya-aranyaka/",
+          "note": "Associated Taittiriya corpus, without asserting a universal four-volume structure."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/aranyakas/taittiriya-aranyaka/",
+          "label": "IGNCA Vedic Heritage, Taittiriya Aranyaka"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "jaiminiya-upanishad-brahmana",
+      "title": "Jaiminiya Upanishad Brahmana",
+      "title_iast": "Jaiminīya Upaniṣad Brāhmaṇa",
+      "family": "Vedic Aranyakas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "overlapping_brahmana_aranyaka",
+      "description": "Also called Talavakara Aranyaka. One work can carry overlapping genre labels.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic school tradition.",
+        "historical": "Vedic corpus. Relative layers overlap. A work-specific absolute date is not assigned.",
+        "certainty": "relative_only"
+      },
+      "relationships": [
+        {
+          "type": "school_association",
+          "target_id": "samaveda-samhita-jaiminiya",
+          "source_url": "https://vedicheritage.gov.in/brahmanas/jaiminiyopanishad-brahmana/",
+          "note": "Jaiminiya Samaveda affiliation."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/jaiminiyopanishad-brahmana/",
+          "label": "IGNCA Vedic Heritage, Jaiminiya Upanishad Brahmana"
+        },
+        {
+          "url": "https://www.ms.uky.edu/~sohum/sanskrit/vedica.pdf",
+          "label": "Stephanie Jamison and Michael Witzel, Vedic Hinduism, 1992"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "brihadaranyaka-upanishad",
+      "title": "Brihadaranyaka Upanishad",
+      "title_iast": "Bṛhadāraṇyaka Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Early prose work transmitted in Madhyandina and Kanva recensions.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic affiliation.",
+        "historical": "Early Upanishadic prose, first millennium BCE. Composite layers and exact dates remain disputed.",
+        "certainty": "approximate"
+      },
+      "relationships": [
+        {
+          "type": "embedded_in",
+          "target_id": "shatapatha-brahmana-madhyandina",
+          "source_url": "https://vedicheritage.gov.in/upanishads/brihadaranyakopanishad/",
+          "note": "Madhyandina recension-specific containment. Exact numbering must follow the chosen edition."
+        },
+        {
+          "type": "embedded_in",
+          "target_id": "shatapatha-brahmana-kanva",
+          "source_url": "https://vedicheritage.gov.in/upanishads/brihadaranyakopanishad/",
+          "note": "Kanva recension-specific containment. Do not reuse Madhyandina locators automatically."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/upanishads/brihadaranyakopanishad/",
+          "label": "IGNCA Vedic Heritage, Brihadaranyaka Upanishad"
+        },
+        {
+          "url": "https://sites.utexas.edu/sanskrit/resources/early-upanisads-olivelle-edition/",
+          "label": "University of Texas, Olivelle early Upanishads edition"
+        }
+      ],
+      "source_ids": [
+        "gretil-brihadaranyaka-kanva"
+      ],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "acquired, segmentation pending",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "chandogya-upanishad",
+      "title": "Chandogya Upanishad",
+      "title_iast": "Chāndogya Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Early prose Upanishad associated with the Samaveda.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic affiliation.",
+        "historical": "Early Upanishadic prose, first millennium BCE. Composite layers and exact dates remain disputed.",
+        "certainty": "approximate"
+      },
+      "relationships": [
+        {
+          "type": "embedded_in",
+          "target_id": "chandogya-brahmana",
+          "source_url": "https://vedicheritage.gov.in/brahmanas/chandogyopanishad-brahmana/",
+          "note": "Chapters 3 to 10 of the larger Chandogya Brahmana."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/chandogyopanishad-brahmana/",
+          "label": "IGNCA Vedic Heritage, Chandogya Brahmana"
+        },
+        {
+          "url": "https://sites.utexas.edu/sanskrit/resources/early-upanisads-olivelle-edition/",
+          "label": "University of Texas, Olivelle early Upanishads edition"
+        }
+      ],
+      "source_ids": [
+        "gretil-chandogya"
+      ],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "acquired, segmentation pending",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "taittiriya-upanishad",
+      "title": "Taittiriya Upanishad",
+      "title_iast": "Taittirīya Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Early prose Upanishad of Krishna Yajurveda.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic affiliation.",
+        "historical": "Early Upanishadic prose, first millennium BCE. Composite layers and exact dates remain disputed.",
+        "certainty": "approximate"
+      },
+      "relationships": [
+        {
+          "type": "embedded_in",
+          "target_id": "taittiriya-aranyaka",
+          "source_url": "https://vedicheritage.gov.in/aranyakas/taittiriya-aranyaka/",
+          "note": "Chapters 7 to 9 of the Taittiriya Aranyaka."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/aranyakas/taittiriya-aranyaka/",
+          "label": "IGNCA Vedic Heritage, Taittiriya Aranyaka"
+        },
+        {
+          "url": "https://sites.utexas.edu/sanskrit/resources/early-upanisads-olivelle-edition/",
+          "label": "University of Texas, Olivelle early Upanishads edition"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "aitareya-upanishad",
+      "title": "Aitareya Upanishad",
+      "title_iast": "Aitareya Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Rigveda"
+      ],
+      "kind": "upanishad",
+      "description": "Early prose Upanishad in the Aitareya Aranyaka.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic affiliation.",
+        "historical": "Early Upanishadic prose, first millennium BCE. Composite layers and exact dates remain disputed.",
+        "certainty": "approximate"
+      },
+      "relationships": [
+        {
+          "type": "embedded_in",
+          "target_id": "aitareya-aranyaka",
+          "source_url": "https://vedicheritage.gov.in/aranyakas/aitareyaranyaka/",
+          "note": "Aitareya Aranyaka 2.4 to 2.6."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/aranyakas/aitareyaranyaka/",
+          "label": "IGNCA Vedic Heritage, Aitareya Aranyaka"
+        },
+        {
+          "url": "https://sites.utexas.edu/sanskrit/resources/early-upanisads-olivelle-edition/",
+          "label": "University of Texas, Olivelle early Upanishads edition"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "kausitaki-upanishad",
+      "title": "Kaushitaki Upanishad",
+      "title_iast": "Kauṣītaki Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Rigveda"
+      ],
+      "kind": "upanishad",
+      "description": "Early prose work also called Kaushitaki Brahmana Upanishad.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic affiliation.",
+        "historical": "Early Upanishadic prose, first millennium BCE. Composite layers and exact dates remain disputed.",
+        "certainty": "approximate"
+      },
+      "relationships": [
+        {
+          "type": "embedded_in",
+          "target_id": "sankhayana-aranyaka",
+          "source_url": "https://vedicheritage.gov.in/aranyakas/sankhyayana-aranyaka/",
+          "note": "Chapters 3 to 6 of the Shankhayana Aranyaka."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/aranyakas/sankhyayana-aranyaka/",
+          "label": "IGNCA Vedic Heritage, Shankhayana Aranyaka"
+        },
+        {
+          "url": "https://sites.utexas.edu/sanskrit/resources/early-upanisads-olivelle-edition/",
+          "label": "University of Texas, Olivelle early Upanishads edition"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "kena-upanishad",
+      "title": "Kena Upanishad",
+      "title_iast": "Kena Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Samavedic Upanishad with verse and prose material.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic affiliation.",
+        "historical": "Later early-Upanishadic group. Dates and internal strata are disputed.",
+        "certainty": "relative_only"
+      },
+      "relationships": [
+        {
+          "type": "embedded_in",
+          "target_id": "jaiminiya-upanishad-brahmana",
+          "source_url": "https://www.ms.uky.edu/~sohum/sanskrit/vedica.pdf",
+          "note": "Kena is contained in the Jaiminiya Upanishad Brahmana. Passage mapping requires edition selection."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/upanishads/kenopanisad/",
+          "label": "IGNCA Vedic Heritage, Kena Upanishad"
+        },
+        {
+          "url": "https://sites.utexas.edu/sanskrit/resources/early-upanisads-olivelle-edition/",
+          "label": "University of Texas, Olivelle early Upanishads edition"
+        },
+        {
+          "url": "https://www.ms.uky.edu/~sohum/sanskrit/vedica.pdf",
+          "label": "Stephanie Jamison and Michael Witzel, Vedic Hinduism, 1992"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "isa-upanishad",
+      "title": "Isha Upanishad",
+      "title_iast": "Īśa Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Also called Ishavasya. A direct example of an Upanishad within a Samhita.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic affiliation.",
+        "historical": "Later early-Upanishadic group. Dates and internal strata are disputed.",
+        "certainty": "relative_only"
+      },
+      "relationships": [
+        {
+          "type": "embedded_in",
+          "target_id": "vajasaneyi-samhita-madhyandina",
+          "source_url": "https://vedicheritage.gov.in/Upanishads/",
+          "note": "Chapter 40. Preserve recension-specific readings and verse order."
+        },
+        {
+          "type": "embedded_in",
+          "target_id": "vajasaneyi-samhita-kanva",
+          "source_url": "https://vedicheritage.gov.in/Upanishads/",
+          "note": "Chapter 40. Preserve recension-specific readings and verse order."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/Upanishads/",
+          "label": "IGNCA Vedic Heritage, Upanishads"
+        },
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/yajurveda/",
+          "label": "IGNCA Vedic Heritage, Yajurveda"
+        },
+        {
+          "url": "https://sites.utexas.edu/sanskrit/resources/early-upanisads-olivelle-edition/",
+          "label": "University of Texas, Olivelle early Upanishads edition"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "katha-upanishad",
+      "title": "Katha Upanishad",
+      "title_iast": "Kaṭha Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Principal Upanishad affiliated with Krishna Yajurveda. Distinct from Kathaka Samhita.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic affiliation.",
+        "historical": "Later early-Upanishadic group. Dates and internal strata are disputed.",
+        "certainty": "relative_only"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/Upanishads/",
+          "label": "IGNCA Vedic Heritage, Upanishads"
+        },
+        {
+          "url": "https://sites.utexas.edu/sanskrit/resources/early-upanisads-olivelle-edition/",
+          "label": "University of Texas, Olivelle early Upanishads edition"
+        }
+      ],
+      "source_ids": [
+        "gretil-katha"
+      ],
+      "structured_passages": 119,
+      "first_pass_passages": 0,
+      "availability": "structured",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "svetasvatara-upanishad",
+      "title": "Shvetashvatara Upanishad",
+      "title_iast": "Śvetāśvatara Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Principal Upanishad affiliated with Krishna Yajurveda.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic affiliation.",
+        "historical": "Later early-Upanishadic group. Dates and internal strata are disputed.",
+        "certainty": "relative_only"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/Upanishads/",
+          "label": "IGNCA Vedic Heritage, Upanishads"
+        },
+        {
+          "url": "https://sites.utexas.edu/sanskrit/resources/early-upanisads-olivelle-edition/",
+          "label": "University of Texas, Olivelle early Upanishads edition"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "maitri-upanishad",
+      "title": "Maitri Upanishad",
+      "title_iast": "Maitrī Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Also called Maitrayaniya. Its seven-part received form contains supplementary material.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic affiliation.",
+        "historical": "Later early-Upanishadic group. Dates and internal strata are disputed.",
+        "certainty": "relative_only"
+      },
+      "relationships": [
+        {
+          "type": "school_association",
+          "target_id": "maitrayani-samhita",
+          "source_url": "https://vedicheritage.gov.in/upanishads/maitrayani-upanishad/",
+          "note": "Maitrayani school affiliation. Do not convert this into a claim of containment in the Samhita."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/upanishads/maitrayani-upanishad/",
+          "label": "IGNCA Vedic Heritage, Maitrayani Upanishad"
+        },
+        {
+          "url": "https://vedicheritage.gov.in/Upanishads/",
+          "label": "IGNCA Vedic Heritage, Upanishads"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "mundaka-upanishad",
+      "title": "Mundaka Upanishad",
+      "title_iast": "Muṇḍaka Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Principal Atharvavedic Upanishad. Distinct from Mandukya.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic affiliation.",
+        "historical": "Later early-Upanishadic group. Dates and internal strata are disputed.",
+        "certainty": "relative_only"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/Upanishads/",
+          "label": "IGNCA Vedic Heritage, Upanishads"
+        },
+        {
+          "url": "https://sites.utexas.edu/sanskrit/resources/early-upanisads-olivelle-edition/",
+          "label": "University of Texas, Olivelle early Upanishads edition"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "prasna-upanishad",
+      "title": "Prashna Upanishad",
+      "title_iast": "Praśna Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Principal Atharvavedic Upanishad organized around questions.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic affiliation.",
+        "historical": "Later early-Upanishadic group. Dates and internal strata are disputed.",
+        "certainty": "relative_only"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/Upanishads/",
+          "label": "IGNCA Vedic Heritage, Upanishads"
+        },
+        {
+          "url": "https://sites.utexas.edu/sanskrit/resources/early-upanisads-olivelle-edition/",
+          "label": "University of Texas, Olivelle early Upanishads edition"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "mandukya-upanishad",
+      "title": "Mandukya Upanishad",
+      "title_iast": "Māṇḍūkya Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Principal Atharvavedic Upanishad. Keep it distinct from Gaudapada’s Karika.",
+      "chronology": {
+        "traditional": "Regarded as sruti within its Vedic affiliation.",
+        "historical": "Later early-Upanishadic group. Dates and internal strata are disputed.",
+        "certainty": "relative_only"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/Upanishads/",
+          "label": "IGNCA Vedic Heritage, Upanishads"
+        },
+        {
+          "url": "https://sites.utexas.edu/sanskrit/resources/early-upanisads-olivelle-edition/",
+          "label": "University of Texas, Olivelle early Upanishads edition"
+        },
+        {
+          "url": "https://heritage.iitk.ac.in/",
+          "label": "IIT Kanpur, Heritage primary-text collections"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "muktika-upanishad",
+      "title": "Muktika Upanishad",
+      "title_iast": "Muktikā Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "later_upanishad",
+      "description": "A source of the influential 108-text list. The list does not exhaust all texts called Upanishad.",
+      "chronology": {
+        "traditional": "Lists a collection of 108 Upanishads and assigns Vedic affiliations.",
+        "historical": "Post-Vedic collection framework. No exact composition date assigned in this seed.",
+        "certainty": "relative_only"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://sanskritdocuments.org/doc_upanishhat/muktikaa.html",
+          "label": "Sanskrit Documents, Muktika primary-text excerpts and metadata"
+        },
+        {
+          "url": "https://vedicheritage.gov.in/Upanishads/",
+          "label": "IGNCA Vedic Heritage, Upanishads"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "astadhyayi",
+      "title": "Ashtadhyayi",
+      "title_iast": "Aṣṭādhyāyī",
+      "family": "Vedanga and language",
+      "veda_association": [],
+      "kind": "grammar_sutra",
+      "description": "Panini’s grammar. An auxiliary language resource, not a fifth Veda.",
+      "chronology": {
+        "traditional": null,
+        "historical": "No single historical composition date is asserted in this seed. Edition and layer history require work-specific review.",
+        "certainty": "not_assigned"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil.html",
+          "label": "University of Gottingen, GRETIL institutional text catalogue"
+        },
+        {
+          "url": "https://vedicheritage.gov.in/introduction/",
+          "label": "IGNCA Vedic Heritage, introduction"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "nirukta",
+      "title": "Nirukta",
+      "title_iast": "Nirukta",
+      "family": "Vedanga and language",
+      "veda_association": [],
+      "kind": "vedic_exegesis",
+      "description": "Yaska’s Vedic lexical and interpretive work.",
+      "chronology": {
+        "traditional": null,
+        "historical": "No single historical composition date is asserted in this seed. Edition and layer history require work-specific review.",
+        "certainty": "not_assigned"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil.html",
+          "label": "University of Gottingen, GRETIL institutional text catalogue"
+        },
+        {
+          "url": "https://vedicheritage.gov.in/introduction/",
+          "label": "IGNCA Vedic Heritage, introduction"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "mahabharata",
+      "title": "Mahabharata",
+      "title_iast": "Mahābhārata",
+      "family": "Itihasa",
+      "veda_association": [],
+      "kind": "epic",
+      "description": "Large epic corpus. A critical edition and received regional versions are distinct textual choices.",
+      "chronology": {
+        "traditional": null,
+        "historical": "No single historical composition date is asserted in this seed. Edition and layer history require work-specific review.",
+        "certainty": "not_assigned"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://bori.ac.in/department/mahabharata/",
+          "label": "Bhandarkar Oriental Research Institute, Mahabharata critical edition"
+        },
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil.html",
+          "label": "University of Gottingen, GRETIL institutional text catalogue"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "bhagavad-gita",
+      "title": "Bhagavad Gita",
+      "title_iast": "Bhagavadgītā",
+      "family": "Itihasa",
+      "veda_association": [],
+      "kind": "embedded_dialogue",
+      "description": "Dialogue within the Mahabharata, also transmitted and commented upon independently.",
+      "chronology": {
+        "traditional": null,
+        "historical": "No single historical composition date is asserted in this seed. Edition and layer history require work-specific review.",
+        "certainty": "not_assigned"
+      },
+      "relationships": [
+        {
+          "type": "embedded_in",
+          "target_id": "mahabharata",
+          "source_url": "https://pluralism.org/sites/g/files/omnuum10836/files/pluralism/files/veda-scripture_and_authority_1.pdf",
+          "note": "Part of the Mahabharata narrative. Detailed chapter numbering depends on the edition."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://pluralism.org/sites/g/files/omnuum10836/files/pluralism/files/veda-scripture_and_authority_1.pdf",
+          "label": "Harvard Pluralism Project, Veda: Scripture and Authority"
+        },
+        {
+          "url": "https://heritage.iitk.ac.in/",
+          "label": "IIT Kanpur, Heritage primary-text collections"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "valmiki-ramayana",
+      "title": "Valmiki Ramayana",
+      "title_iast": "Vālmīki Rāmāyaṇa",
+      "family": "Itihasa",
+      "veda_association": [],
+      "kind": "epic",
+      "description": "Sanskrit epic. Its recensions and later retellings need separate records.",
+      "chronology": {
+        "traditional": null,
+        "historical": "No single historical composition date is asserted in this seed. Edition and layer history require work-specific review.",
+        "certainty": "not_assigned"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil.html",
+          "label": "University of Gottingen, GRETIL institutional text catalogue"
+        },
+        {
+          "url": "https://heritage.iitk.ac.in/",
+          "label": "IIT Kanpur, Heritage primary-text collections"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "bhagavata-purana",
+      "title": "Bhagavata Purana",
+      "title_iast": "Bhāgavata Purāṇa",
+      "family": "Purana",
+      "veda_association": [],
+      "kind": "purana",
+      "description": "A named Purana for the broader programme. Other Puranas require their own records.",
+      "chronology": {
+        "traditional": null,
+        "historical": "No single historical composition date is asserted in this seed. Edition and layer history require work-specific review.",
+        "certainty": "not_assigned"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil.html",
+          "label": "University of Gottingen, GRETIL institutional text catalogue"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "manusmrti",
+      "title": "Manusmriti",
+      "title_iast": "Manusmṛti",
+      "family": "Dharma literature",
+      "veda_association": [],
+      "kind": "dharma_shastra",
+      "description": "A Dharma text. Historical prescriptions must be distinguished from description and present-day endorsement.",
+      "chronology": {
+        "traditional": null,
+        "historical": "No single historical composition date is asserted in this seed. Edition and layer history require work-specific review.",
+        "certainty": "not_assigned"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil.html",
+          "label": "University of Gottingen, GRETIL institutional text catalogue"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "yoga-sutra",
+      "title": "Yoga Sutra",
+      "title_iast": "Yogasūtra",
+      "family": "Darshana",
+      "veda_association": [],
+      "kind": "philosophical_sutra",
+      "description": "Patanjali’s aphorisms. Keep the sutra and transmitted commentarial layers identifiable.",
+      "chronology": {
+        "traditional": null,
+        "historical": "No single historical composition date is asserted in this seed. Edition and layer history require work-specific review.",
+        "certainty": "not_assigned"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://heritage.iitk.ac.in/",
+          "label": "IIT Kanpur, Heritage primary-text collections"
+        },
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil.html",
+          "label": "University of Gottingen, GRETIL institutional text catalogue"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "brahma-sutra",
+      "title": "Brahma Sutra",
+      "title_iast": "Brahmasūtra",
+      "family": "Darshana",
+      "veda_association": [],
+      "kind": "philosophical_sutra",
+      "description": "Vedanta aphorisms. Later commentaries interpret them in different philosophical traditions.",
+      "chronology": {
+        "traditional": null,
+        "historical": "No single historical composition date is asserted in this seed. Edition and layer history require work-specific review.",
+        "certainty": "not_assigned"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://heritage.iitk.ac.in/",
+          "label": "IIT Kanpur, Heritage primary-text collections"
+        },
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil.html",
+          "label": "University of Gottingen, GRETIL institutional text catalogue"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "kamika-agama",
+      "title": "Kamika Agama",
+      "title_iast": "Kāmikāgama",
+      "family": "Agama and Tantra",
+      "veda_association": [],
+      "kind": "agama",
+      "description": "Shaiva Agama represented in the Pondicherry manuscript collection. Manuscript witnesses are not interchangeable editions.",
+      "chronology": {
+        "traditional": null,
+        "historical": "No single historical composition date is asserted in this seed. Edition and layer history require work-specific review.",
+        "certainty": "not_assigned"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://ifpindia.org/resources/manuscripts/",
+          "label": "French Institute of Pondicherry, Saiva manuscript collection"
+        },
+        {
+          "url": "https://ifp.inist.fr/s/manuscripts/item/374517",
+          "label": "French Institute of Pondicherry, Kamikagama manuscript catalogue record"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    },
+    {
+      "id": "tiruvaymoli",
+      "title": "Tiruvaymoli",
+      "title_iast": "Tiruvāymoḻi",
+      "family": "Regional bhakti",
+      "veda_association": [],
+      "kind": "devotional_poetry",
+      "description": "Nammalvar’s Tamil devotional poetry. A wider map must include non-Sanskrit traditions.",
+      "chronology": {
+        "traditional": null,
+        "historical": "No single historical composition date is asserted in this seed. Edition and layer history require work-specific review.",
+        "certainty": "not_assigned"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://www.penguin.co.in/power-of-poetry-memorable-verses-from-tamil-magnum-opus-tiruvaymoli/",
+          "label": "Penguin Random House India, Tiruvaymoli translation excerpt"
+        },
+        {
+          "url": "https://pluralism.org/sites/g/files/omnuum10836/files/pluralism/files/veda-scripture_and_authority_1.pdf",
+          "label": "Harvard Pluralism Project, Veda: Scripture and Authority"
+        }
+      ],
+      "source_ids": [],
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "availability": "catalogued",
+      "reading_status": "unstarted"
+    }
+  ]
+}

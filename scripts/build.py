@@ -1,0 +1,293 @@
+#!/usr/bin/env python3
+"""Build loss-preserving passage records and a portable offline research reader.
+
+Python standard library only. This never marks a passage read merely because it
+has been imported. The separate data/readings records determine reading status.
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+import runpy
+from collections import Counter, defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+RV_WORK = "rigveda-samhita-sakala"
+RV_SOURCE = "vedaweb-rigveda"
+
+
+def read_json(path: Path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def write_json(path: Path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def write_jsonl(path: Path, rows):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", encoding="utf-8", newline="\n") as stream:
+        for row in rows:
+            stream.write(json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\n")
+
+
+def sha256(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def read_rigveda_edition(edition: str):
+    path = ROOT / f"corpus/vendor/vedaweb/rigveda/versions/{edition}.csv"
+    raw = path.read_bytes().decode("utf-8")
+    lines = raw.split("\n")
+    if lines[-1] == "":
+        lines.pop()
+    stanzas = defaultdict(list)
+    issues = []
+    seen = set()
+    for number, line in enumerate(lines, 1):
+        if line.endswith("\r"):
+            line = line[:-1]
+        fields = line.split("\t")
+        if len(fields) < 3:
+            raise ValueError(f"{edition}:{number}: expected at least three fields")
+        reference, label, text = fields[:3]
+        if not re.fullmatch(r"\d{2}\.\d{3}\.\d{2}", reference):
+            raise ValueError(f"{edition}:{number}: invalid stanza ID {reference!r}")
+        key = reference, label
+        if key in seen:
+            raise ValueError(f"{edition}:{number}: duplicate stanza/segment {key}")
+        seen.add(key)
+        record = {"label": label, "text": text, "source_line": number}
+        if len(fields) > 3:
+            record["extra_fields"] = fields[3:]
+            issues.append({"type": "extra_tsv_fields", "edition": edition,
+                           "source_line": number, "reference": reference,
+                           "segment": label, "fields_preserved": fields[3:]})
+        stanzas[reference].append(record)
+    return dict(stanzas), {"edition": edition, "path": str(path.relative_to(ROOT)),
+                           "sha256": sha256(path), "rows": len(lines),
+                           "stanzas": len(stanzas)}, issues
+
+
+def build_rigveda(config):
+    editions = {}
+    audits = []
+    issues = []
+    for name in ("aufrecht", "eichler"):
+        editions[name], audit, found = read_rigveda_edition(name)
+        audits.append(audit)
+        issues.extend(found)
+        expected = config["rigveda_expected"]["edition_rows"][name]
+        if audit["rows"] != expected:
+            raise ValueError(f"Unexpected row count in pinned {name} witness")
+    ids = sorted(editions["aufrecht"])
+    if set(ids) != set(editions["eichler"]):
+        raise ValueError("Rigveda witnesses have different stanza-ID sets")
+    expected = config["rigveda_expected"]
+    counts = {"books": len({i[:2] for i in ids}),
+              "hymns": len({i[:6] for i in ids}), "verses": len(ids)}
+    for key, count in counts.items():
+        if count != expected[key]:
+            raise ValueError(f"Rigveda {key}: {count} differs from pinned expectation {expected[key]}")
+    if ids[0] != expected["first_reference"] or ids[-1] != expected["last_reference"]:
+        raise ValueError("Rigveda boundary references do not match the verified witness")
+    records = []
+    alignment = []
+    for ref in ids:
+        versions = {key: {"script": "Devanagari" if key == "eichler" else "IAST",
+                          "source_id": RV_SOURCE,
+                          "segments": editions[key][ref]}
+                    for key in editions}
+        labels = {key: [part["label"] for part in versions[key]["segments"]]
+                  for key in versions}
+        if labels["aufrecht"] != labels["eichler"]:
+            alignment.append({"reference": ref, "segment_labels": labels})
+        book, hymn, verse = map(int, ref.split("."))
+        records.append({"id": f"rv.{ref}", "work_id": RV_WORK,
+                        "source_id": RV_SOURCE, "source_ref": ref,
+                        "reference": f"Ṛgveda {book}.{hymn}.{verse}",
+                        "location": {"book": book, "hymn": hymn, "verse": verse},
+                        "versions": versions})
+    output = ROOT / "corpus/normalized/rigveda.jsonl"
+    write_jsonl(output, records)
+    report = {"schema_version": 1, "counts": counts, "editions": audits,
+              "extra_field_issues": issues,
+              "segmentation_disagreements": alignment,
+              "segmentation_disagreement_count": len(alignment),
+              "note": "Witnesses retain their own segment labels. Different segmentation is not automatically a textual omission. No source text was silently corrected."}
+    write_json(DATA / "import-audit.json", report)
+    return records, report
+
+
+def load_readings(known_ids):
+    annotations = {}
+    hymns = []
+    for path in sorted((DATA / "readings").glob("*.json")):
+        reading = read_json(path)
+        hymns.append(reading)
+        for verse in reading.get("verses", []):
+            key = verse["id"]
+            if key not in known_ids:
+                raise ValueError(f"Reading refers to absent passage: {key}")
+            if key in annotations:
+                raise ValueError(f"Duplicate reading annotation: {key}")
+            annotations[key] = {**verse, "reading_id": reading["id"],
+                                "source_refs": reading.get("source_refs", []),
+                                "review_note": reading.get("review_note", "Provisional project reading")}
+    return annotations, hymns
+
+
+def browser_passage(record):
+    if record["work_id"] == RV_WORK:
+        loc = record["location"]
+        return {"id": record["id"], "work_id": RV_WORK,
+                "reference": record["reference"], "group": f"rv.{loc['book']:02}.{loc['hymn']:03}",
+                "group_label": f"Maṇḍala {loc['book']} · Hymn {loc['hymn']}",
+                "text_iast": "\n".join(p["text"] for p in record["versions"]["aufrecht"]["segments"]),
+                "text_deva": "\n".join(p["text"] for p in record["versions"]["eichler"]["segments"]),
+                "source_id": RV_SOURCE,
+                "edition_labels": {"iast": "Aufrecht-derived VedaWeb witness",
+                                   "deva": "Eichler-derived VedaWeb witness"}}
+    ref = record.get("source_ref", record["id"])
+    section = record["id"].split(".")[1]
+    return {"id": record["id"], "work_id": record["work_id"],
+            "reference": ref, "group": ".".join(record["id"].split(".")[:2]),
+            "group_label": f"Vallī {int(section)}", "text_iast": record["text"],
+            "text_deva": "", "source_id": record["source_id"],
+            "edition_labels": {"iast": "GRETIL cited digital witness"}}
+
+
+def build_graph(works, readings, passages, sources):
+    nodes = {w["id"]: {"id": w["id"], "label": w.get("title_iast") or w["title"],
+                         "type": "textual_record"} for w in works}
+    edges = []
+    for work in works:
+        for relation in work.get("relationships", []):
+            edges.append({"source": work["id"], "target": relation["target_id"],
+                          "type": relation["type"], "source_url": relation.get("source_url"),
+                          "note": relation.get("note", "")})
+        for veda in work.get("veda_association", []):
+            veda_id = "veda:" + veda.lower()
+            nodes[veda_id] = {"id": veda_id, "label": veda, "type": "vedic_affiliation"}
+            edges.append({"source": work["id"], "target": veda_id,
+                          "type": "affiliated_with", "source_url": next((s.get("url") for s in work.get("sources", []) if s.get("url")), None),
+                          "note": "Affiliation does not by itself assert containment."})
+    passage_lookup = {p["id"]: p for p in passages}
+    source_lookup = {s["id"]: s for s in sources}
+    for passage_id, reading in readings.items():
+        nodes[passage_id] = {"id": passage_id, "label": passage_id, "type": "annotated_passage"}
+        passage = passage_lookup[passage_id]
+        edges.append({"source": passage["work_id"], "target": passage_id, "type": "contains",
+                      "source_url": source_lookup.get(passage["source_id"], {}).get("url"),
+                      "note": "Canonical locator in the selected witness."})
+        for word in reading.get("words", []):
+            lemma = word.get("lemma") or word.get("surface", "")
+            term_id = "lexeme:" + hashlib.sha256(lemma.encode()).hexdigest()[:16]
+            nodes[term_id] = {"id": term_id, "label": lemma, "type": "provisional_lexical_entry"}
+            edges.append({"source": passage_id, "target": term_id, "type": "annotated_with_lemma",
+                          "source_url": word.get("source_url"),
+                          "note": f"Project analysis at position {word.get('position')}. This is not a universal claim about the term's meaning."})
+    return {"schema_version": 1, "nodes": list(nodes.values()), "edges": edges,
+            "scope_note": "Typed textual relations and provisional annotations. Not a graph of metaphysical facts or an automatically inferred equivalence of concepts."}
+
+
+def main():
+    config = read_json(DATA / "collection-config.json")
+    catalogue = read_json(DATA / "text-catalogue.json")
+    source_register = read_json(DATA / "source-register.json")
+    sources = source_register["sources"]
+    records, audit = build_rigveda(config)
+    katha_importer = ROOT / "scripts/import_gretil.py"
+    if katha_importer.exists():
+        runpy.run_path(str(katha_importer), run_name="__main__")
+    for path in sorted((ROOT / "corpus/normalized").glob("*.jsonl")):
+        if path.name != "rigveda.jsonl":
+            records.extend(json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip())
+    ids = {r["id"] for r in records}
+    if len(ids) != len(records):
+        raise ValueError("Duplicate normalized passage IDs")
+    readings, hymn_readings = load_readings(ids)
+    by_work = Counter(r["work_id"] for r in records)
+    passage_work = {r["id"]: r["work_id"] for r in records}
+    read_counts = Counter(passage_work[key]
+                          for key, value in readings.items() if value.get("translation"))
+    acquired = defaultdict(list)
+    for source in sources:
+        work_id = config["source_to_work"].get(source["id"])
+        if work_id and source.get("local_files"):
+            acquired[work_id].append(source["id"])
+    works = []
+    for original in catalogue["works"]:
+        work = dict(original)
+        work["source_ids"] = acquired.get(work["id"], [])
+        work["structured_passages"] = by_work[work["id"]]
+        work["first_pass_passages"] = read_counts[work["id"]]
+        work["availability"] = ("structured" if by_work[work["id"]]
+                                else "acquired, segmentation pending" if acquired.get(work["id"])
+                                else "catalogued")
+        work["reading_status"] = "in progress" if read_counts[work["id"]] else "unstarted"
+        works.append(work)
+    independent = sum(1 for r in readings.values()
+                      if r.get("status") == "independently_reviewed" and r.get("reviewer"))
+    progress = {"schema_version": 1, "as_of": config["as_of"],
+                "catalogued_works": len(works), "acquired_work_records": len(acquired),
+                "structured_passages": len(records),
+                "first_pass_passages": sum(read_counts.values()),
+                "word_annotations": sum(len(r.get("words", [])) for r in readings.values()),
+                "source_padapatha_units_annotated": sum(r.get("source_pada_unit_count", 0) for r in readings.values()),
+                "independently_reviewed_passages": independent,
+                "rigveda": {**audit["counts"], "editions": 2,
+                            "first_pass_passages": read_counts[RV_WORK]},
+                "structured_by_work": dict(by_work),
+                "scope_note": config["scope_note"],
+                "unit_note": "Sanskrit verses, prose divisions, and pedagogical word units are different units. First-pass analysis is provisional, and acquired does not mean read."}
+    write_json(DATA / "progress.json", progress)
+    write_json(DATA / "collection-index.json", {"schema_version": 1, "works": works})
+    graph = build_graph(works, readings, records, sources)
+    write_json(DATA / "knowledge-graph.json", graph)
+    read_ids = set(readings)
+    next_rv = next((r["id"] for r in records if r["work_id"] == RV_WORK and r["id"] not in read_ids), None)
+    write_json(DATA / "reading-checkpoint.json", {
+        "schema_version": 1, "as_of": config["as_of"], "next_passage": next_rv,
+        "completed_first_pass": sorted(read_ids), "independent_review_count": independent,
+        "unresolved": [{"passage_id": key, "questions": value.get("open_questions", [])}
+                       for key, value in readings.items() if value.get("open_questions")],
+        "hymn_open_questions": [{"id": h["id"], "questions": h.get("open_questions", [])}
+                                for h in hymn_readings if h.get("open_questions")],
+        "note": "Continue sequentially while keeping unresolved earlier questions visible. This checkpoint does not certify mastery."})
+    bundle = {"meta": {"date": config["as_of"], "scope_note": config["scope_note"]},
+              "works": works, "sources": sources, "progress": progress,
+              "readings": readings, "passages": [browser_passage(r) for r in records],
+              "graph": graph}
+    template = (ROOT / "web/template.html").read_text(encoding="utf-8")
+    encoded = json.dumps(bundle, ensure_ascii=False, separators=(",", ":"))
+    encoded = encoded.replace("&", "\\u0026").replace("<", "\\u003c").replace(">", "\\u003e")
+    html = template.replace("__STYLE__", (ROOT / "web/styles.css").read_text(encoding="utf-8"))
+    html = html.replace("__DATA__", encoded)
+    html = html.replace("__SCRIPT__", (ROOT / "web/app.js").read_text(encoding="utf-8"))
+    if any(marker in html for marker in ("__STYLE__", "__DATA__", "__SCRIPT__")):
+        raise ValueError("An unresolved template marker remains")
+    (ROOT / "docs/collection.html").write_text(html, encoding="utf-8")
+    summary = (f"# Coverage snapshot\n\nAs of {config['as_of']}. Generated by `python scripts/build.py`.\n\n"
+               f"- Catalogue records: {len(works)}. These include overlapping works and recensions.\n"
+               f"- Work records with acquired witnesses: {len(acquired)}.\n"
+               f"- Structured passage records: {len(records):,}.\n"
+               f"- Ṛgveda: {audit['counts']['verses']:,} stanza IDs, {audit['counts']['hymns']:,} hymns, two preserved editions.\n"
+               f"- First-pass passages with project renderings: {sum(read_counts.values())}.\n"
+               f"- Pedagogical word-analysis entries: {progress['word_annotations']}.\n"
+               f"- Independently reviewed passages: {independent}.\n"
+               f"- Next received-order passage: `{next_rv}`.\n\n"
+               "These are different measurements. Full import coverage does not imply full reading or understanding.\n\n"
+               f"The two Ṛgveda witnesses differ in segment labels at {len(audit['segmentation_disagreements'])} stanza IDs. "
+               f"The import preserves {len(audit['extra_field_issues'])} source row with extra TSV fields. "
+               "See `data/import-audit.json` for the exact records.\n")
+    (ROOT / "docs/coverage.md").write_text(summary, encoding="utf-8")
+    print(json.dumps(progress, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

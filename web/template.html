@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Journey | A primary text reading room</title>
+  <style>__STYLE__</style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to the reading room</a>
+  <div class="app-shell">
+    <header class="masthead">
+      <a class="brand" href="#view=reader" aria-label="Journey reading room home"><span class="brand-mark" aria-hidden="true">J</span><span>JOURNEY<span class="brand-subtitle">A PRIMARY TEXT READING ROOM</span></span></a>
+      <span id="edition-date" class="edition-date"></span>
+    </header>
+    <section class="opening" aria-labelledby="opening-title">
+      <div>
+        <p class="eyebrow">THE STUDY BEGINS HERE</p>
+        <h1 id="opening-title">Begin with the Rigveda.</h1>
+        <p id="opening-description" class="opening-description">Read the original text. Examine each word. Keep the questions open.</p>
+      </div>
+      <a id="start-reading" class="button button-primary" href="#desk=rv.01.001.01">Study the opening hymn <span aria-hidden="true">↗</span></a>
+    </section>
+    <dl class="progress-strip" aria-label="Collection and reading progress">
+      <div><dt>Text units collected</dt><dd id="stat-collected">0</dd></div>
+      <div><dt>First-pass readings</dt><dd id="stat-first-pass">0</dd></div>
+      <div><dt>Word annotations</dt><dd><span id="stat-words">0</span><span id="stat-source-units" class="stat-sub"></span></dd></div>
+      <div><dt>Independent reviews</dt><dd id="stat-reviewed">0</dd></div>
+    </dl>
+    <p class="progress-explanation">A collected passage is available to read. A first pass records an initial interpretation. Independent review is counted separately.</p>
+    <nav class="view-nav" aria-label="Reading room views">
+      <button type="button" data-view="reader" aria-current="page"><span class="nav-number" aria-hidden="true">01</span>Read the texts</button>
+      <button type="button" data-view="desk"><span class="nav-number" aria-hidden="true">02</span>Reading desk</button>
+      <button type="button" data-view="collection"><span class="nav-number" aria-hidden="true">03</span>Collection &amp; connections</button>
+    </nav>
+    <main id="main-content" tabindex="-1">
+      <section id="view-reader" class="view" aria-labelledby="reader-heading">
+        <div class="section-heading"><div><p class="eyebrow">ORIGINAL TEXTS</p><h2 id="reader-heading">The primary text collection</h2><p id="reader-coverage" class="section-intro"></p></div><label class="compact-field" for="script-mode">Display<select id="script-mode"><option value="both">Both scripts</option><option value="iast">IAST</option><option value="deva">Devanagari</option></select></label></div>
+        <div class="reader-controls panel">
+          <div class="selector-row">
+            <label class="field field-work" for="reader-work">Text<select id="reader-work"></select></label>
+            <label class="field" for="reader-book"><span id="reader-book-label">Book</span><select id="reader-book"></select></label>
+            <label class="field" for="reader-group"><span id="reader-group-label">Hymn</span><select id="reader-group"></select></label>
+          </div>
+          <form id="reader-search" class="search-form" role="search" aria-label="Search collected passages">
+            <label class="field search-field" for="reader-query">Find a word or exact passage<input id="reader-query" type="search" autocomplete="off" spellcheck="false" placeholder="agnim, अग्नि or rv.01.001.01" aria-describedby="search-help"></label>
+            <button class="button button-primary" type="submit">Search</button><button id="clear-search" class="button button-quiet" type="button">Clear</button>
+            <label class="checkbox-field"><input id="search-all" type="checkbox">Search all collected texts</label>
+          </form>
+          <p id="search-help" class="field-help">Search runs when you press Search or Enter. IAST searches also accept letters without diacritics.</p>
+        </div>
+        <div class="reader-context"><div><h3 id="reader-context-title"></h3><p id="reader-result-status" class="muted" role="status" aria-live="polite"></p></div><div class="group-controls"><button id="previous-group" class="button button-small" type="button" aria-label="Previous hymn or section">← Previous</button><button id="next-group" class="button button-small" type="button" aria-label="Next hymn or section">Next →</button></div></div>
+        <details id="reader-provenance" class="source-disclosure"><summary>Edition, attribution and reuse terms</summary><div id="reader-source-content"></div></details>
+        <div id="reader-results" class="passage-list"></div>
+        <div class="pagination" aria-label="Passage result pages"><button id="reader-page-previous" class="button" type="button">← Previous page</button><span id="reader-page-status" class="muted"></span><button id="reader-page-next" class="button" type="button">Next page →</button></div>
+      </section>
+      <section id="view-desk" class="view" aria-labelledby="desk-heading" hidden>
+        <div class="section-heading"><div><p class="eyebrow">CLOSE READING</p><h2 id="desk-heading">The opening hymn, word by word</h2><p id="desk-intro" class="section-intro">A working translation, the grammar behind it and the alternatives still worth testing.</p></div><span class="label label-first">FIRST PASS</span></div>
+        <div class="desk-layout">
+          <aside class="desk-sidebar"><p class="eyebrow">PASSAGES WITH NOTES</p><nav id="desk-passages" aria-label="Choose a passage for close reading"></nav><p class="sidebar-note">These notes preserve the first reading. A populated word table does not establish independent verification.</p></aside>
+          <div id="desk-content" class="desk-content"></div>
+        </div>
+      </section>
+      <section id="view-collection" class="view" aria-labelledby="collection-heading" hidden>
+        <div class="section-heading"><div><p class="eyebrow">THE GROWING MAP</p><h2 id="collection-heading">Texts and their relationships</h2><p id="collection-intro" class="section-intro">Four Vedic corpora, associated works and a wider Hindu textual horizon.</p></div></div>
+        <div class="collection-controls"><label class="field search-field" for="collection-filter">Find a work<input id="collection-filter" type="search" autocomplete="off" placeholder="Title, Veda, genre or recension"></label><label class="field" for="collection-family">Text family<select id="collection-family"><option value="">All families</option></select></label></div>
+        <p id="collection-count" class="field-help" role="status" aria-live="polite"></p>
+        <div class="collection-layout"><aside id="collection-tree" class="collection-tree" aria-label="Works grouped by textual family"></aside><article id="work-detail" class="work-detail panel" aria-live="polite"></article></div>
+      </section>
+    </main>
+    <footer class="footer"><p>JOURNEY <span aria-hidden="true">/</span> Text, interpretation, questions.</p><p id="scope-note"></p><details id="source-terms" class="source-disclosure source-terms"><summary>Text attribution, source credits and reuse terms</summary><div id="source-terms-content"></div></details><p>This reading room works offline. External source links open when a connection is available.</p></footer>
+    <div id="announcement" class="sr-only" role="status" aria-live="polite"></div>
+    <noscript><p class="empty-state">This reading room needs JavaScript to display its embedded collection. The text and data are included in this file.</p></noscript>
+  </div>
+  <script>window.ZOURNEY = __DATA__;</script>
+  <script>__SCRIPT__</script>
+</body>
+</html>

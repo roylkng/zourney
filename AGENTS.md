@@ -1,0 +1,34 @@
+# Zourney working instructions
+
+## Purpose
+
+Build a source-grounded, cumulative study of Hindu textual traditions, beginning with Vedic literature. Preserve the larger inventory while reading passages in their textual, linguistic, ritual, and interpretive contexts.
+
+## Source integrity
+
+- Read `README.md`, `data/source-register.json`, and the current reading checkpoint before continuing.
+- Preserve acquired source bytes and their provenance. Correct interpretation or transcription in a separate layer, never silently in a vendor file.
+- Record edition, recension, source URL, pinned upstream revision, checksums, and source-specific reuse terms for every import.
+- Preserve Vedic accents and original script. Treat transliteration, tokenization, and normalization as separately described transformations.
+- Do not merge two editions by line number. Retain their own segment labels and align by explicit passage identifiers.
+- Distinguish primary text, a translator's rendering, a commentator's interpretation, and a project hypothesis.
+- Do not infer a scientific prediction from a verbal resemblance. Comparative hypotheses need a stated textual and historical argument.
+
+## Coverage and reading
+
+- Importing or indexing a passage does not mean it has been read, translated, understood, or independently checked.
+- Track acquired passages, first-pass readings, word annotations, unresolved readings, and independent review separately.
+- Record uncertain grammar, alternative senses, disputed translations, and recension differences as open questions.
+- Treat the catalogue as extensible. There is no known single closed inventory of all Hindu texts and commentaries, and some works survive only partly or through quotations.
+- A catalogue row can represent a work, collection, recension, or embedded text. These rows are not a count of disjoint books.
+- Preserve `embedded_in`, `affiliated_with`, `recension_of`, and `commentary_on` as different relationships.
+- Read continuously within the selected edition. The first hymn in a received order is not thereby the earliest composition.
+- Advance the checkpoint only when actual reading notes and word accounting are present. Never automatically mark a corpus as read because a parser succeeded.
+
+## Repository workflow
+
+- Use portable UTF-8 JSON/JSONL and Markdown as the source of truth. Generated browser assets are reproducible views.
+- Run `python scripts/build.py` and `python scripts/validate.py` after changes to source data or reading records.
+- Keep the site usable offline. Do not add a database service, embeddings, or an LLM dependency merely to browse a small collection.
+- Validate source counts, stable IDs, lossless source reconstruction, references, and coverage assertions before committing.
+- Log substantive new findings and unresolved problems in `docs/session-log.md`.

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "source_to_work": {
+    "vedaweb-rigveda": "rigveda-samhita-sakala",
+    "gretil-chandogya": "chandogya-upanishad",
+    "gretil-brihadaranyaka-kanva": "brihadaranyaka-upanishad",
+    "gretil-katha": "katha-upanishad"
+  },
+  "rigveda_expected": {
+    "books": 10,
+    "hymns": 1028,
+    "verses": 10552,
+    "first_reference": "01.001.01",
+    "last_reference": "10.191.04",
+    "edition_rows": {"aufrecht": 21097, "eichler": 21035}
+  },
+  "scope_note": "An extensible Hindu textual collection. Counts describe identified digital witnesses and project reading records, not all Hindu literature or all surviving manuscripts."
+}
