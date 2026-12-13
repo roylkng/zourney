@@ -152,13 +152,37 @@ def browser_passage(record):
                 "source_id": RV_SOURCE,
                 "edition_labels": {"iast": "Aufrecht-derived VedaWeb witness",
                                    "deva": "Eichler-derived VedaWeb witness"}}
-    ref = record.get("source_ref", record["id"])
-    section = record["id"].split(".")[1]
-    return {"id": record["id"], "work_id": record["work_id"],
-            "reference": ref, "group": ".".join(record["id"].split(".")[:2]),
-            "group_label": f"Vallī {int(section)}", "text_iast": record["text"],
+    ref = record.get("reference") or record.get("source_ref", record["id"])
+    location = record.get("location", {})
+    if record["work_id"] == "katha-upanishad":
+        section = int(record["id"].split(".")[1])
+        navigation = {"book": "all", "section": str(section),
+                      "book_label": "All six vallīs",
+                      "group_label": f"Vallī {section}"}
+        group = ".".join(record["id"].split(".")[:2])
+    else:
+        chapter = location["chapter"]
+        section = location.get("section", chapter)
+        single_group = record["work_id"] == "svetasvatara-upanishad"
+        group = (f"{record['work_id']}.{chapter:02}" if single_group
+                 else f"{record['work_id']}.{chapter:02}.{section:02}")
+        navigation = {"book": str(chapter), "section": str(section),
+                      "book_label": f"Chapter {chapter}",
+                      "group_label": f"Chapter {chapter}" if single_group else f"Section {chapter}.{section}"}
+    result = {"id": record["id"], "work_id": record["work_id"],
+            "reference": ref, "group": group,
+            "group_label": navigation["group_label"], "navigation": navigation,
+            "text_iast": record["text"],
             "text_deva": "", "source_id": record["source_id"],
             "edition_labels": {"iast": "GRETIL cited digital witness"}}
+    for key in ("source_ref", "source_label", "source_ref_status", "source_notes", "source_warnings",
+                "source_segments", "source_segment_boundaries"):
+        if record.get(key):
+            result[key] = record[key]
+    related = record.get("related_source_material", [])
+    if related:
+        result["related_source_material"] = related
+    return result
 
 
 def build_graph(works, readings, passages, sources):
@@ -204,6 +228,10 @@ def main():
     katha_importer = ROOT / "scripts/import_gretil.py"
     if katha_importer.exists():
         runpy.run_path(str(katha_importer), run_name="__main__")
+    for name in ("import_prose.py", "import_additional.py"):
+        importer = ROOT / "scripts" / name
+        if importer.exists():
+            runpy.run_path(str(importer), run_name="__main__")
     for path in sorted((ROOT / "corpus/normalized").glob("*.jsonl")):
         if path.name != "rigveda.jsonl":
             records.extend(json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip())

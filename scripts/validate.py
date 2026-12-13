@@ -313,6 +313,83 @@ def validate_readings(root, passages):
     return annotations, documents
 
 
+def validate_additional(root, records, sources):
+    """Check numbered TEI nodes directly, without importing the importer."""
+    manifest = read_json(root / "data/additional-witnesses.json")
+    audit = {w["source_id"]: w for w in read_json(root / "data/additional-normalization-audit.json")["witnesses"]}
+    counts = {}
+    xml_id = "{http://www.w3.org/XML/1998/namespace}id"
+    for witness in manifest["witnesses"]:
+        spec = witness.get("normalization")
+        if not spec:
+            require(not any(r["source_id"] == witness["source_id"] for r in records),
+                    f"Uncleared witness unexpectedly normalized: {witness['source_id']}")
+            continue
+        raw = local_path(root, witness["path"]).read_bytes()
+        require(hashlib.sha256(raw).hexdigest() == witness["sha256"], "Additional witness hash differs")
+        document = ET.fromstring(raw)
+        body = document.find(".//t:body", TEI)
+        elements = list(body.iter())
+        parent = {child: node for node in elements for child in node}
+        nodes, links = [], []
+        for node in elements:
+            if not node.get(xml_id, "").startswith(spec["xml_id_prefix"]):
+                continue
+            if node.tag.rsplit("}", 1)[-1] == "link":
+                require(not "".join(node.itertext()).strip(), "A supposedly structural link contains text")
+                links.append({"xml_id": node.get(xml_id), "target": node.get("target")})
+                continue
+            require(node.tag.rsplit("}", 1)[-1] in {"p", "l", "lg"}, "Unknown primary source node type")
+            ancestor = node
+            while ancestor in parent:
+                ancestor = parent[ancestor]
+                require(ancestor.tag.rsplit("}", 1)[-1] != "note", "Primary selection is inside a commentary note")
+            require(not node.findall(".//t:note", TEI), "Primary selection contains unseparated notes")
+            nodes.append(node)
+        rows = [r for r in records if r["source_id"] == witness["source_id"]]
+        labels = [node.get(xml_id) for node in nodes]
+        require(len(rows) == len(nodes) == spec["expected_nodes"], "Additional primary-node count differs")
+        require([r["source_ref"] for r in rows] == labels, "Source primary-node labels omitted or reordered")
+        for node, record in zip(nodes, rows):
+            label = node.get(xml_id)
+            raw_text = "".join(node.itertext())
+            require(record["source_text"] == raw_text and record["text"] == " ".join(raw_text.split()),
+                    f"Changed primary source wording: {label}")
+            parts = list(map(int, label.removeprefix(spec["xml_id_prefix"]).split(".")))
+            expected_id = spec["id_prefix"] + "." + ".".join(f"{n:02}" for n in parts)
+            require(record["id"] == expected_id, f"Incorrect source address mapping: {label}")
+            require(record["location"] == {"chapter": parts[0], "section": parts[1] if len(parts) == 3 else parts[0], "passage": parts[-1]},
+                    f"Incorrect source navigation: {label}")
+            for key, expected in (("source_path", witness["path"]), ("source_url", witness["url"]),
+                                  ("source_sha256", witness["sha256"]), ("work_id", witness["work_id"]),
+                                  ("license", sources[witness["source_id"]]["license"]),
+                                  ("license_url", sources[witness["source_id"]]["license_url"])):
+                require(record[key] == expected, f"Incorrect {key}: {label}")
+            for material in record.get("related_source_material", []):
+                source_node = elements[material["source_body_element_index"]]
+                require(material["text"] == "".join(source_node.itertext()), "Related unnumbered wording differs")
+            segments = record.get("source_segments", [])
+            original_segments = node.findall(".//t:seg", TEI)
+            require(len(segments) == len(original_segments), f"Source pāda divisions lost: {label}")
+            for saved, original in zip(segments, original_segments):
+                require(elements[saved["source_body_element_index"]] is original
+                        and saved["source_text"] == "".join(original.itertext())
+                        and saved["source_tail"] == (original.tail or "")
+                        and saved["label"] == original.get("n")
+                        and saved["type"] == original.get("type"), f"Source pāda text or boundary differs: {label}")
+        report = audit[witness["source_id"]]
+        require(report["source_labels"] == labels and report["numbered_records"] == len(nodes), "Additional normalization audit is stale")
+        require(report["structural_links"] == links, "Structural links incorrectly counted as passages")
+        require(report["chapter_counts"] == dict(Counter(str(r["location"]["chapter"]) for r in rows)), "Additional chapter counts differ")
+        for item in report["outside_numbered_nodes"]:
+            require(item["source_text"] == "".join(elements[item["body_element_index"]].itertext()), "Unnumbered source inventory differs")
+        if witness["work_id"] == "svetasvatara-upanishad":
+            require(any("brahma-vādino vadanti" in r["text"] for r in rows[0].get("related_source_material", [])),
+                    "The unnumbered opening introduction was lost")
+        counts[witness["work_id"]] = len(rows)
+    return counts
+
+
 def validate_generated_data(root, config, works, sources, records, passages, readings, documents, rv_counts):
     by_work = Counter(record["work_id"] for record in records)
     completed = {key for key, value in readings.items() if value.get("translation")}
@@ -437,6 +514,9 @@ def validate_html(root, config, sources, records, readings, progress, index, gra
             iast, deva = record["text"], ""
         require(shown.get("text_iast") == iast and shown.get("text_deva") == deva,
                 f"Offline reader changed source passage text: {record['id']}")
+        for key in ("source_notes", "source_warnings", "related_source_material", "source_segments", "source_segment_boundaries"):
+            require(shown.get(key, []) == record.get(key, []),
+                    f"Offline reader lost {key}: {record['id']}")
     app = (root / "web/app.js").read_text(encoding="utf-8").strip()
     style = (root / "web/styles.css").read_text(encoding="utf-8").strip()
     require(app in [s.strip() for s in reader.scripts], "Offline reader JavaScript is stale or absent")
@@ -455,12 +535,16 @@ def validate(root):
     records, passages = load_passages(root, works, sources)
     rv_counts = validate_rigveda(root, records, config)
     validate_katha(root, records, sources)
+    from validate_prose import validate_prose
+    prose = validate_prose(root)
+    additional = validate_additional(root, records, sources)
     readings, documents = validate_readings(root, passages)
     progress, index, graph = validate_generated_data(root, config, works, sources, records,
                                                     passages, readings, documents, rv_counts)
     validate_html(root, config, sources, records, readings, progress, index, graph)
     return {"vendored_files_verified": files, "catalogue_records": len(works),
             "normalized_passages": len(records), "rigveda": rv_counts, "katha_verses": 119,
+            "prose_witnesses": prose, "additional_structured_witnesses": additional,
             "first_pass_passages": progress["first_pass_passages"],
             "pedagogical_entries": progress["word_annotations"],
             "source_padapatha_units": progress["source_padapatha_units_annotated"],

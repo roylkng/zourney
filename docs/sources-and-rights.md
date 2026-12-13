@@ -1,8 +1,8 @@
 # Sources, reuse terms, and coverage
 
-This first collection preserves two accented Rigveda digital editions and three Upanishad source witnesses. It also records promising collections that have not been imported. Downloading a file, extracting its numbered passages, reading it, and independently checking its text are separate states.
+This collection preserves two accented Ṛgveda digital editions and twelve additional GRETIL source witnesses. It also records promising collections that have not been imported. Downloading a file, extracting its numbered passages, reading it, and independently checking its text are separate states.
 
-The machine-readable record is [source-register.json](../data/source-register.json). It records source URLs, upstream revision where available, licences, rights evidence, file sizes, SHA-256 checksums, and known limitations. The source register contains ten entries. Four entries have acquired files. The eleven acquired upstream files include source texts, HTML representations, and provenance documents, so their count is not a count of books.
+The machine-readable record is [source-register.json](../data/source-register.json). It records source URLs, upstream revision where available, licences, rights evidence, file sizes, SHA-256 checksums, and known limitations. The source register contains nineteen entries. Thirteen entries have acquired files. The twenty acquired upstream files include source texts, HTML representations, and provenance documents, so their count is not a count of books.
 
 ## Imported material and its terms
 
@@ -39,13 +39,13 @@ No VedaWeb translations, token annotations, audio, or complete TEI book files ha
 
 ## 2. Upanishads: GRETIL
 
-All three acquired GRETIL sources contain explicit CC BY-NC-SA 4.0 declarations in their TEI publication statements. We preserve each full XML source and its HTML transformation. These are HTTP snapshots rather than Git revisions, so the register intentionally leaves `commit` and `upstream_blob_sha` null and pins the acquired bytes with SHA-256. Their internal version date is 2020-07-31.
+All twelve acquired GRETIL sources contain explicit CC BY-NC-SA 4.0 declarations in their TEI publication statements. Full XML is preserved for each. The first three witnesses also retain their HTML transformations. These are HTTP snapshots rather than Git revisions, so the register intentionally leaves `commit` and `upstream_blob_sha` null and pins the acquired bytes with SHA-256. Their internal version date is 2020-07-31.
 
 | Source ID | Digital witness | Current state |
 | --- | --- | --- |
 | `gretil-katha` | [Kaṭha Upaniṣad](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kathopaniSad.xml) | All 119 source verse IDs verified and extracted |
-| `gretil-brihadaranyaka-kanva` | [Bṛhadāraṇyaka Upaniṣad, Kāṇva recension, with commentary](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bRhadAraNyakopaniSadkANva-recension-comm.xml) | Raw source acquired, segmentation and independent collation pending |
-| `gretil-chandogya` | [Chāndogya Upaniṣad with commentary](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_chAndogyopaniSad-comm.xml) | Raw source acquired, identifier gaps recorded, completeness unverified |
+| `gretil-brihadaranyaka-kanva` | [Bṛhadāraṇyaka Upaniṣad, Kāṇva recension, with commentary](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bRhadAraNyakopaniSadkANva-recension-comm.xml) | 442 source records with exact source spans. Independent collation pending |
+| `gretil-chandogya` | [Chāndogya Upaniṣad with commentary](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_chAndogyopaniSad-comm.xml) | 628 source records, including five recovered addresses. Independent collation pending |
 
 ### Kaṭha: a complete numbered digital witness
 
@@ -63,17 +63,33 @@ The source contains primary text and commentary ascribed to Śaṃkara. The prim
 
 The acquired body contains 442 distinct exact primary markers across six chapters and 47 sections. There are 435 distinct numeric chapter, section, paragraph addresses because `BrhUp_3,9.28` is split into `:1` through `:8`. Those suffixes must be preserved. The range is `BrhUp_1,1.1` through `BrhUp_6,5.4`, with no internal numeric gaps observed.
 
-Continuous numbering alone does not prove textual completeness. Thirty-four primary markers occur outside bold elements. The smallest containing `p` or `l` blocks identify the 442 candidate passages, and eleven of those blocks also contain a `START` label. At `BrhUp_3,8.9`, further textual material appears after the apparent end marker. A future extractor must preserve that raw tail and document its treatment rather than silently attach or discard it. The raw source already preserves it unchanged.
+Continuous numbering alone does not prove textual completeness. Thirty-four primary markers occur outside bold elements. The smallest containing `p` or `l` blocks identify the 442 candidate passages, and eleven of those blocks also contain a `START` label. At `BrhUp_3,8.9`, further textual material appears after the apparent end marker. The extractor now preserves that raw tail as related source material with exact source spans. It remains separate from the main display wording.
 
-This source is acquired and auditable. A normalized primary-text edition is pending review of those boundaries. Kāṇva and Mādhyandina locators must not be conflated.
+This witness now has a source-accounted normalization. The unlabelled opening clauses of 5.13.4 and repeated material before 3.9.28:8 are also preserved. See [the boundary audit](prose-source-audit.md). Kāṇva and Mādhyandina locators remain distinct, and independent philological collation is still pending.
 
-### Chāndogya: explicit gaps in source identifiers
+### Chāndogya: recovered source identifiers
 
 The source contains primary text identified by `ChUp_` and commentary identified by `ChUpBh_`. Its header records the Sansknet input, checking the primary text against Limaye and Vadekar and TITUS, a 2017 disentangling of 7.16.1 from commentary, and an unproofread commentary. [The HTML source header](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_chAndogyopaniSad-comm.htm) preserves these notices.
 
-There are 623 distinct explicit primary markers across eight chapters and 154 sections, from `ChUp_1,1.1` through `ChUp_8,15.1`. Internal identifier gaps occur at `ChUp_3,15.5`, `ChUp_4,7.1`, and `ChUp_4,7.2`. These are recorded as identifier gaps. Determining the exact textual extent requires collation against the named edition or another independently identified witness.
+There are 623 distinct explicit primary markers across eight chapters and 154 sections, from `ChUp_1,1.1` through `ChUp_8,15.1`. A source-block audit recovered five further addresses from alternative numeric labels: 3.15.5, 4.7.1, 4.7.2, 6.2.4 and 8.3.5. The last two are terminal entries that the original internal-gap check missed. All 628 source records preserve the original evidence and qualified address mapping. Independent cross-edition collation remains pending.
 
-Bold-only extraction would omit 43 primary markers. Three `p` elements contain two numbered passages each, and some `START` labels share a paragraph with Sanskrit text. The complete downloaded files are preserved, while segmentation and primary-text completeness remain unverified. No verses are silently supplied from a different edition.
+Bold-only extraction would omit 43 primary markers. Three `p` elements contain two numbered passages each, and some `START` labels share a paragraph with Sanskrit text. The normalized source spans now account for those blocks. Related wording at 4.17.10 remains separately visible. No verses are silently supplied from a different edition and no reading completion is inferred.
+
+### Additional source witnesses
+
+Nine XML witnesses were acquired in this continuation. The exact source headers retain the named editions and contributors. Hashes and rights declarations are in the source register. Their [acquisition audit](acquisition-audit.md) distinguishes usable numbered text from unresolved source boundaries.
+
+| Source ID | Acquired source | Current structured state |
+|---|---|---|
+| `gretil-aitareya` | [Aitareyopaniṣad with the commentary ascribed to Śaṃkara](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_aitareyopaniSad-comm.xml) | Acquired. Segmentation pending |
+| `gretil-isa-kanva` | [Īśopaniṣad (or Īśāvāsyopaniṣad), Kāṇva recension with the commentary ascribed to Śaṃkara](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm.xml) | Acquired. Segmentation pending |
+| `gretil-mandukya-samuels` | [Māṇḍūkyopaniṣad](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mANDUkyopaniSad-alt.xml) | Acquired. Segmentation pending |
+| `gretil-prasna` | [Praśnopaniṣad with the commentary ascribed to Śaṃkara](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_praznopaniSad-comm.xml) | Acquired. Segmentation pending |
+| `gretil-svetasvatara-brzezinski` | [Śvetāśvataropaniṣad](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zvetAzvataropaniSad-alt.xml) | 113 text-bearing source nodes |
+| `gretil-taittiriya` | [Taittirīya-Upaniṣad with Śaṃkarabhāṣya](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_taittirIyopaniSad-zaMkarabhASya.xml) | 51 text-bearing source nodes |
+| `gretil-kausitaki-brahmana` | [Kauṣītakibrāhmaṇa (or Śāṅkhāyanabrāhmaṇa)](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kauSItakibrAhmaNa.xml) | Acquired. Segmentation pending |
+| `gretil-pancavimsa` | [Pañcaviṃśabrāhmaṇa](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_paJcaviMzabrAhmaNa.xml) | Acquired. Segmentation pending |
+| `gretil-gopatha` | [Gopathabrāhmaṇa](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_gopathabrAhmaNa.xml) | Acquired. Segmentation pending |
 
 ## 3. Sources recorded for later work
 

@@ -77,6 +77,13 @@
   const isKatha = (workId) => /katha/i.test(workId);
   const passageReference = (passage) => textOf(passage.reference || passage.id);
   const partsFor = (passage) => {
+    if (passage.navigation) {
+      const nav = passage.navigation;
+      const book = textOf(nav.book);
+      return { book, section: textOf(nav.section),
+        groupKey: book + '::' + textOf(passage.group),
+        bookLabel: textOf(nav.book_label), groupLabel: textOf(nav.group_label) };
+    }
     const digits = textOf(passage.id).match(/\d+/g) || [];
     if (isKatha(passage.work_id)) {
       const section = digits.length ? String(Number(digits[0])) : textOf(passage.group || '1');
@@ -331,6 +338,30 @@
     header.append(make('span', 'passage-reference', passageReference(passage)), passageStatus(passage));
     card.append(header);
     displayOriginal(card, passage, byId('script-mode').value);
+    const sourceNotes = [...asArray(passage.source_warnings), ...asArray(passage.source_notes)];
+    if (sourceNotes.length || asArray(passage.related_source_material).length || asArray(passage.source_segments).length) {
+      const details = make('details', 'source-disclosure');
+      details.append(make('summary', '', 'Source boundaries and labels'));
+      const list = make('ul');
+      sourceNotes.forEach((note) => list.append(make('li', '', typeof note === 'string' ? note : textOf(note.note || note.description || JSON.stringify(note)))));
+      details.append(list);
+      if (asArray(passage.source_segments).length) {
+        const segments = make('div', 'notes-panel');
+        segments.append(make('p', 'field-help', 'Pādas as marked in this source. The line breaks below expose source divisions without changing the wording.'));
+        asArray(passage.source_segments).forEach((part) => {
+          segments.append(make('p', 'passage-original text-iast', textOf(part.label) + ' · ' + textOf(part.source_text)));
+        });
+        details.append(segments);
+      }
+      asArray(passage.related_source_material).forEach((material) => {
+        const item = make('div', 'notes-panel');
+        item.append(make('p', 'field-help', textOf(material.note || material.description || material.reason || 'Related source material. Its relation to the primary passage remains under review.')));
+        const text = material.text || material.source_text || asArray(material.source_fragments).map((fragment) => fragment.text || '').join('\n');
+        if (text) item.append(make('p', 'passage-original text-iast', text));
+        details.append(item);
+      });
+      card.append(details);
+    }
     const footer = make('div', 'passage-footer');
     const edition = editionLabels(passage).join(' · ');
     const identifier = make('div');
@@ -786,7 +817,7 @@
     });
     terms.append(make('p', '', 'Source-text licences do not automatically license the project software. Catalogue-only and acquired-but-unsegmented works have not been marked as read.'));
     if (collectedWorks.length && firstReadingId) {
-      byId('opening-description').textContent = 'The Rigveda and Kaṭha Upaniṣad are ready to read. Begin the close study with the opening Rigvedic hymn.';
+      byId('opening-description').textContent = number(collectedWorks.length) + ' named works have passages in the reader. ' + number(readingIds.length) + ' passages have provisional word studies. Begin with the opening Rigvedic hymns and keep source questions in view.';
       byId('start-reading').href = '#desk=' + encodeURIComponent(firstReadingId);
     } else if (collectedWorks.length) {
       byId('opening-description').textContent = 'The original passages are collected here. Read a complete section, search a word and keep its source in view.';

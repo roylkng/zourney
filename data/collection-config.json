@@ -5,7 +5,16 @@
     "vedaweb-rigveda": "rigveda-samhita-sakala",
     "gretil-chandogya": "chandogya-upanishad",
     "gretil-brihadaranyaka-kanva": "brihadaranyaka-upanishad",
-    "gretil-katha": "katha-upanishad"
+    "gretil-katha": "katha-upanishad",
+    "gretil-aitareya": "aitareya-upanishad",
+    "gretil-isa-kanva": "isa-upanishad",
+    "gretil-mandukya-samuels": "mandukya-upanishad",
+    "gretil-prasna": "prasna-upanishad",
+    "gretil-svetasvatara-brzezinski": "svetasvatara-upanishad",
+    "gretil-taittiriya": "taittiriya-upanishad",
+    "gretil-kausitaki-brahmana": "kausitaki-brahmana",
+    "gretil-pancavimsa": "tandya-brahmana",
+    "gretil-gopatha": "gopatha-brahmana"
   },
   "rigveda_expected": {
     "books": 10,
@@ -13,7 +22,10 @@
     "verses": 10552,
     "first_reference": "01.001.01",
     "last_reference": "10.191.04",
-    "edition_rows": {"aufrecht": 21097, "eichler": 21035}
+    "edition_rows": {
+      "aufrecht": 21097,
+      "eichler": 21035
+    }
   },
   "scope_note": "An extensible Hindu textual collection. Counts describe identified digital witnesses and project reading records, not all Hindu literature or all surviving manuscripts."
 }

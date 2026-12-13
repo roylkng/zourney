@@ -147,27 +147,31 @@
       ],
       "attribution": "Göttingen Register of Electronic Texts in Indian Languages (GRETIL), SUB Göttingen. Retain the data-entry, source-edition, conversion, and revision credits in the source TEI header.",
       "coverage": {
-        "state": "acquired_segmentation_pending",
+        "state": "source_spans_verified",
         "primary_markers": 623,
         "chapters": 8,
         "sections": 154,
         "first": "ChUp_1,1.1",
         "last": "ChUp_8,15.1",
-        "identifier_gaps": [
+        "completeness": "source_numbering_audited_independent_collation_pending",
+        "normalized_source_records": 628,
+        "canonical_numeric_addresses": 628,
+        "recovered_addresses": [
           "ChUp_3,15.5",
+          "ChUp_6,2.4",
+          "ChUp_8,3.5",
           "ChUp_4,7.1",
           "ChUp_4,7.2"
         ],
-        "completeness": "unverified"
+        "internal_numeric_identifier_gaps": []
       },
       "notes": [
-        "The complete downloaded XML and its HTML transformation are retained. Acquisition is complete for these files, while primary-text completeness remains unverified.",
         "This is a mixed primary-text and commentary source. ChUp_n,n.n marks the primary text and ChUpBh_n,n.n marks the commentary.",
         "Data entry was by members of the Sansknet Project. The header says the primary text was checked against Limaye and Vadekar, Eighteen Principal Upanisads, volume 1, 1958, and TITUS. The commentary is not proofread.",
-        "623 distinct explicit primary-text markers were found across eight chapters and 154 sections. Identifier gaps occur at ChUp_3,15.5, ChUp_4,7.1, and ChUp_4,7.2. Do not silently fill these or infer that file acquisition proves full textual coverage.",
         "Bold-only extraction misses 43 primary markers. Smallest containing TEI p or l elements contain the markers. Three p elements contain two primary markers each. Some START labels share a p with the Sanskrit text.",
-        "No normalized reader edition is claimed for this witness yet. Preserve raw data while segmentation and external collation remain pending.",
-        "Apply CC BY-NC-SA 4.0 to any project extraction or adaptation of this text."
+        "Apply CC BY-NC-SA 4.0 to any project extraction or adaptation of this text.",
+        "2026-12-13: Exact primary-source spans are now normalized. See data/prose-source-audit.json and docs/prose-source-audit.md for recovered labels, joined fragments, parallel wording and unresolved tails. No source bytes were changed and no reading completion is inferred.",
+        "Five irregularly labelled addresses are recovered from source numbers: 3.15.5, 4.7.1, 4.7.2, 6.2.4 and 8.3.5. This extends the earlier three-label internal-gap finding. 628 source records are preserved."
       ]
     },
     {
@@ -211,7 +215,7 @@
       ],
       "attribution": "Göttingen Register of Electronic Texts in Indian Languages (GRETIL), SUB Göttingen. Retain the data-entry, source-edition, conversion, and revision credits in the source TEI header.",
       "coverage": {
-        "state": "acquired_segmentation_pending",
+        "state": "source_spans_verified",
         "primary_markers": 442,
         "canonical_numeric_addresses": 435,
         "chapters": 6,
@@ -219,7 +223,9 @@
         "first": "BrhUp_1,1.1",
         "last": "BrhUp_6,5.4",
         "internal_numeric_identifier_gaps": [],
-        "completeness": "numbering_continuous_independent_collation_pending"
+        "completeness": "source_numbering_audited_independent_collation_pending",
+        "normalized_source_records": 442,
+        "recovered_addresses": []
       },
       "notes": [
         "The complete downloaded XML and its HTML transformation are retained. These are the Kāṇva witness, not a conflation of Kāṇva and Mādhyandina recensions.",
@@ -227,8 +233,8 @@
         "442 distinct explicit primary markers cover six chapters and 47 sections with no internal numeric identifier gaps. There are 435 distinct chapter.section.paragraph numeric addresses because BrhUp_3,9.28 is subdivided as :1 through :8. Preserve those suffixes.",
         "Bold-only extraction misses 34 primary markers. Smallest containing TEI p or l elements give 442 marker-bearing blocks, one marker in each block. Eleven of these blocks start with a START label that is not scripture.",
         "At BrhUp_3,8.9, additional textual material follows the apparent end marker. Preserve it in the raw source and record a reviewed boundary decision before a normalized edition is treated as complete. BrhUp_2,5.14 has trailing slash punctuation.",
-        "Raw acquisition and continuous source numbering are verified. Source segmentation, independent textual collation, and reading remain pending.",
-        "Apply CC BY-NC-SA 4.0 to any project extraction or adaptation of this text."
+        "Apply CC BY-NC-SA 4.0 to any project extraction or adaptation of this text.",
+        "2026-12-13: Exact primary-source spans are now normalized. See data/prose-source-audit.json and docs/prose-source-audit.md for recovered labels, joined fragments, parallel wording and unresolved tails. No source bytes were changed and no reading completion is inferred."
       ]
     },
     {
@@ -434,6 +440,377 @@
         "The downloads page says explicit licence metadata is incomplete. The texts repository directs users to each TEI header and says upstream terms remain in effect.",
         "Ambuda modifications to its GRETIL snapshots are released to the public domain, while the source texts retain their original licences. The website code licence is not a blanket text licence.",
         "No Ambuda text is imported."
+      ]
+    },
+    {
+      "id": "gretil-aitareya",
+      "label": "GRETIL Aitareyopaniṣad with the commentary ascribed to Śaṃkara",
+      "repository": null,
+      "commit": null,
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_aitareyopaniSad-comm.xml",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_aitareyopaniSad-comm.xml",
+          "local_path": "corpus/vendor/gretil/sa_aitareyopaniSad-comm.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "The downloaded source header explicitly declares CC BY-NC-SA 4.0. Original notices and named source contributors are retained without modification."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/gretil/sa_aitareyopaniSad-comm.xml",
+          "sha256": "ccbcdb1238a513f82f9bc9c37dcffde243c02e092b9ad87d8d20fa1adc979931",
+          "upstream_blob_sha": null,
+          "bytes": 75536,
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_aitareyopaniSad-comm.xml"
+        }
+      ],
+      "status": "imported",
+      "retrieved_at": "2026-12-13T05:04:59.687202+00:00",
+      "work_ids": [
+        "aitareya-upanishad"
+      ],
+      "attribution": "GRETIL, SUB Göttingen. data entry members of the Sansknet Project; contribution to GRETIL members of the Sansknet Project; initial normalization and conversion to legacy GRETIL formats Reinhold Grünendahl; normalization and conversion to TEI-conformant markup Maximilian Mehner",
+      "coverage": {
+        "state": "acquired_segmentation_pending",
+        "completeness": "independent_collation_pending"
+      },
+      "notes": [
+        "Exact source XML acquired. The named recension or edition is kept separate from other witnesses. No translation or reading completion is inferred."
+      ]
+    },
+    {
+      "id": "gretil-isa-kanva",
+      "label": "GRETIL Īśopaniṣad (or Īśāvāsyopaniṣad), Kāṇva recension with the commentary ascribed to Śaṃkara",
+      "repository": null,
+      "commit": null,
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm.xml",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm.xml",
+          "local_path": "corpus/vendor/gretil/sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "The downloaded source header explicitly declares CC BY-NC-SA 4.0. Original notices and named source contributors are retained without modification."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/gretil/sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm.xml",
+          "sha256": "f7f9787d7d277b7618d5c59ce2746ec6ecda4359978079e89130dd3374478850",
+          "upstream_blob_sha": null,
+          "bytes": 37612,
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm.xml"
+        }
+      ],
+      "status": "imported",
+      "retrieved_at": "2026-12-13T05:04:59.687202+00:00",
+      "work_ids": [
+        "isa-upanishad"
+      ],
+      "attribution": "GRETIL, SUB Göttingen. data entry members of the Sansknet Project; contribution to GRETIL members of the Sansknet Project; initial normalization and conversion to legacy GRETIL formats Reinhold Grünendahl; normalization and conversion to TEI-conformant markup Maximilian Mehner",
+      "coverage": {
+        "state": "acquired_segmentation_pending",
+        "completeness": "independent_collation_pending"
+      },
+      "notes": [
+        "Exact source XML acquired. The named recension or edition is kept separate from other witnesses. No translation or reading completion is inferred."
+      ]
+    },
+    {
+      "id": "gretil-mandukya-samuels",
+      "label": "GRETIL Māṇḍūkyopaniṣad",
+      "repository": null,
+      "commit": null,
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mANDUkyopaniSad-alt.xml",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mANDUkyopaniSad-alt.xml",
+          "local_path": "corpus/vendor/gretil/sa_mANDUkyopaniSad-alt.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "The downloaded source header explicitly declares CC BY-NC-SA 4.0. Original notices and named source contributors are retained without modification."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/gretil/sa_mANDUkyopaniSad-alt.xml",
+          "sha256": "2a6fe2c4a67df2f11b06fc136c74a0677271c705c5ed9cffa434bf37cd49ba58",
+          "upstream_blob_sha": null,
+          "bytes": 17047,
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mANDUkyopaniSad-alt.xml"
+        }
+      ],
+      "status": "imported",
+      "retrieved_at": "2026-12-13T05:04:59.687202+00:00",
+      "work_ids": [
+        "mandukya-upanishad"
+      ],
+      "attribution": "GRETIL, SUB Göttingen. data entry Jeff Samuels; contribution to GRETIL Jeff Samuels; initial normalization and conversion to legacy GRETIL formats Reinhold Grünendahl; normalization and conversion to TEI-conformant markup Maximilian Mehner",
+      "coverage": {
+        "state": "acquired_segmentation_pending",
+        "completeness": "independent_collation_pending"
+      },
+      "notes": [
+        "Exact source XML acquired. The named recension or edition is kept separate from other witnesses. No translation or reading completion is inferred.",
+        "Verse headings occur across differently nested TEI blocks. Śāntipāṭha material precedes the numbered text. A block-aware importer remains pending."
+      ]
+    },
+    {
+      "id": "gretil-prasna",
+      "label": "GRETIL Praśnopaniṣad with the commentary ascribed to Śaṃkara",
+      "repository": null,
+      "commit": null,
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_praznopaniSad-comm.xml",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_praznopaniSad-comm.xml",
+          "local_path": "corpus/vendor/gretil/sa_praznopaniSad-comm.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "The downloaded source header explicitly declares CC BY-NC-SA 4.0. Original notices and named source contributors are retained without modification."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/gretil/sa_praznopaniSad-comm.xml",
+          "sha256": "4c23695a408f690ea9e06c85239917873e58f38ca90b599eb882920dc031977b",
+          "upstream_blob_sha": null,
+          "bytes": 98672,
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_praznopaniSad-comm.xml"
+        }
+      ],
+      "status": "imported",
+      "retrieved_at": "2026-12-13T05:04:59.687202+00:00",
+      "work_ids": [
+        "prasna-upanishad"
+      ],
+      "attribution": "GRETIL, SUB Göttingen. data entry members of the Sansknet Project; contribution to GRETIL members of the Sansknet Project; initial normalization and conversion to legacy GRETIL formats Reinhold Grünendahl; normalization and conversion to TEI-conformant markup Maximilian Mehner",
+      "coverage": {
+        "state": "acquired_segmentation_pending",
+        "completeness": "independent_collation_pending",
+        "boundary_issues": [
+          "PrUp_2.9"
+        ]
+      },
+      "notes": [
+        "Exact source XML acquired. The named recension or edition is kept separate from other witnesses. No translation or reading completion is inferred.",
+        "PrUp_2.9 has explanatory-looking expansions in the primary-marked block, while the following PrUpBh_2.9 block is only a label. The shorter IGNCA parallel confirms a wording discrepancy. Suspected primary/commentary conflation is recorded in docs/acquisition-audit.md. Do not silently repair the source."
+      ]
+    },
+    {
+      "id": "gretil-svetasvatara-brzezinski",
+      "label": "GRETIL Śvetāśvataropaniṣad",
+      "repository": null,
+      "commit": null,
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zvetAzvataropaniSad-alt.xml",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zvetAzvataropaniSad-alt.xml",
+          "local_path": "corpus/vendor/gretil/sa_zvetAzvataropaniSad-alt.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "The downloaded source header explicitly declares CC BY-NC-SA 4.0. Original notices and named source contributors are retained without modification."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/gretil/sa_zvetAzvataropaniSad-alt.xml",
+          "sha256": "100a1abce07e1eabf6e2214e67e851a57ea470a43bd65f701f0141dcd6f79972",
+          "upstream_blob_sha": null,
+          "bytes": 47707,
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zvetAzvataropaniSad-alt.xml"
+        }
+      ],
+      "status": "imported",
+      "retrieved_at": "2026-12-13T05:04:59.687202+00:00",
+      "work_ids": [
+        "svetasvatara-upanishad"
+      ],
+      "attribution": "GRETIL, SUB Göttingen. data entry Jan Brzezinski; contribution to GRETIL Jan Brzezinski; initial normalization and conversion to legacy GRETIL formats Reinhold Grünendahl; normalization and conversion to TEI-conformant markup Maximilian Mehner",
+      "coverage": {
+        "state": "explicit_primary_xml_ids_verified",
+        "completeness": "independent_collation_pending",
+        "numbered_primary_nodes": 113
+      },
+      "notes": [
+        "Exact source XML acquired. The named recension or edition is kept separate from other witnesses. No translation or reading completion is inferred."
+      ]
+    },
+    {
+      "id": "gretil-taittiriya",
+      "label": "GRETIL Taittirīya-Upaniṣad with Śaṃkarabhāṣya",
+      "repository": null,
+      "commit": null,
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_taittirIyopaniSad-zaMkarabhASya.xml",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_taittirIyopaniSad-zaMkarabhASya.xml",
+          "local_path": "corpus/vendor/gretil/sa_taittirIyopaniSad-zaMkarabhASya.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "The downloaded source header explicitly declares CC BY-NC-SA 4.0. Original notices and named source contributors are retained without modification."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/gretil/sa_taittirIyopaniSad-zaMkarabhASya.xml",
+          "sha256": "cd4be84057fba6a6cf8332ff47deb7e7f8ce96d5834be3cfc699d0d84e02627d",
+          "upstream_blob_sha": null,
+          "bytes": 178913,
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_taittirIyopaniSad-zaMkarabhASya.xml"
+        }
+      ],
+      "status": "imported",
+      "retrieved_at": "2026-12-13T05:04:59.687202+00:00",
+      "work_ids": [
+        "taittiriya-upanishad"
+      ],
+      "attribution": "GRETIL, SUB Göttingen. data entry Ivan Andrijanić; contribution to GRETIL Ivan Andrijanić; normalization and conversion to TEI-conformant markup Maximilian Mehner",
+      "coverage": {
+        "state": "explicit_primary_xml_ids_verified",
+        "completeness": "independent_collation_pending",
+        "numbered_primary_nodes": 51
+      },
+      "notes": [
+        "Exact source XML acquired. The named recension or edition is kept separate from other witnesses. No translation or reading completion is inferred.",
+        "The XML has 52 IDs with a TaittU_ prefix. One is an empty link element joining 3.3.1 through 3.5.1, not another primary passage. The 51 text-bearing primary nodes remain separate from commentary and links."
+      ]
+    },
+    {
+      "id": "gretil-kausitaki-brahmana",
+      "label": "GRETIL Kauṣītakibrāhmaṇa (or Śāṅkhāyanabrāhmaṇa)",
+      "repository": null,
+      "commit": null,
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kauSItakibrAhmaNa.xml",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kauSItakibrAhmaNa.xml",
+          "local_path": "corpus/vendor/gretil/sa_kauSItakibrAhmaNa.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "The downloaded source header explicitly declares CC BY-NC-SA 4.0. Original notices and named source contributors are retained without modification."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/gretil/sa_kauSItakibrAhmaNa.xml",
+          "sha256": "59e97f03edd6c49b4a5fdd267acae74943bc88b318199d428b0b7a71c325bcf0",
+          "upstream_blob_sha": null,
+          "bytes": 577726,
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kauSItakibrAhmaNa.xml"
+        }
+      ],
+      "status": "imported",
+      "retrieved_at": "2026-12-13T05:04:59.687202+00:00",
+      "work_ids": [
+        "kausitaki-brahmana"
+      ],
+      "attribution": "GRETIL, SUB Göttingen. data entry Muneo Tokunaga; contribution to GRETIL Muneo Tokunaga; initial normalization and conversion to legacy GRETIL formats Reinhold Grünendahl; normalization and conversion to TEI-conformant markup Maximilian Mehner",
+      "coverage": {
+        "state": "acquired_segmentation_pending",
+        "completeness": "independent_collation_pending"
+      },
+      "notes": [
+        "Exact source XML acquired. The named recension or edition is kept separate from other witnesses. No translation or reading completion is inferred.",
+        "Duplicate xml:id values exist in the source. An ID-keyed dictionary would silently discard different source occurrences."
+      ]
+    },
+    {
+      "id": "gretil-pancavimsa",
+      "label": "GRETIL Pañcaviṃśabrāhmaṇa",
+      "repository": null,
+      "commit": null,
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_paJcaviMzabrAhmaNa.xml",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_paJcaviMzabrAhmaNa.xml",
+          "local_path": "corpus/vendor/gretil/sa_paJcaviMzabrAhmaNa.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "The downloaded source header explicitly declares CC BY-NC-SA 4.0. Original notices and named source contributors are retained without modification."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/gretil/sa_paJcaviMzabrAhmaNa.xml",
+          "sha256": "18848e67df62dad3d63ce569cafd2afe3082dc651f2c2322d5b7f3af8f3e7499",
+          "upstream_blob_sha": null,
+          "bytes": 450282,
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_paJcaviMzabrAhmaNa.xml"
+        }
+      ],
+      "status": "imported",
+      "retrieved_at": "2026-12-13T05:04:59.687202+00:00",
+      "work_ids": [
+        "tandya-brahmana"
+      ],
+      "attribution": "GRETIL, SUB Göttingen. data entry Martin Kümmel Arlo Griffiths Masato Kobayashi; contribution to GRETIL Martin Kümmel Arlo Griffiths Masato Kobayashi; initial normalization and conversion to legacy GRETIL formats Reinhold Grünendahl; normalization and conversion to TEI-conformant markup Maximilian Mehner",
+      "coverage": {
+        "state": "acquired_segmentation_pending",
+        "completeness": "independent_collation_pending"
+      },
+      "notes": [
+        "Exact source XML acquired. The named recension or edition is kept separate from other witnesses. No translation or reading completion is inferred.",
+        "Repeated textual reference labels exist. Preserve each occurrence before deciding whether labels or text need editorial correction."
+      ]
+    },
+    {
+      "id": "gretil-gopatha",
+      "label": "GRETIL Gopathabrāhmaṇa",
+      "repository": null,
+      "commit": null,
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_gopathabrAhmaNa.xml",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_gopathabrAhmaNa.xml",
+          "local_path": "corpus/vendor/gretil/sa_gopathabrAhmaNa.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "The downloaded source header explicitly declares CC BY-NC-SA 4.0. Original notices and named source contributors are retained without modification."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/gretil/sa_gopathabrAhmaNa.xml",
+          "sha256": "94d4e75d9db5ae513f189fe820f9bf2919c6dc09ecfa34cc2451ce0182641c69",
+          "upstream_blob_sha": null,
+          "bytes": 391724,
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_gopathabrAhmaNa.xml"
+        }
+      ],
+      "status": "imported",
+      "retrieved_at": "2026-12-13T05:04:59.687202+00:00",
+      "work_ids": [
+        "gopatha-brahmana"
+      ],
+      "attribution": "GRETIL, SUB Göttingen. data entry Arlo Griffiths; contribution to GRETIL Arlo Griffiths; initial normalization and conversion to legacy GRETIL formats Reinhold Grünendahl; normalization and conversion to TEI-conformant markup Maximilian Mehner",
+      "coverage": {
+        "state": "acquired_segmentation_pending",
+        "completeness": "independent_collation_pending"
+      },
+      "notes": [
+        "Exact source XML acquired. The named recension or edition is kept separate from other witnesses. No translation or reading completion is inferred.",
+        "Repeated textual reference labels exist. Preserve each occurrence before deciding whether labels or text need editorial correction."
       ]
     }
   ]

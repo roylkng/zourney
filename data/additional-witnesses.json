@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "witnesses": [
+    {
+      "source_id": "gretil-aitareya",
+      "work_id": "aitareya-upanishad",
+      "path": "corpus/vendor/gretil/sa_aitareyopaniSad-comm.xml",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_aitareyopaniSad-comm.xml",
+      "sha256": "ccbcdb1238a513f82f9bc9c37dcffde243c02e092b9ad87d8d20fa1adc979931",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "normalization": null
+    },
+    {
+      "source_id": "gretil-isa-kanva",
+      "work_id": "isa-upanishad",
+      "path": "corpus/vendor/gretil/sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm.xml",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm.xml",
+      "sha256": "f7f9787d7d277b7618d5c59ce2746ec6ecda4359978079e89130dd3374478850",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "normalization": null
+    },
+    {
+      "source_id": "gretil-mandukya-samuels",
+      "work_id": "mandukya-upanishad",
+      "path": "corpus/vendor/gretil/sa_mANDUkyopaniSad-alt.xml",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mANDUkyopaniSad-alt.xml",
+      "sha256": "2a6fe2c4a67df2f11b06fc136c74a0677271c705c5ed9cffa434bf37cd49ba58",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "normalization": null
+    },
+    {
+      "source_id": "gretil-prasna",
+      "work_id": "prasna-upanishad",
+      "path": "corpus/vendor/gretil/sa_praznopaniSad-comm.xml",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_praznopaniSad-comm.xml",
+      "sha256": "4c23695a408f690ea9e06c85239917873e58f38ca90b599eb882920dc031977b",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "normalization": null
+    },
+    {
+      "source_id": "gretil-svetasvatara-brzezinski",
+      "work_id": "svetasvatara-upanishad",
+      "path": "corpus/vendor/gretil/sa_zvetAzvataropaniSad-alt.xml",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zvetAzvataropaniSad-alt.xml",
+      "sha256": "100a1abce07e1eabf6e2214e67e851a57ea470a43bd65f701f0141dcd6f79972",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "normalization": {
+        "xml_id_prefix": "SvetUp_",
+        "id_prefix": "svetasvatara",
+        "display_name": "Śvetāśvatara",
+        "expected_nodes": 113,
+        "address_parts": 2
+      }
+    },
+    {
+      "source_id": "gretil-taittiriya",
+      "work_id": "taittiriya-upanishad",
+      "path": "corpus/vendor/gretil/sa_taittirIyopaniSad-zaMkarabhASya.xml",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_taittirIyopaniSad-zaMkarabhASya.xml",
+      "sha256": "cd4be84057fba6a6cf8332ff47deb7e7f8ce96d5834be3cfc699d0d84e02627d",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "normalization": {
+        "xml_id_prefix": "TaittU_",
+        "id_prefix": "taittiriya",
+        "display_name": "Taittirīya",
+        "expected_nodes": 51,
+        "address_parts": 3
+      }
+    },
+    {
+      "source_id": "gretil-kausitaki-brahmana",
+      "work_id": "kausitaki-brahmana",
+      "path": "corpus/vendor/gretil/sa_kauSItakibrAhmaNa.xml",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kauSItakibrAhmaNa.xml",
+      "sha256": "59e97f03edd6c49b4a5fdd267acae74943bc88b318199d428b0b7a71c325bcf0",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "normalization": null
+    },
+    {
+      "source_id": "gretil-pancavimsa",
+      "work_id": "tandya-brahmana",
+      "path": "corpus/vendor/gretil/sa_paJcaviMzabrAhmaNa.xml",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_paJcaviMzabrAhmaNa.xml",
+      "sha256": "18848e67df62dad3d63ce569cafd2afe3082dc651f2c2322d5b7f3af8f3e7499",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "normalization": null
+    },
+    {
+      "source_id": "gretil-gopatha",
+      "work_id": "gopatha-brahmana",
+      "path": "corpus/vendor/gretil/sa_gopathabrAhmaNa.xml",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_gopathabrAhmaNa.xml",
+      "sha256": "94d4e75d9db5ae513f189fe820f9bf2919c6dc09ecfa34cc2451ce0182641c69",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "normalization": null
+    }
+  ]
+}

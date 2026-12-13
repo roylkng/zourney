@@ -4,8 +4,9 @@ An accountable reading journey through Hindu texts, beginning with the oldest su
 
 ## Start here
 
-- **[Visual collection and reader](docs/collection.html)**. Download this file and open it in a browser. It works offline and includes the acquired structured texts, a searchable catalogue, typed relationships, and the opening hymn's word study. GitHub's file page displays source code rather than running the reader.
-- **[First reading: Ṛgveda 1.1](notes/rigveda/01.001.md)**. All nine mantras, provisional English renderings, 89 teaching entries, alternatives, and open questions.
+- **[Visual collection and reader](docs/collection.html)**. Download this file and open it in a browser. It works offline and includes the acquired structured texts, a searchable catalogue, typed relationships, and the first three hymns' word studies. GitHub's file page displays source code rather than running the reader.
+- **Close readings: [Ṛgveda 1.1](notes/rigveda/01.001.md), [1.2](notes/rigveda/01.002.md), and [1.3](notes/rigveda/01.003.md)**. Thirty mantras, provisional English renderings, 281 teaching entries, alternatives, and open questions.
+- **[Source-boundary audit](docs/prose-source-audit.md)** and **[additional acquisition audit](docs/acquisition-audit.md)**. Recovered passage labels, preserved fragments, and witnesses still awaiting normalization.
 - **[Textual map and chronology](docs/textual-map-and-chronology.md)**. How the four Vedas, their recensions, and the Upaniṣads relate.
 - **[Coverage](docs/coverage.md)** and **[next reading checkpoint](data/reading-checkpoint.json)**. What has been acquired, structured, annotated, and reviewed.
 
@@ -15,13 +16,16 @@ Snapshot: 13 December 2026. The generated coverage file is authoritative when th
 
 | Material | Acquired and structured | Reading status |
 |---|---|---|
-| Ṛgveda, selected Śākala witnesses | 10,552 stanza identifiers across 1,028 hymns and ten maṇḍalas. Two digital editions preserve accented IAST and Devanagari separately | First pass prepared for 1.1.1 through 1.1.9 |
-| Kaṭha Upaniṣad | 119 verses across six vallīs, from a named GRETIL witness | Not yet annotated |
-| Bṛhadāraṇyaka Upaniṣad, Kāṇva witness with commentary | Source XML and HTML preserved. Passage segmentation pending | Not yet annotated |
-| Chāndogya Upaniṣad with commentary | Source XML and HTML preserved. Identifier gaps recorded and completeness unverified | Not yet annotated |
-| Wider textual map | 50 named work or recension records with sources and chronology notes | An expandable catalogue |
+| Ṛgveda, selected Śākala witnesses | 10,552 stanza identifiers across 1,028 hymns. Accented IAST and Devanagari witnesses remain separate | First pass for 1.1 through 1.3, all 30 mantras |
+| Kaṭha Upaniṣad | 119 source verses across six vallīs | Unstarted |
+| Bṛhadāraṇyaka, Kāṇva witness | 442 source records at 435 numeric addresses, with explicit part suffixes and source spans | Unstarted |
+| Chāndogya | 628 source records, including five addresses recovered from alternative source labels | Unstarted |
+| Taittirīya | 51 text-bearing primary nodes, with commentary and structural links separate | Unstarted |
+| Śvetāśvatara, Brzezinski witness | 113 numbered stanzas, with unnumbered material and editorial features explicitly preserved | Unstarted |
+| Seven additional acquired witnesses | Aitareya, Īśa Kāṇva, Māṇḍūkya, Praśna, Kauṣītaki Brāhmaṇa, Pañcaviṃśa, Gopatha | Segmentation pending. Praśna 2.9 has a flagged boundary problem |
+| Wider textual map | 50 named work or recension records | Expandable catalogue |
 
-There are **10,671 structured passages**, **nine first-pass readings**, and **zero independently reviewed readings**. The opening hymn has **89 pedagogical entries corresponding to 88 source Padapāṭha units**. These are different measurements. They do not establish learner completion or exhaustive understanding.
+There are **13 work records with acquired witnesses**, **11,905 structured source records**, **30 first-pass readings**, and **zero independently reviewed readings**. The first three hymns have **281 pedagogical entries mapped to 279 source Padapāṭha units**. These are different measurements. They do not establish learner completion or exhaustive understanding.
 
 The catalogue's 50 records overlap. Some Upaniṣads are contained within larger works, and recensions can have separate records. This is not a claim that Hindu literature consists of 50 books.
 
@@ -75,11 +79,11 @@ python scripts/validate.py
 
 Open `docs/collection.html` in a browser. Search runs when submitted and displays 50 results per page. Source links require a connection, but the imported text, graph, and prepared reading work offline.
 
-The build never marks a passage read because it was imported. Review states come from explicit reading records. Validation checks source hashes, identifiers, coverage, preserved source rows, word mappings, and generated data. The [foundation verification report](docs/validation.md) records the checks performed and their limits.
+The build never marks a passage read because it was imported. Review states come from explicit reading records. Validation checks source hashes, identifiers, coverage, preserved source rows, word mappings, and generated data. The [verification report](docs/validation.md) records the checks performed and their limits.
 
 ## Sources and reuse
 
-This is a collection of differently licensed materials. **There is no blanket licence covering the whole repository.** The acquired VedaWeb text editions and the three acquired GRETIL witnesses carry **CC BY-NC-SA 4.0** terms. Their original notices, credits, source URLs, and file hashes are retained. The combined VedaWeb header also describes other resources under other terms, so its licences must be read per resource.
+This is a collection of differently licensed materials. **There is no blanket licence covering the whole repository.** The acquired VedaWeb text editions and the twelve acquired GRETIL witnesses carry **CC BY-NC-SA 4.0** terms. Their original notices, credits, source URLs, and file hashes are retained. The combined VedaWeb header also describes other resources under other terms, so its licences must be read per resource.
 
 The generated reader includes these texts and carries their restrictions. It should not be represented as a universally permissive or commercially reusable corpus. Ancient wording, modern editions, annotations, and digital transcriptions are different rights questions.
 
@@ -87,4 +91,4 @@ See **[sources and rights](docs/sources-and-rights.md)** for precise attribution
 
 ## Continuity
 
-The [session log](docs/session-log.md), [machine-readable checkpoint](data/reading-checkpoint.json), and [contributor instructions](AGENTS.md) preserve the work between sessions. The next received-order hymn is **Ṛgveda 1.2**. The first hymn's unresolved readings remain open while the collection grows.
+The [session log](docs/session-log.md), [machine-readable checkpoint](data/reading-checkpoint.json), and [contributor instructions](AGENTS.md) preserve the work between sessions. The next received-order hymn is **Ṛgveda 1.4**. The first hymn's unresolved readings remain open while the collection grows.

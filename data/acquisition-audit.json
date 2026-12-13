@@ -1,0 +1,614 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "witnesses": [
+    {
+      "source_id": "gretil-aitareya",
+      "sha256": "ccbcdb1238a513f82f9bc9c37dcffde243c02e092b9ad87d8d20fa1adc979931",
+      "xml_ids": 0,
+      "text_markers_at_line_start": 0,
+      "counting_method": "xml:id attributes",
+      "repeated_labels": [],
+      "legacy_header_notes": [
+        "This file has been created by mass conversion of GRETIL's Sanskrit corpus from aitupsbu.htm. Due to the heterogeneity of the sources the header markup might be suboptimal. For the sake of transparency the header of the legacy file is documented in the note element below:",
+        "Aitareya-Upanisad (Aitareyopanisad) [RV] with the commentary ascribed to Samkara Input by members of the Sansknet project (formerly: www.sansknet.org) This GRETIL version has been converted from a custom Devanagari encoding. Therefore, word boundaries are usually not marked by blanks. These and other irregularities cannot be standardized at present. The mula text of this GRETIL version has been checked against the edition by V.P. Limaye and R.D. Vadekar (Eighteen Principal Upanisads, vol. 1, Poona 1958), and the electronic version available on TITUS. In cases of divergence, preference has usually been given to the printed edition. REFERENCE SYSTEM: AitUp_n,n.n = mula text AitUpBh_n,n.n = Samkara's Bhasya"
+      ],
+      "edition": [
+        ""
+      ],
+      "credits": [
+        "data entry members of the Sansknet Project",
+        "contribution to GRETIL members of the Sansknet Project",
+        "initial normalization and conversion to legacy GRETIL formats Reinhold Grünendahl",
+        "normalization and conversion to TEI-conformant markup Maximilian Mehner"
+      ],
+      "note": "Structural audit of this source file. Repeated identifiers remain distinct occurrences. These counts are not a claim about canonical passage completeness."
+    },
+    {
+      "source_id": "gretil-isa-kanva",
+      "sha256": "f7f9787d7d277b7618d5c59ce2746ec6ecda4359978079e89130dd3374478850",
+      "xml_ids": 0,
+      "text_markers_at_line_start": 0,
+      "counting_method": "xml:id attributes",
+      "repeated_labels": [],
+      "legacy_header_notes": [
+        "This file has been created by mass conversion of GRETIL's Sanskrit corpus from isupsb_u.htm. Due to the heterogeneity of the sources the header markup might be suboptimal. For the sake of transparency the header of the legacy file is documented in the note element below:",
+        "Isa-Upanisad (Isopanisad or Isavasyopanisad), Kanva recension with the commentary ascribed to Samkara Input by Input by members of the Sansknet project (formerly: www.sansknet.org) [GRETIL-Version: 2018-08-02] Revision: 2018-08-02: syayambhūr corrected to svayambhūr in IsUp_8 by Jovan Jakić STRUCTURE OF REFERENCES IsUp_n = mūla text IsUpBh_n = Śaṃkara's Bhasya MARKUP mūla ADDITIONAL NOTES This GRETIL version has been converted from a custom Devanagari encoding. Therefore, word boundaries are usually not marked by blanks. These and other irregularities cannot be standardized at present. The mula text has been checked against the ed. by V.P. Limaye and R.D. Vadekar (Eighteen Principal Upanisads, vol. 1, Poona 1958). The text of the commentary is not proofread!"
+      ],
+      "edition": [
+        ""
+      ],
+      "credits": [
+        "data entry members of the Sansknet Project",
+        "contribution to GRETIL members of the Sansknet Project",
+        "initial normalization and conversion to legacy GRETIL formats Reinhold Grünendahl",
+        "normalization and conversion to TEI-conformant markup Maximilian Mehner"
+      ],
+      "note": "Structural audit of this source file. Repeated identifiers remain distinct occurrences. These counts are not a claim about canonical passage completeness."
+    },
+    {
+      "source_id": "gretil-mandukya-samuels",
+      "sha256": "2a6fe2c4a67df2f11b06fc136c74a0677271c705c5ed9cffa434bf37cd49ba58",
+      "xml_ids": 0,
+      "text_markers_at_line_start": 0,
+      "counting_method": "xml:id attributes",
+      "repeated_labels": [],
+      "legacy_header_notes": [
+        "This file has been created by mass conversion of GRETIL's Sanskrit corpus from mand_upu.htm. Due to the heterogeneity of the sources the header markup might be suboptimal. For the sake of transparency the header of the legacy file is documented in the note element below:",
+        "MANDUKYA-UPANISAD Input by Jeff Samuels, University of Colorado"
+      ],
+      "edition": [
+        ""
+      ],
+      "credits": [
+        "data entry Jeff Samuels",
+        "contribution to GRETIL Jeff Samuels",
+        "initial normalization and conversion to legacy GRETIL formats Reinhold Grünendahl",
+        "normalization and conversion to TEI-conformant markup Maximilian Mehner"
+      ],
+      "note": "Structural audit of this source file. Repeated identifiers remain distinct occurrences. These counts are not a claim about canonical passage completeness.",
+      "warning": "Verse headings occur across differently nested TEI blocks. Śāntipāṭha material precedes the numbered text. A block-aware importer remains pending."
+    },
+    {
+      "source_id": "gretil-prasna",
+      "sha256": "4c23695a408f690ea9e06c85239917873e58f38ca90b599eb882920dc031977b",
+      "xml_ids": 0,
+      "text_markers_at_line_start": 0,
+      "counting_method": "xml:id attributes",
+      "repeated_labels": [],
+      "legacy_header_notes": [
+        "This file has been created by mass conversion of GRETIL's Sanskrit corpus from prasupbu.htm. Due to the heterogeneity of the sources the header markup might be suboptimal. For the sake of transparency the header of the legacy file is documented in the note element below:",
+        "Prasna-Upanisad (Prasnopanisad) with the commentary ascribed to Samkara Input by members of the Sansknet project (formerly: www.sansknet.org) This GRETIL version has been converted from a custom Devanagari encoding. Therefore, word boundaries are usually not marked by blanks. These and other irregularities cannot be standardized at present. NOTE: The mula text has been revised and segmented according to the ed. by V.P. Limaya and R.D. Vadekar (Eighteen Principal Upanisads, Vol. 1, Poona 1958). PrUp 6.4 was rearranged and completed according to the Bibliotheca Indica edition. The text of the commentary is not proofread! REFERENCE SYSTEM: PrUp_n.n = mula text PrUpBh_n.n = Samkara's Bhasya"
+      ],
+      "edition": [
+        ""
+      ],
+      "credits": [
+        "data entry members of the Sansknet Project",
+        "contribution to GRETIL members of the Sansknet Project",
+        "initial normalization and conversion to legacy GRETIL formats Reinhold Grünendahl",
+        "normalization and conversion to TEI-conformant markup Maximilian Mehner"
+      ],
+      "note": "Structural audit of this source file. Repeated identifiers remain distinct occurrences. These counts are not a claim about canonical passage completeness.",
+      "warning": "PrUp_2.9 has expanded explanatory wording in the primary-marked block. IGNCA has a shorter two-line parallel. The following PrUpBh_2.9 block is only a label. Suspected primary/commentary conflation, with exact editorial history pending collation.",
+      "boundary_issue": {
+        "reference": "PrUp_2.9",
+        "state": "observed_discrepancy_suspected_commentary_conflation",
+        "examples": [
+          "saṃharañ jagat",
+          "sthitau ca pari samantādrakṣitā pālayitā",
+          "udayāstamayābhyāṃ"
+        ],
+        "comparison_source": "https://vedicheritage.gov.in/hi/upanishads/prashnopanishad/",
+        "legacy_extraction": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/4_upa/prasup_u.htm",
+        "action": "Preserve raw source. Exclude from normalized primary reader pending justified boundary separation."
+      }
+    },
+    {
+      "source_id": "gretil-svetasvatara-brzezinski",
+      "sha256": "100a1abce07e1eabf6e2214e67e851a57ea470a43bd65f701f0141dcd6f79972",
+      "xml_ids": 113,
+      "text_markers_at_line_start": 0,
+      "counting_method": "xml:id attributes",
+      "repeated_labels": [],
+      "legacy_header_notes": [
+        "This file has been created by mass conversion of GRETIL's Sanskrit corpus from svetugau.htm. Due to the heterogeneity of the sources the header markup might be suboptimal. For the sake of transparency the header of the legacy file is documented in the note element below:",
+        "Svetasvatara-Upanisad (Svetasvataropanisad) Based on two editions: 1. Isadi nau upanisad. Ed. by Harikrsnadas Goendaka. (Gorakhpur : Gita Press, 2038 samvat) 2. Sri Sri Sruti-ratna-mala. Ed. by Bhakti Sudhakar. (Dhaka : 'Manjusa Printing Works) n.d Input by Jan Brzezinski TEXT WITH PADA MARKERS"
+      ],
+      "edition": [
+        "two editions: 1. Isadi nau upanisad. Ed. by Harikrsnadas Goendaka. (Gorakhpur : Gita Press, 2038 samvat), 2. Sri Sri Sruti-ratna-mala. Ed. by Bhakti Sudhakar. (Dhaka : 'Manjusa Printing Works) n.d."
+      ],
+      "credits": [
+        "data entry Jan Brzezinski",
+        "contribution to GRETIL Jan Brzezinski",
+        "initial normalization and conversion to legacy GRETIL formats Reinhold Grünendahl",
+        "normalization and conversion to TEI-conformant markup Maximilian Mehner"
+      ],
+      "note": "Structural audit of this source file. Repeated identifiers remain distinct occurrences. These counts are not a claim about canonical passage completeness."
+    },
+    {
+      "source_id": "gretil-taittiriya",
+      "sha256": "cd4be84057fba6a6cf8332ff47deb7e7f8ce96d5834be3cfc699d0d84e02627d",
+      "xml_ids": 91,
+      "text_markers_at_line_start": 0,
+      "counting_method": "xml:id attributes",
+      "repeated_labels": [],
+      "legacy_header_notes": [
+        ""
+      ],
+      "edition": [
+        "Ten Principal Upaniṣads with Śaṅkarabhāṣya, Works of Śaṅkarācārya in original Sanskrit, vol. 1, Delhi: Motilal Banarsidass (first edition 1964, reprint 2007) Aitareya-Āraṇyaka Aitareya-Brāhmaṇa Aitareya-Upaniṣad Bṛhadāraṇyaka-Upaniṣad Bhagavad-Gītā Chāndogya-Upaniṣad Īśā-upaniśad Kaṭha-Upaniṣad Kauṣītaki-Upaniṣad Mānava-Dharma-Śastra Mahābhārata Muṇḍaka-Upaniṣad Praśna-Upaniśad Śatapatha-Brāhmaṇa Taittirīya-Upaniṣad Taittirīya-Upaniṣad-Bhāṣya Viṣṇu-Purāṇa"
+      ],
+      "credits": [
+        "data entry Ivan Andrijanić",
+        "contribution to GRETIL Ivan Andrijanić",
+        "normalization and conversion to TEI-conformant markup Maximilian Mehner"
+      ],
+      "note": "Structural audit of this source file. Repeated identifiers remain distinct occurrences. These counts are not a claim about canonical passage completeness."
+    },
+    {
+      "source_id": "gretil-kausitaki-brahmana",
+      "sha256": "59e97f03edd6c49b4a5fdd267acae74943bc88b318199d428b0b7a71c325bcf0",
+      "xml_ids": 6914,
+      "text_markers_at_line_start": 0,
+      "counting_method": "xml:id attributes",
+      "repeated_labels": [
+        {
+          "label": "KB_2.9.9",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_3.3.9",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_3.7.7",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_3.7.17",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_3.9.4",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_6.9.1",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_6.9.2",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_6.9.3",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_6.9.4",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_6.9.5",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_6.9.6",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_6.9.7",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_6.9.8",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_6.9.9",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_6.9.10",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_6.9.11",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_6.9.12",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_6.9.13",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_6.9.14",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_6.9.15",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_6.9.16",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_8.2.12",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_8.8.39",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_8.9.19",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_10.8.26",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_11.2.36",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_11.2.37",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_11.2.38",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_13.6.20",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_15.6.19",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_15.6.20",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_17.5.16",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_18.7.21",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_19.1.14",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_19.1.15",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_20.2.6",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_20.5.18",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_22.1.6",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_23.11.16",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_23.11.26",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_23.11.27",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_23.11.28",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_25.3.16",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_25.3.17",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_25.8.7",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_26.2.3",
+          "occurrences": 9
+        },
+        {
+          "label": "KB_26.2.4",
+          "occurrences": 6
+        },
+        {
+          "label": "KB_26.2.5",
+          "occurrences": 6
+        },
+        {
+          "label": "KB_26.2.6",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_26.3.3",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_26.9.21",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_26.9.22",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_28.3.19",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_29.1.16",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_29.1.17",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_29.1.18",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_29.3.20",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_29.3.21",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_30.4.3",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_30.4.13",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_30.4.23",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_30.5.3",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_30.5.13",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_30.5.19",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_30.5.23",
+          "occurrences": 2
+        },
+        {
+          "label": "KB_30.5.33",
+          "occurrences": 2
+        }
+      ],
+      "legacy_header_notes": [
+        "This file has been created by mass conversion of GRETIL's Sanskrit corpus from kausibru.htm. Due to the heterogeneity of the sources the header markup might be suboptimal. For the sake of transparency the header of the legacy file is documented in the note element below:",
+        "Kausitaki-Brahmana (or Sankhayana-Brahmana) Input by Muneo Tokunaga, March-April, 1995 Based on the edition by E. R. Sreekrishna Sarma (Wiesbaden 1968; VOHD, Suppl. 9,1) *************[The text is not proofread.]************** (Note that preverbs are partly united with main verbs for convenience in word-search. AlsoN `LD is typed `DD in this text.)"
+      ],
+      "edition": [
+        "E. R. Sreekrishna Sarma (Wiesbaden 1968; VOHD, Suppl. 9,1)"
+      ],
+      "credits": [
+        "data entry Muneo Tokunaga",
+        "contribution to GRETIL Muneo Tokunaga",
+        "initial normalization and conversion to legacy GRETIL formats Reinhold Grünendahl",
+        "normalization and conversion to TEI-conformant markup Maximilian Mehner"
+      ],
+      "note": "Structural audit of this source file. Repeated identifiers remain distinct occurrences. These counts are not a claim about canonical passage completeness.",
+      "warning": "Duplicate xml:id values exist in the source. An ID-keyed dictionary would silently discard different source occurrences."
+    },
+    {
+      "source_id": "gretil-pancavimsa",
+      "sha256": "18848e67df62dad3d63ce569cafd2afe3082dc651f2c2322d5b7f3af8f3e7499",
+      "xml_ids": 0,
+      "text_markers_at_line_start": 3564,
+      "counting_method": "line-start textual markers",
+      "repeated_labels": [
+        {
+          "label": "PB 13.4.7",
+          "occurrences": 2
+        },
+        {
+          "label": "PB 13.5.7",
+          "occurrences": 2
+        },
+        {
+          "label": "PB 13.10.11",
+          "occurrences": 2
+        },
+        {
+          "label": "PB 14.5.13",
+          "occurrences": 2
+        },
+        {
+          "label": "PB 14.11.12",
+          "occurrences": 2
+        },
+        {
+          "label": "PB 16.1.1",
+          "occurrences": 2
+        },
+        {
+          "label": "PB 16.1.2",
+          "occurrences": 2
+        },
+        {
+          "label": "PB 16.1.3",
+          "occurrences": 2
+        },
+        {
+          "label": "PB 16.1.4",
+          "occurrences": 2
+        },
+        {
+          "label": "PB 16.1.5",
+          "occurrences": 3
+        },
+        {
+          "label": "PB 16.1.6",
+          "occurrences": 2
+        },
+        {
+          "label": "PB 16.1.7",
+          "occurrences": 2
+        },
+        {
+          "label": "PB 16.1.8",
+          "occurrences": 2
+        },
+        {
+          "label": "PB 16.5.24",
+          "occurrences": 2
+        },
+        {
+          "label": "PB 17.1.2",
+          "occurrences": 2
+        },
+        {
+          "label": "PB 17.13.1",
+          "occurrences": 2
+        },
+        {
+          "label": "PB 20.9.1",
+          "occurrences": 2
+        }
+      ],
+      "legacy_header_notes": [
+        "This file has been created by mass conversion of GRETIL's Sanskrit corpus from pncvbr1u.htm. Due to the heterogeneity of the sources the header markup might be suboptimal. For the sake of transparency the header of the legacy file is documented in the note element below:",
+        "Pancavimsabrahmana Input by Martin K&uuml;mmel, Arlo Griffiths and Masato Kobayashi (March 31, 2005)"
+      ],
+      "edition": [
+        ""
+      ],
+      "credits": [
+        "data entry Martin Kümmel Arlo Griffiths Masato Kobayashi",
+        "contribution to GRETIL Martin Kümmel Arlo Griffiths Masato Kobayashi",
+        "initial normalization and conversion to legacy GRETIL formats Reinhold Grünendahl",
+        "normalization and conversion to TEI-conformant markup Maximilian Mehner"
+      ],
+      "note": "Structural audit of this source file. Repeated identifiers remain distinct occurrences. These counts are not a claim about canonical passage completeness.",
+      "warning": "Repeated textual reference labels exist. Preserve each occurrence before deciding whether labels or text need editorial correction."
+    },
+    {
+      "source_id": "gretil-gopatha",
+      "sha256": "94d4e75d9db5ae513f189fe820f9bf2919c6dc09ecfa34cc2451ce0182641c69",
+      "xml_ids": 0,
+      "text_markers_at_line_start": 5244,
+      "counting_method": "line-start textual markers",
+      "repeated_labels": [
+        {
+          "label": "GBr_1,1.1b",
+          "occurrences": 2
+        },
+        {
+          "label": "GBr_1,1.2b",
+          "occurrences": 2
+        },
+        {
+          "label": "GBr_1,1.3b",
+          "occurrences": 2
+        },
+        {
+          "label": "GBr_1,1.4b",
+          "occurrences": 2
+        },
+        {
+          "label": "GBr_1,1.5b",
+          "occurrences": 2
+        },
+        {
+          "label": "GBr_1,1.6b",
+          "occurrences": 2
+        },
+        {
+          "label": "GBr_1,1.7b",
+          "occurrences": 2
+        },
+        {
+          "label": "GBr_1,1.8b",
+          "occurrences": 2
+        },
+        {
+          "label": "GBr_1,1.9b",
+          "occurrences": 2
+        },
+        {
+          "label": "GBr_1,1.10b",
+          "occurrences": 2
+        },
+        {
+          "label": "GBr_1,1.11b",
+          "occurrences": 2
+        },
+        {
+          "label": "GBr_1,1.12b",
+          "occurrences": 2
+        },
+        {
+          "label": "GBr_1,1.13b",
+          "occurrences": 2
+        },
+        {
+          "label": "GBr_1,2.9k",
+          "occurrences": 2
+        },
+        {
+          "label": "GBr_1,2.13a",
+          "occurrences": 8
+        }
+      ],
+      "legacy_header_notes": [
+        "This file has been created by mass conversion of GRETIL's Sanskrit corpus from gopbra_u.htm. Due to the heterogeneity of the sources the header markup might be suboptimal. For the sake of transparency the header of the legacy file is documented in the note element below:",
+        "Gopathabrahmana Based on the edition by Dieuke Gaastra: Das Gopatha Brāhmaṇa, Leiden : Brill 1919. Input by Arlo Griffiths (2005-06) NOTE: The division of the text into sentences marked by letters follows the divisions in the edition. This is not a current system of reference, so please refer to the edition for page and line numbers when quoting the text. Sandhi between sentences has been undone, but this is marked with an underscore (_) at the end of the line. Corrections of the edition are noted at the end of the respective line, in square brackets, sometimes (but far from systematically) with reference to H.C. Patyal's (unpublished) translation of the text. Sources for quoted mantras have been noted in square brackets, the mantras themselves being enclosed in <... [source]>."
+      ],
+      "edition": [
+        "Dieuke Gaastra: Das Gopatha Brāhmaṇa, Leiden : Brill 1919."
+      ],
+      "credits": [
+        "data entry Arlo Griffiths",
+        "contribution to GRETIL Arlo Griffiths",
+        "initial normalization and conversion to legacy GRETIL formats Reinhold Grünendahl",
+        "normalization and conversion to TEI-conformant markup Maximilian Mehner"
+      ],
+      "note": "Structural audit of this source file. Repeated identifiers remain distinct occurrences. These counts are not a claim about canonical passage completeness.",
+      "warning": "Repeated textual reference labels exist. Preserve each occurrence before deciding whether labels or text need editorial correction."
+    }
+  ]
+}

@@ -35,7 +35,7 @@
         "vedaweb-rigveda"
       ],
       "structured_passages": 10552,
-      "first_pass_passages": 9,
+      "first_pass_passages": 30,
       "availability": "structured",
       "reading_status": "in progress"
     },
@@ -424,12 +424,18 @@
         {
           "url": "https://vedicheritage.gov.in/brahmanas/",
           "label": "IGNCA Vedic Heritage, Brahmanas"
+        },
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kauSItakibrAhmaNa.xml",
+          "label": "Acquired GRETIL witness: Kauṣītakibrāhmaṇa (or Śāṅkhāyanabrāhmaṇa)"
         }
       ],
-      "source_ids": [],
+      "source_ids": [
+        "gretil-kausitaki-brahmana"
+      ],
       "structured_passages": 0,
       "first_pass_passages": 0,
-      "availability": "catalogued",
+      "availability": "acquired, segmentation pending",
       "reading_status": "unstarted"
     },
     {
@@ -575,12 +581,18 @@
         {
           "url": "https://www.ms.uky.edu/~sohum/sanskrit/vedica.pdf",
           "label": "Stephanie Jamison and Michael Witzel, Vedic Hinduism, 1992"
+        },
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_paJcaviMzabrAhmaNa.xml",
+          "label": "Acquired GRETIL witness: Pañcaviṃśabrāhmaṇa"
         }
       ],
-      "source_ids": [],
+      "source_ids": [
+        "gretil-pancavimsa"
+      ],
       "structured_passages": 0,
       "first_pass_passages": 0,
-      "availability": "catalogued",
+      "availability": "acquired, segmentation pending",
       "reading_status": "unstarted"
     },
     {
@@ -670,12 +682,18 @@
         {
           "url": "https://www.ms.uky.edu/~sohum/sanskrit/vedica.pdf",
           "label": "Stephanie Jamison and Michael Witzel, Vedic Hinduism, 1992"
+        },
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_gopathabrAhmaNa.xml",
+          "label": "Acquired GRETIL witness: Gopathabrāhmaṇa"
         }
       ],
-      "source_ids": [],
+      "source_ids": [
+        "gretil-gopatha"
+      ],
       "structured_passages": 0,
       "first_pass_passages": 0,
-      "availability": "catalogued",
+      "availability": "acquired, segmentation pending",
       "reading_status": "unstarted"
     },
     {
@@ -857,9 +875,9 @@
       "source_ids": [
         "gretil-brihadaranyaka-kanva"
       ],
-      "structured_passages": 0,
+      "structured_passages": 442,
       "first_pass_passages": 0,
-      "availability": "acquired, segmentation pending",
+      "availability": "structured",
       "reading_status": "unstarted"
     },
     {
@@ -898,9 +916,9 @@
       "source_ids": [
         "gretil-chandogya"
       ],
-      "structured_passages": 0,
+      "structured_passages": 628,
       "first_pass_passages": 0,
-      "availability": "acquired, segmentation pending",
+      "availability": "structured",
       "reading_status": "unstarted"
     },
     {
@@ -934,12 +952,18 @@
         {
           "url": "https://sites.utexas.edu/sanskrit/resources/early-upanisads-olivelle-edition/",
           "label": "University of Texas, Olivelle early Upanishads edition"
+        },
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_taittirIyopaniSad-zaMkarabhASya.xml",
+          "label": "Acquired GRETIL witness: Taittirīya-Upaniṣad with Śaṃkarabhāṣya"
         }
       ],
-      "source_ids": [],
-      "structured_passages": 0,
+      "source_ids": [
+        "gretil-taittiriya"
+      ],
+      "structured_passages": 51,
       "first_pass_passages": 0,
-      "availability": "catalogued",
+      "availability": "structured",
       "reading_status": "unstarted"
     },
     {
@@ -973,12 +997,18 @@
         {
           "url": "https://sites.utexas.edu/sanskrit/resources/early-upanisads-olivelle-edition/",
           "label": "University of Texas, Olivelle early Upanishads edition"
+        },
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_aitareyopaniSad-comm.xml",
+          "label": "Acquired GRETIL witness: Aitareyopaniṣad with the commentary ascribed to Śaṃkara"
         }
       ],
-      "source_ids": [],
+      "source_ids": [
+        "gretil-aitareya"
+      ],
       "structured_passages": 0,
       "first_pass_passages": 0,
-      "availability": "catalogued",
+      "availability": "acquired, segmentation pending",
       "reading_status": "unstarted"
     },
     {
@@ -1104,12 +1134,18 @@
         {
           "url": "https://sites.utexas.edu/sanskrit/resources/early-upanisads-olivelle-edition/",
           "label": "University of Texas, Olivelle early Upanishads edition"
+        },
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm.xml",
+          "label": "Acquired GRETIL witness: Īśopaniṣad (or Īśāvāsyopaniṣad), Kāṇva recension with the commentary ascribed to Śaṃkara"
         }
       ],
-      "source_ids": [],
+      "source_ids": [
+        "gretil-isa-kanva"
+      ],
       "structured_passages": 0,
       "first_pass_passages": 0,
-      "availability": "catalogued",
+      "availability": "acquired, segmentation pending",
       "reading_status": "unstarted"
     },
     {
@@ -1170,12 +1206,18 @@
         {
           "url": "https://sites.utexas.edu/sanskrit/resources/early-upanisads-olivelle-edition/",
           "label": "University of Texas, Olivelle early Upanishads edition"
+        },
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zvetAzvataropaniSad-alt.xml",
+          "label": "Acquired GRETIL witness: Śvetāśvataropaniṣad"
         }
       ],
-      "source_ids": [],
-      "structured_passages": 0,
+      "source_ids": [
+        "gretil-svetasvatara-brzezinski"
+      ],
+      "structured_passages": 113,
       "first_pass_passages": 0,
-      "availability": "catalogued",
+      "availability": "structured",
       "reading_status": "unstarted"
     },
     {
@@ -1273,12 +1315,18 @@
         {
           "url": "https://sites.utexas.edu/sanskrit/resources/early-upanisads-olivelle-edition/",
           "label": "University of Texas, Olivelle early Upanishads edition"
+        },
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_praznopaniSad-comm.xml",
+          "label": "Acquired GRETIL witness: Praśnopaniṣad with the commentary ascribed to Śaṃkara"
         }
       ],
-      "source_ids": [],
+      "source_ids": [
+        "gretil-prasna"
+      ],
       "structured_passages": 0,
       "first_pass_passages": 0,
-      "availability": "catalogued",
+      "availability": "acquired, segmentation pending",
       "reading_status": "unstarted"
     },
     {
@@ -1309,12 +1357,18 @@
         {
           "url": "https://heritage.iitk.ac.in/",
           "label": "IIT Kanpur, Heritage primary-text collections"
+        },
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mANDUkyopaniSad-alt.xml",
+          "label": "Acquired GRETIL witness: Māṇḍūkyopaniṣad"
         }
       ],
-      "source_ids": [],
+      "source_ids": [
+        "gretil-mandukya-samuels"
+      ],
       "structured_passages": 0,
       "first_pass_passages": 0,
-      "availability": "catalogued",
+      "availability": "acquired, segmentation pending",
       "reading_status": "unstarted"
     },
     {

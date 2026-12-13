@@ -1,0 +1,484 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "witnesses": [
+    {
+      "work_id": "chandogya-upanishad",
+      "source_id": "gretil-chandogya",
+      "source_path": "corpus/vendor/gretil/sa_chAndogyopaniSad-comm.xml",
+      "source_sha256": "f0ca5abef022a3ae52f193c4379fb3fc70f33b3c888ce95ab63ad8bdce7856f9",
+      "explicit_primary_marker_occurrences": 623,
+      "normalized_source_records": 628,
+      "numeric_addresses": 628,
+      "chapters": 8,
+      "sections": 154,
+      "chapter_record_counts": {
+        "1": 104,
+        "2": 82,
+        "3": 94,
+        "4": 78,
+        "5": 88,
+        "6": 69,
+        "7": 51,
+        "8": 62
+      },
+      "recovered_addresses": [
+        {
+          "source_ref": "ChUp_3,15.5",
+          "source_label": "3.15.5",
+          "evidence_block_ids": [
+            "gretil-chandogya:block:01392"
+          ],
+          "status": "numeric_heading_recovered"
+        },
+        {
+          "source_ref": "ChUp_6,2.4",
+          "source_label": "6.2.4",
+          "evidence_block_ids": [
+            "gretil-chandogya:block:02516"
+          ],
+          "status": "numeric_heading_recovered"
+        },
+        {
+          "source_ref": "ChUp_8,3.5",
+          "source_label": "8.3.5",
+          "evidence_block_ids": [
+            "gretil-chandogya:block:03294"
+          ],
+          "status": "numeric_heading_recovered"
+        },
+        {
+          "source_ref": "ChUp_4,7.1",
+          "source_label": "//1 //",
+          "evidence_block_ids": [
+            "gretil-chandogya:block:01730",
+            "gretil-chandogya:block:01731"
+          ],
+          "status": "heading_and_line_number_recovered"
+        },
+        {
+          "source_ref": "ChUp_4,7.2",
+          "source_label": "//2//",
+          "evidence_block_ids": [
+            "gretil-chandogya:block:01730",
+            "gretil-chandogya:block:01732"
+          ],
+          "status": "heading_and_line_number_recovered"
+        }
+      ],
+      "multiple_markers_in_one_block": [
+        {
+          "block_id": "gretil-chandogya:block:01172",
+          "labels": [
+            "ChUp_3,7.2",
+            "ChUp_3,7.3"
+          ]
+        },
+        {
+          "block_id": "gretil-chandogya:block:02007",
+          "labels": [
+            "ChUp_5,1.9",
+            "ChUp_5,1.10"
+          ]
+        },
+        {
+          "block_id": "gretil-chandogya:block:02218",
+          "labels": [
+            "ChUp_5,10.1",
+            "ChUp_5,10.2"
+          ]
+        }
+      ],
+      "editorial_preambles_removed_from_display": [
+        "ChUp_1,1.9",
+        "ChUp_1,3.1",
+        "ChUp_1,10.8",
+        "ChUp_2,21.1",
+        "ChUp_3,12.8",
+        "ChUp_4,13.1",
+        "ChUp_5,11.5",
+        "ChUp_5,13.2",
+        "ChUp_5,15.2",
+        "ChUp_6,9.4",
+        "ChUp_6,14.1",
+        "ChUp_8,1.5",
+        "ChUp_8,9.3"
+      ],
+      "source_blocks_fully_represented": 626,
+      "internal_numeric_identifier_gaps": [],
+      "warnings": [
+        {
+          "source_ref": "ChUp_3,15.5",
+          "warnings": [
+            "The normalized address is recovered from the source's numeric heading. Independent textual collation remains pending."
+          ]
+        },
+        {
+          "source_ref": "ChUp_4,7.1",
+          "warnings": [
+            "This passage lacks a regular trailing ChUp_ marker. Its source heading and line number support the displayed address."
+          ]
+        },
+        {
+          "source_ref": "ChUp_4,7.2",
+          "warnings": [
+            "This passage lacks a regular trailing ChUp_ marker. Its source heading and line number support the displayed address."
+          ]
+        },
+        {
+          "source_ref": "ChUp_4,17.10",
+          "warnings": [
+            "The source also contains a parallel unlabelled transcription immediately before this passage. It is retained separately."
+          ]
+        },
+        {
+          "source_ref": "ChUp_6,2.4",
+          "warnings": [
+            "The normalized address is recovered from the source's numeric heading. Independent textual collation remains pending."
+          ]
+        },
+        {
+          "source_ref": "ChUp_8,3.5",
+          "warnings": [
+            "The normalized address is recovered from the source's numeric heading. Independent textual collation remains pending."
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "source_ref": "ChUp_1,1.9",
+          "notes": [
+            "Editorial START heading removed from display only. It remains in source_fragments."
+          ]
+        },
+        {
+          "source_ref": "ChUp_1,3.1",
+          "notes": [
+            "Editorial START heading removed from display only. It remains in source_fragments."
+          ]
+        },
+        {
+          "source_ref": "ChUp_1,10.8",
+          "notes": [
+            "Editorial START heading removed from display only. It remains in source_fragments."
+          ]
+        },
+        {
+          "source_ref": "ChUp_2,21.1",
+          "notes": [
+            "Editorial START heading removed from display only. It remains in source_fragments."
+          ]
+        },
+        {
+          "source_ref": "ChUp_3,12.8",
+          "notes": [
+            "Editorial START heading removed from display only. It remains in source_fragments."
+          ]
+        },
+        {
+          "source_ref": "ChUp_3,15.5",
+          "notes": [
+            "Source uses a leading dotted numeric heading instead of the regular trailing ChUp_ label. Source wording and terminal verse number are retained unchanged."
+          ]
+        },
+        {
+          "source_ref": "ChUp_4,7.1",
+          "notes": [
+            "Address comes from the preceding source heading 4.7.1-2 and this line's explicit terminal number. No text is supplied from elsewhere."
+          ]
+        },
+        {
+          "source_ref": "ChUp_4,7.2",
+          "notes": [
+            "Address comes from the preceding source heading 4.7.1-2 and this line's explicit terminal number. No text is supplied from elsewhere."
+          ]
+        },
+        {
+          "source_ref": "ChUp_4,13.1",
+          "notes": [
+            "Editorial START heading removed from display only. It remains in source_fragments."
+          ]
+        },
+        {
+          "source_ref": "ChUp_5,11.5",
+          "notes": [
+            "Editorial START heading removed from display only. It remains in source_fragments."
+          ]
+        },
+        {
+          "source_ref": "ChUp_5,13.2",
+          "notes": [
+            "Editorial START heading removed from display only. It remains in source_fragments."
+          ]
+        },
+        {
+          "source_ref": "ChUp_5,15.2",
+          "notes": [
+            "Editorial START heading removed from display only. It remains in source_fragments."
+          ]
+        },
+        {
+          "source_ref": "ChUp_6,2.4",
+          "notes": [
+            "Source uses a leading dotted numeric heading instead of the regular trailing ChUp_ label. Source wording and terminal verse number are retained unchanged."
+          ]
+        },
+        {
+          "source_ref": "ChUp_6,9.4",
+          "notes": [
+            "Editorial START heading removed from display only. It remains in source_fragments."
+          ]
+        },
+        {
+          "source_ref": "ChUp_6,14.1",
+          "notes": [
+            "Editorial START heading removed from display only. It remains in source_fragments."
+          ]
+        },
+        {
+          "source_ref": "ChUp_8,1.5",
+          "notes": [
+            "Editorial START heading removed from display only. It remains in source_fragments."
+          ]
+        },
+        {
+          "source_ref": "ChUp_8,3.5",
+          "notes": [
+            "Source uses a leading dotted numeric heading instead of the regular trailing ChUp_ label. Source wording and terminal verse number are retained unchanged."
+          ]
+        },
+        {
+          "source_ref": "ChUp_8,9.3",
+          "notes": [
+            "Editorial START heading removed from display only. It remains in source_fragments."
+          ]
+        }
+      ],
+      "unreviewed_related_source_material": [
+        {
+          "source_ref": "ChUp_4,17.10",
+          "material": [
+            {
+              "classification": "parallel_transcription_in_source",
+              "text": "mānavo brahmaivaika ṛtvikkurūnaśvābhirakṣatyevaṃviddha vai brahmā yajñaṃ yajamānaṃ sarvāṃś cartvijo 'bhirakṣati tasmādevaṃvidameva brahmāṇaṃ kurvīta nānevaṃvidaṃ nānevaṃvidam //10//",
+              "source_fragments": [
+                {
+                  "block_id": "gretil-chandogya:block:01962",
+                  "xpath": "/TEI[1]/text[1]/body[1]/div[554]/l[1]",
+                  "block_index": 1962,
+                  "source_line_start": 7526,
+                  "source_line_end": 7526,
+                  "source_byte_start": 307322,
+                  "source_byte_end": 307592,
+                  "source_block_text": "mānavo brahmaivaika ṛtvikkurūnaśvābhirakṣatyevaṃviddha vai brahmā yajñaṃ yajamānaṃ sarvāṃś cartvijo 'bhirakṣati tasmādevaṃvidameva brahmāṇaṃ kurvīta nānevaṃvidaṃ nānevaṃvidam //10//",
+                  "text_start": 0,
+                  "text_end": 181,
+                  "text": "mānavo brahmaivaika ṛtvikkurūnaśvābhirakṣatyevaṃviddha vai brahmā yajñaṃ yajamānaṃ sarvāṃś cartvijo 'bhirakṣati tasmādevaṃvidameva brahmāṇaṃ kurvīta nānevaṃvidaṃ nānevaṃvidam //10//"
+                }
+              ],
+              "note": "An additional bold transcription precedes the labelled paragraph in the same source. It is retained separately rather than silently discarded or doubled in the main passage."
+            }
+          ]
+        }
+      ],
+      "completeness": "source_address_accounting_verified_independent_textual_collation_pending",
+      "reading_status": "unstarted",
+      "independently_reviewed_passages": 0
+    },
+    {
+      "work_id": "brihadaranyaka-upanishad",
+      "source_id": "gretil-brihadaranyaka-kanva",
+      "source_path": "corpus/vendor/gretil/sa_bRhadAraNyakopaniSadkANva-recension-comm.xml",
+      "source_sha256": "ab3212651fc7206e0fbb1b28ee6dfd15cfc94524309cb0f0c4a7c90d99ea18b2",
+      "explicit_primary_marker_occurrences": 442,
+      "normalized_source_records": 442,
+      "numeric_addresses": 435,
+      "chapters": 6,
+      "sections": 47,
+      "chapter_record_counts": {
+        "1": 80,
+        "2": 66,
+        "3": 99,
+        "4": 92,
+        "5": 30,
+        "6": 75
+      },
+      "recovered_addresses": [],
+      "multiple_markers_in_one_block": [],
+      "editorial_preambles_removed_from_display": [
+        "BrhUp_1,3.20",
+        "BrhUp_1,3.27",
+        "BrhUp_1,4.5",
+        "BrhUp_1,5.18",
+        "BrhUp_1,6.3",
+        "BrhUp_3,2.1",
+        "BrhUp_4,3.2",
+        "BrhUp_4,4.3",
+        "BrhUp_6,1.2",
+        "BrhUp_6,4.20",
+        "BrhUp_6,4.24"
+      ],
+      "source_blocks_fully_represented": 445,
+      "internal_numeric_identifier_gaps": [],
+      "warnings": [
+        {
+          "source_ref": "BrhUp_3,8.9",
+          "warnings": [
+            "Additional wording follows the end label in this source. It is preserved separately and requires textual collation."
+          ]
+        },
+        {
+          "source_ref": "BrhUp_3,9.28:8",
+          "warnings": [
+            "The source repeats two lines between labels 3.9.28:7 and :8. This record displays the explicit :8 fragment and preserves the repeated lines separately. Verse division needs collation."
+          ]
+        }
+      ],
+      "boundary_notes": [
+        {
+          "source_ref": "BrhUp_1,3.20",
+          "notes": [
+            "Editorial START heading removed from display only. It remains in source_fragments."
+          ]
+        },
+        {
+          "source_ref": "BrhUp_1,3.27",
+          "notes": [
+            "Editorial START heading removed from display only. It remains in source_fragments."
+          ]
+        },
+        {
+          "source_ref": "BrhUp_1,4.5",
+          "notes": [
+            "Editorial START heading removed from display only. It remains in source_fragments."
+          ]
+        },
+        {
+          "source_ref": "BrhUp_1,5.18",
+          "notes": [
+            "Editorial START heading removed from display only. It remains in source_fragments."
+          ]
+        },
+        {
+          "source_ref": "BrhUp_1,6.3",
+          "notes": [
+            "Editorial START heading removed from display only. It remains in source_fragments."
+          ]
+        },
+        {
+          "source_ref": "BrhUp_3,2.1",
+          "notes": [
+            "Editorial START heading removed from display only. It remains in source_fragments."
+          ]
+        },
+        {
+          "source_ref": "BrhUp_4,3.2",
+          "notes": [
+            "Editorial START heading removed from display only. It remains in source_fragments."
+          ]
+        },
+        {
+          "source_ref": "BrhUp_4,4.3",
+          "notes": [
+            "Editorial START heading removed from display only. It remains in source_fragments."
+          ]
+        },
+        {
+          "source_ref": "BrhUp_5,13.4",
+          "notes": [
+            "The unlabelled bold opening paragraph immediately after START BrhUp 5,13.4 is joined to the following explicitly labelled paragraph. All three opening clauses are preserved."
+          ]
+        },
+        {
+          "source_ref": "BrhUp_6,1.2",
+          "notes": [
+            "Editorial START heading removed from display only. It remains in source_fragments."
+          ]
+        },
+        {
+          "source_ref": "BrhUp_6,4.20",
+          "notes": [
+            "Editorial START heading removed from display only. It remains in source_fragments."
+          ]
+        },
+        {
+          "source_ref": "BrhUp_6,4.24",
+          "notes": [
+            "Editorial START heading removed from display only. It remains in source_fragments."
+          ]
+        }
+      ],
+      "unreviewed_related_source_material": [
+        {
+          "source_ref": "BrhUp_3,8.9",
+          "material": [
+            {
+              "classification": "unresolved_post_marker_material",
+              "text": "vā akṣarasy a praśāsane gārgi dadato manuṣyāḥ praśaṃsanti, yajamānaṃ devāḥ, darvīṃ pitaro 'nvāyattāḥ // 9 //",
+              "source_fragments": [
+                {
+                  "block_id": "gretil-brihadaranyaka-kanva:block:01435",
+                  "xpath": "/TEI[1]/text[1]/body[1]/div[354]/p[2]",
+                  "block_index": 1435,
+                  "source_line_start": 7934,
+                  "source_line_end": 7939,
+                  "source_byte_start": 561653,
+                  "source_byte_end": 562454,
+                  "source_block_text": "etasya vā akṣarasya praśāsane gārgi sūryacandramasau vidhṛtau tiṣṭhataḥ |\netasya vā akṣarasya praśāsane gārgi dyāvāpṛthivyau vidhṛte tiṣṭhataḥ |\netasya vā akṣarasya praśāsane gārgi nimeṣā muhūrtā ahorātrāṇy ardhamāsā māsā ṛtavaḥ saṃvatsarā iti vidhṛtās tiṣṭhanti |\netasya vā akṣarasya praśāsane gārgi prācyo 'nyā nadyaḥ syandante śvetebhyaḥ parvatebhyaḥ pratīcyo 'nyā yāṃ yāṃ ca diśam anu |\netasya vā akṣarasya praśāsane gārgi manuṣyāḥ praśasanti yajamānaṃ devā darvīṃ pitaro 'nvāyattāḥ || BrhUp_3,8.9 ||vā akṣarasy\na praśāsane gārgi dadato manuṣyāḥ praśaṃsanti, yajamānaṃ devāḥ, darvīṃ pitaro 'nvāyattāḥ // 9 //",
+                  "text_start": 504,
+                  "text_end": 612,
+                  "text": "vā akṣarasy\na praśāsane gārgi dadato manuṣyāḥ praśaṃsanti, yajamānaṃ devāḥ, darvīṃ pitaro 'nvāyattāḥ // 9 //"
+                }
+              ],
+              "note": "The source appends damaged or repeated wording after the explicit end label. Preserved separately, with no correction or claim that it is an additional primary passage."
+            }
+          ]
+        },
+        {
+          "source_ref": "BrhUp_3,9.28:8",
+          "material": [
+            {
+              "classification": "unresolved_repeated_lines_before_marker",
+              "text": "jāta eva na jāyate ko nv enaṃ janayet punaḥ | vijñānam ānandaṃ brahma rātir dātuḥ parāyaṇam ||",
+              "source_fragments": [
+                {
+                  "block_id": "gretil-brihadaranyaka-kanva:block:01644",
+                  "xpath": "/TEI[1]/text[1]/body[1]/div[428]/lg[1]/l[1]",
+                  "block_index": 1644,
+                  "source_line_start": 8842,
+                  "source_line_end": 8842,
+                  "source_byte_start": 610861,
+                  "source_byte_end": 610940,
+                  "source_block_text": "jāta eva na jāyate ko nv enaṃ janayet punaḥ |",
+                  "text_start": 0,
+                  "text_end": 45,
+                  "text": "jāta eva na jāyate ko nv enaṃ janayet punaḥ |"
+                },
+                {
+                  "block_id": "gretil-brihadaranyaka-kanva:block:01645",
+                  "xpath": "/TEI[1]/text[1]/body[1]/div[428]/lg[1]/l[2]",
+                  "block_index": 1645,
+                  "source_line_start": 8843,
+                  "source_line_end": 8843,
+                  "source_byte_start": 610941,
+                  "source_byte_end": 611029,
+                  "source_block_text": "vijñānam ānandaṃ brahma rātir dātuḥ parāyaṇam ||",
+                  "text_start": 0,
+                  "text_end": 48,
+                  "text": "vijñānam ānandaṃ brahma rātir dātuḥ parāyaṇam ||"
+                }
+              ],
+              "note": "Two unlabelled bold lines repeat the wording in BrhUp_3,9.28:7 immediately before the separately labelled :8 fragment. Their source occurrence is retained. No silent deduplication or reconstructed verse division is claimed."
+            }
+          ]
+        }
+      ],
+      "completeness": "source_address_accounting_verified_independent_textual_collation_pending",
+      "reading_status": "unstarted",
+      "independently_reviewed_passages": 0
+    }
+  ],
+  "offset_convention": "Source byte ranges are zero-based, end-exclusive UTF-8 offsets. Text ranges are zero-based, end-exclusive Python Unicode-character offsets in source_block_text. XPath uses local TEI element names, with one-based same-name sibling indices.",
+  "transformation": "Display is whitespace-normalized text from exact display_fragments. Regular source labels and editorial START headings are excluded from display only. Alternate numeric labels are mapped explicitly. Source spelling, punctuation and Unicode are not emended.",
+  "scope": "Accounts for selected primary-text source blocks and explicit source addresses. The full mixed primary/commentary XML remains authoritative. Continuous source numbering is not proof of textual completeness, correct transcription, philological review, or completed study."
+}

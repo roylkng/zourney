@@ -33,3 +33,26 @@ Source-specific rights and integrity hashes are recorded in `data/source-registe
 ### Verification
 
 The build and independent integrity validator passed. Reader search, navigation, the word-study desk, catalogue filters and graph links passed a DOM execution check. These checks do not establish expert Sanskrit review or browser pixel-layout verification. Details are in `docs/validation.md`.
+
+
+## 2026-12-13 · Continuation: three hymns and source-boundary recovery
+
+The prior chat described a first pass of Ṛgveda 1.2, but the persisted repository checkpoint at commit 02417a8 contained only 1.1. This continuation reconstructs 1.2 against the named sources and adds 1.3. The repository, generated reader and checkpoint now agree on 30 first-pass mantras, 281 teaching entries and 279 source Padapāṭha units. The next received-order passage is `rv.01.004.01`. All philological records remain provisional and the independent review count remains zero.
+
+Concrete interpretive progress:
+
+- RV 1.2 has three groups of addresses: Vāyu, Indra with Vāyu, and Mitra with Varuṇa. Difficult dhenā, vājinīvasu, niṣkṛta and ṛta readings retain alternatives.
+- RV 1.3 has four groups: the Aśvins, Indra, all gods, and Sarasvatī. The neuter plural brahmāṇi is studied as ritual formulations in its local context, before comparison with later Brahman terminology.
+- Sarasvatī's speech, thought and flood imagery are preserved without inferring a specific modern river location or a universal-consciousness doctrine from these verses alone.
+
+Collection progress:
+
+- Bṛhadāraṇyaka Kāṇva now has 442 structured source records and Chāndogya 628. Five irregular Chāndogya labels, the unlabelled opening of Bṛhadāraṇyaka 5.13.4, multi-passage blocks and ambiguous repeated/trailing material are explicitly accounted for.
+- Nine more GRETIL XML witnesses are acquired with exact hashes and header terms. Taittirīya contributes 51 text-bearing primary nodes and Śvetāśvatara 113 numbered stanzas. Seven other witnesses remain acquired but unsegmented.
+- The resulting collection has 13 acquired work records and 11,905 normalized source records. These are edition-level corpus measurements, not reading completion.
+- Praśna 2.9 has a concrete wording discrepancy between the acquired primary-marked block and IGNCA's shorter parallel. The suspected commentary conflation is documented. No source was silently corrected.
+- Repeated source labels in Kauṣītaki, Pañcaviṃśa and Gopatha are counted and retained in raw source. Future import must preserve occurrences, not overwrite records keyed by repeated labels.
+
+The source-boundary and acquisition audits record exact findings. The source integrity gate and reader checks are documented in `docs/validation.md`. Substantive next work is RV 1.4 with continuing open questions, followed by a justified Praśna separation and occurrence-preserving Brāhmaṇa import. No claim of completing all Hindu texts is made.
+
+Final verification passed after all reading edits: the reproducible build, independent corpus validator, JavaScript syntax check and fifteen DOM interaction assertions. Additional AI cross-reviews found no blocking Sanskrit or source-unit coverage defect in RV 1.2 or 1.3. The dhenā alternatives now distinguish Müller's discussion from Monier-Williams's uncertain speech/voice attribution to Sāyaṇa, whose commentary passage has not been directly verified here. Independent human review remains zero and browser pixel layout remains unverified.
