@@ -132,3 +132,7 @@ The Rigveda study remains sixty passages, 583 teaching entries and 579 source Pa
 Final review also found that the new coverage updater initially aliased its historical summary to the mutable current summary. The updater now takes an independent deep copy, and the baseline was restored from the unchanged original survival-audit snapshot. Current acquisition updates must not rewrite that baseline.
 
 The corrected final build and full validation gate passed. All 74 vendor files match their registered hashes. The new witness reconstructions, source-token partitions, canonical-to-index comparisons, source search, HTTP read API and generated progress agree. A focused first-run and repeated-run check confirms that refreshing coverage preserves the original historical summary. Full results are recorded in `docs/validation-results.json`; independent philological review and rendered pixel-layout verification remain outside this software gate.
+
+### Publication status
+
+The validated implementation was committed as `d8281fa`. Automatic approval review rejected `git push origin main`. Its reason was that the trusted user-authored instruction available to that review contained only “continue”, and it did not accept the recovered earlier GitHub authorization as authorization for this accumulated public payload. No alternative write route or retry was attempted. The complete archive and validation result remain ready locally. Publication now requires an explicit current-thread approval of the prepared checkpoint to `roylkng/zourney` on `main`.
