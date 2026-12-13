@@ -1,0 +1,2546 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-12-13",
+  "audit_scope": "Independent source identity, edition extent and page classification audit for historical Vedic English OCR. This evidence report does not enroll sources in the reader or change source-register entries.",
+  "page_index_basis": "ZERO-based ordinal of each DjVu XML OBJECT, including objects with no WORD text.",
+  "range_semantics": "start and end are INCLUSIVE. end_exclusive is supplied separately. Ranges partition every OBJECT exactly once.",
+  "page_text_method": "For each OBJECT, read LINE elements in document order and join each contained WORD itertext with a single separator space, preserving the WORD text itself. Join LINE texts with newline. No concatenation of WORD tokens without spaces.",
+  "interpretation_limits": [
+    "These are source-page groups, not canonical verse groups.",
+    "Page text includes translator notes, quoted Sanskrit, variants and ancillary material. No automatic translation-only extraction is endorsed.",
+    "No textual restoration, OCR correction, Sanskrit-English verse alignment, reading progress or expert-review claim is made.",
+    "OCR-empty classification states only that no readable WORD text was emitted. It does not certify the scan image is blank.",
+    "All omitted or non-English passages are preserved or explicitly flagged, rather than treated as complete English coverage.",
+    "Translation ranges are extent envelopes. The explicit empty_body_pages lists override content eligibility inside them. Do not treat body page_count as the number of nonempty English translation records."
+  ],
+  "excluded_items": [
+    {
+      "item": "dli.bengal.10689.23045",
+      "source_url": "https://archive.org/details/dli.bengal.10689.23045",
+      "xml_file": null,
+      "selection_status": "rejected_wrong_document",
+      "recommended_import_mode": "exclude_wrong_document",
+      "reader_eligible": false,
+      "expected_pages": 508,
+      "catalogue_claim": "The Hymns of the Atharva-Veda, Vol.1, Griffith,1895",
+      "actual_document": "The New Monthly Magazine, edited by W. Harrison Ainsworth, Vol.92",
+      "reason": "Actual title and contents identify an unrelated magazine. Catalogue title, author and date do not describe the downloaded XML.",
+      "observed_identity_evidence": [
+        {
+          "object": 0,
+          "ocr_lines": [
+            "THE",
+            "NEW MONTHLY MAGAZINE",
+            "An",
+            "BOITED BT",
+            "W. lUHRISON AINSWORTH, ESQ.",
+            "VOL. 92.",
+            "LONDON:",
+            "CHAPMAN AND HALL, 198, PICCADILLY",
+            "mCCQLL"
+          ]
+        },
+        {
+          "object": 5,
+          "ocr_opening": "CONTENTS.\n' PAGE\nAll raiH Wonn xm hii^ Wife; oi, Wuit bkooght Eteateodt to Lok-\nvcv IH ISril. J ), 127, 355, 435\n%iAiuA Ebvack's First and Last VtiamiUGS .22, 157\nTuE “BoATOIEADEI^ or PRIXBVAI ScOTS.34\nA Glimpse of the Eoyal Acapemy Kxuibitiok.42\nEnglish Convents and CoNVExruAUTiEa. By a Bohan Catholic Lav*\nMAN.51\nFree Trade ..62\nThe Beo Spectre of 1853 . 67\nNotes OF THE Opera. ........ 72^238, 375\nA New CBAi*rEit in the I^xclesiasiical History of Martin and Calvin\nJohn. By a Boon Kirshan of Martinvs Scriblsrcs . • » .76\nTIestsr SoHEUScT. By KicnoLAS Mjcqbu . . . 86, 151, 300,466\nThe SacrofNagt Enyed . 97\nThe Great ExKiuiTroK of 1851.103\nTo A Laj>t nearly Bund. By Caroline db Cresfigny . . . *'^156\nI'liE Wayside Spring. By J. S. Carfenti^.168\nCon^dest of Spavin by the Moors ..169\nTee Miner’s Tale.177\nSpanish Female Names derived prom the Viaoir . . . . .191\nMajor Conklin's i^btteb to Da. Merele.199\nLondon Lodginos, Living, fcc..\nThe Bourceoisie op Paris.\nTo THE Xing of Wobtemrrbg. By C"
+        },
+        {
+          "object": 7,
+          "ocr_opening": "NEW MONTHLY MAGAZINE.\nALL THE WORLD AND HIS WIFE;\nOE»\nWJIAT BROUGHT EVEBYBODT TO LONDON m i65l.\nCUAFTEK VIII.\nnow HU. POFFTREAD IXT Ut0 UOVBU IK BSLCEATXA TO A GBKTLEMAK\nOP QOm HABITS.**\n9 (There is a certain sqnnro at the AVesi^end of the town which all\ntlio world” is acquainted with. It lies in the midst, and may, indeed, be\nconsidered the licn<l«quartera of evcrjthln^ that is faslnonabie, whatever\nshape tlic (asliioti of the day may w*car. The houses in this square are\nabout the beet in Londo"
+        }
+      ],
+      "replacement_audited_item": "dli.csl.4712",
+      "audited_xml_filename": "10689.23045_djvu.xml",
+      "source_xml_url": "https://archive.org/download/dli.bengal.10689.23045/10689.23045_djvu.xml",
+      "xml_bytes": 16066386,
+      "xml_sha256": "19c24ca11d3cb7af787c752b5cdfec4ef288afed5f8f405b0f1401c9c8c499fe",
+      "xml_md5": "5f7a68f55f825e71cf22b28dde7eda50",
+      "archive_file_record": {
+        "name": "10689.23045_djvu.xml",
+        "source": "derivative",
+        "format": "Djvu XML",
+        "original": "10689.23045_abbyy.gz",
+        "mtime": "1541215310",
+        "size": "16066386",
+        "md5": "5f7a68f55f825e71cf22b28dde7eda50",
+        "crc32": "1b332b7d",
+        "sha1": "5546e14a41114d853ca527d981d2ae9f24e93f9a"
+      },
+      "archive_file_size_and_md5_match": true,
+      "metadata_evidence": {
+        "capture_url": "https://archive.org/metadata/dli.bengal.10689.23045",
+        "selected_catalogue_fields": {
+          "identifier": "dli.bengal.10689.23045",
+          "title": "THE HYMNS OF THE ATHARVA-VEDA  VOL. 1",
+          "creator": "GRIFFITH, RALPH T. H.",
+          "date": "1895",
+          "publisher": "E. J. LAZARUS AND CO. BENARES",
+          "description": "<p>Source: West Bengal Public Library Network<br />Source Identifier: <a href=\"http://dspace.wbpublibnet.gov.in:8080/jspui/handle/10689/23045\" rel=\"nofollow\">handle/10689/23045</a></p><table style=\"border-collapse:collapse;border:1px solid #000000;\"><tr><th style=\"background-color:#eee;padding:3px;border:1px solid #000000;\">Field</th><th style=\"background-color:#eee;padding:3px;border:1px solid #000000;\">Value</th><th style=\"background-color:#eee;padding:3px;border:1px solid #000000;\">Lang</th></tr><tr><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">dc.contributor.author</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">GRIFFITH, RALPH T. H.</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">-</td></tr><tr><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">dc.date.accessioned</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">2014-12-06T11:32:58Z</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">-</td></tr><tr><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">dc.date.available</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">2014-12-06T11:32:58Z</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">-</td></tr><tr><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">dc.date.issued</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">1895</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">-</td></tr><tr><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">dc.identifier.uri</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">http://hdl.handle.net/10689/23045</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">-</td></tr><tr><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">dc.language.iso</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">en</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">en_US</td></tr><tr><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">dc.publisher</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">E. J. LAZARUS AND CO. BENARES</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">en_US</td></tr><tr><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">dc.source</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">UTTARPARA JAYKRISHNA PUBLIC LIBRARY, HOOGHLY</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">en_US</td></tr><tr><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">dc.subject</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">RELIGION</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">en_US</td></tr><tr><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">dc.title</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">THE HYMNS OF THE ATHARVA-VEDA  VOL. 1</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">en_US</td></tr><tr><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">dc.type</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">Book</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">en_US</td></tr><tr><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">dc.scl.scanningcentre</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">C-DAC KOLKATA</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">en_US</td></tr><tr><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">dc.scl.scanningnumber</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">U.J.P.L_06</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">en_US</td></tr><tr><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">dc.scl.digitalrepublisher</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">DteLS</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">en_US</td></tr><tr><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">dc.scl.digitalpublicationdate</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">2010-01-06</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">-</td></tr><tr><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">dc.scl.totalpages</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">546</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">en_US</td></tr><tr><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">dc.scl.Keywords</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">ATHARVA-VEDA</td><td style=\"text-align:left;padding:3px;border:1px solid #000000;\">en_US</td></tr></table>",
+          "language": "en",
+          "scanner": "Internet Archive Python library 1.8.1",
+          "collection": [
+            "digitallibraryindia",
+            "JaiGyan"
+          ]
+        },
+        "captured_files": [
+          {
+            "filename": "metadata.json",
+            "bytes": 9163,
+            "sha256": "b668a970ae80e19f456e7529aeef86e97ba069f506c66230a92f09787156e18e",
+            "source_url": "https://archive.org/metadata/dli.bengal.10689.23045"
+          },
+          {
+            "filename": "dli.bengal.10689.23045_meta.xml",
+            "bytes": 6758,
+            "sha256": "fe48ef14ff674b25cf9c9b95f765812d8b5e71e91a6d6fc31d2835229d8d1286",
+            "source_url": "https://archive.org/download/dli.bengal.10689.23045/dli.bengal.10689.23045_meta.xml"
+          },
+          {
+            "filename": "10689.23045_scandata.xml",
+            "bytes": 151508,
+            "sha256": "1f2cc943dba4711d0eb079863b58fc486f114186b435cd2f0949dfb90cadfe5f",
+            "source_url": "https://archive.org/download/dli.bengal.10689.23045/10689.23045_scandata.xml"
+          }
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "item": "hymnsofsmaveda00grifiala",
+      "source_url": "https://archive.org/details/hymnsofsmaveda00grifiala",
+      "xml_file": "corpus/vendor/internet-archive/hymnsofsmaveda00grifiala/hymnsofsmaveda00grifiala_djvu.xml",
+      "xml_sha256": "eb2df042c04eb96591e68b220c0ddf36634cbae3cfa2eaebb9bf57f763c77bdb",
+      "expected_pages": 394,
+      "actual_printed_title": "Hymns of the Samaveda. Translated with a Popular Commentary by Ralph T. H. Griffith",
+      "actual_printed_year": 1907,
+      "edition": "Second edition",
+      "extent": "Part I, Books I–VI. Part II, Books I–IX. Translation body printed pages 1–338.",
+      "recommended_import_mode": "page_source_view_with_recension_label",
+      "canonical_verse_alignment_established": false,
+      "human_reading_or_expert_review_count_added": 0,
+      "ranges": [
+        {
+          "id": "front",
+          "classification": "ancillary",
+          "subtype": "front_matter",
+          "start": 0,
+          "end": 11,
+          "end_exclusive": 12,
+          "page_count": 12,
+          "printed_pages": "unnumbered and iii–v",
+          "opening_object": 0,
+          "opening_markers": [
+            ";",
+            "Wat '"
+          ]
+        },
+        {
+          "id": "translation",
+          "classification": "translation",
+          "subtype": "translation_with_translator_commentary",
+          "start": 12,
+          "end": 349,
+          "end_exclusive": 350,
+          "page_count": 338,
+          "printed_pages": "1–338",
+          "opening_object": 12,
+          "opening_markers": [
+            "THE  HYMNS  OF  THE  SAMAYEDA.",
+            "PAKT  THE  FIRST.",
+            "BOOK  I.",
+            "CHAPTER  I."
+          ],
+          "ocr_empty_object_indexes": [
+            91,
+            129,
+            222,
+            251,
+            279
+          ],
+          "nonempty_ocr_object_count": 333,
+          "counting_rule": "This inclusive range describes edition-body extent. Exclude ocr_empty_object_indexes from translation-content records and counts, retaining the raw objects and audit."
+        },
+        {
+          "id": "appendix-front",
+          "classification": "ancillary",
+          "subtype": "appendix_title_and_blank",
+          "start": 350,
+          "end": 351,
+          "end_exclusive": 352,
+          "page_count": 2,
+          "printed_pages": "unnumbered",
+          "opening_object": 350,
+          "opening_markers": [
+            "APPENDICES.",
+            "I-  INDEX  OF  HYMNS.",
+            "II.  LIST  OF  REFERENCES  TO  THE  RIGVEDA.",
+            "III.  LIST  OF  STANZAS  NOT  FOUND  IN  THE  RIGVEDA,"
+          ]
+        },
+        {
+          "id": "hymn-index",
+          "classification": "ancillary",
+          "subtype": "index_of_hymns",
+          "start": 352,
+          "end": 363,
+          "end_exclusive": 364,
+          "page_count": 12,
+          "printed_pages": "i–xii",
+          "opening_object": 352,
+          "opening_markers": [
+            "I.     INDEX  OF  HYMNS.",
+            "PART  1.",
+            "PAGE",
+            "I.       i.     1,     Agui                                    ...                 ...  ...  1"
+          ]
+        },
+        {
+          "id": "rv-references",
+          "classification": "ancillary",
+          "subtype": "list_of_rigveda_references",
+          "start": 364,
+          "end": 376,
+          "end_exclusive": 377,
+          "page_count": 13,
+          "printed_pages": "xiii–xxv",
+          "opening_object": 364,
+          "opening_markers": [
+            "II.  LIST  OF  REFEBENCES  TO  THE  RTGVEDA",
+            "PAGE",
+            "PAGE",
+            "I.  1.  7"
+          ]
+        },
+        {
+          "id": "blank-xxvi",
+          "classification": "ancillary",
+          "subtype": "ocr_empty_page",
+          "start": 377,
+          "end": 377,
+          "end_exclusive": 378,
+          "page_count": 1,
+          "printed_pages": "xxvi, inferred position",
+          "opening_object": null,
+          "opening_markers": []
+        },
+        {
+          "id": "non-rv-list",
+          "classification": "ancillary",
+          "subtype": "list_of_stanzas_not_in_rigveda",
+          "start": 378,
+          "end": 378,
+          "end_exclusive": 379,
+          "page_count": 1,
+          "printed_pages": "xxvii",
+          "opening_object": 378,
+          "opening_markers": [
+            "III.    LIST  OF  STANZAS  NOT  FOUND",
+            "IN  THE  RIGVEDA.",
+            "PAGE",
+            "PAGE"
+          ]
+        },
+        {
+          "id": "blank-xxviii",
+          "classification": "ancillary",
+          "subtype": "ocr_empty_page",
+          "start": 379,
+          "end": 379,
+          "end_exclusive": 380,
+          "page_count": 1,
+          "printed_pages": "xxviii, inferred position",
+          "opening_object": null,
+          "opening_markers": []
+        },
+        {
+          "id": "name-index",
+          "classification": "ancillary",
+          "subtype": "index_of_names",
+          "start": 380,
+          "end": 388,
+          "end_exclusive": 389,
+          "page_count": 9,
+          "printed_pages": "xxix–xxxvii",
+          "opening_object": 380,
+          "opening_markers": [
+            "IV.    INDEX  OF  NAMES,  ETC.",
+            "Abhiplava,  93,  131.          Agni  Pdvalca,  327.  Apnavdna,  5.",
+            "Adhvaryu  (s),  62,   79,  Agni  Tdpasa,  120,  271.  Apratiratha,  333.",
+            "101,  119,   219,   243,  AM,   3,   84,   91,   259,  Apti,  241."
+          ]
+        },
+        {
+          "id": "trailing",
+          "classification": "ancillary",
+          "subtype": "ocr_empty_pages_and_library_matter",
+          "start": 389,
+          "end": 393,
+          "end_exclusive": 394,
+          "page_count": 5,
+          "printed_pages": "uncertain trailing pagination",
+          "opening_object": 392,
+          "opening_markers": [
+            "000106103     5",
+            "University  of  California",
+            "SOUTHERN  REGIONAL  LIBRARY  FACILITY",
+            "Return  this  material  to  the  library"
+          ]
+        }
+      ],
+      "material_omissions": [],
+      "notes": [
+        "Title page at OBJECT 4 explicitly prints 1907 and 2ND EDITION. Preface at OBJECT 8 is dated 25 May 1893, which is not this edition publication year.",
+        "OBJECT 7 preface names the Rānāyanīya recension as the text of Stevenson, Benfey and Satyavrata Sāmaśramī, then states that Griffith follows Benfey’s text. Label this English witness accordingly. Do not silently call it Kauthuma-specific, and do not count it as an original Sanskrit Rānāyanīya acquisition.",
+        "Contents at OBJECT 10 lists Corrigenda on xxxviii. OBJECT 389, immediately after printed xxxvii, has no OCR WORD text. Its scan image has not been examined, so no text for those promised corrigenda is established.",
+        "Body terminal marker at OBJECT 349 is Part II, Book IX, chapter iii, hymn IX. No omission appendix was identified. Body page-count agreement supports edition extent only, not verse-by-verse completeness or OCR accuracy."
+      ],
+      "audited_xml_filename": "hymnsofsmaveda00grifiala_djvu.xml",
+      "source_xml_url": "https://archive.org/download/hymnsofsmaveda00grifiala/hymnsofsmaveda00grifiala_djvu.xml",
+      "xml_bytes": 8619286,
+      "xml_md5": "3626b7b6ec71b5a823f29770aead35d0",
+      "archive_file_record": {
+        "name": "hymnsofsmaveda00grifiala_djvu.xml",
+        "source": "derivative",
+        "format": "Djvu XML",
+        "original": "hymnsofsmaveda00grifiala_hocr.html",
+        "mtime": "1699824355",
+        "size": "8619286",
+        "md5": "3626b7b6ec71b5a823f29770aead35d0",
+        "crc32": "8465c4b8",
+        "sha1": "2b0073993f313d8b4c44dd570aa5872e821321fe"
+      },
+      "archive_file_size_and_md5_match": true,
+      "metadata_evidence": {
+        "capture_url": "https://archive.org/metadata/hymnsofsmaveda00grifiala",
+        "selected_catalogue_fields": {
+          "identifier": "hymnsofsmaveda00grifiala",
+          "title": "The hymns of the Sâmaveda",
+          "creator": "Griffith, Ralph T. H. (Ralph Thomas Hotchkin), 1826-1906",
+          "date": "1907",
+          "publisher": "Benares : E. J. Lazarus",
+          "description": [
+            "v, 338, xxxvii p. ; 23 cm",
+            "Includes indexes"
+          ],
+          "language": "eng",
+          "scanner": "iala5",
+          "collection": [
+            "cdl",
+            "americana"
+          ]
+        },
+        "captured_files": [
+          {
+            "filename": "metadata.json",
+            "bytes": 77043,
+            "sha256": "42500a50bea066903627c92f6f7370332ad8962c56e4a4872ce7928d155c6d72",
+            "source_url": "https://archive.org/metadata/hymnsofsmaveda00grifiala"
+          },
+          {
+            "filename": "hymnsofsmaveda00grifiala_meta.xml",
+            "bytes": 2732,
+            "sha256": "8861148e9dbd07c094cb67d1109bc7de3c6e5b33e2995a08bd79115049525245",
+            "source_url": "https://archive.org/download/hymnsofsmaveda00grifiala/hymnsofsmaveda00grifiala_meta.xml"
+          }
+        ]
+      },
+      "selection_status": "reader_nonempty_ocr_views",
+      "printed_identity_evidence": {
+        "title_object": 4,
+        "title_ocr_lines": [
+          "HYMNS  OF  THE  SAMAVEDA",
+          "TRANSLATED  WITH  A  POPULAR  COMMENTARY",
+          "RALPH  T.  H.  GRIFFITH,",
+          "FORMERLY  PRINCIPAL  OF  BENARES  COLLEGE.",
+          "BENARES:",
+          "E,  J.  LAZARUS  AND  Co.,",
+          "1907.",
+          "2ND  EDITION.]  All  rights  reserved.  [1,000  COPIES.",
+          "Jhs  Oriental  Book-Supplying  Agency,  Poo/ja."
+        ],
+        "year_basis": "Actual printed title page, not metadata date or preface date"
+      },
+      "empty_body_pages": [
+        {
+          "object": 91,
+          "observed_word_text_empty": true,
+          "count_as_translation_content": false,
+          "actual_printed_page": null,
+          "derived_printed_position": 80,
+          "printed_position_status": "inferred_from_adjacent_sequence_not_observed_on_empty_page",
+          "context": "Before PartI BookV",
+          "image_checked": false,
+          "interpretation": "Possible blank separator, but no claim that the scan image itself is blank. Preserve raw object and exclude it from English content counts.",
+          "adjacent_evidence": [
+            {
+              "object": 90,
+              "opening_ocr": "iv.  ii.  5.]  THE  SAMA  VEDA .  79\n4  Whether  thou  drink  the   Soma  by    Vishnu's  or   Trita\nAptya's  side,\nOr  with  the  Maruts,  Indra!  quaff  the  flowing    drops.\n5  Come,  priest,  and  of  the  savoury  juice    pour  forth  a\nyet  more  gladdening  draught  :\nSo  is  the  hero  praised  who  ever  prospers  us.\n6  Pour  out  the  drops    for    Indra;    let   him    drink    the\nmeath  of  Soma  juice  !\nHe  through  his    majesty    sends   forth  his    bounteous\no-ifts.\no\n7  Come,  sing  we  praise  to  Indra,  friends  !  the  hero  who\ndeserves  the  land,\nHim  who  with  none    to   aid    o'ercomes   all    tribes",
+              "closing_ocr": "  Jtim  who  maketh\nprayer  :   brahma^rite.     The  Rigveda  has   dharmakrite,    '  To    him   who\nmaketh  or  observeth  Law.'\n9  Rigveda  I.  84.  7.     Ascribed  to  Gotama.\n10  Rigveda  VIII.  24.  1,     Ascribed  to  Visvamanas."
+            },
+            {
+              "object": 92,
+              "opening_ocr": "BOOK  V.\nCHAPTER  I.\nDECADE   I-  Indra.  Adityas.\nINDRA,  this   might  of  thine  I  praise  most    highly  for\nthe  sacrifice\nThat  thou,    O  Lord  of    Power,  dost  slay  Vritra  with\nmight.\n2  For  thee  this  Soma  hath  been  pressed,    in  whose  wild\njoy  thou  madest  once\nSambara  Divodasa's  prey:  O  Indra,  drink  !\n3  Come  unto    us,     O  Indra,     dear,    still     conquering,\nunconcealable  !\nWide  as  a    mountain    spread  on  all    sides,     Lord  of\nheaven  !\n4  Joy,  mightiest    Indra,  that  perceives,     sprung    from\ndeep  Soma  draughts,  whereby\nThou    smitest  down  the    greedy  fiend, — that ",
+              "closing_ocr": ".   1.     Ascribed    to  Parvata.     Joy  :   madah  :  the\nrapturous  exhilaration  produced  in   Indra  by   drinking  the  Soma  juice,\nwhich  perceives  the  naeds  of   men  and  incites  him  to  action.     Greedy  :\nor  tusky.\n6"
+            }
+          ]
+        },
+        {
+          "object": 129,
+          "observed_word_text_empty": true,
+          "count_as_translation_content": false,
+          "actual_printed_page": null,
+          "derived_printed_position": 118,
+          "printed_position_status": "inferred_from_adjacent_sequence_not_observed_on_empty_page",
+          "context": "Before PartII BookI",
+          "image_checked": false,
+          "interpretation": "Possible blank separator, but no claim that the scan image itself is blank. Preserve raw object and exclude it from English content counts.",
+          "adjacent_evidence": [
+            {
+              "object": 128,
+              "opening_ocr": "vi.  ii.  4.]  THE  SAMAVEDA.  H7\n8  He  who  from  out  the   rocky   cavern    with    his    might\ntook  forth  the  red-refulgent  cows —\nThou    drewest  to  thyself  the  stall  of  kine  and  steeds  :\nburst  it,    brave  Lord,  like  one  in  mail ;    yea,    burst\nit,  O  brave  Lord,  like  one  in  mail!\n8  Stanza  6.  Ascribed  to  Rtjisvan  Bharadvaja.  The  red-refulgent\ncows  :  the  beams  of  light  which  shine  forth  when  the  rocky  cavern,  or\nstrong  prison  of  cloud,  has  been  thrown  open.  Instead  of  apt  yd  the\nRigveda  has  apyd,  watery,  dwelling  in  the  mist  and  vapours  of  the\nfirmament,  as  an  ",
+              "closing_ocr": "h  when  the  rocky  cavern,  or\nstrong  prison  of  cloud,  has  been  thrown  open.  Instead  of  apt  yd  the\nRigveda  has  apyd,  watery,  dwelling  in  the  mist  and  vapours  of  the\nfirmament,  as  an  additional  epithet  of  cows."
+            },
+            {
+              "object": 130,
+              "opening_ocr": "PART  II.\nBOOK  I.\nCHAPTER  I.\nOM.  Glory  to  the  Samaveda !  to  Lord  Ganesa  glory !  OM.\nI.  Soma  Pavamana.\nSING  forth   to   Ijidu,   O  ye  men,   to  him    who  now\nis  purified,\nFain  to  pay  worship  to  the  Gods  !\n2  Together    with    thy   pleasant  juice    the    Atharvans\nhave  commingled  milk,\nDivine,  God-loving,  for  the  God.\n3  Bring  health  to  cattle  with  thy  flow,    health   to  the\npeople,  health  to  steeds,\nHealth,  O  thou  King,  to  growing  plants  !\nII.  Soma  Pavamana.\nBRIGHT  are  these  Somas  blent  with  milk,    with    light\nthat  flashes  brilliantly,\nAnd  form  that  shouteth   all  aro",
+              "closing_ocr": "ng  .  the  usual  designation  of  Soma  iu  the  Brahmana.\nThe  triplet  is  taken   from    Rigveda  IX.    64.    28- — 30,   ascribed    to\nKasvapa.     The  metre  is  Ga}'atri.\n'1    Furm  :  kripd  :  stream,  according  to  Sajana."
+            }
+          ]
+        },
+        {
+          "object": 222,
+          "observed_word_text_empty": true,
+          "count_as_translation_content": false,
+          "actual_printed_page": null,
+          "derived_printed_position": null,
+          "printed_position_status": "unresolved_due_to_page_order_anomaly",
+          "context": "Within anomalous ordering between PartII BookV opening and its next page",
+          "image_checked": false,
+          "interpretation": "OCR-empty object in an anomalous sequence. Do not call it printed211. OBJECT221 already contains the BookV opening that contents assigns211, while OBJECT223 explicitly prints212. An out-of-sequence blank210 is a hypothesis only.",
+          "adjacent_evidence": [
+            {
+              "object": 221,
+              "opening_ocr": "BOOK  V.\nCHAPTER  I.\nI.  Soma  Pavamana.\nTHE  Maruts  with  their  troop  adorn  and  brighten,\neven  at  his  birth,  the  Sage,  the  lovely  infant.\nBy  songs  a  poet,  and  a  Sage  by  wisdom,  Soma  goes\nsinging  through  the  cleansing  filter.\n2  Light-winner,  Rishi-minded,  Rishi-maker,  hymned  in\na  thousand  hymns,  leader    of   sages,\nEager  to  gain  his  third  form,  mighty,  Soma  is,    like\nViraj,    resplendent   as  a  singer.\n3  Hawk  seated  in  the  press,    bird    wide-extended,    the\nbanner  seeking  kine  and  wielding  weapons,\nUniting  with  the  sea,  the  wave  of  waters,  the  mighty\ntells  his  fourth ",
+              "closing_ocr": "waters:  the  source  from  which  the  r;iin  comes.      His  fourth\nform  :  his  form  as  the  M  ion  which  is  also  called  Soma.  According  to\nSayana  the  region  of  the  moou  which  is  said  Lo  be  above  that  of  the\nsun."
+            },
+            {
+              "object": 223,
+              "opening_ocr": "212  THE   HYMNS   OF  [PART  IF.\nII.  Soma  Pavamana.\nOBEYING  Indra's  dear  desire  these  Soma  juices    have\nflowed  forth\nIncreasing  his  heroic  might.\n2  Laid  in  the  press  and  flowing  pure  to  Vavu  and    the\nAsvins,  may\nThese  give  us  great  heroic  strength.\n3  Soma,  as  thoti  art  purified,    incite  to  bounty    Indras\nheart,\nTo  seat  him  in  the  shrine   of   Gods  !\n4  The  ten  swift  fingers  deck  thee  forth  seven  ministers\nimpel  thee  on  :\nThe  sages  have  rejoiced    in    thee.\n5  When  through  the  filter  thou  art  poured   we    clothe\nthee  with  a  robe  of  milk\nTo  be  a  rapturous  feast",
+              "closing_ocr": "  '  or  '  sacrifice,'  instead\nof  dek'dndm.\n1     Thy  friend:  ludra.\n8  This  and  the  following  stanza  are  transposed  in  the  Higveda.\n9  Make  splendour   upon   the   earth  :  cover   the    earth    with  corn.' —\nSteveusoa."
+            }
+          ],
+          "additional_adjacent_evidence": {
+            "object": 220,
+            "opening_ocr": "iv  ii   .14]  THE  SAMAVBDA.  209\n2  Bring  what  thou  deemest  worth  the  wish,   O    Indra,\nthat  which  is  in  heaven  !\nSo  may  we  know  thee  as  thou  art,  a   giver  boundless\nin  thy  gifts  !\n3  Thy  lofty  spirit  famed  in  all  the    regions    as   appeas-\nable,—\nWith  this  thou  rendest  even  things  firm,  Stone-darter!\nso  to  win  thee  strength.\n3    In  all  the  regions  :  di-kshu  :    the    Rigveda    has    dittu,    '  willing    to\ngive,'  agreeing  with  manast  spirit-     Tnoti  rendssi  .  or  rend  tho"
+          }
+        },
+        {
+          "object": 251,
+          "observed_word_text_empty": true,
+          "count_as_translation_content": false,
+          "actual_printed_page": null,
+          "derived_printed_position": 240,
+          "printed_position_status": "inferred_from_adjacent_sequence_not_observed_on_empty_page",
+          "context": "Before PartII BookVI",
+          "image_checked": false,
+          "interpretation": "Possible blank separator, but no claim that the scan image itself is blank. Preserve raw object and exclude it from English content counts.",
+          "adjacent_evidence": [
+            {
+              "object": 250,
+              "opening_ocr": "v.  ii.  23.]  THE  SAM  AV  ED  A.  239\nXXIII.  Indra.\nTHE  singers  hymn  thee,  they  who  chant  the  psalm  of\npraise  are  lauding  thee.\nThe    Brahmans   have    exalted   thee,    O    Satakratu,\nlike  a  pole.\n2  When  thou  wast  climbing  ridge  from  ridge,  he  looked\nupon  the  toilsome  task:\nIndra  takes  notice  of  that  wish,  and  the  Ram  hastens\nwith  his  troop.\n3  Harness   thy    pair  of  strong  bay  steeds,  long-maned,\nwhose  bodies  fill  the  girths,\nAnd,    Indra,    Soma-drinker,   come    to   listen  to    our\nsongs  of  praise !\nRigveda  I.  10.  1  —  3.  The  Rishi  is  Madhuchchhandas.  The  metre\nis  ",
+              "closing_ocr": "emony.  The  Rigveda  has  the  verb  in  the  third  person  singular\ndruhat.  He  :  Indra.  The  Ram  :  the  vigorous  and  battle-loving  Indra.\nHis  troop  :  or  flock ;  the  Maruts  who  attend  him.  fastens  :  to  the\nsacrifice."
+            },
+            {
+              "object": 252,
+              "opening_ocr": "BOOK  VI.\nCHAPTER  I.\nI.  Agnl.\nA  GUI,  well  kindled  bring  the  Gods  for  him  who  offers\nholy  gifts ;\nAnd  worship  them,  pure  Hotar-priest !\n2  0  Sage,  Tanunapat,  present   our   sacrifice   to   Gods\nto-day,\nSweet  to  the  taste,  that  they  may   help  !\n3  Dear   Narasansa,    sweet    of  tongue,    presenter     of\noblations,  I\nInvoke  to  this  our  sacrifice.\n4  Agni,  on  thy  most  easy  car,  entreated,  hither  bring\nthe  Gods !\nManus-appointed  Priest  art  thou.\nKigveda  I.  13. 1—4.  The  Rishi  is  Medbatithi.  The  metre  is  Gayatri.\nThe  four  stanzas  are  taken  from  one  of  the  Apri  or  propitiatory  ",
+              "closing_ocr": "  amis-appointed  manurhitah  :   Man  us  or    Mauu  is   the  Man  par\nexcellence,  or  the  representative  man  and   father   of    the   human    race,\nregarded  as  the  first  institutor  of  sacrifices  and  religious  ceremonies."
+            }
+          ]
+        },
+        {
+          "object": 279,
+          "observed_word_text_empty": true,
+          "count_as_translation_content": false,
+          "actual_printed_page": null,
+          "derived_printed_position": 268,
+          "printed_position_status": "inferred_from_adjacent_sequence_not_observed_on_empty_page",
+          "context": "Before PartII BookVII",
+          "image_checked": false,
+          "interpretation": "Possible blank separator, but no claim that the scan image itself is blank. Preserve raw object and exclude it from English content counts.",
+          "adjacent_evidence": [
+            {
+              "object": 278,
+              "opening_ocr": "vi.iii.  18.]  THE  SAMA7EDA.  26^\nXVIII.  Tndra.\nAT  the  Trikadrukas  the  great  and  strong*1  enjoved  the\nbarley-brew.  With  Vishnu  did  he  drir.1:  the  pressed-\nout  Soma  juice,  even  as  he  would.\nThat  hath  so  heightened   him   the    great,    the    wide.\no\nto  do  his  mighty  work.     So  may   the  God   attend\nthe  God,  true  Indu  Indra  who  is  true  t\n2  Brought   forth    together   with   wisdom    and   potent\nstrength   thou   grewest   great  :    with   hero   deeds\nsubduing  the  malevolent,  most  swift  in  act ;\nGiving  prosperity  and  lovely  wealth  to  him  who.\npraiseth  thee.  So  may  the  God  ",
+              "closing_ocr": "orically  a  '  cloud,'\nsaid  by  Sayana  to  have  been  an  Asura  or  demon.  One  share  he  left ;\nto  be  divided  among  all  the  other  Gods.  Enlighten  u$ :  prachetaya  '.\nthe  word  is  wanting  in  the  text  of  the  Rigveda."
+            },
+            {
+              "object": 280,
+              "opening_ocr": "BOOK  VII.\nCHAPTER  I.\nI.  Indra.\nPRAISE,  even  as  he  is  known,  with  song  Indra  the\nguardian  of  the  kine,\nThe  Son  of  Truth,  Lord  of  the  brave  !\n2  Hither  have  his  bay  steeds  been  sent,  red  steeds  are\non  the  sacred  grass\nWhere  we  in  concert  sing  our  songs.\n3  For  Indra,  thunder-armed,    the   kine    have   yielded\nmingled  milk  and  meath,\nWhat  time  he  found  them  in  the  vault.\nII.  Indra,\nDRAW  near  unto   our   Indra  who  must  be  invoked\nin  every  fight !\nCome,  thou    most  mighty   Vritra-slayer,   meet  for\npraise,  come  to  libations  and  to  hymns,\n2  Thou  art  the  best  of  all ",
+              "closing_ocr": "  'on  the  herizon.'  'In  der  Neige, '\ni.  e.  dropping  downwards. — Benfey.\nRigveda  VIII.  79.  1,  2.     The  Rishis  are  Nrimedha  and  Purumedha.\nThe  metre  is  Pragatha.\n2  Lordly  in  thine  act :  or,  giving  lordly  powers."
+            }
+          ]
+        }
+      ],
+      "printed_page_overrides": {
+        "221": null
+      },
+      "printed_page_anomalies": [
+        {
+          "object": 221,
+          "actual_printed_numeral_detected": false,
+          "display_printed_page": null,
+          "contents_implied_page": 211,
+          "evidence": "OBJECT10 contents assigns PartII BookV to211. OBJECT221 contains that BookV opening, but no WORD token contains211. OBJECT220 explicitly prints209 and OBJECT223 explicitly prints212. OBJECT222 is OCR-empty.",
+          "rule": "Do not display the linear offset value210 for OBJECT221. Keep printed page null and retain the contents-derived211 as indirect evidence only.",
+          "possible_explanation": "A blank verso possibly corresponding to210 may be scanned out of sequence at222. No image comparison has confirmed that explanation."
+        }
+      ],
+      "source_id": "ia-griffith-samaveda-1907",
+      "reader_eligible": true,
+      "reader_translation_records": 333
+    },
+    {
+      "item": "textswhiteyajur01grifgoog",
+      "source_url": "https://archive.org/details/textswhiteyajur01grifgoog",
+      "xml_file": "corpus/vendor/internet-archive/textswhiteyajur01grifgoog/textswhiteyajur01grifgoog_djvu.xml",
+      "xml_sha256": "cf320b62355f82e3d8d9a32865cb2e5048db97a0f07110a89f900ada9154b243",
+      "expected_pages": 377,
+      "actual_printed_title": "The Texts of the White Yajurveda. Translated with a Popular Commentary by Ralph T. H. Griffith",
+      "actual_printed_year": 1899,
+      "edition": "Title page does not state a numbered edition",
+      "extent": "Books I–XL. Translation body through printed page 308, followed by standalone excursus on pages 309–310.",
+      "recommended_import_mode": "page_source_view_with_explicit_edition_omissions",
+      "canonical_verse_alignment_established": false,
+      "human_reading_or_expert_review_count_added": 0,
+      "ranges": [
+        {
+          "id": "front",
+          "classification": "ancillary",
+          "subtype": "front_matter",
+          "start": 0,
+          "end": 26,
+          "end_exclusive": 27,
+          "page_count": 27,
+          "printed_pages": "unnumbered and roman preliminary pages",
+          "opening_object": 0,
+          "opening_markers": [
+            "Go ogle",
+            "This is a digital copy of a book that was preserved for generations on Hbrary shelves before it was carefully scanned by Google as part of a project",
+            "to make the world's books discoverable online.",
+            "It has survived long enough for the copyright to expire and the book to enter the public domain. A public domain book is one that was never subject"
+          ]
+        },
+        {
+          "id": "translation",
+          "classification": "translation",
+          "subtype": "translation_with_translator_commentary",
+          "start": 27,
+          "end": 334,
+          "end_exclusive": 335,
+          "page_count": 308,
+          "printed_pages": "1–308",
+          "opening_object": 27,
+          "opening_markers": [
+            "THE TEXTS OF THE WHITE YAJURVEDA",
+            "OR vAjasaneya-samhitA.",
+            "BOOK THE FIRST.",
+            "Thbe for food. Tbee for vigour. Ye are breezes."
+          ],
+          "ocr_empty_object_indexes": [],
+          "nonempty_ocr_object_count": 308,
+          "counting_rule": "This inclusive range describes edition-body extent. Exclude ocr_empty_object_indexes from translation-content records and counts, retaining the raw objects and audit."
+        },
+        {
+          "id": "excursus",
+          "classification": "ancillary",
+          "subtype": "standalone_excursus_on_isopanishad",
+          "start": 335,
+          "end": 336,
+          "end_exclusive": 337,
+          "page_count": 2,
+          "printed_pages": "309–310",
+          "opening_object": 335,
+          "opening_markers": [
+            "The chief .p^rjddx is contained io verse 12 t^hich dfeclares thai igtibrawce",
+            "layidyA) leads to blind darkness, and knowledge (vidyft) to darkness blinder",
+            "BtiU. 9 1 9 .nkara explains vidyA to mean knowledge of theinferior Deities",
+            "and not thf knowledge of the Supreme Brahma. For. according t« him. the"
+          ]
+        },
+        {
+          "id": "verse-index",
+          "classification": "ancillary",
+          "subtype": "index_of_rigveda_and_atharvaveda_verses",
+          "start": 337,
+          "end": 342,
+          "end_exclusive": 343,
+          "page_count": 6,
+          "printed_pages": "311–316",
+          "opening_object": 337,
+          "opening_markers": [
+            "I.— INDEX OF HYMNS AND VERSES TAKEN FROM,",
+            "TflE RIGVEDA AND THE ATHARVA-VEDA.",
+            "RIGVEDA.",
+            "BOOK I."
+          ]
+        },
+        {
+          "id": "name-index",
+          "classification": "ancillary",
+          "subtype": "index_of_names",
+          "start": 343,
+          "end": 370,
+          "end_exclusive": 371,
+          "page_count": 28,
+          "printed_pages": "317–344",
+          "opening_object": 343,
+          "opening_markers": [
+            "II.—INDEX OF NAMES, ETC.",
+            "JLbhtsheka, AspeiBion,",
+            "Oon8jBcniUonj(>f a King,",
+            "page 79."
+          ]
+        },
+        {
+          "id": "corrigenda",
+          "classification": "ancillary",
+          "subtype": "corrigenda",
+          "start": 371,
+          "end": 371,
+          "end_exclusive": 372,
+          "page_count": 1,
+          "printed_pages": "345",
+          "opening_object": 371,
+          "opening_markers": [
+            "CORRIGENDA.",
+            "3 line 5 read liarms for harm",
+            "17 » 15 of notes read Sky/ for Shf",
+            "23 » 11 react merchandise /ormerchandize"
+          ]
+        },
+        {
+          "id": "trailing",
+          "classification": "ancillary",
+          "subtype": "trailing_and_library_matter",
+          "start": 372,
+          "end": 376,
+          "end_exclusive": 377,
+          "page_count": 5,
+          "printed_pages": "unnumbered",
+          "opening_object": 372,
+          "opening_markers": [
+            "8 7 SB'",
+            "y Google",
+            "Digitized by V"
+          ]
+        }
+      ],
+      "material_omissions": [
+        {
+          "kind": "translator_omission",
+          "passages": [
+            "VS 23.20–31"
+          ],
+          "object": 239,
+          "printed_page": 213,
+          "evidence": "After verse 19, the main text jumps to verse 32. Footnote 20 says that this and the following nine stanzas are not reproducible even in a learned European language, and that stanzas 30–31 would be unintelligible without them.",
+          "replacement_in_this_edition": "No replacement Latin appendix identified. The back matter consists of indexes and corrigenda.",
+          "coverage_consequence": "This edition cannot establish complete English rendering of White Yajurveda."
+        }
+      ],
+      "notes": [
+        "Title page at OBJECT 7 prints 1899. Preface at OBJECT 26 is dated May 1899.",
+        "Preface says the translation follows Weber’s edition containing the Mādhyandina and Kāṇva recensions. This does not establish a complete Kāṇva translation. OBJECT 334 explicitly distinguishes its seventeen-verse Mādhyandina Book XL sequence from the eighteen-verse Kāṇva sequence and gives a Kāṇva-only verse in a note.",
+        "OBJECT 334 combines Book XL verses 16–17, their notes, and the beginning of Pramadā Dāsa Mitra’s excursus. Keep the whole source page intact. OBJECTS 335–336 continue only the excursus.",
+        "Translator uses abbreviated repeated-text references such as as in or repeated from. Do not expand them into text or count the resulting page count as a complete continuous verse translation."
+      ],
+      "audited_xml_filename": "textswhiteyajur01grifgoog_djvu.xml",
+      "source_xml_url": "https://archive.org/download/textswhiteyajur01grifgoog/textswhiteyajur01grifgoog_djvu.xml",
+      "xml_bytes": 8408139,
+      "xml_md5": "e407502f33f13dc9f0a5d08ca24499ca",
+      "archive_file_record": {
+        "name": "textswhiteyajur01grifgoog_djvu.xml",
+        "source": "derivative",
+        "format": "Djvu XML",
+        "original": "textswhiteyajur01grifgoog_abbyy.gz",
+        "mtime": "1397068238",
+        "size": "8408139",
+        "md5": "e407502f33f13dc9f0a5d08ca24499ca",
+        "crc32": "32e1fd0d",
+        "sha1": "9f0edccea447a74774849bb46e7202b57b8996dd"
+      },
+      "archive_file_size_and_md5_match": true,
+      "metadata_evidence": {
+        "capture_url": "https://archive.org/metadata/textswhiteyajur01grifgoog",
+        "selected_catalogue_fields": {
+          "identifier": "textswhiteyajur01grifgoog",
+          "title": "The texts of the white Yajurveda",
+          "creator": "Ralph Thomas Hotchkin Griffith",
+          "date": "1899",
+          "publisher": "E.J. Lazarus and co., 1899",
+          "description": "Book digitized by Google from the library of Harvard University and uploaded to the Internet Archive by user tpb.",
+          "language": "English",
+          "source": "http://books.google.com/books?id=ctsoAAAAYAAJ&oe=UTF-8",
+          "scanner": "google",
+          "collection": "americana"
+        },
+        "captured_files": [
+          {
+            "filename": "metadata.json",
+            "bytes": 5453,
+            "sha256": "3565fc17115a641d85f9e5c20aa60e4d6f98d1e92c361f89c8fadbb941c26bc1",
+            "source_url": "https://archive.org/metadata/textswhiteyajur01grifgoog"
+          },
+          {
+            "filename": "textswhiteyajur01grifgoog_meta.xml",
+            "bytes": 1495,
+            "sha256": "09f5be12038a0d72f00e47b42f51cd080143b09addf45ac8ce0a453bc50862f5",
+            "source_url": "https://archive.org/download/textswhiteyajur01grifgoog/textswhiteyajur01grifgoog_meta.xml"
+          },
+          {
+            "filename": "textswhiteyajur01grifgoog_scandata.xml",
+            "bytes": 113228,
+            "sha256": "3857c63b1c19f75573aa86adedaed0e7ec11199d9bea15b8b4fcb9beeebfcccb",
+            "source_url": "https://archive.org/download/textswhiteyajur01grifgoog/textswhiteyajur01grifgoog_scandata.xml"
+          }
+        ]
+      },
+      "selection_status": "reader_nonempty_ocr_views",
+      "printed_identity_evidence": {
+        "title_object": 7,
+        "title_ocr_lines": [
+          "THE TEXTS OP",
+          "^^THE WHITE YAJURVEDiVy",
+          "TRANSLATED WITH A POPULAR COMMENTARY",
+          "BY",
+          "RALPH T. H. GRIFFITH, M.A., CLE.",
+          "F0RM8BLT PBIKCIPAL OF BENARBS COLLEGE, AND SOMETIME",
+          "DIBECTOR OF PUBLIC INSTRUCTION, NORTH-WEST PROVINCES",
+          "AND OUDH,",
+          "BEXARES :",
+          "PBINTBD AND PUBLISHED BY E. J. LAZARUS AND CO^",
+          "1899.",
+          "All rights reserved.",
+          "Digitized by Google"
+        ],
+        "year_basis": "Actual printed title page, not metadata date or preface date"
+      },
+      "empty_body_pages": [],
+      "source_id": "ia-griffith-white-yajurveda-1899",
+      "reader_eligible": true,
+      "reader_translation_records": 308
+    },
+    {
+      "item": "in.ernet.dli.2015.90137",
+      "source_url": "https://archive.org/details/in.ernet.dli.2015.90137",
+      "xml_file": "corpus/vendor/internet-archive/in.ernet.dli.2015.90137/2015.90137.The-Veda-Of-The-Black-Yajus-School-Entitled-Taittiriya-Sanhita-Part-I_djvu.xml",
+      "xml_sha256": "19674e5ae10bae089852e98f9c2b47f48c0b23ef48c1870876f8a2786a6357e4",
+      "expected_pages": 471,
+      "actual_printed_title": "The Veda of the Black Yajus School, entitled Taittiriya Sanhita. Part 1: Kandas I–III. Translated from the Original Sanskrit Prose and Verse by Arthur Berriedale Keith",
+      "actual_printed_year": 1914,
+      "edition": "First edition, Harvard Oriental Series XVIII",
+      "extent": "Kāṇḍas I–III, TS i.1.1 through iii.5.11, printed pages 1–288.",
+      "recommended_import_mode": "page_source_view_with_ocr_label",
+      "canonical_verse_alignment_established": false,
+      "human_reading_or_expert_review_count_added": 0,
+      "ranges": [
+        {
+          "id": "front",
+          "classification": "ancillary",
+          "subtype": "front_matter_contents_and_scholarly_introduction",
+          "start": 0,
+          "end": 178,
+          "end_exclusive": 179,
+          "page_count": 179,
+          "printed_pages": "unnumbered and roman introduction through clxxv, followed by OCR-empty page",
+          "opening_object": 1,
+          "opening_markers": [
+            "NIVERS",
+            ".IBRARY",
+            "OU  148819",
+            "UNIVER"
+          ]
+        },
+        {
+          "id": "translation",
+          "classification": "translation",
+          "subtype": "translation_with_translator_commentary",
+          "start": 179,
+          "end": 466,
+          "end_exclusive": 467,
+          "page_count": 288,
+          "printed_pages": "1–288",
+          "opening_object": 179,
+          "opening_markers": [
+            "KAl^DA  I",
+            "PRAPATHAKA  I",
+            "The  New  and  Full  Moon  Sacrijkes",
+            "i.  1.  1.  a For^  food  thee,  for  strength  thee  I*"
+          ],
+          "ocr_empty_object_indexes": [],
+          "nonempty_ocr_object_count": 288,
+          "counting_rule": "This inclusive range describes edition-body extent. Exclude ocr_empty_object_indexes from translation-content records and counts, retaining the raw objects and audit."
+        },
+        {
+          "id": "trailing",
+          "classification": "ancillary",
+          "subtype": "trailing_ocr_empty_pages",
+          "start": 467,
+          "end": 470,
+          "end_exclusive": 471,
+          "page_count": 4,
+          "printed_pages": "unnumbered",
+          "opening_object": null,
+          "opening_markers": []
+        }
+      ],
+      "material_omissions": [],
+      "notes": [
+        "OBJECT 5 identifies Harvard Oriental Series Volume Eighteen. OBJECT 7 title prints Part 1: Kandas I–III and 1914. OBJECT 8 explicitly identifies First edition, 1914.",
+        "Opening body at OBJECT 179 is Kāṇḍa I, Prapāṭhaka I, TS i.1.1, For food thee, for strength thee. End at OBJECT 466 contains the end of iii.5.11 and its footnotes.",
+        "The introduction contents cover the complete work including Parts I and II. Do not mistake those contents headings for translation coverage in this volume.",
+        "No separate Latin/omission appendix was found in this volume. References to omitted passages in source discussions generally concern Sanskrit editions, ritual ordering or other recensions, not automatically this translator’s omissions."
+      ],
+      "audited_xml_filename": "2015.90137.The-Veda-Of-The-Black-Yajus-School-Entitled-Taittiriya-Sanhita-Part-I_djvu.xml",
+      "source_xml_url": "https://archive.org/download/in.ernet.dli.2015.90137/2015.90137.The-Veda-Of-The-Black-Yajus-School-Entitled-Taittiriya-Sanhita-Part-I_djvu.xml",
+      "xml_bytes": 19236367,
+      "xml_md5": "cee51e448419870ea0b81ed9488cc6be",
+      "archive_file_record": {
+        "name": "2015.90137.The-Veda-Of-The-Black-Yajus-School-Entitled-Taittiriya-Sanhita-Part-I_djvu.xml",
+        "source": "derivative",
+        "format": "Djvu XML",
+        "original": "2015.90137.The-Veda-Of-The-Black-Yajus-School-Entitled-Taittiriya-Sanhita-Part-I_hocr.html",
+        "mtime": "1759812351",
+        "size": "19236367",
+        "md5": "cee51e448419870ea0b81ed9488cc6be",
+        "crc32": "35e2e219",
+        "sha1": "eec6b299eacd90febd0da249625a6e16561132d3"
+      },
+      "archive_file_size_and_md5_match": true,
+      "metadata_evidence": {
+        "capture_url": "https://archive.org/metadata/in.ernet.dli.2015.90137",
+        "selected_catalogue_fields": {
+          "identifier": "in.ernet.dli.2015.90137",
+          "title": "The Veda Of The Black Yajus School Entitled Taittiriya Sanhita Part I",
+          "creator": "Keith, Arthur Berriedale Keith",
+          "date": "1914",
+          "description": "<p><b>Book Source:</b> <a href=\"http://www.new.dli.ernet.in/handle/2015/90137\" rel=\"ugc nofollow\">Digital Library of India Item 2015.90137</a></p><p>dc.contributor.author: Keith, Arthur Berriedale Keith<br />dc.date.accessioned: 2015-06-30T21:38:05Z<br />dc.date.available: 2015-06-30T21:38:05Z<br />dc.date.digitalpublicationdate: 2006-01-31<br />dc.date.citation: 1914<br />dc.identifier.barcode: 148819<br />dc.identifier.origpath: /data7/upload/0175/124<br />dc.identifier.copyno: 1<br />dc.identifier.uri: http://www.new.dli.ernet.in/handle/2015/90137<br />dc.description.scannerno: 1<br />dc.description.scanningcentre: RMSC, IIIT-H<br />dc.description.main: 1<br />dc.description.tagged: 0<br />dc.description.totalpages: 471<br />dc.format.mimetype: application/pdf<br />dc.language.iso: English<br />dc.publisher.digitalrepublisher: Digital Library Of India<br />dc.publisher: Cambridge University Press<br />dc.rights: Not Available<br />dc.source.library: Osmania University<br />dc.subject.classification: Religion. Theology<br />dc.subject.classification: Religions Of The Indian Subcontinent<br />dc.subject.classification: Hinduism Narrowly<br />dc.title: The Veda Of The Black Yajus School Entitled Taittiriya Sanhita Part I<br /></p>",
+          "language": "eng",
+          "scanner": "Internet Archive Python library 1.1.0",
+          "collection": [
+            "digitallibraryindia",
+            "JaiGyan"
+          ]
+        },
+        "captured_files": [
+          {
+            "filename": "metadata.json",
+            "bytes": 10388,
+            "sha256": "9bd1031a0424800ce635b318d93ebdafdd872b2b6a23f0144354ff1746600801",
+            "source_url": "https://archive.org/metadata/in.ernet.dli.2015.90137"
+          },
+          {
+            "filename": "in.ernet.dli.2015.90137_meta.xml",
+            "bytes": 2667,
+            "sha256": "37b97442e2b04e7ac22225d841ff82690ca5af9108dcdf28d1caf3d7986ee46a",
+            "source_url": "https://archive.org/download/in.ernet.dli.2015.90137/in.ernet.dli.2015.90137_meta.xml"
+          },
+          {
+            "filename": "2015.90137.The-Veda-Of-The-Black-Yajus-School-Entitled-Taittiriya-Sanhita-Part-I_scandata.xml",
+            "bytes": 147817,
+            "sha256": "50bd24a2e2484f6e4b7b8a0ed411531358de054ebea86d38b2f98dd7fc653820",
+            "source_url": "https://archive.org/download/in.ernet.dli.2015.90137/2015.90137.The-Veda-Of-The-Black-Yajus-School-Entitled-Taittiriya-Sanhita-Part-I_scandata.xml"
+          }
+        ]
+      },
+      "selection_status": "reader_nonempty_ocr_views",
+      "printed_identity_evidence": {
+        "title_object": 7,
+        "title_ocr_lines": [
+          "THE  VEDA  OF  THE",
+          "BLACK  YAJU8  SCHOOL",
+          "entitle^",
+          "TAITTIRIYA  SANHITA",
+          "PART  1:  KA^TDAS  I-III",
+          "TRANSLATED  FROM  THE  ORIGINAL  SANSKRIT",
+          "PROSE  AND  VERSE",
+          "BY",
+          "ARTHUR  BERRIED  ALE  KEITH,  D.C.L.,  D.Litt.",
+          "OF  THE  INNER  TEMPLE,  BARRISTEB-AT-LAW,  AND  OF",
+          "HIS  MAJESTY’S  COLONIAL  OFFICE",
+          "SOMETIME  ACTING  PROFESSOR  OF  SANSKRIT  AT  THE  UNIVERSITY  OF  OXFORD",
+          "AUTHOR  OF  * RESPONSIBLE  GOVERNMENT  IN  THE  DOMINIONS  '",
+          "CAMBRIDGE,  MASSACHUSETTS",
+          "Ilbc  1>amrb  tRnivereit?  press",
+          "1914"
+        ],
+        "year_basis": "Actual printed title page, not metadata date or preface date"
+      },
+      "empty_body_pages": [],
+      "source_id": "ia-keith-taittiriya-1914-v1",
+      "reader_eligible": true,
+      "reader_translation_records": 288
+    },
+    {
+      "item": "in.gov.ignca.23764",
+      "source_url": "https://archive.org/details/in.gov.ignca.23764",
+      "xml_file": "corpus/vendor/internet-archive/in.gov.ignca.23764/23764_djvu.xml",
+      "xml_sha256": "5d8546e1f5bb6a3a08d4f8ba4a4f19ae8209f7c761684ea22b743dc65830c28c",
+      "expected_pages": 384,
+      "actual_printed_title": "The Veda of the Black Yajus School, entitled Taittiriya Sanhita. Part 2: Kandas IV–VII. Translated from the Original Sanskrit Prose and Verse by Arthur Berriedale Keith",
+      "actual_printed_year": 1914,
+      "edition": "First edition, Harvard Oriental Series XIX",
+      "extent": "Kāṇḍas IV–VII, TS iv.1.1 through vii.5.25, printed pages 289–637.",
+      "recommended_import_mode": "page_source_view_with_severe_ocr_and_unresolved_omission_flags",
+      "canonical_verse_alignment_established": false,
+      "human_reading_or_expert_review_count_added": 0,
+      "ranges": [
+        {
+          "id": "front",
+          "classification": "ancillary",
+          "subtype": "front_matter",
+          "start": 0,
+          "end": 6,
+          "end_exclusive": 7,
+          "page_count": 7,
+          "printed_pages": "unnumbered",
+          "opening_object": 0,
+          "opening_markers": [
+            "- OOVEBNMBNT OF INDIA",
+            "ASCH/COLOGICAL SURVEY OF INDIA",
+            "CENTRAL",
+            "ARCHiEOLOGICAL"
+          ]
+        },
+        {
+          "id": "translation",
+          "classification": "translation",
+          "subtype": "translation_with_translator_commentary",
+          "start": 7,
+          "end": 355,
+          "end_exclusive": 356,
+          "page_count": 349,
+          "printed_pages": "289–637",
+          "opening_object": 7,
+          "opening_markers": [
+            "KANPA IV",
+            "Th£ Pujjtg of the Fish Altar",
+            "PRAPATHAKA I",
+            "The Flactnff of the Fire in ihe Fire-pan"
+          ],
+          "ocr_empty_object_indexes": [],
+          "nonempty_ocr_object_count": 349,
+          "counting_rule": "This inclusive range describes edition-body extent. Exclude ocr_empty_object_indexes from translation-content records and counts, retaining the raw objects and audit."
+        },
+        {
+          "id": "blank-638",
+          "classification": "ancillary",
+          "subtype": "ocr_empty_page",
+          "start": 356,
+          "end": 356,
+          "end_exclusive": 357,
+          "page_count": 1,
+          "printed_pages": "638, inferred position",
+          "opening_object": null,
+          "opening_markers": []
+        },
+        {
+          "id": "general-index",
+          "classification": "ancillary",
+          "subtype": "general_index",
+          "start": 357,
+          "end": 371,
+          "end_exclusive": 372,
+          "page_count": 15,
+          "printed_pages": "639–653",
+          "opening_object": 357,
+          "opening_markers": [
+            "GENERAL INDEX",
+            "AbbmriAtLoD af double Mucnonut, xnriL",
+            "Abent^ lEtijC, jl. S,",
+            "AbfaibbQf a ibruw^ 3^^"
+          ]
+        },
+        {
+          "id": "sanskrit-index",
+          "classification": "ancillary",
+          "subtype": "sanskrit_index",
+          "start": 372,
+          "end": 376,
+          "end_exclusive": 377,
+          "page_count": 5,
+          "printed_pages": "654–658",
+          "opening_object": 372,
+          "opening_markers": [
+            "SANSKRIT INDEX",
+            "ell.",
+            "«^ifc«Tn44iV cxLil.",
+            "1-"
+          ]
+        },
+        {
+          "id": "publisher-catalogue",
+          "classification": "ancillary",
+          "subtype": "harvard_oriental_series_catalogue",
+          "start": 377,
+          "end": 379,
+          "end_exclusive": 380,
+          "page_count": 3,
+          "printed_pages": "unnumbered",
+          "opening_object": 377,
+          "opening_markers": [
+            "HARVARD ORIENTAL SERIRa",
+            "Hnr^r^ Oriontal a^rlM, Edited, wttli the eoOpeiaticni of Titrioa* icbol&n, by",
+            "Chabi-es Rockweh Lakmas, A.B, and LLB. (TTalfi). LL.K. (Abeideea), Woles",
+            "Piofonor of Saiukril at Hoinud Unirardtj; Hononwy Member of the AMatie Society"
+          ]
+        },
+        {
+          "id": "trailing",
+          "classification": "ancillary",
+          "subtype": "trailing_ocr_empty_pages_and_library_matter",
+          "start": 380,
+          "end": 383,
+          "end_exclusive": 384,
+          "page_count": 4,
+          "printed_pages": "unnumbered",
+          "opening_object": 383,
+          "opening_markers": [
+            "C*DtMl Archaeologicftl Ltbrarf*",
+            "NEW DELHI.",
+            "Call No.",
+            "Author— ^ * 6* 1"
+          ]
+        }
+      ],
+      "material_omissions": [
+        {
+          "kind": "unresolved_translation_or_ocr_omission",
+          "passages": [
+            "TS vii.4.19, apparent gaps after subpart c and after subpart l"
+          ],
+          "objects": [
+            333,
+            334
+          ],
+          "printed_pages": [
+            615,
+            616
+          ],
+          "evidence": "OBJECT 333 ends the main-text portion at subpart c. OBJECT 334 begins at subpart l and then proceeds to q, while notes refer to other intervening subparts.",
+          "verification_limit": "Actual scan images were not checked in this pass. Do not decide solely from OCR whether the missing subparts are printed omission, OCR loss, or typographical layout failure.",
+          "coverage_consequence": "Do not assert all passages are present in English. Preserve raw witness and this exact unresolved flag."
+        }
+      ],
+      "notes": [
+        "OBJECT 3 identifies Harvard Oriental Series Volume Nineteen. OBJECT 5 title prints Part 2: Kandas IV–VII and 1914. OBJECT 6 identifies First edition, 1914.",
+        "Opening body at OBJECT 7 is Kāṇḍa IV, Prapāṭhaka I, TS iv.1.1. Ending OBJECTS 354–355 contain vii.5.25, the horse described as the universe.",
+        "OCR is severely corrupted throughout this witness. Preserve the exact OCR and page positions, label it uncorrected, and do not treat spelling or failed heading recognition as verified source readings.",
+        "No separate Latin/omission appendix found. All trailing pages are indices, publisher catalogue or other ancillary material."
+      ],
+      "audited_xml_filename": "23764_djvu.xml",
+      "source_xml_url": "https://archive.org/download/in.gov.ignca.23764/23764_djvu.xml",
+      "xml_bytes": 14445881,
+      "xml_md5": "3b51484ed1afb7fb1b7067218ed6689d",
+      "archive_file_record": {
+        "name": "23764_djvu.xml",
+        "source": "derivative",
+        "format": "Djvu XML",
+        "original": "23764_abbyy.gz",
+        "mtime": "1604615769",
+        "size": "14445881",
+        "md5": "3b51484ed1afb7fb1b7067218ed6689d",
+        "crc32": "55ebeac0",
+        "sha1": "782750958c8b6c405ac002d67743f00d271e0948"
+      },
+      "archive_file_size_and_md5_match": true,
+      "metadata_evidence": {
+        "capture_url": "https://archive.org/metadata/in.gov.ignca.23764",
+        "selected_catalogue_fields": {
+          "identifier": "in.gov.ignca.23764",
+          "title": "Veda of the black yajus school pt.4-7",
+          "creator": "Keith, Arthur Berriedaled ",
+          "date": "1914",
+          "description": "<p>From the <a href=\"http://ignca.gov.in/divisionss/asi-books/\" rel=\"ugc nofollow\">collection of the esteemed Archaeological Survey of India</a> as maintained at the Indira Gandhi National Centre for the Arts.</p><p>Place of publication of this book: England</p>",
+          "language": "English",
+          "scanner": "Internet Archive Python library 1.9.5",
+          "collection": [
+            "digitallibraryindia",
+            "JaiGyan"
+          ]
+        },
+        "captured_files": [
+          {
+            "filename": "metadata.json",
+            "bytes": 4729,
+            "sha256": "f53c4b9a5c756723ab129e776bfb833a1b621145c86bbb98370710532d7e4593",
+            "source_url": "https://archive.org/metadata/in.gov.ignca.23764"
+          },
+          {
+            "filename": "in.gov.ignca.23764_meta.xml",
+            "bytes": 1278,
+            "sha256": "3435bf86e0d8023a1841ac4c96971108b60d614beeacad095123cffbc7103ac5",
+            "source_url": "https://archive.org/download/in.gov.ignca.23764/in.gov.ignca.23764_meta.xml"
+          },
+          {
+            "filename": "23764_scandata.xml",
+            "bytes": 128166,
+            "sha256": "80070b1a097cd33f8c57d2ec69cd21db03eb6c92abfee3e567300d6386c2957c",
+            "source_url": "https://archive.org/download/in.gov.ignca.23764/23764_scandata.xml"
+          }
+        ]
+      },
+      "selection_status": "reader_nonempty_ocr_views",
+      "printed_identity_evidence": {
+        "title_object": 5,
+        "title_ocr_lines": [
+          "THE VEDA OF THE",
+          "BLACK YAJUS SCHOOL",
+          "entfact)",
+          "TAITTIRIYA SANHITA^ tf^",
+          "PART 2: KA]srp AS IV-VH",
+          "tbanslated from the original sanskr^",
+          "PROSE AND VERSE",
+          "BY",
+          "ARTHUR BERRIED ALE KEITH, aaL.,D.LiTT.",
+          "OF THB ixxKfc bA awsryjt-AT-tAtr, Aim or",
+          "His MAJESTY'S COUMGAL OFFICE",
+          "MiVETIltfi ACTJHB 0»' SAKsEUT AT TH» USIVESSITY OF OSMMI",
+          "AUTHOR OF * RERFONSULE GOVSRKMKKT IK TII£ DOHIKIOK^'",
+          "237 G 4 .",
+          "Soo‘ 2 V 2 ^",
+          "\"1^",
+          "CAMBRIDGE, MASSACHUSETTS",
+          "(Ebe fcarmb IHniiPcrsit^ I^rcee",
+          "1914"
+        ],
+        "year_basis": "Actual printed title page, not metadata date or preface date"
+      },
+      "empty_body_pages": [],
+      "source_id": "ia-keith-taittiriya-1914-v2",
+      "reader_eligible": true,
+      "reader_translation_records": 349
+    },
+    {
+      "item": "in.ernet.dli.2015.501810",
+      "source_url": "https://archive.org/details/in.ernet.dli.2015.501810",
+      "xml_file": "corpus/vendor/internet-archive/in.ernet.dli.2015.501810/2015.501810.The-Hymns_djvu.xml",
+      "xml_sha256": "8fec3a53ac330ad914437aa585aebc5dc50241a2890190f10246b956a1768829",
+      "expected_pages": 514,
+      "actual_printed_title": "The Hymns of the Atharva-Veda. Translated with a Popular Commentary by Ralph T. H. Griffith. Vol. II",
+      "actual_printed_year": 1896,
+      "edition": "Volume II, no numbered edition stated on title page",
+      "extent": "Books X–XX. Includes Kuntāpa section in Book XX and Latin rendering of selected omissions.",
+      "recommended_import_mode": "page_source_view_with_latin_omission_appendix",
+      "canonical_verse_alignment_established": false,
+      "human_reading_or_expert_review_count_added": 0,
+      "ranges": [
+        {
+          "id": "front",
+          "classification": "ancillary",
+          "subtype": "front_matter",
+          "start": 0,
+          "end": 8,
+          "end_exclusive": 9,
+          "page_count": 9,
+          "printed_pages": "unnumbered",
+          "opening_object": 4,
+          "opening_markers": [
+            "BY THE SAME AUTHOR.",
+            "THE HYMNS OV THE RIGVEDA, 2nd Edition,",
+            "wth some corrections and other improvements in",
+            "text and comnientary, of the original four volume"
+          ]
+        },
+        {
+          "id": "translation",
+          "classification": "translation",
+          "subtype": "translation_with_translator_commentary",
+          "start": 9,
+          "end": 459,
+          "end_exclusive": 460,
+          "page_count": 451,
+          "printed_pages": "1–451",
+          "opening_object": 9,
+          "opening_markers": [
+            "THE",
+            "HYMNS OF THE ATHAHyA-VEDA.",
+            "BOOK THE TENTH.",
+            "HYMN I."
+          ],
+          "ocr_empty_object_indexes": [
+            100,
+            140,
+            192,
+            208,
+            222
+          ],
+          "nonempty_ocr_object_count": 446,
+          "counting_rule": "This inclusive range describes edition-body extent. Exclude ocr_empty_object_indexes from translation-content records and counts, retaining the raw objects and audit."
+        },
+        {
+          "id": "blank-452",
+          "classification": "ancillary",
+          "subtype": "ocr_empty_page",
+          "start": 460,
+          "end": 460,
+          "end_exclusive": 461,
+          "page_count": 1,
+          "printed_pages": "452, inferred position",
+          "opening_object": null,
+          "opening_markers": []
+        },
+        {
+          "id": "appendix-front",
+          "classification": "ancillary",
+          "subtype": "appendix_title_and_blank",
+          "start": 461,
+          "end": 462,
+          "end_exclusive": 463,
+          "page_count": 2,
+          "printed_pages": "453–454, inferred positions",
+          "opening_object": 461,
+          "opening_markers": [
+            "APPENDICES.",
+            "I. Latin version of passages omitted in the English",
+            "Translation.",
+            "TI. Index of Hymns."
+          ]
+        },
+        {
+          "id": "latin-omissions",
+          "classification": "omission_appendix",
+          "subtype": "latin_translation_of_omitted_verses_with_notes",
+          "start": 463,
+          "end": 465,
+          "end_exclusive": 466,
+          "page_count": 3,
+          "printed_pages": "455–457",
+          "opening_object": 463,
+          "opening_markers": [
+            "I. APPENDIX.",
+            "LATIN TRANSLATION OF OMITTED",
+            "VERSES. *",
+            "Book XX. 126. 16, 17."
+          ]
+        },
+        {
+          "id": "blank-458",
+          "classification": "ancillary",
+          "subtype": "ocr_empty_page",
+          "start": 466,
+          "end": 466,
+          "end_exclusive": 467,
+          "page_count": 1,
+          "printed_pages": "458, inferred position",
+          "opening_object": null,
+          "opening_markers": []
+        },
+        {
+          "id": "hymn-index",
+          "classification": "ancillary",
+          "subtype": "index_of_hymns",
+          "start": 467,
+          "end": 472,
+          "end_exclusive": 473,
+          "page_count": 6,
+          "printed_pages": "459–464",
+          "opening_object": 467,
+          "opening_markers": [
+            "II. INDEX OF HYMNS.",
+            "HTlfiN.",
+            "1",
+            "2"
+          ]
+        },
+        {
+          "id": "rigveda-list",
+          "classification": "ancillary",
+          "subtype": "list_of_rigveda_hymns_and_verses_reproduced",
+          "start": 473,
+          "end": 477,
+          "end_exclusive": 478,
+          "page_count": 5,
+          "printed_pages": "465–469",
+          "opening_object": 473,
+          "opening_markers": [
+            "III. GENERAL LIST OF RIGVEDA HYMNS",
+            "AND VERSES REPRODUCED, WITH OR WITHOUT ’",
+            "VARIATIONS, IN THE ATHARVA-VEDA.",
+            "VOL. I. ^"
+          ]
+        },
+        {
+          "id": "blank-470",
+          "classification": "ancillary",
+          "subtype": "ocr_empty_page",
+          "start": 478,
+          "end": 478,
+          "end_exclusive": 479,
+          "page_count": 1,
+          "printed_pages": "470, inferred position",
+          "opening_object": null,
+          "opening_markers": []
+        },
+        {
+          "id": "name-index",
+          "classification": "ancillary",
+          "subtype": "index_of_names",
+          "start": 479,
+          "end": 507,
+          "end_exclusive": 508,
+          "page_count": 29,
+          "printed_pages": "471–499",
+          "opening_object": 479,
+          "opening_markers": [
+            "IV. INDEX OP NAMES. ETC.",
+            "Abhtjit, the name of",
+            "a oiie-day Soma cere-",
+            "mony, 77 ; one of"
+          ]
+        },
+        {
+          "id": "blank-500",
+          "classification": "ancillary",
+          "subtype": "ocr_empty_page",
+          "start": 508,
+          "end": 508,
+          "end_exclusive": 509,
+          "page_count": 1,
+          "printed_pages": "500, inferred position",
+          "opening_object": null,
+          "opening_markers": []
+        },
+        {
+          "id": "corrigenda",
+          "classification": "ancillary",
+          "subtype": "corrigenda_et_addenda_for_both_volumes",
+          "start": 509,
+          "end": 510,
+          "end_exclusive": 511,
+          "page_count": 2,
+          "printed_pages": "501–502",
+          "opening_object": 509,
+          "opening_markers": [
+            "t’ORKTGKXDA ET ADDENDA.",
+            "VOL. I.",
+            "Page HI. line 8 after but insert indirectly",
+            "» VII. n last of text after mendicant insert (but see Vol. II. p. 199, note)"
+          ]
+        },
+        {
+          "id": "trailing",
+          "classification": "ancillary",
+          "subtype": "trailing_ocr_empty_pages",
+          "start": 511,
+          "end": 513,
+          "end_exclusive": 514,
+          "page_count": 3,
+          "printed_pages": "unnumbered",
+          "opening_object": null,
+          "opening_markers": []
+        }
+      ],
+      "material_omissions": [
+        {
+          "kind": "translator_english_omission_with_latin_replacement",
+          "passages": [
+            "AVŚ 20.126.16–17",
+            "AVŚ 20.136.1–16"
+          ],
+          "body_objects": [
+            439,
+            452
+          ],
+          "appendix_start": 463,
+          "appendix_end": 465,
+          "replacement_language": "lat",
+          "evidence": "Appendix explicitly headed Latin Translation of Omitted Verses. It names Book XX.126.16,17 and Book XX.136.",
+          "coverage_consequence": "The edition has Latin in place of English for these passages. Preserve both body referral and complete appendix."
+        }
+      ],
+      "notes": [
+        "OBJECT 5 title clearly identifies Griffith, Vol. II and 1896. Contents at OBJECT 7 and body opening OBJECT 9 establish that it begins at Book X, not Book VIII.",
+        "OBJECT 441 starts the Kuntāpa section at XX.127, printed page 433. OBJECT 452 prints XX.136 as an appendix referral and ends the Kuntāpa section before XX.137. Body ends with XX.143 at OBJECT 459.",
+        "Latin appendix must be preserved as source material and labelled Latin. It does not fill an English-language coverage gap.",
+        "Printed page numbers occasionally misrecognized by OCR, including final body page 451 as 461. These are not by themselves scan gaps."
+      ],
+      "audited_xml_filename": "2015.501810.The-Hymns_djvu.xml",
+      "source_xml_url": "https://archive.org/download/in.ernet.dli.2015.501810/2015.501810.The-Hymns_djvu.xml",
+      "xml_bytes": 8856750,
+      "xml_md5": "195580f39505fe8aa6b95e7e9fd1df05",
+      "archive_file_record": {
+        "name": "2015.501810.The-Hymns_djvu.xml",
+        "source": "derivative",
+        "format": "Djvu XML",
+        "original": "2015.501810.The-Hymns_abbyy.gz",
+        "mtime": "1489764342",
+        "size": "8856750",
+        "md5": "195580f39505fe8aa6b95e7e9fd1df05",
+        "crc32": "5be78e1e",
+        "sha1": "faa445fe7454a3c8bb9a81a943e86c6c6fb58cb5"
+      },
+      "archive_file_size_and_md5_match": true,
+      "metadata_evidence": {
+        "capture_url": "https://archive.org/metadata/in.ernet.dli.2015.501810",
+        "selected_catalogue_fields": {
+          "identifier": "in.ernet.dli.2015.501810",
+          "title": "The Hymns Of The Atharva-veda, Vol.2",
+          "creator": "Griffith, Ralph T. H. Tr.",
+          "date": "1896",
+          "description": "<p><b>Book Source:</b> <a href=\"http://www.new.dli.ernet.in/handle/2015/501810\" rel=\"nofollow\">Digital Library of India Item 2015.501810</a></p><p>dc.contributor.author: Griffith, Ralph T. H. Tr.<br />dc.date.accessioned: 2015-09-26T02:40:12Z<br />dc.date.available: 2015-09-26T02:40:12Z<br />dc.date.digitalpublicationdate: 2009/11/6<br />dc.date.citation: 1896<br />dc.identifier.barcode: 04990010254727<br />dc.identifier.origpath: /data4/upload/0107/531<br />dc.identifier.copyno: 1<br />dc.identifier.uri: http://www.new.dli.ernet.in/handle/2015/501810<br />dc.description.scannerno: U.J.P.L._06<br />dc.description.scanningcentre: C-DAK, Kolkata<br />dc.description.main: 1<br />dc.description.tagged: 0<br />dc.description.totalpages: 514<br />dc.format.mimetype: application/pdf<br />dc.language.iso: Unknown<br />dc.publisher.digitalrepublisher: Digital Library Of India<br />dc.publisher: E. J. Lazaus And Co., Benares<br />dc.rights: In Public Domain<br />dc.source.library: Uttarpara Jaykrishna Public Library, Hooghly<br />dc.subject.classification: Religion<br />dc.subject.classification: Vedism-sacred Books<br />dc.subject.keywords: Hymns<br />dc.subject.keywords: Atharva veda<br />dc.subject.keywords: Vedas<br />dc.subject.keywords: Vedism<br />dc.subject.keywords: Hinduism<br />dc.title: The Hymns Of The Atharva-veda, Vol.2<br />dc.type: Print - Paper<br />dc.type: Book<br /></p>",
+          "language": "Unknown",
+          "scanner": "Internet Archive Python library 1.1.0",
+          "collection": [
+            "digitallibraryindia",
+            "JaiGyan"
+          ]
+        },
+        "captured_files": [
+          {
+            "filename": "metadata.json",
+            "bytes": 5715,
+            "sha256": "d2b9ae7d5575dbedda14fc1437655a41ddb5235211da101cdcc196dfe2cde6d6",
+            "source_url": "https://archive.org/metadata/in.ernet.dli.2015.501810"
+          },
+          {
+            "filename": "in.ernet.dli.2015.501810_meta.xml",
+            "bytes": 2537,
+            "sha256": "8dce7045cfcd6ad703e9c194120d95976fdd7c9b7c27853d347ebebdb72454ce",
+            "source_url": "https://archive.org/download/in.ernet.dli.2015.501810/in.ernet.dli.2015.501810_meta.xml"
+          },
+          {
+            "filename": "2015.501810.The-Hymns_scandata.xml",
+            "bytes": 154327,
+            "sha256": "b65b99b9a8f91346f74cce0a3d54d6c2e9955f2a8ffd03b9ffd50868ec29709c",
+            "source_url": "https://archive.org/download/in.ernet.dli.2015.501810/2015.501810.The-Hymns_scandata.xml"
+          }
+        ]
+      },
+      "selection_status": "reader_nonempty_ocr_views",
+      "printed_identity_evidence": {
+        "title_object": 5,
+        "title_ocr_lines": [
+          "THE",
+          "HYMNS OF THE ATHARVA-VEDA",
+          "TRANSLATED",
+          "WITH A POPULAR COMMENTARY",
+          "RALPH T. H. GRIFFITH",
+          "FORMERLY PRINCIPAL OF BENARES COLLEGE",
+          "VOL. II",
+          "ISenarii",
+          "E, J. LAZARUS AND CO.",
+          "1896."
+        ],
+        "year_basis": "Actual printed title page, not metadata date or preface date"
+      },
+      "empty_body_pages": [
+        {
+          "object": 100,
+          "observed_word_text_empty": true,
+          "count_as_translation_content": false,
+          "actual_printed_page": null,
+          "derived_printed_position": 92,
+          "printed_position_status": "inferred_from_adjacent_sequence_not_observed_on_empty_page",
+          "context": "Before BookXII",
+          "image_checked": false,
+          "interpretation": "Possible blank separator, but no claim that the scan image itself is blank. Preserve raw object and exclude it from English content counts.",
+          "adjacent_evidence": [
+            {
+              "object": 99,
+              "opening_ocr": "HYMS 10.] THB ATHAEVA-VBDA. 91\nMazed and bewildered be those bands of foes this day,\nO Nyarbudi.\n21 Mazed are the foemen, Nyarbudi! Slay thou each\nbravest naan of them : with this our army slaughter\nthem.\n22 Low lie the warrior, mailed, unmailed, eaeh foemau\nin the rush of war,\nDown-smitten with the strings of bows, the fastenings\nof mail, the charge !\n23 The armour-clad, the armourless, enemies clothed\nwitli -coats of mail,\nAll these struck down, O Arbudi, let dogs 4evour\nupon the earth-\n24 Car-borne and earless fighting men, riders and those\nwho go on foot.\nAll these, struck down, let vultures, kites, and all\nthe birds of air devour. ^\n-25 ",
+              "closing_ocr": "itals, lying crushed and howling,\nThe foe whoe’er will fight against this our protecting\nsacrifice.\n27 With this whidh Gods attend, with this which never\nfails to gain its end.\nLet Indra, Vritra-slayer, smite, and with Trishandhi\nas a bolt."
+            },
+            {
+              "object": 101,
+              "opening_ocr": "BOOK XII.\nHYMN I.\nTbcth, high and potent Law, the Consecrating Hite,\nFervour, Brahma, and Sacrifice uphold the Earth.\nMay she, the Queen of all that is and is to be, may\nPrithivi make ample space and room for us.\n2 Not over>crowded by the crowd of Manu's sons, she\nwho hath many heights and floods and level plains ;\nShe who bears plants endowed with many varied po-\nwders, may Prithivi for us spread wide and^vour us.\n3 In whom the sea, and Sindhu, and the waters, in\nwhom our food and corn-lands had their being.\nIn whom this all that breathes a\\id moves is active,\nthis Earth assign us foremost rank and station !\n4 She who is Lady of the earth’s ",
+              "closing_ocr": "e wide, the extended.\n2 Manure tmi : human beings, desoendaots of Mann, primeval Man,-\ntbe Old German Idannna.\n3 Sindhu : the Indus. Greek ’IvSdc jfrom the Iranian Hindu. ' Indus'\nincolis Sindus appellatus’ (Plinjj'Hist, Hat.' 6, 20. 71). '"
+            }
+          ]
+        },
+        {
+          "object": 140,
+          "observed_word_text_empty": true,
+          "count_as_translation_content": false,
+          "actual_printed_page": null,
+          "derived_printed_position": 132,
+          "printed_position_status": "inferred_from_adjacent_sequence_not_observed_on_empty_page",
+          "context": "Before BookXIII",
+          "image_checked": false,
+          "interpretation": "Possible blank separator, but no claim that the scan image itself is blank. Preserve raw object and exclude it from English content counts.",
+          "adjacent_evidence": [
+            {
+              "object": 139,
+              "opening_ocr": "ttYMN 5 .] TSE ATBARVA-VEDA. 131\n56 Thou bearest off the tyrants’ strength, their store of\nmerit, and their prayers.\n57 Bearing off wrong, thou givest in that world to him.\nw’ho hath been wronged.\n58 0 Cow, become a tracker through the curse the Br5h>\nman hath pronounced, *\n59 Become a bolt, an arrow through his sin, be terribly\nvenomous.\n60 0 Cow, break thou the head of him who wrongs the\nBr&hmans, criminal, niggard, blasphemer of the\nGods.\n61 Let Agni burn the spiteful wretch when crushed to\ndeath and slain by thee.\n62 Hend, rend to bits, rend through and through, scorch\nand consume and burn to dust,\n63 Consume thou, even from the root, the",
+              "closing_ocr": "es together, strike and beat the\nmarrow out of him.\n71 Dislocate all his limbs and joints.\n72 From earth let the Carnivorous Agni drive him, let\nV&yu burn him from mid-air’s broad region,\n73 From heaven let Sflrya drive him and oonsome him."
+            },
+            {
+              "object": 141,
+              "opening_ocr": "BOOK XIII.\nHYMN I.\nBkRS, Miglity ODe> who liest in tke waters, and enter\nthis thy fair and glorious kingdom.\nBet Hohita who made this All uphold thee carefully\nnurtured for supreme dominion.\n2 The strength that was in waters hath ascended.\nMount o^r the tribes which thou hast generated.\nCreating Soma, waters, plants and cattle, bring\nhitherward both quadrupeds and bipeds. ^\n3 Ye Maruts, strong and mighty, sons of Prif ni, with\nIndra for ally crush down our foemen.\nLet Hohita, ye bounteous givers, hear you, thrice*\nseven Maruts who delight in sweetness !\n4 Op to the lap of births, to lofty places, hath Rohita,\nthe germ of Dames, ascended.\nThis",
+              "closing_ocr": "hree, that is nine bands\nor companies cousistiftg of Seven each. Cf. A. V. 1. 1, note*\n4 The lap of births : the place whence all creation springe. tliCfe is\na play of words ih the original : riiho r^roha nf^tu 4'ruroha. Passes :\nthe Dawns."
+            }
+          ]
+        },
+        {
+          "object": 192,
+          "observed_word_text_empty": true,
+          "count_as_translation_content": false,
+          "actual_printed_page": null,
+          "derived_printed_position": 184,
+          "printed_position_status": "inferred_from_adjacent_sequence_not_observed_on_empty_page",
+          "context": "Before BookXV",
+          "image_checked": false,
+          "interpretation": "Possible blank separator, but no claim that the scan image itself is blank. Preserve raw object and exclude it from English content counts.",
+          "adjacent_evidence": [
+            {
+              "object": 191,
+              "opening_ocr": "THE ATHARVA-VED.I.\n189\nBrujr 2 .]\n72 Unmarried men desire to wed; boantifal givers wish.\nfor sons.\nTogether may we dwell with strength unscathe4 for\nhigh prosperity.\n73 May they, the Fathers who, to view tlje bride, have\njoined this nuptial train,\nGrant to this lady and her lord children and peaceful\nhappiness.\n74 Her who first guided by a rein came hither, giving\nthe bride here offspring and possessions.\nLet them convey along the future’s pathway. Splen-\ndid, with noble children, she bath conquered.\n75 Wake to long life, watchful and understanding, yea,\nto a life shall last a hundred autumns.\nEnter the house to be the household’s mistress. A",
+              "closing_ocr": "awing as it were a\nchain after her. Them : perhaps the Fathers mentioned in stanza 73.\nFor a very full and detailed ' account of marriage ceremonies and\ncustoms among the ancient Indians, see Dr. E. Haas, Indische Studien,\nV. pp. 267—412. '"
+            },
+            {
+              "object": 193,
+              "opening_ocr": "BOOK XV.\nHYMN I.\nThere was a roaming Vr&tya. He roused Prajdpati\nto action. 2 Prajdpati beheld gold in himself and\nengendered it. 3 That became unique, that be-\ncame distinguished, that became great, that be-\ncame excellent, that became Devotion, that be-\ncame holy Fervour, that became Truth : through\nthat he was born. 4 He grew, he became great,\nhe became Mabddeva. 5 He gained the lordship\nThe purpose of this unique and obscure Book is the idealization\nand hyperbolical glorification of the Vratya, or perhaps as Professor\nAafreclit conjectures, of the Vratya who by means of the prescribed\nceremonies obtains investiture with the sacred cord an",
+              "closing_ocr": "r das Om gemeintP —\nAufrecht.\n4 MahMeva : the Great God ; a title specially given in the Veda to\nRudra or to one of the deities connected with him. In later literature\nand at the present day MahAieva (Hindi, Mahadeo) means exclusively\nSiva."
+            }
+          ]
+        },
+        {
+          "object": 208,
+          "observed_word_text_empty": true,
+          "count_as_translation_content": false,
+          "actual_printed_page": null,
+          "derived_printed_position": 200,
+          "printed_position_status": "inferred_from_adjacent_sequence_not_observed_on_empty_page",
+          "context": "Before BookXVI",
+          "image_checked": false,
+          "interpretation": "Possible blank separator, but no claim that the scan image itself is blank. Preserve raw object and exclude it from English content counts.",
+          "adjacent_evidence": [
+            {
+              "object": 207,
+              "opening_ocr": "HYMN 18.] THE ATBARVA VED.l. 199\nthey surround the Sun on the day of New Moon,\nand that time of Full Moon, 10 That one immor-\ntality of theirs is just an oblation.\nHYMN XVIII.\nOf that VrMya 2 The right eye is tl^ Sun and the\nleft eye is the Moon. 3 His right ear is Agni and\nhis left ear is Pavam^na. 4 Hay and Night are\nhis nostrils. Diti and Aditi are his head and skull.\n5 By day the Vrdtya is turned westward, by night\nhe is turned eastward. Worship to the Vr^tya !\nIt is hard to understand, and I do not attempt to explain, the ideal-\nization and grotesquely extravagant glorification of the Vratya or\nheretical nomad who appears at one time to ",
+              "closing_ocr": " be the reli-\ng.ous wandering mendicant, regarded as a being of peculiar sanctity.\nBlit this explanation of the word is of later origin than the compilation\nof the Songs of the Atharvans, and, as far as regards this Book, must\nbe abandoned."
+            },
+            {
+              "object": 209,
+              "opening_ocr": "BOOK XVI.\nHYMN I.\nThe Ball of the Waters hath been let go ; the\nheavenly fires have been let go. 2 Breaking, break-\ning down, crushing, crushing to pieces, 3 Mroka,\nmind-destroying, rooting up, consuming, miner of\nthe soul, miner of the body. 4 Here I let him go:\nthou washest me clean of him. 5 With this we let\nhim loose who hates us and whom we hate. 6 Thou\nart in front of the waters. I let loose your sea.\n7 I let loose the Agni who is w’ithin the waters,\nMroka the uprooter, the destroyer of the body.\n8 Your Agni who entered into the waters, even he\nhere is that very dread of 3 ’^ours. 9 May he anoint\nj'ou with Indra’s own mighty pow'er !\n10",
+              "closing_ocr": "they carry sin away : cf. R. V. I. 23. 22 and X. 9. 8 :\nWhatever sin is found in me, whatever evil I have wrought, If I have\nlied or falsely sworn, Waters, remove it far from me.\nThe hymn is in prose with the exception of verses 10, 12, 13."
+            }
+          ]
+        },
+        {
+          "object": 222,
+          "observed_word_text_empty": true,
+          "count_as_translation_content": false,
+          "actual_printed_page": null,
+          "derived_printed_position": 214,
+          "printed_position_status": "inferred_from_adjacent_sequence_not_observed_on_empty_page",
+          "context": "Before BookXVIII",
+          "image_checked": false,
+          "interpretation": "Possible blank separator, but no claim that the scan image itself is blank. Preserve raw object and exclude it from English content counts.",
+          "adjacent_evidence": [
+            {
+              "object": 221,
+              "opening_ocr": "HTJIN 1 .] THE ATHARVA-VEDA. 213\n26 Thou for our •weal, O SArya, hast mounted thy ship\nwith hundred oars.\nThou hast transported me to night : so bear mS pver-\nmore to day.\n27 Encompassed by Prajdpati’s devotion ^as shield, with\nEasyapa’s bright light and splendour,\nReaching old age, may I made strong and mighty\nlive through a thousand years with happy fortune.\n28 Compassed am I with prayer, my shield and armour;\ncompassed with Easyapa’s bright light and splen-\ndour.\nLet not shafts reach me shot from heaven against me,\nnor those sent forth by men for my destruction.\n29 Guarded am I by Order and the Seasons, protected\nby the past and by the fut",
+              "closing_ocr": "h me:\nwith water of my speech have I o’erwhelmed them.\n30 On every side let Agni guard and keep me ; the\nrising Sun drive off the snares of Mrityu !\nLet brightly flushing Mornings, firm-set mountains,\nand lives a thousand be with me united."
+            },
+            {
+              "object": 223,
+              "opening_ocr": "BOOK XVIIL\nHYMN I.\nFain would I win my friend to kindly friendship. So\nmay the Sage, come through the air’s wide ocean,\nRemembering the earth and days to follow, obtain a\nson the issue of his father.\nThe subjects of this Book are funeral rites and sacrificial offerings\nto the Fathers, the Manes or spirits of the dead.\nThe first sixteen stanzas of this funeral hymn, with the exception\nof one verso and with variations, constitute the tenth hymn of Book\nX. of the Ri^veda, and are only indirectly connected with the main\nsubject, being a dialogue between Yuma and Yarn?, the son and\ndaughter of Vivasviiii. Yaina and Y.imi are, says Professor von\nRo",
+              "closing_ocr": "t’ciple jtKj^nnifd'n by the feminine\ngataiKitij that is, 1 Yami who have come ; and Ludwig takes it to he\nused for jagmnsht, in a transitive sense, ‘ making him come.’ 27ie\nearth : which appears destined to remain without human inhabitants."
+            }
+          ]
+        }
+      ],
+      "source_id": "ia-griffith-atharvaveda-1896-v2",
+      "reader_eligible": true,
+      "reader_translation_records": 446
+    },
+    {
+      "item": "in.gov.ignca.16311",
+      "source_url": "https://archive.org/details/in.gov.ignca.16311",
+      "xml_file": "corpus/vendor/internet-archive/in.gov.ignca.16311/16311_djvu.xml",
+      "xml_sha256": "1697fb681d3aa8b76a6e47b8aa502fb331da8509337d7c96fe9b48b432369949",
+      "expected_pages": 720,
+      "actual_printed_title": "Hymns of the Rigveda. Translated with a Popular Commentary by Ralph T. H. Griffith. Vol. I",
+      "actual_printed_year": 1896,
+      "edition": "Second edition, complete edition in two volumes",
+      "extent": "Books I–VI. Physical source body is incomplete and contains duplicate scans. Surviving body runs printed pages 1–648 with ten missing pages and two duplicate pages.",
+      "recommended_import_mode": "preserve_available_raw_dump_with_zero_reader_records",
+      "canonical_verse_alignment_established": false,
+      "human_reading_or_expert_review_count_added": 0,
+      "ranges": [
+        {
+          "id": "front",
+          "classification": "ancillary",
+          "subtype": "front_matter",
+          "start": 0,
+          "end": 18,
+          "end_exclusive": 19,
+          "page_count": 19,
+          "printed_pages": "unnumbered and roman preliminary pages",
+          "opening_object": 0,
+          "opening_markers": [
+            "GOVERNMENT  OF  INDIA",
+            "DEPARTMENT  OF  ARCHAEOLOGY",
+            "CENTRAL  ARCHAEOLOGICAL",
+            "LIBRARY"
+          ]
+        },
+        {
+          "id": "translation",
+          "classification": "translation",
+          "subtype": "incomplete_translation_with_translator_commentary_and_scan_duplicates",
+          "start": 19,
+          "end": 658,
+          "end_exclusive": 659,
+          "page_count": 640,
+          "printed_pages": "1–648, with gaps and duplicates recorded below",
+          "opening_object": 19,
+          "opening_markers": [
+            "THE  HYMNS  OF  THE  RIGVED A.",
+            "BOOK  THE  FIRST.",
+            "HYMN  I.  Agni.",
+            "T  i.aud  Agni,  the  chosoh  Priest,  God,  minister  of  sacrifice,"
+          ],
+          "ocr_empty_object_indexes": [],
+          "nonempty_ocr_object_count": 640,
+          "counting_rule": "This inclusive range describes edition-body extent. Exclude ocr_empty_object_indexes from translation-content records and counts, retaining the raw objects and audit."
+        },
+        {
+          "id": "omission-appendix",
+          "classification": "omission_appendix",
+          "subtype": "mixed_latin_and_english_rendering_of_omitted_passages",
+          "start": 659,
+          "end": 660,
+          "end_exclusive": 661,
+          "page_count": 2,
+          "printed_pages": "649–650",
+          "opening_object": 659,
+          "opening_markers": [
+            "APPENDIX  t",
+            "Page  174,  Hmx  CXXVI.",
+            "I  subjoin  a  Latin  version  of  the  two  stanzas  omitted  in  my",
+            "translation.  They  are  in  a  different  metre  from  the  rest  of  the"
+          ]
+        },
+        {
+          "id": "metre-appendix",
+          "classification": "ancillary",
+          "subtype": "appendix_on_metre",
+          "start": 661,
+          "end": 665,
+          "end_exclusive": 666,
+          "page_count": 5,
+          "printed_pages": "651–655",
+          "opening_object": 661,
+          "opening_markers": [
+            "APPENDIX  II.",
+            "Metre.",
+            "Rhyme  is  not  used  in  the  Rigveda.  The  metres  are  regulated",
+            "*  by  the  number  of  syllables  in  the  stanza,  which  consists  generally"
+          ]
+        },
+        {
+          "id": "blank-656",
+          "classification": "ancillary",
+          "subtype": "ocr_empty_page",
+          "start": 666,
+          "end": 666,
+          "end_exclusive": 667,
+          "page_count": 1,
+          "printed_pages": "656, inferred position",
+          "opening_object": null,
+          "opening_markers": []
+        },
+        {
+          "id": "hymn-index",
+          "classification": "ancillary",
+          "subtype": "index_of_hymns",
+          "start": 667,
+          "end": 682,
+          "end_exclusive": 683,
+          "page_count": 16,
+          "printed_pages": "657–672",
+          "opening_object": 667,
+          "opening_markers": [
+            "INDEX  OF  HYMNS.",
+            "BOOK  L",
+            "£  jRuhi.  Deity.  Metre.",
+            "1  Mad  hue h-"
+          ]
+        },
+        {
+          "id": "name-index",
+          "classification": "ancillary",
+          "subtype": "index_of_names",
+          "start": 683,
+          "end": 714,
+          "end_exclusive": 715,
+          "page_count": 32,
+          "printed_pages": "673–704",
+          "opening_object": 683,
+          "opening_markers": [
+            "INDEX  OF  NAMES,  ETC.",
+            "Abhiplaya,  the  name  of  114,  217-219,  255,  294,  857,  376,  378-381,  383-",
+            "a  religio'us  ceremony,  886,425,461,510,521,  385,888,891-410,421,",
+            "43,  272,  286  note*.  625,  568,  626.  423,  427,  429, 430,  440,"
+          ]
+        },
+        {
+          "id": "corrigenda",
+          "classification": "ancillary",
+          "subtype": "corrigenda_et_addenda",
+          "start": 715,
+          "end": 717,
+          "end_exclusive": 718,
+          "page_count": 3,
+          "printed_pages": "705–707",
+          "opening_object": 715,
+          "opening_markers": [
+            "*»*•  *",
+            ".  19",
+            "•  29",
+            "•  44"
+          ]
+        },
+        {
+          "id": "trailing",
+          "classification": "ancillary",
+          "subtype": "trailing_ocr_empty_page_and_library_matter",
+          "start": 718,
+          "end": 719,
+          "end_exclusive": 720,
+          "page_count": 2,
+          "printed_pages": "unnumbered",
+          "opening_object": 719,
+          "opening_markers": [
+            "Call  No.  Ail n/-^'",
+            "Author —  /?•  T.fr-'&urfi'/A.",
+            "Boirowor  No.  |  Dow  of  Imuc  |  Data  of  Rotura  |",
+            "-A  book  that,  is  shut  is  but  a  block\""
+          ]
+        }
+      ],
+      "material_omissions": [
+        {
+          "kind": "scan_page_gap",
+          "missing_printed_pages": [
+            4,
+            5
+          ],
+          "between_objects": [
+            21,
+            22
+          ],
+          "left_printed_page": 3,
+          "right_printed_page": 6,
+          "evidence": "OBJECT 21 includes Hymn III opening after the end of Hymn II. OBJECT 22 starts with Hymn IV verse 2. Printed pages and text continuity jump."
+        },
+        {
+          "kind": "scan_page_gap",
+          "missing_printed_pages": [
+            32,
+            33
+          ],
+          "between_objects": [
+            49,
+            50
+          ],
+          "left_printed_page": 31,
+          "right_printed_page": 34,
+          "evidence": "OBJECT 49 is the continuation of Hymn XXIV. OBJECT 50 starts at Hymn XXV verse 21 and then Hymn XXVI."
+        },
+        {
+          "kind": "scan_page_gap",
+          "missing_printed_pages": [
+            124,
+            125
+          ],
+          "between_objects": [
+            139,
+            140
+          ],
+          "left_printed_page": 123,
+          "right_printed_page": 126,
+          "evidence": "OBJECT 139 contains end of Hymn XCIV and Hymn XCV. OBJECT 140 starts Hymn XCVI verse 4. The page headers are misrecognized as 128, but subsequent OBJECT 141 is printed 127 and the body sequence loses two pages."
+        },
+        {
+          "kind": "scan_page_gap",
+          "missing_printed_pages": [
+            430,
+            431
+          ],
+          "between_objects": [
+            443,
+            444
+          ],
+          "left_printed_page": 429,
+          "right_printed_page": 432,
+          "evidence": "OBJECT 443 contains end of RV IV.26 and beginning of IV.27. OBJECT 444 begins RV IV.30 verse 6, followed by OBJECT 445 printed433."
+        },
+        {
+          "kind": "scan_page_gap",
+          "missing_printed_pages": [
+            614,
+            615
+          ],
+          "between_objects": [
+            625,
+            626
+          ],
+          "left_printed_page": 613,
+          "right_printed_page": 616,
+          "evidence": "OBJECT 625 starts RV VI.48 verse2. OBJECT 626 starts within RV VI.49 and continues VI.50. OBJECT 627 is printed617."
+        },
+        {
+          "kind": "duplicate_scan",
+          "printed_page": 10,
+          "objects": [
+            26,
+            27
+          ],
+          "evidence": "Both begin the same text, RV I.7 verse9, Indra who rules with single sway, and repeat the page."
+        },
+        {
+          "kind": "duplicate_scan",
+          "printed_page": 11,
+          "objects": [
+            28,
+            31
+          ],
+          "evidence": "Both begin the same text, RV I.8 verse10, So are his lovely gifts, and repeat the page. The second copy occurs after printed13."
+        },
+        {
+          "kind": "translator_english_omission_with_mixed_appendix",
+          "passages": [
+            "RV 1.126.6–7",
+            "RV 1.179"
+          ],
+          "appendix_start": 659,
+          "appendix_end": 660,
+          "latin_only_passages": [
+            "RV 1.126.6–7",
+            "RV 1.179.3–4"
+          ],
+          "english_appendix_passages": [
+            "RV 1.179.1–2",
+            "RV 1.179.5–6"
+          ],
+          "coverage_consequence": "Preserve the complete mixed-language appendix as raw source material. It is not an all-English replacement."
+        }
+      ],
+      "notes": [
+        "OBJECT 3 title prints Second Edition, Complete in Two Volumes, Vol. I, and 1896. The claim Complete belongs to the edition title, not this defective scan.",
+        "Body starts OBJECT 19 at RV 1.1, and ends OBJECT 658 at RV 6.75. The 640 body OBJECTs contain 638 distinct printed pages from an intended 648-page body. Do not count the image-page total as continuous coverage.",
+        "Source images were not inspected for every page. Gap finding uses printed pagination plus discontinuous translation and duplicate text in independently parsed WORD-based page text. No page was fabricated, renumbered, deduplicated, or silently restored.",
+        "Index and appendix text remain available in the preserved raw dump. This audit does not promote the defective witness to the reader."
+      ],
+      "audited_xml_filename": "16311_djvu.xml",
+      "source_xml_url": "https://archive.org/download/in.gov.ignca.16311/16311_djvu.xml",
+      "xml_bytes": 21544268,
+      "xml_md5": "a0eec1f109fc40b661d486953c398c33",
+      "archive_file_record": {
+        "name": "16311_djvu.xml",
+        "source": "derivative",
+        "format": "Djvu XML",
+        "original": "16311_hocr.html",
+        "mtime": "1780738803",
+        "size": "21544268",
+        "md5": "a0eec1f109fc40b661d486953c398c33",
+        "crc32": "a435e46a",
+        "sha1": "f1676abc27436dba980e7be18ff07723445900f2"
+      },
+      "archive_file_size_and_md5_match": true,
+      "metadata_evidence": {
+        "capture_url": "https://archive.org/metadata/in.gov.ignca.16311",
+        "selected_catalogue_fields": {
+          "identifier": "in.gov.ignca.16311",
+          "title": "Hymns of the Rigveda vol.I",
+          "creator": "Griffith, T.H. ",
+          "date": "1896",
+          "description": "<p>From the <a href=\"http://ignca.gov.in/divisionss/asi-books/\" rel=\"ugc nofollow\">collection of the esteemed Archaeological Survey of India</a> as maintained at the Indira Gandhi National Centre for the Arts.</p><p>Place of publication of this book: Benares</p>",
+          "language": "English",
+          "scanner": "Internet Archive Python library 1.9.5",
+          "collection": [
+            "digitallibraryindia",
+            "JaiGyan"
+          ]
+        },
+        "captured_files": [
+          {
+            "filename": "metadata.json",
+            "bytes": 7156,
+            "sha256": "a1dc37ab26c19ad49e149ebcaa439d6bfb8664b56340426402740a258db7cf45",
+            "source_url": "https://archive.org/metadata/in.gov.ignca.16311"
+          },
+          {
+            "filename": "in.gov.ignca.16311_meta.xml",
+            "bytes": 1456,
+            "sha256": "60bbcda3c454e57c265fa80ac275e6cb2909f61db90db4557909edfdda08ce77",
+            "source_url": "https://archive.org/download/in.gov.ignca.16311/in.gov.ignca.16311_meta.xml"
+          },
+          {
+            "filename": "16311_scandata.xml",
+            "bytes": 237433,
+            "sha256": "1d52e3efa4ff52d93bf37e18a6cbd927d80730aac72e7dc932201774814215af",
+            "source_url": "https://archive.org/download/in.gov.ignca.16311/16311_scandata.xml"
+          }
+        ]
+      },
+      "selection_status": "captured_incomplete_not_promoted",
+      "printed_identity_evidence": {
+        "title_object": 3,
+        "title_ocr_lines": [
+          "HYMNS  OP  THE  RIGLVEDA",
+          "TRANSLATED  WITH  A  POPULAR  COMMENTARY",
+          "BY",
+          ".  RALPH  T.  H.  GRIFFITH,  M.  A.,  C.  I.  E.",
+          "FORMER  PRINCIPAL  OP  THE  BEN  ARBS  COLLEGE,  AND  LATE  DIRECTOR",
+          "PUBLIO  IN8TRUCTIQN  N.-W.  P.  AND  OUDH.",
+          "Second  Edition.",
+          "COMPLETE  IN  TWO  VOLUMES.",
+          "SclZVI",
+          "(x^6",
+          "VOL.  I.",
+          "BENARES:",
+          "PRINTED  AND  PUBLISHED  BY  E.  J.  LAZARUS  AND  00.",
+          "1896.",
+          "All  rights  reserved.",
+          "013^"
+        ],
+        "year_basis": "Actual printed title page, not metadata date or preface date"
+      },
+      "reader_eligible": false,
+      "exclusion_reason": "Ten missing translation-body printed pages and two duplicated scans. A replacement source is being sought independently.",
+      "audit_evidence_persistence": "Preserve all available raw source files at the repository-relative vendor path. This audit retains metadata, exact XML checksum and size, URL, ranges, omission and duplicate evidence. The incomplete witness has zero reader records and does not count as an acquired primary witness.",
+      "empty_body_pages": [],
+      "source_id": "ia-griffith-rigveda-1896-v1-defective",
+      "coverage": {
+        "state": "captured_incomplete_not_promoted",
+        "counts_as_acquired_primary": false,
+        "reader_record_count": 0
+      },
+      "reader_translation_records": 0
+    },
+    {
+      "item": "in.ernet.dli.2015.537226",
+      "source_url": "https://archive.org/details/in.ernet.dli.2015.537226",
+      "xml_file": "corpus/vendor/internet-archive/in.ernet.dli.2015.537226/2015.537226.hymns-of_djvu.xml",
+      "xml_sha256": "81580bb28da383a25bd434fc4f18958b0a253da10c2d5c035c231ba151f8c9e9",
+      "expected_pages": 678,
+      "actual_printed_title": "Hymns of the Rigveda. Translated with a Popular Commentary by Ralph T. H. Griffith. Vol. II",
+      "actual_printed_year": 1897,
+      "edition": "Second edition, complete edition in two volumes",
+      "extent": "Books VII–X, including Vālakhilya. Translation body printed pages 1–609 and omission appendix 611–613.",
+      "recommended_import_mode": "page_source_view_with_latin_omission_appendix_and_missing_index_flag",
+      "canonical_verse_alignment_established": false,
+      "human_reading_or_expert_review_count_added": 0,
+      "ranges": [
+        {
+          "id": "front",
+          "classification": "ancillary",
+          "subtype": "front_matter",
+          "start": 0,
+          "end": 6,
+          "end_exclusive": 7,
+          "page_count": 7,
+          "printed_pages": "unnumbered",
+          "opening_object": 2,
+          "opening_markers": [
+            "V",
+            "* •*",
+            "BY THE SAME AUTHOR.",
+            "THE HYMNS OF THE SiMAVEDA, in one Vol.,"
+          ]
+        },
+        {
+          "id": "translation",
+          "classification": "translation",
+          "subtype": "translation_with_translator_commentary",
+          "start": 7,
+          "end": 615,
+          "end_exclusive": 616,
+          "page_count": 609,
+          "printed_pages": "1–609",
+          "opening_object": 7,
+          "opening_markers": [
+            "THE HYMtfS OF THE KIGVEDA,",
+            "BOOK THE SEVENTH.",
+            "HYMN I. Agni.",
+            "The men from fire-sticks, with their hands* swift movement"
+          ],
+          "ocr_empty_object_indexes": [
+            108,
+            264
+          ],
+          "nonempty_ocr_object_count": 607,
+          "counting_rule": "This inclusive range describes edition-body extent. Exclude ocr_empty_object_indexes from translation-content records and counts, retaining the raw objects and audit."
+        },
+        {
+          "id": "blank-610",
+          "classification": "ancillary",
+          "subtype": "ocr_empty_page",
+          "start": 616,
+          "end": 616,
+          "end_exclusive": 617,
+          "page_count": 1,
+          "printed_pages": "610, inferred position",
+          "opening_object": null,
+          "opening_markers": []
+        },
+        {
+          "id": "omission-appendix",
+          "classification": "omission_appendix",
+          "subtype": "mixed_latin_and_english_rendering_of_omitted_passages",
+          "start": 617,
+          "end": 619,
+          "end_exclusive": 620,
+          "page_count": 3,
+          "printed_pages": "611–613",
+          "opening_object": 617,
+          "opening_markers": [
+            "APPENDIX.",
+            "Page 466, Hymn 1X1.",
+            "I subjoin a Latin version of stansas 5 — 8, and borrow Wilson’s",
+            "translation of stanza 9."
+          ]
+        },
+        {
+          "id": "blank-614",
+          "classification": "ancillary",
+          "subtype": "ocr_empty_page",
+          "start": 620,
+          "end": 620,
+          "end_exclusive": 621,
+          "page_count": 1,
+          "printed_pages": "614, inferred position",
+          "opening_object": null,
+          "opening_markers": []
+        },
+        {
+          "id": "hymn-index",
+          "classification": "ancillary",
+          "subtype": "index_of_hymns",
+          "start": 621,
+          "end": 638,
+          "end_exclusive": 639,
+          "page_count": 18,
+          "printed_pages": "615–632",
+          "opening_object": 621,
+          "opening_markers": [
+            "ityintt*",
+            "INDEX OF HYMNS.",
+            "boos: VII.",
+            "Rishz. Dely . Metre ."
+          ]
+        },
+        {
+          "id": "general-hymn-index",
+          "classification": "ancillary",
+          "subtype": "general_index_of_hymns",
+          "start": 639,
+          "end": 642,
+          "end_exclusive": 643,
+          "page_count": 4,
+          "printed_pages": "633–636",
+          "opening_object": 639,
+          "opening_markers": [
+            "GENERAL INDEX ’OF HYMNS.",
+            "ACCORDING TO DEITIES AND SUBJECTS *",
+            "DEITIES OF DAWN. COSMIC DEITIES.",
+            "Ribhus. — I. 20. 110. 111. III. 60. lY"
+          ]
+        },
+        {
+          "id": "name-index",
+          "classification": "ancillary",
+          "subtype": "incomplete_index_of_names",
+          "start": 643,
+          "end": 672,
+          "end_exclusive": 673,
+          "page_count": 30,
+          "printed_pages": "637–666, with printed667–670 absent",
+          "opening_object": 643,
+          "opening_markers": [
+            "INDEX OF NAMES, ETC.",
+            "Abhiflaya, a certain So-",
+            "ma ceremony, 136, 400",
+            "notes."
+          ]
+        },
+        {
+          "id": "corrigenda",
+          "classification": "ancillary",
+          "subtype": "corrigenda_et_addenda",
+          "start": 673,
+          "end": 674,
+          "end_exclusive": 675,
+          "page_count": 2,
+          "printed_pages": "671–672",
+          "opening_object": 673,
+          "opening_markers": [
+            "* CORRIGENDA.",
+            "VOL. I. ( Additional ).",
+            "Page 239 line 7 read honours (t. e. song honours) for honour",
+            "i* 370 # 9 from below read Here, Indra, girt by Maruts, drink thou"
+          ]
+        },
+        {
+          "id": "trailing",
+          "classification": "ancillary",
+          "subtype": "trailing_ocr_empty_pages",
+          "start": 675,
+          "end": 677,
+          "end_exclusive": 678,
+          "page_count": 3,
+          "printed_pages": "unnumbered",
+          "opening_object": 677,
+          "opening_markers": [
+            "Central Archaeological Library,",
+            "NEW DELHI.",
+            "ft-**- Qva /& jy 2 -",
+            "CallNo^ 2-1// '"
+          ]
+        }
+      ],
+      "material_omissions": [
+        {
+          "kind": "translator_english_omission_with_mixed_appendix",
+          "passages": [
+            "RV 10.61.5–9",
+            "RV 10.106.5–8",
+            "RV 10.162",
+            "RV 10.163",
+            "RV 10.184"
+          ],
+          "appendix_start": 617,
+          "appendix_end": 619,
+          "latin_only_passages": [
+            "RV 10.61.5–8"
+          ],
+          "english_appendix_passages": [
+            "RV 10.61.9, Wilson translation",
+            "RV 10.106.5–8, Wilson translation",
+            "RV 10.162",
+            "RV 10.163",
+            "RV 10.184"
+          ],
+          "coverage_consequence": "The appendix is materially required for edition coverage. Four RV10.61 stanzas remain Latin-only in this witness."
+        },
+        {
+          "kind": "scan_page_gap_ancillary_only",
+          "missing_printed_pages": [
+            667,
+            668,
+            669,
+            670
+          ],
+          "between_objects": [
+            672,
+            673
+          ],
+          "left_printed_page": 666,
+          "right_printed_page": 671,
+          "evidence": "OBJECT 672 index ends in Vibhidaka/Vibhitaka, mid-entry. OBJECT 673 begins Corrigenda, and OBJECT 674 is printed672. Four names-index pages are absent.",
+          "coverage_consequence": "Names index incomplete. This gap does not on present evidence remove translation-body pages."
+        }
+      ],
+      "notes": [
+        "OBJECT 3 title prints Second Edition and 1897. Contents at OBJECT 5 list Books VII, VIII, Vālakhilya, IX, X and appendices.",
+        "Opening OBJECT 7 is Book VII hymn I. Final body OBJECT 615 has RV 10.190 and all four stanzas of RV 10.191, ending the translation. OBJECT 616 has no OCR WORD text.",
+        "Appendix must be retained as source text, including English translations by Wilson where attributed. Latin text does not count toward English-language coverage.",
+        "No missing body pages were identified in this bounded audit. This is not a verse-by-verse completeness or OCR-accuracy certification."
+      ],
+      "audited_xml_filename": "2015.537226.hymns-of_djvu.xml",
+      "source_xml_url": "https://archive.org/download/in.ernet.dli.2015.537226/2015.537226.hymns-of_djvu.xml",
+      "xml_bytes": 14726487,
+      "xml_md5": "b319c4acf7803f8fe11e6e93d76075d9",
+      "archive_file_record": {
+        "name": "2015.537226.hymns-of_djvu.xml",
+        "source": "derivative",
+        "format": "Djvu XML",
+        "original": "2015.537226.hymns-of_abbyy.gz",
+        "mtime": "1497554228",
+        "size": "14726487",
+        "md5": "b319c4acf7803f8fe11e6e93d76075d9",
+        "crc32": "74f59022",
+        "sha1": "c01f656c1d1d70d14b434c4ba0e673de6498274e"
+      },
+      "archive_file_size_and_md5_match": true,
+      "metadata_evidence": {
+        "capture_url": "https://archive.org/metadata/in.ernet.dli.2015.537226",
+        "selected_catalogue_fields": {
+          "identifier": "in.ernet.dli.2015.537226",
+          "title": "Hymns Of The Rigveda Vol.ii",
+          "creator": "Griffith, T.h.",
+          "date": "1897",
+          "description": "<p><b>Book Source:</b> <a href=\"http://www.new.dli.ernet.in/handle/2015/537226\" rel=\"ugc nofollow\">Digital Library of India Item 2015.537226</a></p><p>dc.contributor.author: Griffith, T.h.<br />dc.date.accessioned: 2015-10-08T14:11:36Z<br />dc.date.available: 2015-10-08T14:11:36Z<br />dc.date.digitalpublicationdate: 3/31/2010<br />dc.date.citation: 1897<br />dc.identifier.barcode: 99999990074807<br />dc.identifier.origpath: /data10/data51/upload/0018/730<br />dc.identifier.copyno: 1<br />dc.identifier.uri: http://www.new.dli.ernet.in/handle/2015/537226<br />dc.description.scanningcentre: IGNCA, Delhi<br />dc.description.main: 1<br />dc.description.tagged: 0<br />dc.description.totalpages: 678<br />dc.format.mimetype: application/pdf<br />dc.language.iso: English<br />dc.publisher: E.j. Lazarus<br />dc.source.library: Central Archaeological Library,  Asi<br />dc.subject.classification: Rig Veda<br />dc.subject.classification: Vedic Literature<br />dc.subject.classification: Hinduism, Holy Books<br />dc.title: Hymns Of The Rigveda Vol.ii<br />dc.type: print-paper<br />dc.type: book<br /></p>",
+          "language": "eng",
+          "scanner": "Internet Archive Python library 1.2.0.dev4",
+          "collection": [
+            "digitallibraryindia",
+            "JaiGyan"
+          ]
+        },
+        "captured_files": [
+          {
+            "filename": "metadata.json",
+            "bytes": 5401,
+            "sha256": "a79d72e5dd7afe94c9d3ba0613d0ae6ea6b7c149ba87d35e5e271c9cf7f281e7",
+            "source_url": "https://archive.org/metadata/in.ernet.dli.2015.537226"
+          },
+          {
+            "filename": "in.ernet.dli.2015.537226_meta.xml",
+            "bytes": 2179,
+            "sha256": "64bb1889c261952e3eabd8bb28c6320f8d936d31d083fc86454ec1bba66542eb",
+            "source_url": "https://archive.org/download/in.ernet.dli.2015.537226/in.ernet.dli.2015.537226_meta.xml"
+          },
+          {
+            "filename": "2015.537226.hymns-of_scandata.xml",
+            "bytes": 203527,
+            "sha256": "f24ffe132fc244cfa5c8a2c41ded3dafc1f486d2c42499e2a7509d74ca9ba608",
+            "source_url": "https://archive.org/download/in.ernet.dli.2015.537226/2015.537226.hymns-of_scandata.xml"
+          }
+        ]
+      },
+      "selection_status": "reader_nonempty_ocr_views",
+      "printed_identity_evidence": {
+        "title_object": 3,
+        "title_ocr_lines": [
+          "THE",
+          "HYMNS OF THE RIGYEDA",
+          "TRANSLATED WITH A POPULAR COMMENTARY",
+          "BY",
+          "RALPH T. H. GRIFFITH, M.A.,C.I.E.",
+          "FORMER PRINCIPAL OF THE BENARES COLLEGE, AND LATE DIRECTOR",
+          "SeoixnH Iditixm.",
+          "COMPLETE IN TWO VOLUMES.",
+          "BENARES:",
+          "PRINTED AND PUBLISHED BY E. J. LAZARUS AND 00.",
+          "1897.",
+          "All rights reserved"
+        ],
+        "year_basis": "Actual printed title page, not metadata date or preface date"
+      },
+      "empty_body_pages": [
+        {
+          "object": 108,
+          "observed_word_text_empty": true,
+          "count_as_translation_content": false,
+          "actual_printed_page": null,
+          "derived_printed_position": 102,
+          "printed_position_status": "inferred_from_adjacent_sequence_not_observed_on_empty_page",
+          "context": "Before BookVIII",
+          "image_checked": false,
+          "interpretation": "Possible blank separator, but no claim that the scan image itself is blank. Preserve raw object and exclude it from English content counts.",
+          "adjacent_evidence": [
+            {
+              "object": 107,
+              "opening_ocr": "HYMN 104.] TIIE EIGVEDA. 101\n22 Destroy the fiend shaped like an owl or owlet, destroy him in\nthe form of dog or cuckoo.\nDestroy him shaped as eagle or as vulture : as with a stone,\n0 Indra, crush the demon.\n23 Let not the fiend of witchcraft-workers reach us : may Dawn\ndrive off the couples of Kiraidins,\nEarth keep us safe from earthly woe and trouble : from grief\nthat comes from heaveu mid-air preserve us,\n24 Slay the male demon, Indra! slay the female, joying and\ntriumphing in arts of magic.\nLet the fools' gods with bent necks fall and perish^ aiid see no\nmore the Sun when he arises.\n25 Look each one hither, look around : Indra and Soma, w",
+              "closing_ocr": "e spirits. See note on stanza 2.\n24 Fools' (jocls : mtiradevdh : explained by S&yana as = m Iranakrtrfdh, ‘those\nwho make killing their sport.’ According to the St. Petersburg Lexicon,\nmftmdev&h — milladev&h, a species of demons or goblins."
+            },
+            {
+              "object": 109,
+              "opening_ocr": "BOOK THE EIGHTH.\nHYMN I. Indra.\nGlobify naught besides, 0 friends; so shall no sorrow trouble\nyou.\nPraise only mighty Indra when the juice is shed, and say your\nlauds repeatedly :\n2 Even him, eternal, like a bull who rushes down, men's Con-\nqueror, bounteous like a cow ;\nHim who is cause of both, of enmity and peace, to both sides\nmost munificent.\n3 Although these men in sundry ways invoke thee to obtain\nthine aid,\nBe this our prayer, addressed, 0 Indra, unto thee, thine exal-^\ntation every day.\n4 Those skilled in song, 0 Maghavan, among these men o’er-\ncome with might the foeman’s songs.\nCome hither, bring us strength in many a varied form m",
+              "closing_ocr": "s faithful friend : Ludwig takes Vav&tar to be the name of a Hag\nwho has been deserted by Indra and consequently defeated in battle.. K&ym*\nsacred grass : trimmed and prepared by Medh&tithi and Medhy&tithi, each of\nwhom, is a son of ICanva,"
+            }
+          ]
+        },
+        {
+          "object": 264,
+          "observed_word_text_empty": true,
+          "count_as_translation_content": false,
+          "actual_printed_page": null,
+          "derived_printed_position": 258,
+          "printed_position_status": "inferred_from_adjacent_sequence_not_observed_on_empty_page",
+          "context": "Before Vālakhilya",
+          "image_checked": false,
+          "interpretation": "Possible blank separator, but no claim that the scan image itself is blank. Preserve raw object and exclude it from English content counts.",
+          "adjacent_evidence": [
+            {
+              "object": 263,
+              "opening_ocr": "HYMN 92.]\nTHE RIGVEDA.\n257\n10 Priest, presser of the juice ! praise now the dearest Guest of\nall our friends,\nAgni, the driver of the cars.\n11 Who, finder-out of treasures open and concealed, bringeth them\nhither, Holy One;\nWhose waves, as in a cataract, are hard to pass, when he,\nthrough song, would win him strength.\n12 Let not the noble Guest, Agni, be wroth with us: by many a\nman his praise is sung,\nGood Herald, skilled in sacrifice.\n13 0 Vasu, Agni, let not them be harmed who come in any way\nwith lauds to thee.\nEven the lowly, skilled in rites, with offered gifts, seeketh thee\nfor the envoy’s task.\n14 Friend of the Maruts, Agni, come with",
+              "closing_ocr": "rite, are hard to be passe? \" ' ‘ .ves rushing down a decli-\nvity.’ — -Wilson. See also Pischel, ” ■ ^ • . I. p. 184. Through son y :\ninspirited and strengthened by our hymns.\n13 For the envoy's task : to bear lxis oblations to the Gods.\n17"
+            },
+            {
+              "object": 265,
+              "opening_ocr": "VaLAKHILYA.\n(Book VIII. Hymns 49—59. M. Mailer.)\nHYMN I. Indra.\nTo you will I sing Xudra’s praise who gives good gifts as well\nwe know ;\nThe praise of Maghavan who, rich in treasure, aids his singers\nwith wealth thousandfold. *\n2 As with a hundred hosts, he rushes boldly on, and for the\nofferer slays his foes.\nAs from a mountain flow the water-brooks, thus flow his gifts\nwho feedeth many a one.\n3 The drops effused, the gladdening draughts, 0 Indra, Lover of\nthe Song,\nAs waters seek the lake where they are wont to rest, fill thee,\nfor bounty, Thunderer.\n4 The matchless draught that strengthens and gives eloquence,\nthe sweetest of the meath dri",
+              "closing_ocr": "uteously, even as the dust : the meaning of\nthe text is obscure The St. Petersburg Lexicon takes dhrUMd—driskud*\nthe nether millstone ; f just as the mill-stone pours out meal.’ — Cowell.\n7 The Swift and the Mighty Ones> are India’s horses."
+            }
+          ]
+        }
+      ],
+      "source_id": "ia-griffith-rigveda-1897-v2",
+      "reader_eligible": true,
+      "reader_translation_records": 607
+    },
+    {
+      "item": "dli.csl.4712",
+      "source_url": "https://archive.org/details/dli.csl.4712",
+      "xml_file": "corpus/vendor/internet-archive/dli.csl.4712/4712_djvu.xml",
+      "xml_sha256": "bdcc8712e2390dfd2608eac61b1fab447de00771d851992d141d083f5e1d42ce",
+      "expected_pages": 537,
+      "actual_printed_title": "Hymns of the Atharva-Veda. Translated with a Popular Commentary by Ralph T. H. Griffith. Vol. I",
+      "actual_printed_year": 1895,
+      "edition": "Volume I, no numbered edition stated on title page",
+      "extent": "Books I–IX, with selected English omissions rendered in a Latin appendix.",
+      "recommended_import_mode": "page_source_view_with_latin_appendix_and_unverified_pagination_flag",
+      "canonical_verse_alignment_established": false,
+      "human_reading_or_expert_review_count_added": 0,
+      "ranges": [
+        {
+          "id": "front",
+          "classification": "ancillary",
+          "subtype": "front_matter",
+          "start": 0,
+          "end": 19,
+          "end_exclusive": 20,
+          "page_count": 20,
+          "printed_pages": "unnumbered and roman preliminary pages",
+          "opening_object": 0,
+          "opening_markers": [
+            "4",
+            "V",
+            "\\",
+            "x"
+          ]
+        },
+        {
+          "id": "translation",
+          "classification": "translation",
+          "subtype": "translation_with_translator_commentary",
+          "start": 20,
+          "end": 487,
+          "end_exclusive": 488,
+          "page_count": 468,
+          "printed_pages": "printed1–470 with pagination qualifications below",
+          "opening_object": 20,
+          "opening_markers": [
+            "misr/ff",
+            "THE",
+            "HYMNS OF THE ATHAEVAYEDA,",
+            "BOOK THE FIRST."
+          ],
+          "ocr_empty_object_indexes": [],
+          "nonempty_ocr_object_count": 468,
+          "counting_rule": "This inclusive range describes edition-body extent. Exclude ocr_empty_object_indexes from translation-content records and counts, retaining the raw objects and audit."
+        },
+        {
+          "id": "appendix-front",
+          "classification": "ancillary",
+          "subtype": "appendix_title",
+          "start": 488,
+          "end": 488,
+          "end_exclusive": 489,
+          "page_count": 1,
+          "printed_pages": "unnumbered / expected471",
+          "opening_object": 488,
+          "opening_markers": [
+            "APPENDICES.",
+            "I Latin version of Hymns and Stanzas omitted in",
+            "tf'HE English Translation.",
+            "IL Index of Hymns."
+          ]
+        },
+        {
+          "id": "latin-omissions",
+          "classification": "omission_appendix",
+          "subtype": "latin_rendering_of_omitted_hymns_and_stanzas",
+          "start": 489,
+          "end": 491,
+          "end_exclusive": 492,
+          "page_count": 3,
+          "printed_pages": "473–475",
+          "opening_object": 489,
+          "opening_markers": [
+            "I APPENDIX.",
+            "OMITTED HYMNS AND VERSES.",
+            "Book I. 11. 3—6.",
+            "o Puerpera (infantem) dotegat: nog uterum aperindus."
+          ]
+        },
+        {
+          "id": "hymn-index",
+          "classification": "ancillary",
+          "subtype": "index_of_hymns",
+          "start": 492,
+          "end": 505,
+          "end_exclusive": 506,
+          "page_count": 14,
+          "printed_pages": "477–490",
+          "opening_object": 492,
+          "opening_markers": [
+            "INDEX OF HYMNS,",
+            "BOOK I.",
+            "JIywn.",
+            "1"
+          ]
+        },
+        {
+          "id": "name-index",
+          "classification": "ancillary",
+          "subtype": "index_of_names",
+          "start": 506,
+          "end": 534,
+          "end_exclusive": 535,
+          "page_count": 29,
+          "printed_pages": "491–519",
+          "opening_object": 506,
+          "opening_markers": [
+            "imsr/fy",
+            "INDEX OF NAMES, ETC.",
+            "A BA'rtr, p. 253. Agnl, III.X,XII, 13, 20,",
+            "Abhlpkva, 48 note. 29, 30 note, 31 note ,"
+          ]
+        },
+        {
+          "id": "corrigenda",
+          "classification": "ancillary",
+          "subtype": "corrigenda_et_addenda",
+          "start": 535,
+          "end": 535,
+          "end_exclusive": 536,
+          "page_count": 1,
+          "printed_pages": "520",
+          "opening_object": 535,
+          "opening_markers": [
+            "miST/ly",
+            "Page 7 line",
+            "- 11 >",
+            "* 27 «"
+          ]
+        },
+        {
+          "id": "trailing",
+          "classification": "ancillary",
+          "subtype": "library_matter",
+          "start": 536,
+          "end": 536,
+          "end_exclusive": 537,
+          "page_count": 1,
+          "printed_pages": "unnumbered",
+          "opening_object": 536,
+          "opening_markers": [
+            "MIN IST/fy",
+            "V",
+            "> v V",
+            "<SL"
+          ]
+        }
+      ],
+      "material_omissions": [
+        {
+          "kind": "translator_english_omission_with_latin_replacement",
+          "passages": [
+            "AVŚ 1.11.3–6",
+            "AVŚ 4.4, displayed stanzas3–8",
+            "AVŚ 6.72",
+            "AVŚ 6.101",
+            "AVŚ 6.138.4–5",
+            "AVŚ 7.35",
+            "AVŚ 7.90"
+          ],
+          "appendix_start": 489,
+          "appendix_end": 491,
+          "replacement_language": "lat",
+          "evidence": "OBJECT488 announces Latin version of Hymns and Stanzas omitted in the English Translation. The following three pages print these reference headings and Latin renderings. The OCR header for IV.4 reads3–9 while the displayed numbering stops at8, so it is not silently normalized into an asserted verse9.",
+          "coverage_consequence": "These passages are not supplied in English by this witness. Preserve complete Latin source pages and notes."
+        },
+        {
+          "kind": "unresolved_pagination_discrepancy",
+          "evidence": "468 translation OBJECTs span the intended printed1–470 sequence. BookV begins at OBJECT206, printed187. BookVI begins at OBJECT263, printed245. BookVII begins at OBJECT344, printed327. BookIX begins at OBJECT444, printed427. One numbered position is not represented in BookV interval and another in BookVI interval.",
+          "plausible_explanation": "Blank versos after the ends of BookV andVI, potentially printed244 and326, may have been omitted from the scan. Actual images and complete printed pagination were not audited in this pass. No missing translation page is established solely from this count discrepancy.",
+          "coverage_consequence": "Do not certify full English verse coverage from page totals or volume identity. Preserve this bounded uncertainty."
+        }
+      ],
+      "notes": [
+        "OBJECT1 title prints Griffith, Vol.I and1895. OBJECT19 preface is dated1November1894, which is not the publication year. This is the actual Atharvaveda volume and replaces the unrelated magazine wrongly catalogued as dli.bengal.10689.23045.",
+        "Body starts OBJECT20 at BookI hymnI, prayer to Vācaspati, and ends OBJECT487 at BookIX hymnX verse28. OBJECT488 is the appendix title, not translation continuation.",
+        "OBJECT343 ends the final BookVI hymn with damaged/truncated OCR text. Preserve it without speculative repair. OCR watermarks and cropped or misrecognized headers make many printed page numerals unreadable.",
+        "The appendix names some passages also supplied by the Sanskrit sources. Do not count Latin as English and do not fabricate a Sanskrit-English alignment."
+      ],
+      "audited_xml_filename": "4712_djvu.xml",
+      "source_xml_url": "https://archive.org/download/dli.csl.4712/4712_djvu.xml",
+      "xml_bytes": 10279990,
+      "xml_md5": "93b4245a1242938f564a750bd2c05f62",
+      "archive_file_record": {
+        "name": "4712_djvu.xml",
+        "source": "derivative",
+        "format": "Djvu XML",
+        "original": "4712_abbyy.gz",
+        "mtime": "1583178761",
+        "size": "10279990",
+        "md5": "93b4245a1242938f564a750bd2c05f62",
+        "crc32": "536ad7a5",
+        "sha1": "5c49771dcf171e5765466b2f8ac85938bd8c550d"
+      },
+      "archive_file_size_and_md5_match": true,
+      "metadata_evidence": {
+        "capture_url": "https://archive.org/metadata/dli.csl.4712",
+        "selected_catalogue_fields": {
+          "identifier": "dli.csl.4712",
+          "title": "Hymns of the Atharva-veda",
+          "date": "1895",
+          "publisher": "E.J. Lazarus, Banares",
+          "description": "<p>Central Secretariat Library, Government of India<br />Source URL: <a href=\"http://cslrepository.nvli.in/handle/123456789/4712\" rel=\"ugc nofollow\">http://cslrepository.nvli.in/handle/123456789/4712</a></p>",
+          "language": "eng",
+          "source": "Central Secretariat Library",
+          "scanner": "Internet Archive Python library 1.9.0",
+          "collection": [
+            "digitallibraryindia",
+            "JaiGyan"
+          ]
+        },
+        "captured_files": [
+          {
+            "filename": "metadata.json",
+            "bytes": 4285,
+            "sha256": "385967ef10f099cc2eba735fdf4b18eb03312ec4303c7df3f8a410f34fa9da6e",
+            "source_url": "https://archive.org/metadata/dli.csl.4712"
+          },
+          {
+            "filename": "dli.csl.4712_meta.xml",
+            "bytes": 1331,
+            "sha256": "970e3988aaff44ddaca816aa392ff8bb93a308ea78f69f1771c581b047e91c4d",
+            "source_url": "https://archive.org/download/dli.csl.4712/dli.csl.4712_meta.xml"
+          },
+          {
+            "filename": "4712_scandata.xml",
+            "bytes": 161215,
+            "sha256": "37b670c16c537b35a4117a9b82ef7992a7998175f4f26acc3e0a207cdb781dd4",
+            "source_url": "https://archive.org/download/dli.csl.4712/4712_scandata.xml"
+          }
+        ]
+      },
+      "selection_status": "reader_nonempty_ocr_views",
+      "printed_identity_evidence": {
+        "title_object": 1,
+        "title_ocr_lines": [
+          "I1YMNS OF THE ATHARVA-YEDA",
+          ",1’UANSIjATEB",
+          "WITH A POPOIiAR COMMENTARY",
+          "BY",
+          "RALPH T. H. GRIFFITH",
+          "FOEMEKLY PUmMIMi; OF BEN ABES COLLEGE",
+          "VOL. I",
+          "mcnat'es",
+          "E. J. LAZARUS AND CO.",
+          "1895",
+          "All lights reserved."
+        ],
+        "year_basis": "Actual printed title page, not metadata date or preface date"
+      },
+      "empty_body_pages": [],
+      "source_id": "ia-griffith-atharvaveda-1895-v1",
+      "reader_eligible": true,
+      "reader_translation_records": 468
+    }
+  ],
+  "repository_path_policy": "Selected-source and retained-incomplete xml_file values are repository-relative import destinations under corpus/vendor/internet-archive. Source enrollment and existence are controlled by data/english-witnesses.json and the importer, not this audit. Only nonvendored rejected candidates have xml_file:null and retain remote URLs, filenames, metadata snapshots, checksums and page evidence.",
+  "integration_authority": "The registered source bytes and English witness manifests implement the selected sources. Empty body objects and dump-only volumes contribute zero reader content records.",
+  "audit_method": "Document content was read from the acquired XML, including actual title pages, contents, body openings and endings, transition pages, omission appendices and selected discontinuities. Internet Archive catalogue metadata was compared with those pages, not treated as proof of identity.",
+  "empty_body_object_count": 12,
+  "body_extent_vs_content_count_policy": "Body ranges include their complete acquired ordinal extent. The twelve listed OCR-empty objects contribute no English translation-content records. Their raw source positions remain preserved. No nonempty source page is dropped or reordered by this audit."
+}

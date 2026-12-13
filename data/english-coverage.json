@@ -1,0 +1,2342 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "counts": {
+    "translation_records": 4484,
+    "translation_records_by_kind": {
+      "translation_ocr_page": 3457,
+      "translation_section": 1027
+    },
+    "works_with_english_reader_records": 48,
+    "works_with_english_edition_files": 48,
+    "english_source_editions_or_components": 11,
+    "muktika_members_with_english_files": 43,
+    "muktika_members_without_english_files": 65,
+    "principal_upanishads_with_english_files": 13,
+    "samhita_targets_with_english_files": 5
+  },
+  "counting_rule": "English source-file presence, page or hymn views, proofreading, Sanskrit alignment and project study are distinct. A captured edition can contain omissions, Latin passages and OCR defects.",
+  "samhitas": [
+    {
+      "work_id": "rigveda-samhita-sakala",
+      "title": "Ṛgveda Saṃhitā, Śākala",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-griffith-rigveda-1897-v2",
+        "wikisource-rigveda-griffith-1896",
+        "ia-griffith-rigveda-1896-v1-defective"
+      ],
+      "english_reader_records": 1634,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "work_id": "vajasaneyi-samhita-madhyandina",
+      "title": "Vājasaneyi Saṃhitā, Mādhyandina",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-griffith-white-yajurveda-1899"
+      ],
+      "english_reader_records": 308,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "work_id": "vajasaneyi-samhita-kanva",
+      "title": "Vājasaneyi Saṃhitā, Kāṇva",
+      "sanskrit_primary_captured": false,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "work_id": "taittiriya-samhita",
+      "title": "Taittirīya Saṃhitā",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-keith-taittiriya-1914-v1",
+        "ia-keith-taittiriya-1914-v2"
+      ],
+      "english_reader_records": 637,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "work_id": "maitrayani-samhita",
+      "title": "Maitrāyaṇī Saṃhitā",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "work_id": "kathaka-samhita",
+      "title": "Kāṭhaka Saṃhitā",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "work_id": "kapisthala-katha-samhita",
+      "title": "Kapiṣṭhala-Kaṭha Saṃhitā",
+      "sanskrit_primary_captured": false,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "work_id": "samaveda-samhita-kauthuma",
+      "title": "Sāmaveda Saṃhitā, Kauthuma",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "work_id": "samaveda-samhita-ranayaniya",
+      "title": "Sāmaveda Saṃhitā, Rāṇāyanīya",
+      "sanskrit_primary_captured": false,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-griffith-samaveda-1907"
+      ],
+      "english_reader_records": 333,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "work_id": "samaveda-samhita-jaiminiya",
+      "title": "Sāmaveda Saṃhitā, Jaiminīya",
+      "sanskrit_primary_captured": false,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "work_id": "atharvaveda-samhita-saunaka",
+      "title": "Atharvaveda Saṃhitā, Śaunaka",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-griffith-atharvaveda-1896-v2",
+        "ia-griffith-atharvaveda-1895-v1"
+      ],
+      "english_reader_records": 914,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "work_id": "atharvaveda-samhita-paippalada",
+      "title": "Atharvaveda Saṃhitā, Paippalāda",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    }
+  ],
+  "principal_upanishads": [
+    {
+      "work_id": "isa-upanishad",
+      "title": "Īśa Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 4,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "work_id": "kena-upanishad",
+      "title": "Kena Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 6,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "work_id": "katha-upanishad",
+      "title": "Kaṭha Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 21,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "work_id": "prasna-upanishad",
+      "title": "Praśna Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 13,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "work_id": "mundaka-upanishad",
+      "title": "Muṇḍaka Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 12,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "work_id": "mandukya-upanishad",
+      "title": "Māṇḍūkya Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 3,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "work_id": "taittiriya-upanishad",
+      "title": "Taittirīya Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 19,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "work_id": "aitareya-upanishad",
+      "title": "Aitareya Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 8,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "work_id": "chandogya-upanishad",
+      "title": "Chāndogya Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 98,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "work_id": "brihadaranyaka-upanishad",
+      "title": "Bṛhadāraṇyaka Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 104,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "work_id": "svetasvatara-upanishad",
+      "title": "Śvetāśvatara Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 18,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "work_id": "maitri-upanishad",
+      "title": "Maitrī Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 47,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "work_id": "kausitaki-upanishad",
+      "title": "Kauṣītaki Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 33,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    }
+  ],
+  "upanishads_108": [
+    {
+      "muktika_no": 1,
+      "work_id": "isa-upanishad",
+      "title": "Īśa Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 4,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 2,
+      "work_id": "kena-upanishad",
+      "title": "Kena Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 6,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 3,
+      "work_id": "katha-upanishad",
+      "title": "Kaṭha Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 21,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 4,
+      "work_id": "prasna-upanishad",
+      "title": "Praśna Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 13,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 5,
+      "work_id": "mundaka-upanishad",
+      "title": "Muṇḍaka Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 12,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 6,
+      "work_id": "mandukya-upanishad",
+      "title": "Māṇḍūkya Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 3,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 7,
+      "work_id": "taittiriya-upanishad",
+      "title": "Taittirīya Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 19,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 8,
+      "work_id": "aitareya-upanishad",
+      "title": "Aitareya Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 8,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 9,
+      "work_id": "chandogya-upanishad",
+      "title": "Chāndogya Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 98,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 10,
+      "work_id": "brihadaranyaka-upanishad",
+      "title": "Bṛhadāraṇyaka Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 104,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 11,
+      "work_id": "brahma-upanishad",
+      "title": "Brahma Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 4,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 12,
+      "work_id": "kaivalya-upanishad",
+      "title": "Kaivalya Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 3,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 13,
+      "work_id": "jabala-upanishad",
+      "title": "Jābāla Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 14,
+      "work_id": "svetasvatara-upanishad",
+      "title": "Śvetāśvatara Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 18,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 15,
+      "work_id": "hamsa-upanishad",
+      "title": "Haṃsa Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 4,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 16,
+      "work_id": "aruneya-upanishad",
+      "title": "Āruṇeya Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 17,
+      "work_id": "garbha-upanishad",
+      "title": "Garbha Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 8,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 18,
+      "work_id": "narayana-upanishad",
+      "title": "Nārāyaṇa Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 2,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 19,
+      "work_id": "paramahamsa-upanishad",
+      "title": "Paramahaṃsa Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 20,
+      "work_id": "amrtabindu-upanishad",
+      "title": "Amṛtabindu Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 3,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 21,
+      "work_id": "amrtanada-upanishad",
+      "title": "Amṛtanāda Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 4,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 22,
+      "work_id": "atharvasiras-upanishad",
+      "title": "Atharvaśiras Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 23,
+      "work_id": "atharvasikha-upanishad",
+      "title": "Atharvaśikhā Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 24,
+      "work_id": "maitri-upanishad",
+      "title": "Maitrī Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 47,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 25,
+      "work_id": "kausitaki-upanishad",
+      "title": "Kauṣītaki Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-hume-thirteen-upanishads-1921"
+      ],
+      "english_reader_records": 33,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 26,
+      "work_id": "brhajjabala-upanishad",
+      "title": "Bṛhajjābāla Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 27,
+      "work_id": "nrsimhatapani-upanishad",
+      "title": "Nṛsiṃhatāpanī Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 28,
+      "work_id": "kalagnirudra-upanishad",
+      "title": "Kālāgnirudra Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 29,
+      "work_id": "maitreyi-upanishad",
+      "title": "Maitreyī Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 7,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 30,
+      "work_id": "subala-upanishad",
+      "title": "Subāla Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 17,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 31,
+      "work_id": "ksurika-upanishad",
+      "title": "Kṣurikā Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 32,
+      "work_id": "mantrika-upanishad",
+      "title": "Mantrikā Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 33,
+      "work_id": "sarvasara-upanishad",
+      "title": "Sarvasāra Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 5,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 34,
+      "work_id": "niralamba-upanishad",
+      "title": "Nirālamba Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 6,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 35,
+      "work_id": "sukarahasya-upanishad",
+      "title": "Śukarahasya Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 36,
+      "work_id": "vajrasucika-upanishad",
+      "title": "Vajrasūcikā Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 3,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 37,
+      "work_id": "tejobindu-upanishad",
+      "title": "Tejobindu Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 28,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 38,
+      "work_id": "nadabindu-upanishad",
+      "title": "Nādabindu Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 6,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 39,
+      "work_id": "dhyanabindu-upanishad",
+      "title": "Dhyānabindu Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 10,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 40,
+      "work_id": "brahmavidya-upanishad",
+      "title": "Brahmavidyā Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 41,
+      "work_id": "yogatattva-upanishad",
+      "title": "Yogatattva Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 10,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 42,
+      "work_id": "atmabodha-upanishad",
+      "title": "Ātmabodha Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 4,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 43,
+      "work_id": "naradaparivrajaka-upanishad",
+      "title": "Nāradaparivrājaka Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 39,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 44,
+      "work_id": "trisikhibrahmana-upanishad",
+      "title": "Triśikhi-brāhmaṇa Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 45,
+      "work_id": "sita-upanishad",
+      "title": "Sītā Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 46,
+      "work_id": "yogacudamani-upanishad",
+      "title": "Yogacūḍāmaṇi Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 47,
+      "work_id": "nirvana-upanishad",
+      "title": "Nirvāṇa Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 48,
+      "work_id": "mandalabrahmana-upanishad",
+      "title": "Maṇḍala-brāhmaṇa Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 11,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 49,
+      "work_id": "daksinamurti-upanishad",
+      "title": "Dakṣiṇāmūrti Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 50,
+      "work_id": "sarabha-upanishad",
+      "title": "Śarabha Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 51,
+      "work_id": "skanda-upanishad",
+      "title": "Skanda Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 2,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 52,
+      "work_id": "tripadvibhuti-mahanarayana-upanishad",
+      "title": "Tripādvibhūti-mahānārāyaṇa Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 53,
+      "work_id": "advayataraka-upanishad",
+      "title": "Advayatāraka Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 54,
+      "work_id": "ramarahasya-upanishad",
+      "title": "Rāmarahasya Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 55,
+      "work_id": "ramatapani-upanishad",
+      "title": "Rāmatāpanī Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 56,
+      "work_id": "vasudeva-upanishad",
+      "title": "Vāsudeva Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 57,
+      "work_id": "mudgala-upanishad",
+      "title": "Mudgala Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 58,
+      "work_id": "sandilya-upanishad",
+      "title": "Śāṇḍilya Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 19,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 59,
+      "work_id": "paingala-upanishad",
+      "title": "Paiṅgala Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 12,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 60,
+      "work_id": "bhiksuka-upanishad",
+      "title": "Bhikṣuka Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 2,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 61,
+      "work_id": "mahat-upanishad",
+      "title": "Mahat Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 62,
+      "work_id": "sariraka-upanishad",
+      "title": "Śārīraka Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 3,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 63,
+      "work_id": "yogasikha-upanishad",
+      "title": "Yogaśikhā Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 64,
+      "work_id": "turiyatitavadhuta-upanishad",
+      "title": "Turīyātītāvadhūta Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 65,
+      "work_id": "sannyasa-upanishad",
+      "title": "Saṃnyāsa Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 66,
+      "work_id": "paramahamsaparivrajaka-upanishad",
+      "title": "Paramahaṃsaparivrājaka Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 67,
+      "work_id": "aksamalika-upanishad",
+      "title": "Akṣamālikā Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 68,
+      "work_id": "avyakta-upanishad",
+      "title": "Avyakta Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 69,
+      "work_id": "ekaksara-upanishad",
+      "title": "Ekākṣara Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 70,
+      "work_id": "annapurna-upanishad",
+      "title": "Annapūrṇā Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 71,
+      "work_id": "surya-upanishad",
+      "title": "Sūrya Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 72,
+      "work_id": "aksi-upanishad",
+      "title": "Akṣi Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 73,
+      "work_id": "adhyatma-upanishad",
+      "title": "Adhyātma Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 6,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 74,
+      "work_id": "kundika-upanishad",
+      "title": "Kuṇḍikā Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 75,
+      "work_id": "savitri-upanishad",
+      "title": "Sāvitrī Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 76,
+      "work_id": "atma-upanishad",
+      "title": "Ātmā Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 77,
+      "work_id": "pasupatabrahma-upanishad",
+      "title": "Pāśupatabrahma Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 78,
+      "work_id": "parabrahma-upanishad",
+      "title": "Parabrahma Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 79,
+      "work_id": "avadhuta-upanishad",
+      "title": "Avadhūta Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 80,
+      "work_id": "tripuratapini-upanishad",
+      "title": "Tripurātāpinī Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 81,
+      "work_id": "devi-upanishad",
+      "title": "Devī Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 82,
+      "work_id": "tripura-upanishad",
+      "title": "Tripurā Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 83,
+      "work_id": "katharudra-upanishad",
+      "title": "Kaṭharudra Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 84,
+      "work_id": "bhavana-upanishad",
+      "title": "Bhāvanā Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 85,
+      "work_id": "rudrahrdaya-upanishad",
+      "title": "Rudrahṛdaya Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 86,
+      "work_id": "yogakundalini-upanishad",
+      "title": "Yogakuṇḍalinī Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 13,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 87,
+      "work_id": "bhasmajabala-upanishad",
+      "title": "Bhasmajābāla Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 88,
+      "work_id": "rudraksajabala-upanishad",
+      "title": "Rudrākṣajābāla Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 89,
+      "work_id": "ganapati-upanishad",
+      "title": "Gaṇapati Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 90,
+      "work_id": "darsana-upanishad",
+      "title": "Darśana Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 91,
+      "work_id": "tarasara-upanishad",
+      "title": "Tārasāra Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 4,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 92,
+      "work_id": "mahavakya-upanishad",
+      "title": "Mahāvākya Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 93,
+      "work_id": "pancabrahma-upanishad",
+      "title": "Pañcabrahma Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 94,
+      "work_id": "pranagnihotra-upanishad",
+      "title": "Prāṇāgnihotra Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 95,
+      "work_id": "gopalatapani-upanishad",
+      "title": "Gopālatāpanī Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 96,
+      "work_id": "krsna-upanishad",
+      "title": "Kṛṣṇa Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 97,
+      "work_id": "yajnavalkya-upanishad",
+      "title": "Yājñavalkya Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 98,
+      "work_id": "varaha-upanishad",
+      "title": "Varāha Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 23,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 99,
+      "work_id": "satyayani-upanishad",
+      "title": "Śāṭyāyanī Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 100,
+      "work_id": "hayagriva-upanishad",
+      "title": "Hayagrīva Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 101,
+      "work_id": "dattatreya-upanishad",
+      "title": "Dattātreya Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 102,
+      "work_id": "garuda-upanishad",
+      "title": "Gāruḍa Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 103,
+      "work_id": "kalisantarana-upanishad",
+      "title": "Kalisantaraṇa Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 2,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 104,
+      "work_id": "jabali-upanishad",
+      "title": "Jābāli Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 105,
+      "work_id": "saubhagyalaksmi-upanishad",
+      "title": "Saubhāgyalakṣmī Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 106,
+      "work_id": "sarasvatirahasya-upanishad",
+      "title": "Sarasvatīrahasya Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 107,
+      "work_id": "bahvrca-upanishad",
+      "title": "Bahvṛca Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": false,
+      "english_source_ids": [],
+      "english_reader_records": 0,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    },
+    {
+      "muktika_no": 108,
+      "work_id": "muktika-upanishad",
+      "title": "Muktikā Upaniṣad",
+      "sanskrit_primary_captured": true,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-aiyar-thirty-minor-1914"
+      ],
+      "english_reader_records": 12,
+      "proofreading_complete": false,
+      "verse_alignment_complete": false,
+      "project_study_increment_from_import": 0
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "ia-aiyar-thirty-minor-1914",
+      "label": "K. Narayanasvami Aiyar, Thirty Minor Upanishads (1914), Toronto scan OCR",
+      "url": "https://archive.org/details/thirtyminorupani00xxxxuoft",
+      "translator": "K. Narayanasvami Aiyar",
+      "publication_year": 1914,
+      "work_ids": [
+        "muktika-upanishad",
+        "sarvasara-upanishad",
+        "niralamba-upanishad",
+        "maitreyi-upanishad",
+        "kaivalya-upanishad",
+        "amrtabindu-upanishad",
+        "atmabodha-upanishad",
+        "skanda-upanishad",
+        "paingala-upanishad",
+        "adhyatma-upanishad",
+        "subala-upanishad",
+        "tejobindu-upanishad",
+        "brahma-upanishad",
+        "vajrasucika-upanishad",
+        "sariraka-upanishad",
+        "garbha-upanishad",
+        "tarasara-upanishad",
+        "narayana-upanishad",
+        "kalisantarana-upanishad",
+        "bhiksuka-upanishad",
+        "naradaparivrajaka-upanishad",
+        "sandilya-upanishad",
+        "yogatattva-upanishad",
+        "dhyanabindu-upanishad",
+        "hamsa-upanishad",
+        "amrtanada-upanishad",
+        "varaha-upanishad",
+        "mandalabrahmana-upanishad",
+        "nadabindu-upanishad",
+        "yogakundalini-upanishad"
+      ],
+      "reader_records": 272,
+      "coverage": {
+        "state": "complete_selected_ocr_files_captured_work_page_ranges_checked",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 30,
+        "translation_ocr_pages": 272,
+        "source_ocr_pages": 304,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "completeness": "source_files_and_work_ranges_accounted_for_scan_and_ocr_word_collation_pending"
+      },
+      "notes": [
+        "The selected OCR has 304 OBJECT page records and covers printed pages 1–272 of translations, followed by index pages 273–280. IA metadata reports 308 scan images. Source capture does not verify every physical image or OCR word.",
+        "The translator’s foreword says he used South Indian editions and revised translations previously published in The Theosophist. Edition differences remain explicit.",
+        "Uncorrected historical OCR. The scan and the OCR may disagree, especially in diacritics, numerals and line breaks.",
+        "A page can contain translated text, the translator’s explanations, footnotes and running headers. These layers have not been separated at sentence level.",
+        "Only work-level page ranges are mapped. No verse alignment to a Sanskrit recension is implied."
+      ]
+    },
+    {
+      "source_id": "ia-hume-thirteen-upanishads-1921",
+      "label": "Robert Ernest Hume, The Thirteen Principal Upanishads (1921), original-edition OCR",
+      "url": "https://archive.org/details/thirteenprincipa028442mbp",
+      "translator": "Robert Ernest Hume",
+      "publication_year": 1921,
+      "work_ids": [
+        "brihadaranyaka-upanishad",
+        "chandogya-upanishad",
+        "taittiriya-upanishad",
+        "aitareya-upanishad",
+        "kausitaki-upanishad",
+        "kena-upanishad",
+        "katha-upanishad",
+        "isa-upanishad",
+        "mundaka-upanishad",
+        "prasna-upanishad",
+        "mandukya-upanishad",
+        "svetasvatara-upanishad",
+        "maitri-upanishad"
+      ],
+      "reader_records": 386,
+      "coverage": {
+        "state": "complete_selected_ocr_files_captured_work_page_ranges_checked",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 13,
+        "translation_ocr_pages": 386,
+        "source_ocr_pages": 568,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "completeness": "source_files_and_work_ranges_accounted_for_scan_and_ocr_word_collation_pending"
+      },
+      "notes": [
+        "Uncorrected historical OCR. The scan and the OCR may disagree, especially in Sanskrit transliteration, numerals and line breaks.",
+        "Page views retain Hume’s explanatory headings, footnotes and running headers alongside his translation. These are not all words of the Sanskrit primary text.",
+        "Work-level page mapping is verified against the edition’s headings. Verse-level alignment to the selected Sanskrit witnesses remains pending.",
+        "The thirteen translation sections occupy OCR objects 94 through 479, corresponding to printed pages 73 through 458. Hume’s introduction, bibliography and indexes remain in the exact source dumps and are not counted as translated primary passages."
+      ]
+    },
+    {
+      "source_id": "ia-griffith-samaveda-1907",
+      "label": "Griffith, Sāmaveda Saṃhitā, Rāṇāyanīya basis (1907), original-edition OCR",
+      "url": "https://archive.org/details/hymnsofsmaveda00grifiala",
+      "translator": "Ralph T. H. Griffith",
+      "publication_year": 1907,
+      "work_ids": [
+        "samaveda-samhita-ranayaniya"
+      ],
+      "reader_records": 333,
+      "coverage": {
+        "state": "selected_ocr_files_captured_translation_body_ranges_checked",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 1,
+        "translation_ocr_pages": 333,
+        "source_ocr_pages": 394,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "completeness": "edition_extent_only_with_documented_omissions_and_ocr_limits",
+        "material_omissions": [],
+        "body_ocr_objects": 338,
+        "empty_body_objects": 5
+      },
+      "notes": [
+        "Uncorrected historical OCR. Spelling, Sanskrit transliteration, numerals, layout and scan completeness require comparison with the source images.",
+        "This page retains translation, running headers and translator commentary. These are distinct from the Sanskrit primary wording.",
+        "Edition page capture does not establish verse-level alignment, an all-English rendering of every passage, or completed project study.",
+        "Griffith follows a Rāṇāyanīya source basis. This is not automatically aligned to the captured Kauthuma Sanskrit.",
+        "Title page at OBJECT 4 explicitly prints 1907 and 2ND EDITION. Preface at OBJECT 8 is dated 25 May 1893, which is not this edition publication year.",
+        "OBJECT 7 preface names the Rānāyanīya recension as the text of Stevenson, Benfey and Satyavrata Sāmaśramī, then states that Griffith follows Benfey’s text. Label this English witness accordingly. Do not silently call it Kauthuma-specific, and do not count it as an original Sanskrit Rānāyanīya acquisition.",
+        "Contents at OBJECT 10 lists Corrigenda on xxxviii. OBJECT 389, immediately after printed xxxvii, has no OCR WORD text. Its scan image has not been examined, so no text for those promised corrigenda is established.",
+        "Body terminal marker at OBJECT 349 is Part II, Book IX, chapter iii, hymn IX. No omission appendix was identified. Body page-count agreement supports edition extent only, not verse-by-verse completeness or OCR accuracy.",
+        "OCR-empty body OBJECTs 91, 129, 222, 251, 279 are excluded from English content counts. Empty OCR does not by itself establish whether a scan page is blank or text recognition is missing."
+      ]
+    },
+    {
+      "source_id": "ia-griffith-white-yajurveda-1899",
+      "label": "Griffith, Vājasaneyī Saṃhitā, Mādhyandina sequence (1899), original-edition OCR",
+      "url": "https://archive.org/details/textswhiteyajur01grifgoog",
+      "translator": "Ralph T. H. Griffith",
+      "publication_year": 1899,
+      "work_ids": [
+        "vajasaneyi-samhita-madhyandina"
+      ],
+      "reader_records": 308,
+      "coverage": {
+        "state": "selected_ocr_files_captured_translation_body_ranges_checked",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 1,
+        "translation_ocr_pages": 308,
+        "source_ocr_pages": 377,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "completeness": "edition_extent_only_with_documented_omissions_and_ocr_limits",
+        "material_omissions": [
+          {
+            "kind": "translator_omission",
+            "passages": [
+              "VS 23.20–31"
+            ],
+            "object": 239,
+            "printed_page": 213,
+            "evidence": "After verse 19, the main text jumps to verse 32. Footnote 20 says that this and the following nine stanzas are not reproducible even in a learned European language, and that stanzas 30–31 would be unintelligible without them.",
+            "replacement_in_this_edition": "No replacement Latin appendix identified. The back matter consists of indexes and corrigenda.",
+            "coverage_consequence": "This edition cannot establish complete English rendering of White Yajurveda."
+          }
+        ]
+      },
+      "notes": [
+        "Uncorrected historical OCR. Spelling, Sanskrit transliteration, numerals, layout and scan completeness require comparison with the source images.",
+        "This page retains translation, running headers and translator commentary. These are distinct from the Sanskrit primary wording.",
+        "Edition page capture does not establish verse-level alignment, an all-English rendering of every passage, or completed project study.",
+        "VS 23.20–31: This edition cannot establish complete English rendering of White Yajurveda.",
+        "Title page at OBJECT 7 prints 1899. Preface at OBJECT 26 is dated May 1899.",
+        "Preface says the translation follows Weber’s edition containing the Mādhyandina and Kāṇva recensions. This does not establish a complete Kāṇva translation. OBJECT 334 explicitly distinguishes its seventeen-verse Mādhyandina Book XL sequence from the eighteen-verse Kāṇva sequence and gives a Kāṇva-only verse in a note.",
+        "OBJECT 334 combines Book XL verses 16–17, their notes, and the beginning of Pramadā Dāsa Mitra’s excursus. Keep the whole source page intact. OBJECTS 335–336 continue only the excursus.",
+        "Translator uses abbreviated repeated-text references such as as in or repeated from. Do not expand them into text or count the resulting page count as a complete continuous verse translation."
+      ]
+    },
+    {
+      "source_id": "ia-keith-taittiriya-1914-v1",
+      "label": "Keith, Taittirīya Saṃhitā, kāṇḍas I–III (1914), original-edition OCR",
+      "url": "https://archive.org/details/in.ernet.dli.2015.90137",
+      "translator": "Arthur Berriedale Keith",
+      "publication_year": 1914,
+      "work_ids": [
+        "taittiriya-samhita"
+      ],
+      "reader_records": 288,
+      "coverage": {
+        "state": "selected_ocr_files_captured_translation_body_ranges_checked",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 1,
+        "translation_ocr_pages": 288,
+        "source_ocr_pages": 471,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "completeness": "edition_extent_only_with_documented_omissions_and_ocr_limits",
+        "material_omissions": []
+      },
+      "notes": [
+        "Uncorrected historical OCR. Spelling, Sanskrit transliteration, numerals, layout and scan completeness require comparison with the source images.",
+        "This page retains translation, running headers and translator commentary. These are distinct from the Sanskrit primary wording.",
+        "Edition page capture does not establish verse-level alignment, an all-English rendering of every passage, or completed project study.",
+        "OBJECT 5 identifies Harvard Oriental Series Volume Eighteen. OBJECT 7 title prints Part 1: Kandas I–III and 1914. OBJECT 8 explicitly identifies First edition, 1914.",
+        "Opening body at OBJECT 179 is Kāṇḍa I, Prapāṭhaka I, TS i.1.1, For food thee, for strength thee. End at OBJECT 466 contains the end of iii.5.11 and its footnotes.",
+        "The introduction contents cover the complete work including Parts I and II. Do not mistake those contents headings for translation coverage in this volume.",
+        "No separate Latin/omission appendix was found in this volume. References to omitted passages in source discussions generally concern Sanskrit editions, ritual ordering or other recensions, not automatically this translator’s omissions."
+      ]
+    },
+    {
+      "source_id": "ia-keith-taittiriya-1914-v2",
+      "label": "Keith, Taittirīya Saṃhitā, kāṇḍas IV–VII (1914), original-edition OCR",
+      "url": "https://archive.org/details/in.gov.ignca.23764",
+      "translator": "Arthur Berriedale Keith",
+      "publication_year": 1914,
+      "work_ids": [
+        "taittiriya-samhita"
+      ],
+      "reader_records": 349,
+      "coverage": {
+        "state": "selected_ocr_files_captured_translation_body_ranges_checked",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 1,
+        "translation_ocr_pages": 349,
+        "source_ocr_pages": 384,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "completeness": "edition_extent_only_with_documented_omissions_and_ocr_limits",
+        "material_omissions": [
+          {
+            "kind": "unresolved_translation_or_ocr_omission",
+            "passages": [
+              "TS vii.4.19, apparent gaps after subpart c and after subpart l"
+            ],
+            "objects": [
+              333,
+              334
+            ],
+            "printed_pages": [
+              615,
+              616
+            ],
+            "evidence": "OBJECT 333 ends the main-text portion at subpart c. OBJECT 334 begins at subpart l and then proceeds to q, while notes refer to other intervening subparts.",
+            "verification_limit": "Actual scan images were not checked in this pass. Do not decide solely from OCR whether the missing subparts are printed omission, OCR loss, or typographical layout failure.",
+            "coverage_consequence": "Do not assert all passages are present in English. Preserve raw witness and this exact unresolved flag."
+          }
+        ]
+      },
+      "notes": [
+        "Uncorrected historical OCR. Spelling, Sanskrit transliteration, numerals, layout and scan completeness require comparison with the source images.",
+        "This page retains translation, running headers and translator commentary. These are distinct from the Sanskrit primary wording.",
+        "Edition page capture does not establish verse-level alignment, an all-English rendering of every passage, or completed project study.",
+        "TS vii.4.19, apparent gaps after subpart c and after subpart l: Do not assert all passages are present in English. Preserve raw witness and this exact unresolved flag.",
+        "This volume has particularly severe OCR corruption, including unresolved text loss around TS vii.4.19.",
+        "OBJECT 3 identifies Harvard Oriental Series Volume Nineteen. OBJECT 5 title prints Part 2: Kandas IV–VII and 1914. OBJECT 6 identifies First edition, 1914.",
+        "Opening body at OBJECT 7 is Kāṇḍa IV, Prapāṭhaka I, TS iv.1.1. Ending OBJECTS 354–355 contain vii.5.25, the horse described as the universe.",
+        "OCR is severely corrupted throughout this witness. Preserve the exact OCR and page positions, label it uncorrected, and do not treat spelling or failed heading recognition as verified source readings.",
+        "No separate Latin/omission appendix found. All trailing pages are indices, publisher catalogue or other ancillary material."
+      ]
+    },
+    {
+      "source_id": "ia-griffith-atharvaveda-1896-v2",
+      "label": "Griffith, Atharvaveda Saṃhitā, Śaunaka, Books X–XX (1896), original-edition OCR",
+      "url": "https://archive.org/details/in.ernet.dli.2015.501810",
+      "translator": "Ralph T. H. Griffith",
+      "publication_year": 1896,
+      "work_ids": [
+        "atharvaveda-samhita-saunaka"
+      ],
+      "reader_records": 446,
+      "coverage": {
+        "state": "selected_ocr_files_captured_translation_body_ranges_checked",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 1,
+        "translation_ocr_pages": 446,
+        "source_ocr_pages": 514,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "completeness": "edition_extent_only_with_documented_omissions_and_ocr_limits",
+        "material_omissions": [
+          {
+            "kind": "translator_english_omission_with_latin_replacement",
+            "passages": [
+              "AVŚ 20.126.16–17",
+              "AVŚ 20.136.1–16"
+            ],
+            "body_objects": [
+              439,
+              452
+            ],
+            "appendix_start": 463,
+            "appendix_end": 465,
+            "replacement_language": "lat",
+            "evidence": "Appendix explicitly headed Latin Translation of Omitted Verses. It names Book XX.126.16,17 and Book XX.136.",
+            "coverage_consequence": "The edition has Latin in place of English for these passages. Preserve both body referral and complete appendix."
+          }
+        ],
+        "body_ocr_objects": 451,
+        "empty_body_objects": 5
+      },
+      "notes": [
+        "Uncorrected historical OCR. Spelling, Sanskrit transliteration, numerals, layout and scan completeness require comparison with the source images.",
+        "This page retains translation, running headers and translator commentary. These are distinct from the Sanskrit primary wording.",
+        "Edition page capture does not establish verse-level alignment, an all-English rendering of every passage, or completed project study.",
+        "AVŚ 20.126.16–17, AVŚ 20.136.1–16: The edition has Latin in place of English for these passages. Preserve both body referral and complete appendix.",
+        "OBJECT 5 title clearly identifies Griffith, Vol. II and 1896. Contents at OBJECT 7 and body opening OBJECT 9 establish that it begins at Book X, not Book VIII.",
+        "OBJECT 441 starts the Kuntāpa section at XX.127, printed page 433. OBJECT 452 prints XX.136 as an appendix referral and ends the Kuntāpa section before XX.137. Body ends with XX.143 at OBJECT 459.",
+        "Latin appendix must be preserved as source material and labelled Latin. It does not fill an English-language coverage gap.",
+        "Printed page numbers occasionally misrecognized by OCR, including final body page 451 as 461. These are not by themselves scan gaps.",
+        "OCR-empty body OBJECTs 100, 140, 192, 208, 222 are excluded from English content counts. Empty OCR does not by itself establish whether a scan page is blank or text recognition is missing."
+      ]
+    },
+    {
+      "source_id": "ia-griffith-rigveda-1897-v2",
+      "label": "Griffith, Rigveda Saṃhitā, Books VII–X, Griffith numbering (1897), original-edition OCR",
+      "url": "https://archive.org/details/in.ernet.dli.2015.537226",
+      "translator": "Ralph T. H. Griffith",
+      "publication_year": 1897,
+      "work_ids": [
+        "rigveda-samhita-sakala"
+      ],
+      "reader_records": 607,
+      "coverage": {
+        "state": "selected_ocr_files_captured_translation_body_ranges_checked",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 1,
+        "translation_ocr_pages": 607,
+        "source_ocr_pages": 678,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "completeness": "edition_extent_only_with_documented_omissions_and_ocr_limits",
+        "material_omissions": [
+          {
+            "kind": "translator_english_omission_with_mixed_appendix",
+            "passages": [
+              "RV 10.61.5–9",
+              "RV 10.106.5–8",
+              "RV 10.162",
+              "RV 10.163",
+              "RV 10.184"
+            ],
+            "appendix_start": 617,
+            "appendix_end": 619,
+            "latin_only_passages": [
+              "RV 10.61.5–8"
+            ],
+            "english_appendix_passages": [
+              "RV 10.61.9, Wilson translation",
+              "RV 10.106.5–8, Wilson translation",
+              "RV 10.162",
+              "RV 10.163",
+              "RV 10.184"
+            ],
+            "coverage_consequence": "The appendix is materially required for edition coverage. Four RV10.61 stanzas remain Latin-only in this witness."
+          },
+          {
+            "kind": "scan_page_gap_ancillary_only",
+            "missing_printed_pages": [
+              667,
+              668,
+              669,
+              670
+            ],
+            "between_objects": [
+              672,
+              673
+            ],
+            "left_printed_page": 666,
+            "right_printed_page": 671,
+            "evidence": "OBJECT 672 index ends in Vibhidaka/Vibhitaka, mid-entry. OBJECT 673 begins Corrigenda, and OBJECT 674 is printed672. Four names-index pages are absent.",
+            "coverage_consequence": "Names index incomplete. This gap does not on present evidence remove translation-body pages."
+          }
+        ],
+        "body_ocr_objects": 609,
+        "empty_body_objects": 2
+      },
+      "notes": [
+        "Uncorrected historical OCR. Spelling, Sanskrit transliteration, numerals, layout and scan completeness require comparison with the source images.",
+        "This page retains translation, running headers and translator commentary. These are distinct from the Sanskrit primary wording.",
+        "Edition page capture does not establish verse-level alignment, an all-English rendering of every passage, or completed project study.",
+        "RV 10.61.5–9, RV 10.106.5–8, RV 10.162, RV 10.163, RV 10.184: The appendix is materially required for edition coverage. Four RV10.61 stanzas remain Latin-only in this witness.",
+        "Names index incomplete. This gap does not on present evidence remove translation-body pages.",
+        "Griffith Book VIII ordering differs from the selected Śākala Sanskrit numbering. Equal hymn numbers must not be assumed equivalent.",
+        "OBJECT 3 title prints Second Edition and 1897. Contents at OBJECT 5 list Books VII, VIII, Vālakhilya, IX, X and appendices.",
+        "Opening OBJECT 7 is Book VII hymn I. Final body OBJECT 615 has RV 10.190 and all four stanzas of RV 10.191, ending the translation. OBJECT 616 has no OCR WORD text.",
+        "Appendix must be retained as source text, including English translations by Wilson where attributed. Latin text does not count toward English-language coverage.",
+        "No missing body pages were identified in this bounded audit. This is not a verse-by-verse completeness or OCR-accuracy certification.",
+        "OCR-empty body OBJECTs 108, 264 are excluded from English content counts. Empty OCR does not by itself establish whether a scan page is blank or text recognition is missing."
+      ]
+    },
+    {
+      "source_id": "ia-griffith-atharvaveda-1895-v1",
+      "label": "Griffith, Atharvaveda Saṃhitā, Śaunaka, Books I–IX (1895), original-edition OCR",
+      "url": "https://archive.org/details/dli.csl.4712",
+      "translator": "Ralph T. H. Griffith",
+      "publication_year": 1895,
+      "work_ids": [
+        "atharvaveda-samhita-saunaka"
+      ],
+      "reader_records": 468,
+      "coverage": {
+        "state": "selected_ocr_files_captured_translation_body_ranges_checked",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 1,
+        "translation_ocr_pages": 468,
+        "source_ocr_pages": 537,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "completeness": "edition_extent_only_with_documented_omissions_and_ocr_limits",
+        "material_omissions": [
+          {
+            "kind": "translator_english_omission_with_latin_replacement",
+            "passages": [
+              "AVŚ 1.11.3–6",
+              "AVŚ 4.4, displayed stanzas3–8",
+              "AVŚ 6.72",
+              "AVŚ 6.101",
+              "AVŚ 6.138.4–5",
+              "AVŚ 7.35",
+              "AVŚ 7.90"
+            ],
+            "appendix_start": 489,
+            "appendix_end": 491,
+            "replacement_language": "lat",
+            "evidence": "OBJECT488 announces Latin version of Hymns and Stanzas omitted in the English Translation. The following three pages print these reference headings and Latin renderings. The OCR header for IV.4 reads3–9 while the displayed numbering stops at8, so it is not silently normalized into an asserted verse9.",
+            "coverage_consequence": "These passages are not supplied in English by this witness. Preserve complete Latin source pages and notes."
+          },
+          {
+            "kind": "unresolved_pagination_discrepancy",
+            "evidence": "468 translation OBJECTs span the intended printed1–470 sequence. BookV begins at OBJECT206, printed187. BookVI begins at OBJECT263, printed245. BookVII begins at OBJECT344, printed327. BookIX begins at OBJECT444, printed427. One numbered position is not represented in BookV interval and another in BookVI interval.",
+            "plausible_explanation": "Blank versos after the ends of BookV andVI, potentially printed244 and326, may have been omitted from the scan. Actual images and complete printed pagination were not audited in this pass. No missing translation page is established solely from this count discrepancy.",
+            "coverage_consequence": "Do not certify full English verse coverage from page totals or volume identity. Preserve this bounded uncertainty."
+          }
+        ]
+      },
+      "notes": [
+        "Uncorrected historical OCR. Spelling, Sanskrit transliteration, numerals, layout and scan completeness require comparison with the source images.",
+        "This page retains translation, running headers and translator commentary. These are distinct from the Sanskrit primary wording.",
+        "Edition page capture does not establish verse-level alignment, an all-English rendering of every passage, or completed project study.",
+        "AVŚ 1.11.3–6, AVŚ 4.4, displayed stanzas3–8, AVŚ 6.72, AVŚ 6.101, AVŚ 6.138.4–5, AVŚ 7.35, AVŚ 7.90: These passages are not supplied in English by this witness. Preserve complete Latin source pages and notes.",
+        "Do not certify full English verse coverage from page totals or volume identity. Preserve this bounded uncertainty.",
+        "OBJECT1 title prints Griffith, Vol.I and1895. OBJECT19 preface is dated1November1894, which is not the publication year. This is the actual Atharvaveda volume and replaces the unrelated magazine wrongly catalogued as dli.bengal.10689.23045.",
+        "Body starts OBJECT20 at BookI hymnI, prayer to Vācaspati, and ends OBJECT487 at BookIX hymnX verse28. OBJECT488 is the appendix title, not translation continuation.",
+        "OBJECTS255 and256 have continuous V.29 stanzas1–12. An earlier snippet-only suggestion of missing3–4 was corrected by reading the full page. Those verses are present.",
+        "OBJECT343 ends the final BookVI hymn with damaged/truncated OCR text. Preserve it without speculative repair. OCR watermarks and cropped or misrecognized headers make many printed page numerals unreadable.",
+        "The appendix names some passages also supplied by the Sanskrit sources. Do not count Latin as English and do not fabricate a Sanskrit-English alignment."
+      ]
+    },
+    {
+      "source_id": "wikisource-rigveda-griffith-1896",
+      "label": "Ralph T. H. Griffith, The Hymns of the Rigveda (1896–1897), pinned English Wikisource transcription",
+      "url": "https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda",
+      "translator": "Ralph T. H. Griffith",
+      "publication_year": 1896,
+      "work_ids": [
+        "rigveda-samhita-sakala"
+      ],
+      "reader_records": 1027,
+      "coverage": {
+        "state": "complete_named_hymn_page_capture_with_known_translation_gaps",
+        "counts_as_acquired_primary": false,
+        "hymn_source_pages": 1028,
+        "translation_hymn_bodies": 1027,
+        "source_notices_without_translation": 1,
+        "scan_backed_hymn_bodies": 4,
+        "known_mixed_latin_hymns": [
+          "1.126"
+        ],
+        "complete_english_coverage": false,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "completeness": "all_named_hymn_pages_captured_but_missing_hymn_body_and_latin_verses_prevent_complete_english_claim"
+      },
+      "notes": [
+        "1,028 named hymn pages are present, but RV1.179 is only a source placeholder without its hymn translation.",
+        "RV1.126.6–7 are in Latin in this witness. Other language omissions have not been exhaustively collated.",
+        "Griffith Book8 numbering differs from the current Śākala reference order: the Vālakhilya group follows the regular hymns. Do not equate edition addresses to Sanskrit passage IDs.",
+        "The direct text largely lacks the published commentary. Four scan-backed hymns include commentary, preserved separately in each record.",
+        "Source spelling, typographical defects and explicit source correction suggestions remain recorded. No modern translation quality or philological review is claimed.",
+        "Whole original print editions and their appendices are separate witnesses with their own scan completeness qualifications.",
+        "Raw captures include 12 ancillary work pages and 21 pinned Page revisions. Four captured rendered API responses supply transcluded hymn bodies. Whole raw responses are hashed separately from derived reader text.",
+        "Direct body text is projected from Unicode codepoint spans with markup removal and display-whitespace normalization. For RV10.90, source SIC spelling is retained and correction suggestions recorded without applying them.",
+        "The four scan-backed hymn pages are 1.1, 1.32, 4.27 and 5.1. Their commentary is retained separately. Hymn 1.179 is a direct source notice, not one of the rendered hymn bodies.",
+        "The captured action=parse response is a source snapshot. Live rendering of the same oldid may change when transcluded templates change. Raw Page dependencies are also preserved, without asserting complete pinning of all nested template implementation."
+      ]
+    },
+    {
+      "source_id": "ia-griffith-rigveda-1896-v1-defective",
+      "label": "Griffith, Rigveda volume I, second edition, 1896, defective scan retained without reader promotion",
+      "url": "https://archive.org/details/in.gov.ignca.16311",
+      "translator": "Ralph T. H. Griffith",
+      "publication_year": 1896,
+      "work_ids": [
+        "rigveda-samhita-sakala"
+      ],
+      "reader_records": 0,
+      "coverage": {
+        "state": "captured_incomplete_not_promoted",
+        "counts_as_acquired_primary": false,
+        "translation_ocr_pages": 0,
+        "source_ocr_pages": 720,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "completeness": "defective_physical_scan_with_confirmed_missing_and_duplicated_pages",
+        "material_omissions": [
+          {
+            "kind": "scan_page_gap",
+            "missing_printed_pages": [
+              4,
+              5
+            ],
+            "between_objects": [
+              21,
+              22
+            ],
+            "left_printed_page": 3,
+            "right_printed_page": 6,
+            "evidence": "OBJECT 21 includes Hymn III opening after the end of Hymn II. OBJECT 22 starts with Hymn IV verse 2. Printed pages and text continuity jump."
+          },
+          {
+            "kind": "scan_page_gap",
+            "missing_printed_pages": [
+              32,
+              33
+            ],
+            "between_objects": [
+              49,
+              50
+            ],
+            "left_printed_page": 31,
+            "right_printed_page": 34,
+            "evidence": "OBJECT 49 is the continuation of Hymn XXIV. OBJECT 50 starts at Hymn XXV verse 21 and then Hymn XXVI."
+          },
+          {
+            "kind": "scan_page_gap",
+            "missing_printed_pages": [
+              124,
+              125
+            ],
+            "between_objects": [
+              139,
+              140
+            ],
+            "left_printed_page": 123,
+            "right_printed_page": 126,
+            "evidence": "OBJECT 139 contains end of Hymn XCIV and Hymn XCV. OBJECT 140 starts Hymn XCVI verse 4. The page headers are misrecognized as 128, but subsequent OBJECT 141 is printed 127 and the body sequence loses two pages."
+          },
+          {
+            "kind": "scan_page_gap",
+            "missing_printed_pages": [
+              430,
+              431
+            ],
+            "between_objects": [
+              443,
+              444
+            ],
+            "left_printed_page": 429,
+            "right_printed_page": 432,
+            "evidence": "OBJECT 443 contains end of RV IV.26 and beginning of IV.27. OBJECT 444 begins RV IV.30 verse 6, followed by OBJECT 445 printed433."
+          },
+          {
+            "kind": "scan_page_gap",
+            "missing_printed_pages": [
+              614,
+              615
+            ],
+            "between_objects": [
+              625,
+              626
+            ],
+            "left_printed_page": 613,
+            "right_printed_page": 616,
+            "evidence": "OBJECT 625 starts RV VI.48 verse2. OBJECT 626 starts within RV VI.49 and continues VI.50. OBJECT 627 is printed617."
+          },
+          {
+            "kind": "duplicate_scan",
+            "printed_page": 10,
+            "objects": [
+              26,
+              27
+            ],
+            "evidence": "Both begin the same text, RV I.7 verse9, Indra who rules with single sway, and repeat the page."
+          },
+          {
+            "kind": "duplicate_scan",
+            "printed_page": 11,
+            "objects": [
+              28,
+              31
+            ],
+            "evidence": "Both begin the same text, RV I.8 verse10, So are his lovely gifts, and repeat the page. The second copy occurs after printed13."
+          },
+          {
+            "kind": "translator_english_omission_with_mixed_appendix",
+            "passages": [
+              "RV 1.126.6–7",
+              "RV 1.179"
+            ],
+            "appendix_start": 659,
+            "appendix_end": 660,
+            "latin_only_passages": [
+              "RV 1.126.6–7",
+              "RV 1.179.3–4"
+            ],
+            "english_appendix_passages": [
+              "RV 1.179.1–2",
+              "RV 1.179.5–6"
+            ],
+            "coverage_consequence": "Preserve the complete mixed-language appendix as raw source material. It is not an all-English replacement."
+          }
+        ]
+      },
+      "notes": [
+        "Retained only as exact source dumps and an acquisition audit. No reader translation record is created from this defective scan.",
+        "OBJECT 3 title prints Second Edition, Complete in Two Volumes, Vol. I, and 1896. The claim Complete belongs to the edition title, not this defective scan.",
+        "Body starts OBJECT 19 at RV 1.1, and ends OBJECT 658 at RV 6.75. The 640 body OBJECTs contain 638 distinct printed pages from an intended 648-page body. Do not count the image-page total as continuous coverage.",
+        "Source images were not inspected for every page. Gap finding uses printed pagination plus discontinuous translation and duplicate text in independently parsed WORD-based page text. No page was fabricated, renumbered, deduplicated, or silently restored.",
+        "Index and appendix text should remain accessible from the raw dump even if this witness is not promoted to the reader."
+      ]
+    }
+  ]
+}

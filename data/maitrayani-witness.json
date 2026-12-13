@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "work_id": "maitrayani-samhita",
+  "retrieved_at": "2026-12-13T12:20:11.264192+00:00",
+  "witnesses": [
+    {
+      "version": "analytic",
+      "source_id": "textgrid-maitrayani-analytic",
+      "work_id": "maitrayani-samhita",
+      "source_version": "textgrid:49kjp.0",
+      "edition_date": "2025-05-07",
+      "url": "https://textgridrep.org/browse/49kjp.0",
+      "path": "corpus/vendor/textgrid/maitrayani-analytic-49kjp.0.xml",
+      "sha256": "ac5925c39670afb4c26701ea650d3dc589c6ca55da75662c48a2a95e5a85cbec",
+      "bytes": 1170301,
+      "metadata_path": "corpus/vendor/textgrid/maitrayani-analytic-49kjp.0-metadata.xml",
+      "metadata_sha256": "f4a28c274eb8339ac030b82eefb031af3526858149fc13b8fc4b710e3dea5184",
+      "files": [
+        {
+          "path": "corpus/vendor/textgrid/maitrayani-analytic-49kjp.0.xml",
+          "sha256": "ac5925c39670afb4c26701ea650d3dc589c6ca55da75662c48a2a95e5a85cbec",
+          "bytes": 1170301,
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49kjp.0/data",
+          "role": "primary_source"
+        },
+        {
+          "path": "corpus/vendor/textgrid/maitrayani-analytic-49kjp.0-metadata.xml",
+          "sha256": "f4a28c274eb8339ac030b82eefb031af3526858149fc13b8fc4b710e3dea5184",
+          "bytes": 1705,
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49kjp.0/metadata",
+          "role": "repository_metadata"
+        }
+      ],
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_warnings": [
+        "Selected digital witness of Schroeder 1881–1886 through Fushimi/TITUS and GRETIL. The printed edition and all recensions have not been independently collated.",
+        "Source section labels are not a count of canonical verses. Combined and repeated labels are retained without correction.",
+        "The TEI header reports silent corrections and IAST normalization by upstream editors. This is not a diplomatic manuscript transcription.",
+        "The source retains resolved sandhi, marked by commas. This is an analytic digital transformation, not a transmitted Padapatha or a project word study."
+      ]
+    },
+    {
+      "version": "plain",
+      "source_id": "textgrid-maitrayani-plain",
+      "work_id": "maitrayani-samhita",
+      "source_version": "textgrid:49kn5.0",
+      "edition_date": "2025-05-07",
+      "url": "https://textgridrep.org/browse/49kn5.0",
+      "path": "corpus/vendor/textgrid/maitrayani-plain-49kn5.0.xml",
+      "sha256": "13a92ea2ed66916ccb758f10eeb10750d6337a0f77aec4c274a0cc1d8b6d6bc8",
+      "bytes": 1161241,
+      "metadata_path": "corpus/vendor/textgrid/maitrayani-plain-49kn5.0-metadata.xml",
+      "metadata_sha256": "cfe302db7a81e8cec5800af176ac3962d8051970041876c4577e4cccb4c03f1a",
+      "files": [
+        {
+          "path": "corpus/vendor/textgrid/maitrayani-plain-49kn5.0.xml",
+          "sha256": "13a92ea2ed66916ccb758f10eeb10750d6337a0f77aec4c274a0cc1d8b6d6bc8",
+          "bytes": 1161241,
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49kn5.0/data",
+          "role": "primary_source"
+        },
+        {
+          "path": "corpus/vendor/textgrid/maitrayani-plain-49kn5.0-metadata.xml",
+          "sha256": "cfe302db7a81e8cec5800af176ac3962d8051970041876c4577e4cccb4c03f1a",
+          "bytes": 1702,
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49kn5.0/metadata",
+          "role": "repository_metadata"
+        }
+      ],
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source_warnings": [
+        "Selected digital witness of Schroeder 1881–1886 through Fushimi/TITUS and GRETIL. The printed edition and all recensions have not been independently collated.",
+        "Source section labels are not a count of canonical verses. Combined and repeated labels are retained without correction.",
+        "The TEI header reports silent corrections and IAST normalization by upstream editors. This is not a diplomatic manuscript transcription.",
+        "The source describes mechanically restored sandhi for word search. This is a transformed parallel of the analytic witness, not an independent recension."
+      ]
+    }
+  ]
+}

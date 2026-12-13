@@ -5,6 +5,7 @@ A source-accountable study of the Vedas and Upaniṣads. Preserve the Sanskrit, 
 ## Start here
 
 - **[Modular text and evidence reader](docs/storage-and-reader.md)**. Run `python scripts/serve.py` from the repository and open <http://127.0.0.1:8000/>. It loads the selected source, its studies and evidence links on demand. The versioned archive remains available independently of the reader.
+- **[Sanskrit and English acquisition coverage](docs/english-coverage.md)**. Published English translations now have their own reader layer, with translator, edition, exact source locator and OCR or omission warnings. [Reader details](docs/english-translation-reader.md).
 - **Māṇḍūkya, all twelve primary passages:** [narrative study](notes/upanishads/mandukya.md) and [exact source-token word ledger](notes/upanishads/mandukya-word-study.md). The ledger maps every written token to provisional grammatical analysis, while preserving source spelling, sandhi choices and unresolved interpretation.
 - **Rigveda word studies:** [1.1](notes/rigveda/01.001.md), [1.2](notes/rigveda/01.002.md), [1.3](notes/rigveda/01.003.md), [1.4](notes/rigveda/01.004.md), [1.5](notes/rigveda/01.005.md), [1.6](notes/rigveda/01.006.md). Sixty mantras, 583 teaching entries and 579 exact source Padapāṭha units.
 - **[Vedic and Upaniṣadic coverage](docs/study-coverage.md)** and **[current measurements](docs/coverage.md)**. Acquisition, source segmentation, narrative study, word analysis and review have separate states.
@@ -13,6 +14,8 @@ A source-accountable study of the Vedas and Upaniṣads. Preserve the Sanskrit, 
 ## Current priority
 
 Complete the Vedic and Upaniṣadic study before broadening into later Hindu literature. This includes Saṃhitās, Brāhmaṇas, Āraṇyakas and Upaniṣads, with school and recension identities preserved. Later literature remains visible in the catalogue but is deferred.
+
+The immediate phase prioritizes collecting the Sanskrit and English source texts and their complete available dumps before expanding the interpretation and knowledge map. Published translations remain distinct from project readings. Missing pages, untranslated passages, Latin appendices, uncorrected OCR and uncertain recension alignment are recorded as gaps. A plausible book title or a complete list of hymn links is insufficient evidence of complete text.
 
 The **108-member Muktikā register now has captured primary wording for every named member**. That closes the named-list source-presence gap. It does not establish that every captured witness is complete, accurately transcribed, critically edited or thoroughly studied. The list is also not an exhaustive inventory of every text called an Upaniṣad. See [the membership manifest](data/upanishad-scope-108.json) and [source acquisition findings](docs/upanishad-acquisition.md).
 
@@ -28,10 +31,11 @@ The [generated coverage snapshot](docs/coverage.md), [study measurements](data/s
 | Śukla Yajurveda, Vājasaneyi Mādhyandina | 1,975 numbered occurrences across 40 chapters | Primary blocks are separated from the explicitly introduced commentary. Printed-edition collation remains pending |
 | Kṛṣṇa Yajurveda, Taittirīya | 2,198 numbered subdivisions across seven kāṇḍas | 726 recitation metadata blocks are retained separately. Unresolved font-specific glyphs limit reliable reading |
 | Kṛṣṇa Yajurveda, Kāṭhaka | 53 chapter-scale source views, comprising 40 sthānaka and 13 Aśvamedha sections | Unaccented community witness. Printed edition remains unverified. One view retains unresolved annotation markup |
+| Kṛṣṇa Yajurveda, Maitrāyaṇī | 653 analytic source sections, plus a separate plain parallel | Four kāṇḍas and 54 prapāṭhakas. Combined and repeated source labels are explicit. The plain witness mechanically restores sandhi |
 | Atharvaveda, Śaunaka | 773 hymn or part blocks at 731 distinct hymn addresses | Source units are not an independently verified verse count |
 | Atharvaveda, Paippalāda | 7,828 labelled source units across twenty kāṇḍas | Includes 154 directly labelled lines outside verse containers. Editorial layers and numbering qualifications remain visible |
 
-These are selected witnesses. Source wording is now captured for seven of the twelve named Saṃhitā targets. Other recensions, chant traditions, Brāhmaṇas and Āraṇyakas remain work ahead. See [current Vedic coverage](docs/current-vedic-coverage.md), [new witness findings](docs/next-witness-sources.md) and the [earlier acquisition report](docs/samhita-acquisition.md).
+These are selected witnesses. Source wording is now captured for eight of the twelve named Saṃhitā targets. Other recensions, chant traditions, Brāhmaṇas and Āraṇyakas remain work ahead. See [current Vedic coverage](docs/current-vedic-coverage.md), [Maitrāyaṇī acquisition](docs/maitrayani-acquisition.md), [new witness findings](docs/next-witness-sources.md) and the [earlier acquisition report](docs/samhita-acquisition.md).
 
 ## Upaniṣads and Vedic prose
 
@@ -40,6 +44,21 @@ All thirteen Upaniṣads in the declared principal selection have primary text a
 The new Vedic prose import adds Kauṣītaki Brāhmaṇa, Tāṇḍya or Pañcaviṃśa Brāhmaṇa, Gopatha Brāhmaṇa and Śāṅkhāyana Āraṇyaka. Their 15,866 records preserve repeated labels as separate occurrences and account for unnumbered material. These are source subdivisions, not uniform canonical verse units. Śāṅkhāyana chapters 3–6 provide a separately identified Kauṣītaki Upaniṣad parallel.
 
 Source-quality details are in the [Upaniṣad report](docs/upanishad-acquisition.md), [Vedic prose report](docs/vedic-prose-acquisition.md), [earlier prose boundary audit](docs/prose-source-audit.md) and [earlier acquisition checkpoint](docs/acquisition-audit.md).
+
+English historical-edition captures now cover the thirteen principal Upaniṣads in Hume's 1921 collection and thirty further named works in Aiyar's 1914 collection. Their 658 reader pages retain the actual OCR, translator explanations and footnotes with explicit qualifications. These forty-three work identities are a subset of the 108-member milestone. The remaining English gaps are enumerated in the [bilingual coverage register](docs/english-coverage.md). Aiyar's three-chapter Maitreya/Maitreyī is kept separate from Hume's seven-prapāṭhaka Maitrī.
+
+The Rigveda English witness preserves all 1,028 hymn-page captures but only 1,027 contain actual translation text. Its 1.179 notice is an explicit gap. Griffith's Book 8 sequence differs from the Sanskrit witness's numbering, and Latin wording in 1.126 is preserved as a translation limitation. The archive never joins these editions by equal numeric labels alone.
+
+Historical English source dumps now represent all four Vedic traditions. Their edition boundaries and limitations are recorded in the [Vedic English source audit](docs/english-veda-source-audit.md).
+
+| Tradition | Captured English edition | Material limitation |
+|---|---|---|
+| Rigveda | Griffith's 1896–1897 edition and pinned Wikisource transcription | Missing or duplicated scan pages, an untranslated hymn-page notice and Latin passages are tracked separately |
+| Sāmaveda | Griffith, second edition, 1907 | Follows a Rāṇāyanīya source basis. It is not automatically aligned with the captured Kauthuma Sanskrit |
+| Yajurveda | Griffith's White Yajurveda, 1899, and Keith's Taittirīya, both parts, 1914 | White Yajurveda omits 23.20–31. Keith II has severe OCR defects and unresolved text around vii.4.19 |
+| Atharvaveda | Griffith's Śaunaka translation, volumes I and II, 1895–1896 | Selected passages are supplied only in Latin. Pagination and OCR limits remain explicit |
+
+OCR-empty pages, introductions, indexes and omission appendices remain in the exact source dumps and page inventories. They do not inflate English translation-content or completed-study counts. Printed page labels inferred from a sequence are identified as such in record provenance, and unresolved labels are left unset.
 
 ## Reading without silently skipping words
 
@@ -60,6 +79,7 @@ See the [reading method](docs/research-method.md). Source import never marks a p
 | `corpus/vendor/` | Exact acquired upstream files |
 | `corpus/normalized/` | Source-preserving records with stable IDs and provenance |
 | `corpus/source-views/` | Whole-source material with explicit extent and commentary qualifications |
+| `corpus/translations/` | Attributed published English text, separate from Sanskrit passages and project study |
 | `data/source-register.json` | Sources, pinned revisions, hashes, attribution and rights evidence |
 | `data/text-catalogue.json` | Work identities, recensions and sourced relationships |
 | `data/study-scope.json` | Current Vedic and Upaniṣadic priority and completion requirements |
@@ -70,6 +90,7 @@ See the [reading method](docs/research-method.md). Source import never marks a p
 | `data/knowledge/` | Scoped assertions, source evidence and recorded claim revisions |
 | `data/*-import-audit.json` | Exact source partitions, irregularities and preserved related material |
 | `data/study-progress.json` | Generated coverage for the active scope |
+| `data/english-witnesses.json` and `data/english-coverage.json` | English edition boundaries and independently counted bilingual acquisition gaps |
 | `notes/` | Complete human-readable study packets |
 | `docs/` | Offline reader, source audits, method, verification and session history |
 | `web/library/` and `scripts/serve.py` | Modular reader and local read API |
@@ -97,8 +118,10 @@ Validation checks exact source hashes, declared identifiers, source occurrences,
 
 The reader exposes the acquired texts under their applicable source-specific restrictions. Ancient wording, modern editions, digital transcriptions, translations and project software are different rights questions. The Sāmaveda source retains both its current TEI licence and its older restrictive notice. A separate Taittirīya candidate carrying a TITUS no-republication notice was excluded.
 
+Historical English print editions have their own public-domain assessments and captured bibliographic evidence. Their OCR is a mechanical scan derivative, not a newly commissioned modern translation. Wikisource captures retain pinned revision and contributor attribution with the applicable site terms. These additions do not change the restrictions on existing Sanskrit witnesses.
+
 See [sources and rights](docs/sources-and-rights.md) and the per-witness acquisition reports. Public availability is not treated as permission for unrestricted bulk reuse.
 
 ## Continuity
 
-The [session log](docs/session-log.md), [checkpoint](data/reading-checkpoint.json) and [contributor instructions](AGENTS.md) preserve the work. The next received-order hymn is **Rigveda 1.7**. Māṇḍūkya's narrative and source-token work retain separate measurements and unresolved source comparisons. See the [evidence architecture](docs/knowledge-architecture.md) for the cumulative claim model and the [coverage-gap audit](docs/vedic-survival-and-gaps.md) for surviving witnesses still to acquire.
+The [session log](docs/session-log.md), [checkpoint](data/reading-checkpoint.json), [acquisition continuation](docs/acquisition-continuation.md) and [contributor instructions](AGENTS.md) preserve the work. The next received-order hymn is **Rigveda 1.7**. Māṇḍūkya's narrative and source-token work retain separate measurements and unresolved source comparisons. See the [evidence architecture](docs/knowledge-architecture.md) for the cumulative claim model and the [coverage-gap audit](docs/vedic-survival-and-gaps.md) for surviving witnesses still to acquire.

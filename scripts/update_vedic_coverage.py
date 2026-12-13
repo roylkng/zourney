@@ -35,7 +35,8 @@ def main():
             views[json.loads(line)['work_id']] += 1
     for source in register:
         work = config['source_to_work'].get(source['id'])
-        if work and source.get('local_files'):
+        if (work and source.get('local_files') and source.get('text_type') != 'translation'
+                and source.get('coverage', {}).get('counts_as_acquired_primary') is not False):
             acquired[work].append(source['id'])
     data.setdefault('initial_project_summary', deepcopy(data['summary']))
     data['repository_evidence']['status'] = 'historical_inputs_at_initial_survival_audit'

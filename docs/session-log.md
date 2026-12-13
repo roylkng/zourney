@@ -136,3 +136,45 @@ The corrected final build and full validation gate passed. All 74 vendor files m
 ### Publication status
 
 The validated implementation was committed as `d8281fa`. Automatic approval review rejected `git push origin main`. Its reason was that the trusted user-authored instruction available to that review contained only “continue”, and it did not accept the recovered earlier GitHub authorization as authorization for this accumulated public payload. No alternative write route or retry was attempted. The complete archive and validation result remain ready locally. Publication now requires an explicit current-thread approval of the prepared checkpoint to `roylkng/zourney` on `main`.
+
+## 2026-12-13 · Maitrāyaṇī, English editions and source-defect accounting
+
+The continuation recovered the prepared archive at `37e565d` into an independent integration checkout. It retained the previous unpublished commits and the unresolved publication gate. The immediate user priority is complete available Sanskrit and English source acquisition before further expansion of the knowledge map. The current checkpoint records what was actually acquired, what remains missing and what has not been read.
+
+### Sanskrit source acquisition
+
+Two versioned institutional TextGrid/GRETIL Maitrāyaṇī witnesses are now preserved with their metadata, exact hashes, contributor attribution and source-specific terms. The analytic import has 653 source sections across four kāṇḍas and 54 prapāṭhakas. The plain parallel is a separate whole-source view. Both preserve all 656 printed label occurrences, including combined and repeated addresses, all editorial spans and the complete parsed body. The analytic and plain reconstructions contain 915,457 and 903,054 characters respectively. The plain witness is mechanically sandhi-restored, not an independently corrected edition.
+
+This raises named Sanskrit Saṃhitā source presence from seven to eight of twelve targets. Vājasaneyī Kāṇva, Kapiṣṭhala-Kaṭha, Sāmaveda Rāṇāyanīya and Sāmaveda Jaiminīya remain missing. The preserved Taittirīya glyph audit also accounts for all 8,019 private-use occurrences, without accepting an unproved font mapping or modifying the Sanskrit.
+
+### English source collection
+
+Hume's 1921 principal collection contributes thirteen named Upaniṣads and Aiyar's 1914 collection contributes thirty more. Their 658 reader pages preserve exact OCR word strings, headings and translator material. Maitreyī in Aiyar and Maitrī in Hume remain separate identities. The English named-list coverage is 43 of 108, leaving 65 explicitly listed gaps.
+
+Selected historical English editions now represent all four Vedic traditions. The acquired sources include Griffith's Sāmaveda second edition of 1907, White Yajurveda of 1899, both Atharvaveda volumes of 1895–1896, and Rigveda material of 1896–1897, plus both parts of Keith's Taittirīya translation of 1914. Original OCR files, available scan metadata and archive metadata remain intact. Printed publication years were checked rather than copied blindly from catalogue dates.
+
+The pinned English Wikisource Rigveda capture includes all 1,028 hymn pages. Of these, 1,027 contain translation bodies. The 1.179 page is a missing-translation notice and remains outside content counts. Four scan-backed hymns preserve translator commentary separately. Hymn 1.126 retains Latin. Griffith's Book VIII numbering differs from the selected Sanskrit sequence, so the importer does not manufacture equal-number alignments.
+
+The resulting reader contains 4,484 English records across 48 work identities, comprising 3,457 nonempty OCR pages and 1,027 hymn-scale bodies. Those units are not added into a canonical verse count. Nine OCR witnesses account for all 4,227 source OBJECTs. Twelve empty body objects and 758 ancillary objects stay in their raw inventories without becoming translation-content records. A separate defective Rigveda I scan contributes 720 raw OBJECTs and zero reader records.
+
+### Material findings and corrections
+
+One archive item catalogued as Atharvaveda I actually contains The New Monthly Magazine. It was excluded after checking its title and body, and replaced by the verified `dli.csl.4712` volume. Several alternate Rigveda scans retain missing or duplicated pages. Two supposed 1920 candidates are actually earlier volumes II and III. The rejected-candidate audit preserves URLs, exact hashes and contradictory evidence to prevent repetition of those mistakes.
+
+Griffith's White Yajurveda omits 23.20–31. Some Rigveda and Atharvaveda material is supplied only in Latin or in a mixed-language appendix. Keith II has severe OCR corruption and unresolved text near vii.4.19. Sāmaveda's preface identifies a Rāṇāyanīya basis, so its English does not fill the missing Sanskrit Rāṇāyanīya acquisition or automatically align with Kauthuma. Sāmaveda OBJECT 221 has an unresolved printed-page label, retained as null rather than inferred from an incorrect fixed offset.
+
+The first full integration gate rejected twelve empty OCR pages that had fallen within body ranges. The importer and validator now require explicit empty-page declarations and exclude those pages from English content totals. Independent inspection confirmed all 1,556,641 WORD nodes in the reader-enabled OCR files are reached by the projection. No placeholder wording was inserted.
+
+### Reader and verification
+
+English text has a separate reader mode, search filter and explicit edition/volume selector. The selector uses registered ordering metadata and actual indexed counts. Rigveda defaults to the Book I Wikisource transcription, while original Volume II is directly available. Keith and Atharvaveda volumes appear in order. Deep links and previous/next navigation stay within the selected edition. Dump-only sources do not appear as empty editions, and stale responses cannot overwrite the active selection.
+
+The final normal build and complete integrity gate passed. All 162 vendor hashes match. The archive has 159 catalogue identities, 125 with primary source wording, 45,969 normalized source records across 36 identities and 142 separate source views. English records do not change these Sanskrit measurements. Exact source reconstruction, source-specific page qualifiers, canonical index round-trips, search and live HTTP checks pass. Eleven targeted real-data DOM/API navigation scenarios pass with zero JavaScript errors. No rendered pixel-layout or image-to-OCR certification is claimed.
+
+Rigveda remains at sixty studied passages, 583 teaching entries and 579 source Padapāṭha units, with all 120 source comparisons passing. Māṇḍūkya retains twelve narrative studies and twelve source-token ledgers over the same twelve primary passages. Independent human philological review remains zero. The next received-order passage is still `rv.01.007.01`. The knowledge model is unchanged at four entities, nine assertions, sixteen evidence spans and six relations.
+
+### Publication and next work
+
+A fresh read-only GitHub check found remote main still at `02417a83319e37cab4b1fe508a8215319a131983`. The prior automatic approval rejection remains unresolved. This continuation did not retry the rejected push or use an alternate publication route. The validated accumulated checkpoint is ready for explicit current-thread publication approval, with a recoverable archive prepared separately.
+
+The [acquisition continuation](acquisition-continuation.md) identifies the next work: the 65 English Upaniṣad gaps, four missing named Sanskrit Saṃhitā witnesses, source defects and translation omissions, followed by explicit evidence-linked alignment and the larger knowledge map. Imports must not turn into reading or review completion claims.

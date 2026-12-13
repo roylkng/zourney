@@ -67,10 +67,30 @@ def source_record(connection, source_id):
 
 
 def work_summary(row):
-    work = {key: row[key] for key in ("id", "title", "title_iast", "family", "passage_count", "reading_count", "narrative_count", "token_ledger_count", "source_view_count", "acquired_source_count")}
+    work = {key: row[key] for key in ("id", "title", "title_iast", "family", "passage_count", "reading_count", "narrative_count", "token_ledger_count", "source_view_count", "translation_count", "acquired_source_count")}
     work["availability"] = ("structured" if row["passage_count"] else "source_view" if row["source_view_count"]
-                            else "acquired" if row["acquired_source_count"] else "catalogued")
+                            else "acquired" if row["acquired_source_count"] else "translation" if row["translation_count"] else "catalogued")
     return work
+
+
+def translation_editions(connection, work_id):
+    """Offer only editions with reader content, in the registered reading order."""
+    editions = []
+    for row in connection.execute("SELECT source_id,count(*) AS record_count,min(ordinal) AS first_ordinal FROM translations WHERE work_id=? GROUP BY source_id", (work_id,)):
+        first = connection.execute("SELECT id,reference,translator,edition_title,publication_year FROM translations WHERE work_id=? AND ordinal=?", (work_id, row["first_ordinal"])).fetchone()
+        source = source_record(connection, row["source_id"])
+        priority = source.get("reader_priority")
+        editions.append({"source_id": row["source_id"], "record_count": row["record_count"],
+                         "label": source.get("label") or first["edition_title"],
+                         "translator": first["translator"], "edition_title": first["edition_title"],
+                         "publication_year": first["publication_year"],
+                         "reader_priority": priority if isinstance(priority, (int, float)) else 100,
+                         "first_id": first["id"], "first_reference": first["reference"]})
+    def reading_order(edition):
+        year = str(edition["publication_year"] or "")
+        return (edition["reader_priority"], int(year) if year.isdigit() else 9999,
+                edition["label"].casefold(), edition["source_id"])
+    return sorted(editions, key=reading_order)
 
 
 PASSAGE_SUMMARY = """SELECT p.id,p.work_id,p.source_id,p.ordinal,p.reference,
@@ -118,6 +138,26 @@ def passage_detail(connection, passage_id, *, view=False):
     return result
 
 
+def translation_detail(connection, translation_id):
+    row = connection.execute("SELECT * FROM translations WHERE id=?", (translation_id,)).fetchone()
+    if not row:
+        raise APIError("Translation section not found", 404)
+    record = json.loads(row["record_json"])
+    # An edition retains its own reading sequence. Do not cross silently into a
+    # second translator or infer alignment with the Sanskrit passage sequence.
+    previous = connection.execute("SELECT id,reference FROM translations WHERE work_id=? AND source_id=? AND ordinal<? ORDER BY ordinal DESC LIMIT 1", (row["work_id"], row["source_id"], row["ordinal"])).fetchone()
+    following = connection.execute("SELECT id,reference FROM translations WHERE work_id=? AND source_id=? AND ordinal>? ORDER BY ordinal LIMIT 1", (row["work_id"], row["source_id"], row["ordinal"])).fetchone()
+    edition_ordinal = connection.execute("SELECT count(*) FROM translations WHERE work_id=? AND source_id=? AND ordinal<=?", (row["work_id"], row["source_id"], row["ordinal"])).fetchone()[0]
+    return {"kind": "translation", "record": record,
+            "display_versions": [{"id": "translation", "language": row["language"], "text": row["display_text"]}],
+            "warnings": warning_list(record),
+            "provenance": {"canonical_path": row["canonical_path"], "canonical_line": row["canonical_line"]},
+            "sources": [source_record(connection, row["source_id"])],
+            "previous": dict(previous) if previous else None, "next": dict(following) if following else None,
+            "ordinal": row["ordinal"], "edition_ordinal": edition_ordinal,
+            "counts_as_structured_passage": False, "counts_as_read": False}
+
+
 def search_store(connection, params, *, force_fallback=False):
     offset, limit = pagination(params)
     query = one(params, "q").strip()
@@ -129,8 +169,8 @@ def search_store(connection, params, *, force_fallback=False):
         raise APIError("Search needs letters or numbers, with at most 16 terms")
     work_id = one(params, "work_id")
     kind = one(params, "kind", "all")
-    if kind not in {"all", "passage", "source_view"}:
-        raise APIError("kind must be all, passage or source_view")
+    if kind not in {"all", "passage", "source_view", "translation"}:
+        raise APIError("kind must be all, passage, source_view or translation")
     available_fts = json.loads(connection.execute("SELECT value_json FROM metadata WHERE key='fts5'").fetchone()[0])
     use_fts = available_fts and not force_fallback
     filters = []
@@ -155,7 +195,7 @@ def search_store(connection, params, *, force_fallback=False):
         values.append(kind)
     where = " WHERE " + " AND ".join(filters)
     total = connection.execute("SELECT count(*) FROM search_documents s" + join + where, values).fetchone()[0]
-    rows = connection.execute("SELECT s.id,s.kind,s.work_id,s.reference,w.title AS work_title,substr(coalesce(p.display_text,v.display_text),1,260) AS excerpt FROM search_documents s JOIN works w ON w.id=s.work_id LEFT JOIN passages p ON s.kind='passage' AND p.id=s.id LEFT JOIN source_views v ON s.kind='source_view' AND v.id=s.id" + join + where + " ORDER BY " + ordering + " LIMIT ? OFFSET ?", values + [limit, offset]).fetchall()
+    rows = connection.execute("SELECT s.id,s.kind,s.work_id,s.reference,w.title AS work_title,substr(coalesce(p.display_text,v.display_text,t.display_text),1,260) AS excerpt,t.translator,t.edition_title FROM search_documents s JOIN works w ON w.id=s.work_id LEFT JOIN passages p ON s.kind='passage' AND p.id=s.id LEFT JOIN source_views v ON s.kind='source_view' AND v.id=s.id LEFT JOIN translations t ON s.kind='translation' AND t.id=s.id" + join + where + " ORDER BY " + ordering + " LIMIT ? OFFSET ?", values + [limit, offset]).fetchall()
     return paged([dict(row) for row in rows], total, offset, limit,
                  query=query, search_mode="fts5_literal_terms" if use_fts else "literal_substring_fallback")
 
@@ -183,7 +223,7 @@ def query_api(connection, path, params=None):
         if family:
             clauses.append("family=?")
             values.append(family)
-        availability = {"structured": "passage_count>0", "source_view": "source_view_count>0", "studied": "(reading_count+narrative_count+token_ledger_count)>0", "acquired": "acquired_source_count>0", "catalogued": "acquired_source_count=0 AND passage_count=0 AND source_view_count=0"}
+        availability = {"structured": "passage_count>0", "source_view": "source_view_count>0", "translation": "translation_count>0", "studied": "(reading_count+narrative_count+token_ledger_count)>0", "acquired": "acquired_source_count>0", "catalogued": "acquired_source_count=0 AND passage_count=0 AND source_view_count=0 AND translation_count=0"}
         if available:
             if available not in availability:
                 raise APIError("Unknown availability filter")
@@ -198,6 +238,7 @@ def query_api(connection, path, params=None):
         if not row:
             raise APIError("Work not found", 404)
         return {**work_summary(row), "record": json.loads(row["record_json"]),
+                "translation_editions": translation_editions(connection, work_id),
                 "sources": [json.loads(item[0]) for item in connection.execute("SELECT s.record_json FROM sources s JOIN work_sources w ON w.source_id=s.id WHERE w.work_id=? ORDER BY s.id", (work_id,))]}
     if path == "/api/passages":
         offset, limit = pagination(params)
@@ -224,6 +265,20 @@ def query_api(connection, path, params=None):
         return paged([dict(row) for row in rows], total, offset, limit, counts_as_structured_passage=False, counts_as_read=False)
     if path.startswith("/api/source-views/"):
         return passage_detail(connection, path[len("/api/source-views/"):], view=True)
+    if path == "/api/translations":
+        offset, limit = pagination(params)
+        work_id, source_id = one(params, "work_id"), one(params, "source_id")
+        if not work_id:
+            raise APIError("Choose work_id when listing translation sections")
+        where, values = " WHERE work_id=?", [work_id]
+        if source_id:
+            where += " AND source_id=?"
+            values.append(source_id)
+        total = connection.execute("SELECT count(*) FROM translations" + where, values).fetchone()[0]
+        rows = connection.execute("SELECT id,work_id,source_id,ordinal,language,reference,translator,edition_title,publication_year,has_warnings,substr(display_text,1,220) AS excerpt FROM translations" + where + " ORDER BY ordinal LIMIT ? OFFSET ?", values + [limit, offset])
+        return paged([dict(row) for row in rows], total, offset, limit, counts_as_structured_passage=False, counts_as_read=False)
+    if path.startswith("/api/translations/"):
+        return translation_detail(connection, path[len("/api/translations/"):])
     if path.startswith("/api/sources/"):
         return source_record(connection, path[len("/api/sources/"):])
     if path == "/api/search":

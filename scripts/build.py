@@ -343,7 +343,7 @@ def main():
     katha_importer = ROOT / "scripts/import_gretil.py"
     if katha_importer.exists():
         runpy.run_path(str(katha_importer), run_name="__main__")
-    for name in ("import_prose.py", "import_additional.py", "import_vedic_prose.py", "import_samhitas.py", "import_upanishads.py", "import_khilani.py", "import_source_views.py", "import_kathaka_views.py"):
+    for name in ("import_prose.py", "import_additional.py", "import_vedic_prose.py", "import_samhitas.py", "import_upanishads.py", "import_khilani.py", "import_source_views.py", "import_kathaka_views.py", "import_maitrayani.py", "import_english_translations.py", "import_rigveda_english.py"):
         importer = ROOT / "scripts" / name
         if importer.exists():
             runpy.run_path(str(importer), run_name="__main__")
@@ -360,6 +360,9 @@ def main():
     source_views = [json.loads(line) for path in sorted((ROOT / 'corpus/source-views').glob('*.jsonl'))
                     for line in path.read_text().splitlines() if line.strip()]
     view_counts = Counter(row['work_id'] for row in source_views)
+    translations = [json.loads(line) for path in sorted((ROOT / 'corpus/translations').glob('*.jsonl'))
+                    for line in path.read_text(encoding='utf-8').splitlines() if line.strip()]
+    translation_counts = Counter(row['work_id'] for row in translations)
     by_work = Counter(r["work_id"] for r in records)
     passage_work = {r["id"]: r["work_id"] for r in records}
     read_counts = Counter(passage_work[key]
@@ -368,7 +371,8 @@ def main():
     acquired = defaultdict(list)
     for source in sources:
         work_id = config["source_to_work"].get(source["id"])
-        if work_id and source.get("local_files"):
+        if (work_id and source.get("local_files") and source.get("text_type") != "translation"
+                and source.get("coverage", {}).get("counts_as_acquired_primary") is not False):
             acquired[work_id].append(source["id"])
     works = []
     for original in catalogue["works"]:
@@ -395,6 +399,10 @@ def main():
                 "first_pass_passages": sum(read_counts.values()),
                 "narrative_passages": len(narrative_readings),
                 "source_views": len(source_views),
+                "translation_records": len(translations),
+                "translation_works": len(translation_counts),
+                "translation_by_work": dict(translation_counts),
+                "translation_records_by_kind": dict(Counter(row['unit_kind'] for row in translations)),
                 "source_token_study_passages": len(token_studies),
                 "source_graphic_tokens_accounted": sum(len(r['source_tokens']) for r in token_studies.values()),
                 "source_token_analysis_groups": sum(len(r['analysis_groups']) for r in token_studies.values()),
@@ -447,6 +455,7 @@ def main():
                f"- Work records with acquired witnesses: {len(acquired)}.\n"
                f"- Structured passage records: {len(records):,}.\n"
                f"- Separate whole-source views: {len(source_views)}. These do not add to structured-passage or reading totals.\n"
+               f"- English translation records: {len(translations):,} across {len(translation_counts)} work identities. Source pages and edition sections are separate units, outside Sanskrit and project-study totals.\n"
                f"- Ṛgveda: {audit['counts']['verses']:,} stanza IDs, {audit['counts']['hymns']:,} hymns, two preserved editions.\n"
                f"- First-pass passages with project renderings: {sum(read_counts.values())}.\n"
                f"- Separate provisional narrative passage studies: {len(narrative_readings)}. These do not count as exhaustive word analysis.\n"
@@ -460,6 +469,7 @@ def main():
                "See `data/import-audit.json` for the exact records.\n")
     (ROOT / "docs/coverage.md").write_text(summary, encoding="utf-8")
     runpy.run_path(str(ROOT/'scripts/update_vedic_coverage.py'), run_name='__main__')
+    runpy.run_path(str(ROOT/'scripts/update_english_coverage.py'), run_name='__main__')
     from build_store import build_store
     store_result = build_store(root=ROOT)
     print(json.dumps({"progress": progress, "store": store_result, "standalone_export": args.standalone}, ensure_ascii=False))

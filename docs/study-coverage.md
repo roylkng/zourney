@@ -12,7 +12,7 @@ The current priority is thorough Vedic and Upaniṣadic study before expanding i
 | Vājasaneyi Saṃhitā, Mādhyandina | Yes | 1,975 | 0 | 0 |
 | Vājasaneyi Saṃhitā, Kāṇva | No | 0 | 0 | 0 |
 | Taittirīya Saṃhitā | Yes | 2,198 | 0 | 0 |
-| Maitrāyaṇī Saṃhitā | No | 0 | 0 | 0 |
+| Maitrāyaṇī Saṃhitā | Yes | 653 | 1 | 0 |
 | Kāṭhaka Saṃhitā | Yes | 0 | 53 | 0 |
 | Kapiṣṭhala-Kaṭha Saṃhitā | No | 0 | 0 | 0 |
 | Sāmaveda Saṃhitā, Kauthuma | Yes | 3,715 | 0 | 0 |

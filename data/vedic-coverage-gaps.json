@@ -33,28 +33,27 @@
       "Vedic Aranyakas": 6
     },
     "project_status_counts": {
-      "normalized_selected_witness": 11,
-      "catalogued_no_registered_whole_work_witness": 24,
+      "normalized_selected_witness": 12,
+      "catalogued_no_registered_whole_work_witness": 23,
       "captured_source_views_extent_unverified": 1,
       "captured_embedded_hymn_extent_needs_review": 1
     },
-    "normalized_vedic_source_records": 43511,
+    "normalized_vedic_source_records": 44164,
     "historical_veda_families_represented": 4,
     "core_samhita_acquisition_gaps": [
       "vajasaneyi-samhita-kanva",
-      "maitrayani-samhita",
       "kapisthala-katha-samhita",
       "samaveda-samhita-ranayaniya",
       "samaveda-samhita-jaiminiya"
     ],
     "knowledge_loss_percentage": null,
     "knowledge_loss_percentage_reason": "Ancient enumerations, extant texts and living recitation lineages are different units. Branches overlap in wording and vary in scope. No justified common denominator is available.",
-    "normalized_non_embedded_work_identities": 11,
+    "normalized_non_embedded_work_identities": 12,
     "captured_embedded_hymn_identities": 1,
     "counting_note": "Catalogue identities overlap and include embedded hymns. Structured witnesses and chapter-scale views are distinct. A captured witness does not establish critical completeness or recover its entire transmission history.",
     "captured_source_view_work_identities": 1,
     "core_samhita_named_targets": 12,
-    "core_samhita_source_present": 7
+    "core_samhita_source_present": 8
   },
   "traditional_count_claims": [
     {
@@ -219,10 +218,15 @@
         "Yajurveda"
       ],
       "kind": "samhita_recension",
-      "project_status": "catalogued_no_registered_whole_work_witness",
-      "normalized_source_records": 0,
-      "normalized_paths": [],
-      "registered_source_ids": [],
+      "project_status": "normalized_selected_witness",
+      "normalized_source_records": 653,
+      "normalized_paths": [
+        "corpus/normalized/maitrayani-samhita-analytic.jsonl"
+      ],
+      "registered_source_ids": [
+        "textgrid-maitrayani-analytic",
+        "textgrid-maitrayani-plain"
+      ],
       "catalogue_source_links": [
         {
           "url": "https://vedicheritage.gov.in/samhitas/yajurveda/",
@@ -235,7 +239,7 @@
         "ignca_yajurveda",
         "jamison_witzel"
       ],
-      "separate_source_views": 0
+      "separate_source_views": 1
     },
     {
       "work_id": "kathaka-samhita",
@@ -1442,7 +1446,7 @@
     },
     {
       "path": "data/source-register.json",
-      "sha256": "86e27a746d32650f0c6b71cd27b9bf42445a782893401455e34641662b76a00f"
+      "sha256": "515d0d0591198a0a870fc9f6bba1610969af3ac74ab61aa7a1aa0d0fec4e6354"
     },
     {
       "path": "data/study-scope.json",

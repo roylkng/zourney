@@ -20,7 +20,7 @@
     <span class="local-label">Local reader</span>
   </header>
   <section class="intro" aria-labelledby="intro-title">
-    <div><p class="eyebrow">A cumulative study</p><h1 id="intro-title">Read the text. Follow the evidence.</h1><p class="lede">Vedas and Upaniṣads first. Source witnesses, provisional studies, and scoped assertions stay distinct.</p></div>
+    <div><p class="eyebrow">A cumulative study</p><h1 id="intro-title">Read the text. Follow the evidence.</h1><p class="lede">Vedas and Upaniṣads first. Sanskrit witnesses, published English translations, provisional studies, and scoped assertions stay distinct.</p></div>
     <dl id="counts" class="counts" aria-label="Collection and study counts"><div><dt>Collection</dt><dd>Loading…</dd></div></dl>
   </section>
   <div id="notice" class="notice" role="status" aria-live="polite">Opening the local index…</div>
@@ -31,7 +31,7 @@
           <div class="section-heading"><h2 id="catalogue-title">Explore the library</h2><span id="work-count" class="muted"></span></div>
           <form id="work-filter" class="filters">
             <label for="work-query">Find a work</label><input id="work-query" type="search" placeholder="Title or stable work ID" autocomplete="off">
-            <div class="filter-grid"><div><label for="family-filter">Text family</label><select id="family-filter"><option value="">All families</option></select></div><div><label for="availability-filter">Availability</label><select id="availability-filter"><option value="">All catalogue records</option><option value="structured">Structured source</option><option value="source_view">Whole-source view</option><option value="studied">Has a project study</option><option value="acquired">Acquired witness</option><option value="catalogued">Catalogue only</option></select></div></div>
+            <div class="filter-grid"><div><label for="family-filter">Text family</label><select id="family-filter"><option value="">All families</option></select></div><div><label for="availability-filter">Availability</label><select id="availability-filter"><option value="">All catalogue records</option><option value="structured">Structured source</option><option value="source_view">Whole-source view</option><option value="translation">Has English translation</option><option value="studied">Has a project study</option><option value="acquired">Acquired witness</option><option value="catalogued">Catalogue only</option></select></div></div>
             <button type="submit" class="secondary">Apply filters</button>
           </form>
           <div id="work-list" class="work-list" aria-live="polite"></div>
@@ -41,7 +41,8 @@
           <section id="work-detail" class="work-detail" aria-label="Selected work"><p class="empty">Choose a work to open its sources and study records.</p></section>
           <section id="passage-browser" class="passage-browser" hidden>
             <div class="section-heading"><h3 id="passage-list-title">Passages</h3><span id="passage-count" class="muted"></span></div>
-            <div class="passage-controls"><label for="view-kind">Browse</label><select id="view-kind"><option value="passage">Structured passages</option><option value="source_view">Whole-source views</option></select><label for="study-filter">Study</label><select id="study-filter"><option value="all">All passages</option><option value="word">Padapāṭha word studies</option><option value="tokens">Source-token ledgers</option><option value="narrative">Narrative studies</option><option value="unread">Without a project study</option></select></div>
+            <div class="passage-controls"><label for="view-kind">Browse</label><select id="view-kind"><option value="passage">Structured passages</option><option value="source_view">Whole-source views</option><option value="translation">English translations</option></select><label for="study-filter">Study</label><select id="study-filter"><option value="all">All passages</option><option value="word">Padapāṭha word studies</option><option value="tokens">Source-token ledgers</option><option value="narrative">Narrative studies</option><option value="unread">Without a project study</option></select></div>
+            <div id="translation-edition-controls" class="translation-edition-controls" hidden><label for="translation-edition">English edition or volume</label><select id="translation-edition"></select></div>
             <div id="passage-list" class="passage-list"></div><div id="passage-pager" class="pager"></div>
           </section>
           <article id="reading" class="reading" aria-label="Selected passage" hidden></article>
@@ -50,8 +51,8 @@
     </section>
     <section id="search-panel" class="panel content-panel" hidden aria-labelledby="search-title">
       <p class="eyebrow">Across the collection</p><h2 id="search-title">Search sources and studies</h2>
-      <p class="muted">Enter Sanskrit, Devanāgarī, a passage reference, or words from a project study. Search ignores case and vowel pitch marks. It preserves distinctions such as ś, ṣ, s and long vowels.</p>
-      <form id="search-form" class="search-form"><label for="search-query">Search terms</label><div class="search-row"><input id="search-query" type="search" placeholder="For example: agnim, शान्तं, or consciousness" required maxlength="300"><button type="submit">Search</button></div><div class="filter-grid"><div><label for="search-work">Scope</label><select id="search-work"><option value="">All works</option></select></div><div><label for="search-kind">Record kind</label><select id="search-kind"><option value="all">Passages and whole-source views</option><option value="passage">Structured passages only</option><option value="source_view">Whole-source views only</option></select></div></div></form>
+      <p class="muted">Enter Sanskrit, Devanāgarī, a passage reference, or words from an English translation or project study. Search ignores case and vowel pitch marks. It preserves distinctions such as ś, ṣ, s and long vowels.</p>
+      <form id="search-form" class="search-form"><label for="search-query">Search terms</label><div class="search-row"><input id="search-query" type="search" placeholder="For example: agnim, शान्तं, or consciousness" required maxlength="300"><button type="submit">Search</button></div><div class="filter-grid"><div><label for="search-work">Scope</label><select id="search-work"><option value="">All works</option></select></div><div><label for="search-kind">Record kind</label><select id="search-kind"><option value="all">All sources, translations and studies</option><option value="passage">Structured passages only</option><option value="source_view">Whole-source views only</option><option value="translation">English translations only</option></select></div></div></form>
       <p id="search-summary" class="muted" role="status"></p><div id="search-results" class="result-list"></div><div id="search-pager" class="pager"></div>
     </section>
     <section id="knowledge-panel" class="panel content-panel" hidden aria-labelledby="knowledge-title">
@@ -61,6 +62,6 @@
       <p id="assertion-summary" class="muted" role="status"></p><div id="assertion-list" class="result-list"></div><div id="assertion-pager" class="pager"></div>
     </section>
   </main>
-  <footer><p>Source acquisition, structured text, project study, and independent review are separate milestones.</p><details><summary>About this local reader</summary><p>Versioned source snapshots, JSONL, study records and Markdown notes remain the archive. SQLite is a reproducible query index. This page requests bounded lists and only the selected text. It has no external library or network dependency.</p><p id="index-status"></p></details></footer>
+  <footer><p>Sanskrit acquisition, published translations, project study, and independent review are separate milestones.</p><details><summary>About this local reader</summary><p>Versioned source snapshots, JSONL, study records and Markdown notes remain the archive. SQLite is a reproducible query index. This page requests bounded lists and only the selected text. It has no external library or network dependency.</p><p id="index-status"></p></details></footer>
 </body>
 </html>

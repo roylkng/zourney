@@ -8921,6 +8921,1586 @@
         "No accents are supplied or reconstructed. Printed edition and independent collation remain unresolved.",
         "Sthānaka 13 has काइके in its colophon. That apparent transcription defect is retained. Sthānaka 34 and 37 each have two poem blocks, both retained."
       ]
+    },
+    {
+      "id": "ia-aiyar-thirty-minor-1914",
+      "label": "K. Narayanasvami Aiyar, Thirty Minor Upanishads (1914), Toronto scan OCR",
+      "url": "https://archive.org/details/thirtyminorupani00xxxxuoft",
+      "license": "Public-domain historical edition, host status NOT_IN_COPYRIGHT (US)",
+      "license_url": "https://archive.org/details/thirtyminorupani00xxxxuoft",
+      "derived_text_license": "Public-domain historical translation and mechanical OCR, no new exclusive text licence asserted",
+      "rights_evidence": [
+        {
+          "url": "https://archive.org/metadata/thirtyminorupani00xxxxuoft",
+          "local_path": "corpus/vendor/internet-archive/thirtyminorupani00xxxxuoft/metadata.json",
+          "selector": "metadata.possible-copyright-status; metadata.copyright-region; metadata.copyright-evidence",
+          "statement": "University of Toronto scanning metadata identifies the 1914 edition as NOT_IN_COPYRIGHT, region US. Bibliographic publication and translator attribution are retained. This is not a claim that all works hosted by Internet Archive are free to reuse."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/thirtyminorupani00xxxxuoft/metadata.json",
+          "url": "https://archive.org/metadata/thirtyminorupani00xxxxuoft",
+          "sha256": "6282e675bfdabb16355956e1846db6c2650627c222ccdfa99a42f1b234a2ee76",
+          "bytes": 61327,
+          "role": "source_metadata_and_rights_evidence"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/thirtyminorupani00xxxxuoft/thirtyminorupani00xxxxuoft_djvu.txt",
+          "url": "https://archive.org/download/thirtyminorupani00xxxxuoft/thirtyminorupani00xxxxuoft_djvu.txt",
+          "sha256": "4050a9778a9d7726cfa299932ccd8bea6100c2b5d1677bdcd7fc9a80776cc6aa",
+          "bytes": 613663,
+          "role": "historical_edition_ocr",
+          "upstream_sha1": "66ae49718562adbced645dd6d8b072192ecc863f"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/thirtyminorupani00xxxxuoft/thirtyminorupani00xxxxuoft_djvu.xml",
+          "url": "https://archive.org/download/thirtyminorupani00xxxxuoft/thirtyminorupani00xxxxuoft_djvu.xml",
+          "sha256": "947605408e8c93bf01eecdb7dab6ab6395e70d132541ad35293e0e3e101d0aea",
+          "bytes": 8105442,
+          "role": "historical_edition_ocr",
+          "upstream_sha1": "7fe97be8b6b51d68923673b900cabe6ae174eaca"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/thirtyminorupani00xxxxuoft/thirtyminorupani00xxxxuoft_page_numbers.json",
+          "url": "https://archive.org/download/thirtyminorupani00xxxxuoft/thirtyminorupani00xxxxuoft_page_numbers.json",
+          "sha256": "68cdb1adfb29cc8d073802b2e2aea2fdbd2ae2eeaed09b4149b3437720739f02",
+          "bytes": 51101,
+          "role": "historical_edition_ocr",
+          "upstream_sha1": "c280d789e3a55571106e9648a72ce33befb2e176"
+        }
+      ],
+      "status": "imported",
+      "text_type": "translation",
+      "language": "en",
+      "translator": "K. Narayanasvami Aiyar",
+      "publication_year": 1914,
+      "retrieved_at": "2026-12-13",
+      "work_ids": [
+        "muktika-upanishad",
+        "sarvasara-upanishad",
+        "niralamba-upanishad",
+        "maitreyi-upanishad",
+        "kaivalya-upanishad",
+        "amrtabindu-upanishad",
+        "atmabodha-upanishad",
+        "skanda-upanishad",
+        "paingala-upanishad",
+        "adhyatma-upanishad",
+        "subala-upanishad",
+        "tejobindu-upanishad",
+        "brahma-upanishad",
+        "vajrasucika-upanishad",
+        "sariraka-upanishad",
+        "garbha-upanishad",
+        "tarasara-upanishad",
+        "narayana-upanishad",
+        "kalisantarana-upanishad",
+        "bhiksuka-upanishad",
+        "naradaparivrajaka-upanishad",
+        "sandilya-upanishad",
+        "yogatattva-upanishad",
+        "dhyanabindu-upanishad",
+        "hamsa-upanishad",
+        "amrtanada-upanishad",
+        "varaha-upanishad",
+        "mandalabrahmana-upanishad",
+        "nadabindu-upanishad",
+        "yogakundalini-upanishad"
+      ],
+      "attribution": "K. Narayanasvami Aiyar, translator. Madras: printed by Annie Besant at the Vasanta Press, 1914. Scan contributed by Robarts Library, University of Toronto. OCR by Internet Archive.",
+      "coverage": {
+        "state": "complete_selected_ocr_files_captured_work_page_ranges_checked",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 30,
+        "translation_ocr_pages": 272,
+        "source_ocr_pages": 304,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "completeness": "source_files_and_work_ranges_accounted_for_scan_and_ocr_word_collation_pending"
+      },
+      "notes": [
+        "The selected OCR has 304 OBJECT page records and covers printed pages 1–272 of translations, followed by index pages 273–280. IA metadata reports 308 scan images. Source capture does not verify every physical image or OCR word.",
+        "The translator’s foreword says he used South Indian editions and revised translations previously published in The Theosophist. Edition differences remain explicit.",
+        "Uncorrected historical OCR. The scan and the OCR may disagree, especially in diacritics, numerals and line breaks.",
+        "A page can contain translated text, the translator’s explanations, footnotes and running headers. These layers have not been separated at sentence level.",
+        "Only work-level page ranges are mapped. No verse alignment to a Sanskrit recension is implied."
+      ],
+      "reader_priority": 10
+    },
+    {
+      "id": "ia-hume-thirteen-upanishads-1921",
+      "label": "Robert Ernest Hume, The Thirteen Principal Upanishads (1921), original-edition OCR",
+      "url": "https://archive.org/details/thirteenprincipa028442mbp",
+      "license": "Public-domain historical edition in the United States (1921 publication)",
+      "license_url": "https://www.copyright.gov/circs/circ15a.pdf",
+      "derived_text_license": "Public-domain historical translation and mechanical OCR, no new exclusive text licence asserted",
+      "rights_evidence": [
+        {
+          "url": "https://archive.org/details/thirteenprincipa028442mbp",
+          "local_path": "corpus/vendor/internet-archive/thirteenprincipa028442mbp/metadata.json",
+          "selector": "metadata.date; metadata.creator; metadata.publisher",
+          "statement": "Bibliographic metadata identifies Robert Ernest Hume, Oxford University Press, 1921. The captured title page and edition scope were inspected. Only this historical edition is used, without modern editorial additions."
+        },
+        {
+          "url": "https://www.copyright.gov/circs/circ15a.pdf",
+          "statement": "U.S. Copyright Office duration guidance. This acquired 1921 published edition is past the U.S. copyright term. The public-domain description is jurisdiction-scoped, not a worldwide licence claim."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/thirteenprincipa028442mbp/metadata.json",
+          "url": "https://archive.org/metadata/thirteenprincipa028442mbp",
+          "sha256": "1809cbc79a5d8d5e573bef45eb864a3b4db531f3bd3583a6782232f10535b790",
+          "bytes": 104776
+        },
+        {
+          "path": "corpus/vendor/internet-archive/thirteenprincipa028442mbp/thirteenprincipa028442mbp_djvu.txt",
+          "url": "https://archive.org/download/thirteenprincipa028442mbp/thirteenprincipa028442mbp_djvu.txt",
+          "sha256": "ca3a1b43bb0f468409aab0cd795c966349aa289063150b94f2e31237ba848956",
+          "bytes": 1293229,
+          "upstream_md5": "4500a7b1e29811f8c60d23fc39451db6",
+          "upstream_sha1": "4324decab0a4abcf1197d344d4d7633769b0db30"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/thirteenprincipa028442mbp/thirteenprincipa028442mbp_djvu.xml",
+          "url": "https://archive.org/download/thirteenprincipa028442mbp/thirteenprincipa028442mbp_djvu.xml",
+          "sha256": "12e589d7b4f4cd0473b78603aec3c7d3ac9dd01bd557d96c09b2fc28967d737a",
+          "bytes": 15434651,
+          "upstream_md5": "77ac8f0638654868588ed9899c76ce10",
+          "upstream_sha1": "9218d980d44abb408a5a49b94358a16bae6e7923"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/thirteenprincipa028442mbp/thirteenprincipa028442mbp_meta.xml",
+          "url": "https://archive.org/download/thirteenprincipa028442mbp/thirteenprincipa028442mbp_meta.xml",
+          "sha256": "56c26e21720c2f65d3858a613df2b86dab9455e9fc3db8811010ca47669ac7b1",
+          "bytes": 1624,
+          "upstream_md5": "3df9b1755cd283f7a30602db68f854a0",
+          "upstream_sha1": "10dce068fb569788c4fde15411bf0e0531cf4869"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/thirteenprincipa028442mbp/thirteenprincipa028442mbp_scandata.xml",
+          "url": "https://archive.org/download/thirteenprincipa028442mbp/thirteenprincipa028442mbp_scandata.xml",
+          "sha256": "9439948430cabc7305376c9c18a46d07badb7c7023555d068e7d43a1efee8dcb",
+          "bytes": 201137,
+          "upstream_md5": "498b7e2837efd8089e79783cfac8a751",
+          "upstream_sha1": "819eb85bab16fa655b400d061ea75cda56d0f04a"
+        }
+      ],
+      "status": "imported",
+      "text_type": "translation",
+      "language": "en",
+      "translator": "Robert Ernest Hume",
+      "publication_year": 1921,
+      "retrieved_at": "2026-12-13",
+      "work_ids": [
+        "brihadaranyaka-upanishad",
+        "chandogya-upanishad",
+        "taittiriya-upanishad",
+        "aitareya-upanishad",
+        "kausitaki-upanishad",
+        "kena-upanishad",
+        "katha-upanishad",
+        "isa-upanishad",
+        "mundaka-upanishad",
+        "prasna-upanishad",
+        "mandukya-upanishad",
+        "svetasvatara-upanishad",
+        "maitri-upanishad"
+      ],
+      "attribution": "Robert Ernest Hume, The Thirteen Principal Upanishads, translated from the Sanskrit. Oxford University Press, 1921. Digitized copy contributed through the Universal Digital Library and hosted by Internet Archive.",
+      "coverage": {
+        "state": "complete_selected_ocr_files_captured_work_page_ranges_checked",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 13,
+        "translation_ocr_pages": 386,
+        "source_ocr_pages": 568,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "completeness": "source_files_and_work_ranges_accounted_for_scan_and_ocr_word_collation_pending"
+      },
+      "notes": [
+        "Uncorrected historical OCR. The scan and the OCR may disagree, especially in Sanskrit transliteration, numerals and line breaks.",
+        "Page views retain Hume’s explanatory headings, footnotes and running headers alongside his translation. These are not all words of the Sanskrit primary text.",
+        "Work-level page mapping is verified against the edition’s headings. Verse-level alignment to the selected Sanskrit witnesses remains pending.",
+        "The thirteen translation sections occupy OCR objects 94 through 479, corresponding to printed pages 73 through 458. Hume’s introduction, bibliography and indexes remain in the exact source dumps and are not counted as translated primary passages."
+      ],
+      "reader_priority": 10
+    },
+    {
+      "id": "textgrid-maitrayani-analytic",
+      "label": "TextGrid / GRETIL Maitrāyaṇī Saṃhitā, analytic Sanskrit witness",
+      "url": "https://textgridrep.org/browse/49kjp.0",
+      "source_version": "textgrid:49kjp.0",
+      "source_edition_date": "2025-05-07",
+      "repository": null,
+      "commit": null,
+      "retrieval_kind": "versioned_institutional_tei",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://textgridrep.org/browse/49kjp.0",
+          "local_path": "corpus/vendor/textgrid/maitrayani-analytic-49kjp.0.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "The current source-specific GRETIL TEI publication statement explicitly declares CC BY-NC-SA 4.0. The complete header was inspected. Its historical TITUS scholarly/noncommercial notice is retained, with attribution to Makoto Fushimi and Jost Gippert. No explicit prohibition on republication occurs in this header."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/textgrid/maitrayani-analytic-49kjp.0.xml",
+          "sha256": "ac5925c39670afb4c26701ea650d3dc589c6ca55da75662c48a2a95e5a85cbec",
+          "bytes": 1170301,
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49kjp.0/data",
+          "role": "primary_source"
+        },
+        {
+          "path": "corpus/vendor/textgrid/maitrayani-analytic-49kjp.0-metadata.xml",
+          "sha256": "f4a28c274eb8339ac030b82eefb031af3526858149fc13b8fc4b710e3dea5184",
+          "bytes": 1705,
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49kjp.0/metadata",
+          "role": "repository_metadata"
+        }
+      ],
+      "status": "imported",
+      "retrieved_at": "2026-12-13T12:20:11.264192+00:00",
+      "work_ids": [
+        "maitrayani-samhita"
+      ],
+      "attribution": "Leopold von Schroeder, Maitrāyaṇī Saṃhitā, Leipzig 1881–1886, reprinted Wiesbaden 1970–1972. Electronic text Makoto Fushimi (2015), TITUS version Jost Gippert (5 May 2016). GRETIL: Reinhold Grünendahl, Maximilian Mehner, José Calvo Tello and David Herting. TextGrid/GRETIL version 7 May 2025. Retain all source-header credits.",
+      "source_rights_statements": [
+        "Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.",
+        "\nMaitrayani-Samhita\n\n\nBased on Schroeder, Leopold von: Maitrāyaṇī Saṃhitā. Die Saṃhitā der Maitrāyaṇīya-Śākhā. Leipzig : 1881-1886\nRepr. Wiesbaden : 1970-1972 \n\nInput by Thesaurus Indogermanischer Text- und Sprachmaterialien (TITUS)\n[GRETIL-Version vom 01.12.2016]\n\n\nLICENSE\nThis file is based on the text available at:\nhttp://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/ms/ms.htm\n\nElectronically prepared by Makoto Fushimi, Osaka, 2015;\nTITUS version by Jost Gippert,\nFrankfurt a/M, 5.5.2016\n\nIt is provided under the following notice on copyright and etiquette:\nAll texts that can be downloaded via http from the TITUS server\ncan be used freely for scholarly purposes, provided\nthat they are quoted as sources and the name(s) of the editor(s)\nand the date of last changes are indicated in publications.\nThe texts must not be used for any kind of commercial usage.\nDownloading of some of the texts is restricted to members of the TITUS project.\n(http://titus.uni-frankfurt.de/texte/titus.htm#titus)\n\n\nSTRUCTURE OF REFERENCES\nMS_n,nn.nn =  Maitrāyaṇī-Saṃhitā_Kāṇḍa,Prapāṭhaka.Anuvāka\n\n\nMARKUP\n\t  Notes\nPage References\n\n\nANALYTIC VERSION according to source file\nResolved sandhis have been maintained and are indicated by comma (,).\n\n\n\n\n\n\t"
+      ],
+      "edition_status": "institutional_transcription_print_collation_pending",
+      "notes": [
+        "Selected digital witness of Schroeder 1881–1886 through Fushimi/TITUS and GRETIL. The printed edition and all recensions have not been independently collated.",
+        "Source section labels are not a count of canonical verses. Combined and repeated labels are retained without correction.",
+        "The TEI header reports silent corrections and IAST normalization by upstream editors. This is not a diplomatic manuscript transcription.",
+        "The source retains resolved sandhi, marked by commas. This is an analytic digital transformation, not a transmitted Padapatha or a project word study.",
+        "The official repository metadata pins the object revision and gives MD5/byte-length fixity. Both match the captured XML.",
+        "The source template refsDecl incorrectly mentions Bhairavastava. Actual source labels use MS_kāṇḍa,prapāṭhaka.anuvāka. The incorrect template is preserved, not used as a work identifier."
+      ],
+      "coverage": {
+        "state": "source_spans_verified",
+        "counts_as_acquired_primary": true,
+        "source_capture": "complete_bytes_of_selected_versioned_digital_witness",
+        "completeness": "source_extent_audited_print_edition_and_historical_completeness_not_certified",
+        "normalized_source_records": 653,
+        "separate_source_views": 0,
+        "terminal_address_clusters": 653,
+        "printed_label_occurrences": 656,
+        "distinct_printed_labels": 654,
+        "source_record_unit": "edition_specific_section_ending_in_one_or_more_source_labels",
+        "reading_status": "unstarted",
+        "independently_reviewed": false
+      }
+    },
+    {
+      "id": "textgrid-maitrayani-plain",
+      "label": "TextGrid / GRETIL Maitrāyaṇī Saṃhitā, mechanically restored plain parallel",
+      "url": "https://textgridrep.org/browse/49kn5.0",
+      "source_version": "textgrid:49kn5.0",
+      "source_edition_date": "2025-05-07",
+      "repository": null,
+      "commit": null,
+      "retrieval_kind": "versioned_institutional_tei",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://textgridrep.org/browse/49kn5.0",
+          "local_path": "corpus/vendor/textgrid/maitrayani-plain-49kn5.0.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "The current source-specific GRETIL TEI publication statement explicitly declares CC BY-NC-SA 4.0. The complete header was inspected. Its historical TITUS scholarly/noncommercial notice is retained, with attribution to Makoto Fushimi and Jost Gippert. No explicit prohibition on republication occurs in this header."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/textgrid/maitrayani-plain-49kn5.0.xml",
+          "sha256": "13a92ea2ed66916ccb758f10eeb10750d6337a0f77aec4c274a0cc1d8b6d6bc8",
+          "bytes": 1161241,
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49kn5.0/data",
+          "role": "primary_source"
+        },
+        {
+          "path": "corpus/vendor/textgrid/maitrayani-plain-49kn5.0-metadata.xml",
+          "sha256": "cfe302db7a81e8cec5800af176ac3962d8051970041876c4577e4cccb4c03f1a",
+          "bytes": 1702,
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49kn5.0/metadata",
+          "role": "repository_metadata"
+        }
+      ],
+      "status": "imported",
+      "retrieved_at": "2026-12-13T12:20:11.264192+00:00",
+      "work_ids": [
+        "maitrayani-samhita"
+      ],
+      "attribution": "Leopold von Schroeder, Maitrāyaṇī Saṃhitā, Leipzig 1881–1886, reprinted Wiesbaden 1970–1972. Electronic text Makoto Fushimi (2015), TITUS version Jost Gippert (5 May 2016). GRETIL: Reinhold Grünendahl, Maximilian Mehner, José Calvo Tello and David Herting. TextGrid/GRETIL version 7 May 2025. Retain all source-header credits.",
+      "source_rights_statements": [
+        "Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.",
+        "\nMaitrayani-Samhita\n\n\nBased on Schroeder, Leopold von: Maitrāyaṇī Saṃhitā. Die Saṃhitā der Maitrāyaṇīya-Śākhā. Leipzig : 1881-1886\nRepr. Wiesbaden : 1970-1972 \n\nInput by Thesaurus Indogermanischer Text- und Sprachmaterialien (TITUS)\n[GRETIL-Version vom 01.12.2016]\n\n\nLICENSE\nThis file is based on the text available at:\nhttp://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/ms/ms.htm\n\nElectronically prepared by Makoto Fushimi, Osaka, 2015;\nTITUS version by Jost Gippert,\nFrankfurt a/M, 5.5.2016\n\nIt is provided under the following notice on copyright and etiquette:\nAll texts that can be downloaded via http from the TITUS server\ncan be used freely for scholarly purposes, provided\nthat they are quoted as sources and the name(s) of the editor(s)\nand the date of last changes are indicated in publications.\nThe texts must not be used for any kind of commercial usage.\nDownloading of some of the texts is restricted to members of the TITUS project.\n(http://titus.uni-frankfurt.de/texte/titus.htm#titus)\n\n\nSTRUCTURE OF REFERENCES\nMS_n,nn.nn =  Maitrāyaṇī-Saṃhitā_Kāṇḍa,Prapāṭhaka.Anuvāka\n\n\nMARKUP\nNotes\nPage References\n\n\nPLAIN TEXT VERSION\nResolved sandhis have been mechanically restored\nto facilitate word search.\n\n\n\n\n\n\t"
+      ],
+      "edition_status": "institutional_transcription_print_collation_pending",
+      "notes": [
+        "Selected digital witness of Schroeder 1881–1886 through Fushimi/TITUS and GRETIL. The printed edition and all recensions have not been independently collated.",
+        "Source section labels are not a count of canonical verses. Combined and repeated labels are retained without correction.",
+        "The TEI header reports silent corrections and IAST normalization by upstream editors. This is not a diplomatic manuscript transcription.",
+        "The source describes mechanically restored sandhi for word search. This is a transformed parallel of the analytic witness, not an independent recension.",
+        "The official repository metadata pins the object revision and gives MD5/byte-length fixity. Both match the captured XML.",
+        "The source template refsDecl incorrectly mentions Bhairavastava. Actual source labels use MS_kāṇḍa,prapāṭhaka.anuvāka. The incorrect template is preserved, not used as a work identifier."
+      ],
+      "coverage": {
+        "state": "separate_parallel_source_view",
+        "counts_as_acquired_primary": true,
+        "source_capture": "complete_bytes_of_selected_versioned_digital_witness",
+        "completeness": "source_extent_audited_print_edition_and_historical_completeness_not_certified",
+        "normalized_source_records": 0,
+        "separate_source_views": 1,
+        "terminal_address_clusters": 653,
+        "printed_label_occurrences": 656,
+        "distinct_printed_labels": 654,
+        "source_record_unit": "whole_source_view_not_canonical_passage",
+        "reading_status": "unstarted",
+        "independently_reviewed": false
+      }
+    },
+    {
+      "id": "ia-griffith-samaveda-1907",
+      "label": "Griffith, Sāmaveda Saṃhitā, Rāṇāyanīya basis (1907), original-edition OCR",
+      "url": "https://archive.org/details/hymnsofsmaveda00grifiala",
+      "license": "Public-domain historical edition in the United States (1907 publication)",
+      "license_url": "https://www.copyright.gov/circs/circ15a.pdf",
+      "derived_text_license": "Public-domain historical translation and mechanical OCR, no new exclusive text licence asserted",
+      "rights_evidence": [
+        {
+          "url": "https://archive.org/details/hymnsofsmaveda00grifiala",
+          "local_path": "corpus/vendor/internet-archive/hymnsofsmaveda00grifiala/hymnsofsmaveda00grifiala_djvu.xml",
+          "selector": "DjVu OBJECT index 4, printed title page",
+          "statement": "The captured title identifies Ralph T. H. Griffith, Hymns of the Samaveda. Translated with a Popular Commentary by Ralph T. H. Griffith, 1907. Only this historical edition is used, without modern editorial additions."
+        },
+        {
+          "url": "https://www.copyright.gov/circs/circ15a.pdf",
+          "statement": "U.S. Copyright Office duration guidance. This published historical edition is past the U.S. copyright term. The public-domain description is jurisdiction-scoped, not a worldwide licence claim."
+        }
+      ],
+      "local_files": [
+        {
+          "url": "https://archive.org/metadata/hymnsofsmaveda00grifiala",
+          "sha256": "42500a50bea066903627c92f6f7370332ad8962c56e4a4872ce7928d155c6d72",
+          "bytes": 77043,
+          "path": "corpus/vendor/internet-archive/hymnsofsmaveda00grifiala/metadata.json"
+        },
+        {
+          "url": "https://archive.org/download/hymnsofsmaveda00grifiala/hymnsofsmaveda00grifiala_djvu.txt",
+          "sha256": "bc389bef81a4f51d5f465bffa1d7983ca81812f7e62b3b897fc873c8638675dc",
+          "bytes": 705668,
+          "path": "corpus/vendor/internet-archive/hymnsofsmaveda00grifiala/hymnsofsmaveda00grifiala_djvu.txt",
+          "upstream_md5": "1d68faecc3a32bb20ff25eff73b67304",
+          "upstream_sha1": "0b52e848b9b444551f2e7bf82ddc694d9522802b"
+        },
+        {
+          "url": "https://archive.org/download/hymnsofsmaveda00grifiala/hymnsofsmaveda00grifiala_meta.xml",
+          "sha256": "8861148e9dbd07c094cb67d1109bc7de3c6e5b33e2995a08bd79115049525245",
+          "bytes": 2732,
+          "path": "corpus/vendor/internet-archive/hymnsofsmaveda00grifiala/hymnsofsmaveda00grifiala_meta.xml",
+          "upstream_md5": "a1b4d239568ca0256db1b2e77440eda8",
+          "upstream_sha1": "ddb595831cbaa59ce67e72fd47435e85ef750fc7"
+        },
+        {
+          "url": "https://archive.org/download/hymnsofsmaveda00grifiala/hymnsofsmaveda00grifiala_djvu.xml",
+          "sha256": "eb2df042c04eb96591e68b220c0ddf36634cbae3cfa2eaebb9bf57f763c77bdb",
+          "bytes": 8619286,
+          "path": "corpus/vendor/internet-archive/hymnsofsmaveda00grifiala/hymnsofsmaveda00grifiala_djvu.xml",
+          "upstream_md5": "3626b7b6ec71b5a823f29770aead35d0",
+          "upstream_sha1": "2b0073993f313d8b4c44dd570aa5872e821321fe"
+        }
+      ],
+      "status": "imported",
+      "text_type": "translation",
+      "language": "en",
+      "translator": "Ralph T. H. Griffith",
+      "publication_year": 1907,
+      "retrieved_at": "2026-12-13",
+      "work_ids": [
+        "samaveda-samhita-ranayaniya"
+      ],
+      "attribution": "Ralph T. H. Griffith, Hymns of the Samaveda. Translated with a Popular Commentary by Ralph T. H. Griffith. Second edition, 1907. Original digitized edition hosted by Internet Archive, item hymnsofsmaveda00grifiala.",
+      "coverage": {
+        "state": "selected_ocr_files_captured_translation_body_ranges_checked",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 1,
+        "translation_ocr_pages": 333,
+        "source_ocr_pages": 394,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "completeness": "edition_extent_only_with_documented_omissions_and_ocr_limits",
+        "material_omissions": [],
+        "body_ocr_objects": 338,
+        "empty_body_objects": 5
+      },
+      "notes": [
+        "Uncorrected historical OCR. Spelling, Sanskrit transliteration, numerals, layout and scan completeness require comparison with the source images.",
+        "This page retains translation, running headers and translator commentary. These are distinct from the Sanskrit primary wording.",
+        "Edition page capture does not establish verse-level alignment, an all-English rendering of every passage, or completed project study.",
+        "Griffith follows a Rāṇāyanīya source basis. This is not automatically aligned to the captured Kauthuma Sanskrit.",
+        "Title page at OBJECT 4 explicitly prints 1907 and 2ND EDITION. Preface at OBJECT 8 is dated 25 May 1893, which is not this edition publication year.",
+        "OBJECT 7 preface names the Rānāyanīya recension as the text of Stevenson, Benfey and Satyavrata Sāmaśramī, then states that Griffith follows Benfey’s text. Label this English witness accordingly. Do not silently call it Kauthuma-specific, and do not count it as an original Sanskrit Rānāyanīya acquisition.",
+        "Contents at OBJECT 10 lists Corrigenda on xxxviii. OBJECT 389, immediately after printed xxxvii, has no OCR WORD text. Its scan image has not been examined, so no text for those promised corrigenda is established.",
+        "Body terminal marker at OBJECT 349 is Part II, Book IX, chapter iii, hymn IX. No omission appendix was identified. Body page-count agreement supports edition extent only, not verse-by-verse completeness or OCR accuracy.",
+        "OCR-empty body OBJECTs 91, 129, 222, 251, 279 are excluded from English content counts. Empty OCR does not by itself establish whether a scan page is blank or text recognition is missing."
+      ],
+      "reader_priority": 10
+    },
+    {
+      "id": "ia-griffith-white-yajurveda-1899",
+      "label": "Griffith, Vājasaneyī Saṃhitā, Mādhyandina sequence (1899), original-edition OCR",
+      "url": "https://archive.org/details/textswhiteyajur01grifgoog",
+      "license": "Public-domain historical edition in the United States (1899 publication)",
+      "license_url": "https://www.copyright.gov/circs/circ15a.pdf",
+      "derived_text_license": "Public-domain historical translation and mechanical OCR, no new exclusive text licence asserted",
+      "rights_evidence": [
+        {
+          "url": "https://archive.org/details/textswhiteyajur01grifgoog",
+          "local_path": "corpus/vendor/internet-archive/textswhiteyajur01grifgoog/textswhiteyajur01grifgoog_djvu.xml",
+          "selector": "DjVu OBJECT index 7, printed title page",
+          "statement": "The captured title identifies Ralph T. H. Griffith, The Texts of the White Yajurveda. Translated with a Popular Commentary by Ralph T. H. Griffith, 1899. Only this historical edition is used, without modern editorial additions."
+        },
+        {
+          "url": "https://www.copyright.gov/circs/circ15a.pdf",
+          "statement": "U.S. Copyright Office duration guidance. This published historical edition is past the U.S. copyright term. The public-domain description is jurisdiction-scoped, not a worldwide licence claim."
+        }
+      ],
+      "local_files": [
+        {
+          "url": "https://archive.org/metadata/textswhiteyajur01grifgoog",
+          "sha256": "3565fc17115a641d85f9e5c20aa60e4d6f98d1e92c361f89c8fadbb941c26bc1",
+          "bytes": 5453,
+          "path": "corpus/vendor/internet-archive/textswhiteyajur01grifgoog/metadata.json"
+        },
+        {
+          "url": "https://archive.org/download/textswhiteyajur01grifgoog/textswhiteyajur01grifgoog_djvu.txt",
+          "sha256": "536db1ad392dfc1a3442ae47eccec02535fd7f4e56c977c1832b69396929f143",
+          "bytes": 867776,
+          "path": "corpus/vendor/internet-archive/textswhiteyajur01grifgoog/textswhiteyajur01grifgoog_djvu.txt",
+          "upstream_md5": "c8242afb706ad1aa00e803fd60416924",
+          "upstream_sha1": "1e9a99ca0a5deb66486bde5af9dca98f812a9b0e"
+        },
+        {
+          "url": "https://archive.org/download/textswhiteyajur01grifgoog/textswhiteyajur01grifgoog_meta.xml",
+          "sha256": "09f5be12038a0d72f00e47b42f51cd080143b09addf45ac8ce0a453bc50862f5",
+          "bytes": 1495,
+          "path": "corpus/vendor/internet-archive/textswhiteyajur01grifgoog/textswhiteyajur01grifgoog_meta.xml",
+          "upstream_md5": "a6a45309a08afd2a3dcc8fb510f4b719",
+          "upstream_sha1": "9b7055455f500d5ca87070321ca589e1aff41e9d"
+        },
+        {
+          "url": "https://archive.org/download/textswhiteyajur01grifgoog/textswhiteyajur01grifgoog_scandata.xml",
+          "sha256": "3857c63b1c19f75573aa86adedaed0e7ec11199d9bea15b8b4fcb9beeebfcccb",
+          "bytes": 113228,
+          "path": "corpus/vendor/internet-archive/textswhiteyajur01grifgoog/textswhiteyajur01grifgoog_scandata.xml",
+          "upstream_md5": "bb15d4c30dcadd002d1237e20630a0c0",
+          "upstream_sha1": "058ff475fcd35b087a77fc2b7419fc2ad9bdce9d"
+        },
+        {
+          "url": "https://archive.org/download/textswhiteyajur01grifgoog/textswhiteyajur01grifgoog_djvu.xml",
+          "sha256": "cf320b62355f82e3d8d9a32865cb2e5048db97a0f07110a89f900ada9154b243",
+          "bytes": 8408139,
+          "path": "corpus/vendor/internet-archive/textswhiteyajur01grifgoog/textswhiteyajur01grifgoog_djvu.xml",
+          "upstream_md5": "e407502f33f13dc9f0a5d08ca24499ca",
+          "upstream_sha1": "9f0edccea447a74774849bb46e7202b57b8996dd"
+        }
+      ],
+      "status": "imported",
+      "text_type": "translation",
+      "language": "en",
+      "translator": "Ralph T. H. Griffith",
+      "publication_year": 1899,
+      "retrieved_at": "2026-12-13",
+      "work_ids": [
+        "vajasaneyi-samhita-madhyandina"
+      ],
+      "attribution": "Ralph T. H. Griffith, The Texts of the White Yajurveda. Translated with a Popular Commentary by Ralph T. H. Griffith. Title page does not state a numbered edition, 1899. Original digitized edition hosted by Internet Archive, item textswhiteyajur01grifgoog.",
+      "coverage": {
+        "state": "selected_ocr_files_captured_translation_body_ranges_checked",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 1,
+        "translation_ocr_pages": 308,
+        "source_ocr_pages": 377,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "completeness": "edition_extent_only_with_documented_omissions_and_ocr_limits",
+        "material_omissions": [
+          {
+            "kind": "translator_omission",
+            "passages": [
+              "VS 23.20–31"
+            ],
+            "object": 239,
+            "printed_page": 213,
+            "evidence": "After verse 19, the main text jumps to verse 32. Footnote 20 says that this and the following nine stanzas are not reproducible even in a learned European language, and that stanzas 30–31 would be unintelligible without them.",
+            "replacement_in_this_edition": "No replacement Latin appendix identified. The back matter consists of indexes and corrigenda.",
+            "coverage_consequence": "This edition cannot establish complete English rendering of White Yajurveda."
+          }
+        ]
+      },
+      "notes": [
+        "Uncorrected historical OCR. Spelling, Sanskrit transliteration, numerals, layout and scan completeness require comparison with the source images.",
+        "This page retains translation, running headers and translator commentary. These are distinct from the Sanskrit primary wording.",
+        "Edition page capture does not establish verse-level alignment, an all-English rendering of every passage, or completed project study.",
+        "VS 23.20–31: This edition cannot establish complete English rendering of White Yajurveda.",
+        "Title page at OBJECT 7 prints 1899. Preface at OBJECT 26 is dated May 1899.",
+        "Preface says the translation follows Weber’s edition containing the Mādhyandina and Kāṇva recensions. This does not establish a complete Kāṇva translation. OBJECT 334 explicitly distinguishes its seventeen-verse Mādhyandina Book XL sequence from the eighteen-verse Kāṇva sequence and gives a Kāṇva-only verse in a note.",
+        "OBJECT 334 combines Book XL verses 16–17, their notes, and the beginning of Pramadā Dāsa Mitra’s excursus. Keep the whole source page intact. OBJECTS 335–336 continue only the excursus.",
+        "Translator uses abbreviated repeated-text references such as as in or repeated from. Do not expand them into text or count the resulting page count as a complete continuous verse translation."
+      ],
+      "reader_priority": 10
+    },
+    {
+      "id": "ia-keith-taittiriya-1914-v1",
+      "label": "Keith, Taittirīya Saṃhitā, kāṇḍas I–III (1914), original-edition OCR",
+      "url": "https://archive.org/details/in.ernet.dli.2015.90137",
+      "license": "Public-domain historical edition in the United States (1914 publication)",
+      "license_url": "https://www.copyright.gov/circs/circ15a.pdf",
+      "derived_text_license": "Public-domain historical translation and mechanical OCR, no new exclusive text licence asserted",
+      "rights_evidence": [
+        {
+          "url": "https://archive.org/details/in.ernet.dli.2015.90137",
+          "local_path": "corpus/vendor/internet-archive/in.ernet.dli.2015.90137/2015.90137.The-Veda-Of-The-Black-Yajus-School-Entitled-Taittiriya-Sanhita-Part-I_djvu.xml",
+          "selector": "DjVu OBJECT index 7, printed title page",
+          "statement": "The captured title identifies Arthur Berriedale Keith, The Veda of the Black Yajus School, entitled Taittiriya Sanhita. Part 1: Kandas I–III. Translated from the Original Sanskrit Prose and Verse by Arthur Berriedale Keith, 1914. Only this historical edition is used, without modern editorial additions."
+        },
+        {
+          "url": "https://www.copyright.gov/circs/circ15a.pdf",
+          "statement": "U.S. Copyright Office duration guidance. This published historical edition is past the U.S. copyright term. The public-domain description is jurisdiction-scoped, not a worldwide licence claim."
+        }
+      ],
+      "local_files": [
+        {
+          "url": "https://archive.org/metadata/in.ernet.dli.2015.90137",
+          "sha256": "9bd1031a0424800ce635b318d93ebdafdd872b2b6a23f0144354ff1746600801",
+          "bytes": 10388,
+          "path": "corpus/vendor/internet-archive/in.ernet.dli.2015.90137/metadata.json"
+        },
+        {
+          "url": "https://archive.org/download/in.ernet.dli.2015.90137/2015.90137.The-Veda-Of-The-Black-Yajus-School-Entitled-Taittiriya-Sanhita-Part-I_djvu.txt",
+          "sha256": "06dfa3b320a550db8bdf3d5a0a33ff2ffb398993989a863fe51aa3b89f767558",
+          "bytes": 1479796,
+          "path": "corpus/vendor/internet-archive/in.ernet.dli.2015.90137/2015.90137.The-Veda-Of-The-Black-Yajus-School-Entitled-Taittiriya-Sanhita-Part-I_djvu.txt",
+          "upstream_md5": "1e5d0de596c746253dd28b9c85f0bc04",
+          "upstream_sha1": "b6a02996ca200c8ce4088bb4a71f647e04d0961a"
+        },
+        {
+          "url": "https://archive.org/download/in.ernet.dli.2015.90137/2015.90137.The-Veda-Of-The-Black-Yajus-School-Entitled-Taittiriya-Sanhita-Part-I_scandata.xml",
+          "sha256": "50bd24a2e2484f6e4b7b8a0ed411531358de054ebea86d38b2f98dd7fc653820",
+          "bytes": 147817,
+          "path": "corpus/vendor/internet-archive/in.ernet.dli.2015.90137/2015.90137.The-Veda-Of-The-Black-Yajus-School-Entitled-Taittiriya-Sanhita-Part-I_scandata.xml",
+          "upstream_md5": "916b84249479c0beb9bc89cccbfd3ed4",
+          "upstream_sha1": "a3eb8ea65c7656bf80c75562bdc83192bb808d91"
+        },
+        {
+          "url": "https://archive.org/download/in.ernet.dli.2015.90137/2015.90137.The-Veda-Of-The-Black-Yajus-School-Entitled-Taittiriya-Sanhita-Part-I_djvu.xml",
+          "sha256": "19674e5ae10bae089852e98f9c2b47f48c0b23ef48c1870876f8a2786a6357e4",
+          "bytes": 19236367,
+          "path": "corpus/vendor/internet-archive/in.ernet.dli.2015.90137/2015.90137.The-Veda-Of-The-Black-Yajus-School-Entitled-Taittiriya-Sanhita-Part-I_djvu.xml",
+          "upstream_md5": "cee51e448419870ea0b81ed9488cc6be",
+          "upstream_sha1": "eec6b299eacd90febd0da249625a6e16561132d3"
+        },
+        {
+          "url": "https://archive.org/download/in.ernet.dli.2015.90137/in.ernet.dli.2015.90137_meta.xml",
+          "sha256": "37b97442e2b04e7ac22225d841ff82690ca5af9108dcdf28d1caf3d7986ee46a",
+          "bytes": 2667,
+          "path": "corpus/vendor/internet-archive/in.ernet.dli.2015.90137/in.ernet.dli.2015.90137_meta.xml",
+          "upstream_md5": "19f01e3ef73a46593ffefcbe018077ae",
+          "upstream_sha1": "a721a2e260fafcf82b4ab3db6fb75132b798f486"
+        }
+      ],
+      "status": "imported",
+      "text_type": "translation",
+      "language": "en",
+      "translator": "Arthur Berriedale Keith",
+      "publication_year": 1914,
+      "retrieved_at": "2026-12-13",
+      "work_ids": [
+        "taittiriya-samhita"
+      ],
+      "attribution": "Arthur Berriedale Keith, The Veda of the Black Yajus School, entitled Taittiriya Sanhita. Part 1: Kandas I–III. Translated from the Original Sanskrit Prose and Verse by Arthur Berriedale Keith. First edition, Harvard Oriental Series XVIII, 1914. Original digitized edition hosted by Internet Archive, item in.ernet.dli.2015.90137.",
+      "coverage": {
+        "state": "selected_ocr_files_captured_translation_body_ranges_checked",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 1,
+        "translation_ocr_pages": 288,
+        "source_ocr_pages": 471,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "completeness": "edition_extent_only_with_documented_omissions_and_ocr_limits",
+        "material_omissions": []
+      },
+      "notes": [
+        "Uncorrected historical OCR. Spelling, Sanskrit transliteration, numerals, layout and scan completeness require comparison with the source images.",
+        "This page retains translation, running headers and translator commentary. These are distinct from the Sanskrit primary wording.",
+        "Edition page capture does not establish verse-level alignment, an all-English rendering of every passage, or completed project study.",
+        "OBJECT 5 identifies Harvard Oriental Series Volume Eighteen. OBJECT 7 title prints Part 1: Kandas I–III and 1914. OBJECT 8 explicitly identifies First edition, 1914.",
+        "Opening body at OBJECT 179 is Kāṇḍa I, Prapāṭhaka I, TS i.1.1, For food thee, for strength thee. End at OBJECT 466 contains the end of iii.5.11 and its footnotes.",
+        "The introduction contents cover the complete work including Parts I and II. Do not mistake those contents headings for translation coverage in this volume.",
+        "No separate Latin/omission appendix was found in this volume. References to omitted passages in source discussions generally concern Sanskrit editions, ritual ordering or other recensions, not automatically this translator’s omissions."
+      ],
+      "reader_priority": 10
+    },
+    {
+      "id": "ia-keith-taittiriya-1914-v2",
+      "label": "Keith, Taittirīya Saṃhitā, kāṇḍas IV–VII (1914), original-edition OCR",
+      "url": "https://archive.org/details/in.gov.ignca.23764",
+      "license": "Public-domain historical edition in the United States (1914 publication)",
+      "license_url": "https://www.copyright.gov/circs/circ15a.pdf",
+      "derived_text_license": "Public-domain historical translation and mechanical OCR, no new exclusive text licence asserted",
+      "rights_evidence": [
+        {
+          "url": "https://archive.org/details/in.gov.ignca.23764",
+          "local_path": "corpus/vendor/internet-archive/in.gov.ignca.23764/23764_djvu.xml",
+          "selector": "DjVu OBJECT index 5, printed title page",
+          "statement": "The captured title identifies Arthur Berriedale Keith, The Veda of the Black Yajus School, entitled Taittiriya Sanhita. Part 2: Kandas IV–VII. Translated from the Original Sanskrit Prose and Verse by Arthur Berriedale Keith, 1914. Only this historical edition is used, without modern editorial additions."
+        },
+        {
+          "url": "https://www.copyright.gov/circs/circ15a.pdf",
+          "statement": "U.S. Copyright Office duration guidance. This published historical edition is past the U.S. copyright term. The public-domain description is jurisdiction-scoped, not a worldwide licence claim."
+        }
+      ],
+      "local_files": [
+        {
+          "url": "https://archive.org/metadata/in.gov.ignca.23764",
+          "sha256": "f53c4b9a5c756723ab129e776bfb833a1b621145c86bbb98370710532d7e4593",
+          "bytes": 4729,
+          "path": "corpus/vendor/internet-archive/in.gov.ignca.23764/metadata.json"
+        },
+        {
+          "url": "https://archive.org/download/in.gov.ignca.23764/23764_djvu.xml",
+          "sha256": "5d8546e1f5bb6a3a08d4f8ba4a4f19ae8209f7c761684ea22b743dc65830c28c",
+          "bytes": 14445881,
+          "path": "corpus/vendor/internet-archive/in.gov.ignca.23764/23764_djvu.xml",
+          "upstream_md5": "3b51484ed1afb7fb1b7067218ed6689d",
+          "upstream_sha1": "782750958c8b6c405ac002d67743f00d271e0948"
+        },
+        {
+          "url": "https://archive.org/download/in.gov.ignca.23764/23764_djvu.txt",
+          "sha256": "9df86111a0d1d974fabf85f7cde01ff813ef506d7caacf4c01bf9bbde7355e9a",
+          "bytes": 1055063,
+          "path": "corpus/vendor/internet-archive/in.gov.ignca.23764/23764_djvu.txt",
+          "upstream_md5": "3c23eefe1e14a17d63b35816ce9f2ae1",
+          "upstream_sha1": "7559e98008715cba36600bdc89a6ec186ef1dfc6"
+        },
+        {
+          "url": "https://archive.org/download/in.gov.ignca.23764/23764_scandata.xml",
+          "sha256": "80070b1a097cd33f8c57d2ec69cd21db03eb6c92abfee3e567300d6386c2957c",
+          "bytes": 128166,
+          "path": "corpus/vendor/internet-archive/in.gov.ignca.23764/23764_scandata.xml",
+          "upstream_md5": "bc567cde39d7ec11f1d7f8a28c94fedc",
+          "upstream_sha1": "6f5deb6f132eea09158a0a0bca33e754864466f5"
+        },
+        {
+          "url": "https://archive.org/download/in.gov.ignca.23764/in.gov.ignca.23764_meta.xml",
+          "sha256": "3435bf86e0d8023a1841ac4c96971108b60d614beeacad095123cffbc7103ac5",
+          "bytes": 1278,
+          "path": "corpus/vendor/internet-archive/in.gov.ignca.23764/in.gov.ignca.23764_meta.xml",
+          "upstream_md5": "92987c5dbde4d8d7e361e32d504d8acd",
+          "upstream_sha1": "7b32672700cc2533e571ccb3fa101d81b945f875"
+        }
+      ],
+      "status": "imported",
+      "text_type": "translation",
+      "language": "en",
+      "translator": "Arthur Berriedale Keith",
+      "publication_year": 1914,
+      "retrieved_at": "2026-12-13",
+      "work_ids": [
+        "taittiriya-samhita"
+      ],
+      "attribution": "Arthur Berriedale Keith, The Veda of the Black Yajus School, entitled Taittiriya Sanhita. Part 2: Kandas IV–VII. Translated from the Original Sanskrit Prose and Verse by Arthur Berriedale Keith. First edition, Harvard Oriental Series XIX, 1914. Original digitized edition hosted by Internet Archive, item in.gov.ignca.23764.",
+      "coverage": {
+        "state": "selected_ocr_files_captured_translation_body_ranges_checked",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 1,
+        "translation_ocr_pages": 349,
+        "source_ocr_pages": 384,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "completeness": "edition_extent_only_with_documented_omissions_and_ocr_limits",
+        "material_omissions": [
+          {
+            "kind": "unresolved_translation_or_ocr_omission",
+            "passages": [
+              "TS vii.4.19, apparent gaps after subpart c and after subpart l"
+            ],
+            "objects": [
+              333,
+              334
+            ],
+            "printed_pages": [
+              615,
+              616
+            ],
+            "evidence": "OBJECT 333 ends the main-text portion at subpart c. OBJECT 334 begins at subpart l and then proceeds to q, while notes refer to other intervening subparts.",
+            "verification_limit": "Actual scan images were not checked in this pass. Do not decide solely from OCR whether the missing subparts are printed omission, OCR loss, or typographical layout failure.",
+            "coverage_consequence": "Do not assert all passages are present in English. Preserve raw witness and this exact unresolved flag."
+          }
+        ]
+      },
+      "notes": [
+        "Uncorrected historical OCR. Spelling, Sanskrit transliteration, numerals, layout and scan completeness require comparison with the source images.",
+        "This page retains translation, running headers and translator commentary. These are distinct from the Sanskrit primary wording.",
+        "Edition page capture does not establish verse-level alignment, an all-English rendering of every passage, or completed project study.",
+        "TS vii.4.19, apparent gaps after subpart c and after subpart l: Do not assert all passages are present in English. Preserve raw witness and this exact unresolved flag.",
+        "This volume has particularly severe OCR corruption, including unresolved text loss around TS vii.4.19.",
+        "OBJECT 3 identifies Harvard Oriental Series Volume Nineteen. OBJECT 5 title prints Part 2: Kandas IV–VII and 1914. OBJECT 6 identifies First edition, 1914.",
+        "Opening body at OBJECT 7 is Kāṇḍa IV, Prapāṭhaka I, TS iv.1.1. Ending OBJECTS 354–355 contain vii.5.25, the horse described as the universe.",
+        "OCR is severely corrupted throughout this witness. Preserve the exact OCR and page positions, label it uncorrected, and do not treat spelling or failed heading recognition as verified source readings.",
+        "No separate Latin/omission appendix found. All trailing pages are indices, publisher catalogue or other ancillary material."
+      ],
+      "reader_priority": 20
+    },
+    {
+      "id": "ia-griffith-atharvaveda-1896-v2",
+      "label": "Griffith, Atharvaveda Saṃhitā, Śaunaka, Books X–XX (1896), original-edition OCR",
+      "url": "https://archive.org/details/in.ernet.dli.2015.501810",
+      "license": "Public-domain historical edition in the United States (1896 publication)",
+      "license_url": "https://www.copyright.gov/circs/circ15a.pdf",
+      "derived_text_license": "Public-domain historical translation and mechanical OCR, no new exclusive text licence asserted",
+      "rights_evidence": [
+        {
+          "url": "https://archive.org/details/in.ernet.dli.2015.501810",
+          "local_path": "corpus/vendor/internet-archive/in.ernet.dli.2015.501810/2015.501810.The-Hymns_djvu.xml",
+          "selector": "DjVu OBJECT index 5, printed title page",
+          "statement": "The captured title identifies Ralph T. H. Griffith, The Hymns of the Atharva-Veda. Translated with a Popular Commentary by Ralph T. H. Griffith. Vol. II, 1896. Only this historical edition is used, without modern editorial additions."
+        },
+        {
+          "url": "https://www.copyright.gov/circs/circ15a.pdf",
+          "statement": "U.S. Copyright Office duration guidance. This published historical edition is past the U.S. copyright term. The public-domain description is jurisdiction-scoped, not a worldwide licence claim."
+        }
+      ],
+      "local_files": [
+        {
+          "url": "https://archive.org/metadata/in.ernet.dli.2015.501810",
+          "sha256": "d2b9ae7d5575dbedda14fc1437655a41ddb5235211da101cdcc196dfe2cde6d6",
+          "bytes": 5715,
+          "path": "corpus/vendor/internet-archive/in.ernet.dli.2015.501810/metadata.json"
+        },
+        {
+          "url": "https://archive.org/download/in.ernet.dli.2015.501810/2015.501810.The-Hymns_djvu.txt",
+          "sha256": "923144642c59e512beeb98cd7a18ce3a5dc87dd15a7444df691a37b4cc0cee4d",
+          "bytes": 867469,
+          "path": "corpus/vendor/internet-archive/in.ernet.dli.2015.501810/2015.501810.The-Hymns_djvu.txt",
+          "upstream_md5": "3f2f3d9309d7a728f7360a983debd450",
+          "upstream_sha1": "64270823e3c572f576706dc6baad8c93164b5b67"
+        },
+        {
+          "url": "https://archive.org/download/in.ernet.dli.2015.501810/in.ernet.dli.2015.501810_meta.xml",
+          "sha256": "8dce7045cfcd6ad703e9c194120d95976fdd7c9b7c27853d347ebebdb72454ce",
+          "bytes": 2537,
+          "path": "corpus/vendor/internet-archive/in.ernet.dli.2015.501810/in.ernet.dli.2015.501810_meta.xml",
+          "upstream_md5": "118c3838716a7d7aa43bed999ec843a5",
+          "upstream_sha1": "108f6dc2826fc74b1fb34a14d056cc58a54c2e20"
+        },
+        {
+          "url": "https://archive.org/download/in.ernet.dli.2015.501810/2015.501810.The-Hymns_scandata.xml",
+          "sha256": "b65b99b9a8f91346f74cce0a3d54d6c2e9955f2a8ffd03b9ffd50868ec29709c",
+          "bytes": 154327,
+          "path": "corpus/vendor/internet-archive/in.ernet.dli.2015.501810/2015.501810.The-Hymns_scandata.xml",
+          "upstream_md5": "fe0c42da7ad7121547491cfb6bb8918c",
+          "upstream_sha1": "c834bbb0d22d36c65e08dd614830e9897d1ea116"
+        },
+        {
+          "url": "https://archive.org/download/in.ernet.dli.2015.501810/2015.501810.The-Hymns_djvu.xml",
+          "sha256": "8fec3a53ac330ad914437aa585aebc5dc50241a2890190f10246b956a1768829",
+          "bytes": 8856750,
+          "path": "corpus/vendor/internet-archive/in.ernet.dli.2015.501810/2015.501810.The-Hymns_djvu.xml",
+          "upstream_md5": "195580f39505fe8aa6b95e7e9fd1df05",
+          "upstream_sha1": "faa445fe7454a3c8bb9a81a943e86c6c6fb58cb5"
+        }
+      ],
+      "status": "imported",
+      "text_type": "translation",
+      "language": "en",
+      "translator": "Ralph T. H. Griffith",
+      "publication_year": 1896,
+      "retrieved_at": "2026-12-13",
+      "work_ids": [
+        "atharvaveda-samhita-saunaka"
+      ],
+      "attribution": "Ralph T. H. Griffith, The Hymns of the Atharva-Veda. Translated with a Popular Commentary by Ralph T. H. Griffith. Vol. II. Volume II, no numbered edition stated on title page, 1896. Original digitized edition hosted by Internet Archive, item in.ernet.dli.2015.501810.",
+      "coverage": {
+        "state": "selected_ocr_files_captured_translation_body_ranges_checked",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 1,
+        "translation_ocr_pages": 446,
+        "source_ocr_pages": 514,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "completeness": "edition_extent_only_with_documented_omissions_and_ocr_limits",
+        "material_omissions": [
+          {
+            "kind": "translator_english_omission_with_latin_replacement",
+            "passages": [
+              "AVŚ 20.126.16–17",
+              "AVŚ 20.136.1–16"
+            ],
+            "body_objects": [
+              439,
+              452
+            ],
+            "appendix_start": 463,
+            "appendix_end": 465,
+            "replacement_language": "lat",
+            "evidence": "Appendix explicitly headed Latin Translation of Omitted Verses. It names Book XX.126.16,17 and Book XX.136.",
+            "coverage_consequence": "The edition has Latin in place of English for these passages. Preserve both body referral and complete appendix."
+          }
+        ],
+        "body_ocr_objects": 451,
+        "empty_body_objects": 5
+      },
+      "notes": [
+        "Uncorrected historical OCR. Spelling, Sanskrit transliteration, numerals, layout and scan completeness require comparison with the source images.",
+        "This page retains translation, running headers and translator commentary. These are distinct from the Sanskrit primary wording.",
+        "Edition page capture does not establish verse-level alignment, an all-English rendering of every passage, or completed project study.",
+        "AVŚ 20.126.16–17, AVŚ 20.136.1–16: The edition has Latin in place of English for these passages. Preserve both body referral and complete appendix.",
+        "OBJECT 5 title clearly identifies Griffith, Vol. II and 1896. Contents at OBJECT 7 and body opening OBJECT 9 establish that it begins at Book X, not Book VIII.",
+        "OBJECT 441 starts the Kuntāpa section at XX.127, printed page 433. OBJECT 452 prints XX.136 as an appendix referral and ends the Kuntāpa section before XX.137. Body ends with XX.143 at OBJECT 459.",
+        "Latin appendix must be preserved as source material and labelled Latin. It does not fill an English-language coverage gap.",
+        "Printed page numbers occasionally misrecognized by OCR, including final body page 451 as 461. These are not by themselves scan gaps.",
+        "OCR-empty body OBJECTs 100, 140, 192, 208, 222 are excluded from English content counts. Empty OCR does not by itself establish whether a scan page is blank or text recognition is missing."
+      ],
+      "reader_priority": 20
+    },
+    {
+      "id": "ia-griffith-rigveda-1897-v2",
+      "label": "Griffith, Rigveda Saṃhitā, Books VII–X, Griffith numbering (1897), original-edition OCR",
+      "url": "https://archive.org/details/in.ernet.dli.2015.537226",
+      "license": "Public-domain historical edition in the United States (1897 publication)",
+      "license_url": "https://www.copyright.gov/circs/circ15a.pdf",
+      "derived_text_license": "Public-domain historical translation and mechanical OCR, no new exclusive text licence asserted",
+      "rights_evidence": [
+        {
+          "url": "https://archive.org/details/in.ernet.dli.2015.537226",
+          "local_path": "corpus/vendor/internet-archive/in.ernet.dli.2015.537226/2015.537226.hymns-of_djvu.xml",
+          "selector": "DjVu OBJECT index 3, printed title page",
+          "statement": "The captured title identifies Ralph T. H. Griffith, Hymns of the Rigveda. Translated with a Popular Commentary by Ralph T. H. Griffith. Vol. II, 1897. Only this historical edition is used, without modern editorial additions."
+        },
+        {
+          "url": "https://www.copyright.gov/circs/circ15a.pdf",
+          "statement": "U.S. Copyright Office duration guidance. This published historical edition is past the U.S. copyright term. The public-domain description is jurisdiction-scoped, not a worldwide licence claim."
+        }
+      ],
+      "local_files": [
+        {
+          "url": "https://archive.org/metadata/in.ernet.dli.2015.537226",
+          "sha256": "a79d72e5dd7afe94c9d3ba0613d0ae6ea6b7c149ba87d35e5e271c9cf7f281e7",
+          "bytes": 5401,
+          "path": "corpus/vendor/internet-archive/in.ernet.dli.2015.537226/metadata.json"
+        },
+        {
+          "url": "https://archive.org/download/in.ernet.dli.2015.537226/2015.537226.hymns-of_djvu.txt",
+          "sha256": "f9e873fa0bc0ec98677526e8c0374dccd4fb03cf3cffcd707d24facd3db25d7a",
+          "bytes": 1477757,
+          "path": "corpus/vendor/internet-archive/in.ernet.dli.2015.537226/2015.537226.hymns-of_djvu.txt",
+          "upstream_md5": "ae8943665e11e5c99848a28d312cc393",
+          "upstream_sha1": "6c94683029b24a509aec33f2555b97f06baa1afc"
+        },
+        {
+          "url": "https://archive.org/download/in.ernet.dli.2015.537226/2015.537226.hymns-of_djvu.xml",
+          "sha256": "81580bb28da383a25bd434fc4f18958b0a253da10c2d5c035c231ba151f8c9e9",
+          "bytes": 14726487,
+          "path": "corpus/vendor/internet-archive/in.ernet.dli.2015.537226/2015.537226.hymns-of_djvu.xml",
+          "upstream_md5": "b319c4acf7803f8fe11e6e93d76075d9",
+          "upstream_sha1": "c01f656c1d1d70d14b434c4ba0e673de6498274e"
+        },
+        {
+          "url": "https://archive.org/download/in.ernet.dli.2015.537226/in.ernet.dli.2015.537226_meta.xml",
+          "sha256": "64bb1889c261952e3eabd8bb28c6320f8d936d31d083fc86454ec1bba66542eb",
+          "bytes": 2179,
+          "path": "corpus/vendor/internet-archive/in.ernet.dli.2015.537226/in.ernet.dli.2015.537226_meta.xml",
+          "upstream_md5": "0983431eca48d686a62d3e125961404f",
+          "upstream_sha1": "4aff079cadcb8bba4b963c2b4697130aa8b913c1"
+        },
+        {
+          "url": "https://archive.org/download/in.ernet.dli.2015.537226/2015.537226.hymns-of_scandata.xml",
+          "sha256": "f24ffe132fc244cfa5c8a2c41ded3dafc1f486d2c42499e2a7509d74ca9ba608",
+          "bytes": 203527,
+          "path": "corpus/vendor/internet-archive/in.ernet.dli.2015.537226/2015.537226.hymns-of_scandata.xml",
+          "upstream_md5": "b35d9ea1065f36e1bd05d7bdc8c5746f",
+          "upstream_sha1": "ff367be1c8ab356c60f62cbc115f24065c1eb475"
+        }
+      ],
+      "status": "imported",
+      "text_type": "translation",
+      "language": "en",
+      "translator": "Ralph T. H. Griffith",
+      "publication_year": 1897,
+      "retrieved_at": "2026-12-13",
+      "work_ids": [
+        "rigveda-samhita-sakala"
+      ],
+      "attribution": "Ralph T. H. Griffith, Hymns of the Rigveda. Translated with a Popular Commentary by Ralph T. H. Griffith. Vol. II. Second edition, complete edition in two volumes, 1897. Original digitized edition hosted by Internet Archive, item in.ernet.dli.2015.537226.",
+      "coverage": {
+        "state": "selected_ocr_files_captured_translation_body_ranges_checked",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 1,
+        "translation_ocr_pages": 607,
+        "source_ocr_pages": 678,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "completeness": "edition_extent_only_with_documented_omissions_and_ocr_limits",
+        "material_omissions": [
+          {
+            "kind": "translator_english_omission_with_mixed_appendix",
+            "passages": [
+              "RV 10.61.5–9",
+              "RV 10.106.5–8",
+              "RV 10.162",
+              "RV 10.163",
+              "RV 10.184"
+            ],
+            "appendix_start": 617,
+            "appendix_end": 619,
+            "latin_only_passages": [
+              "RV 10.61.5–8"
+            ],
+            "english_appendix_passages": [
+              "RV 10.61.9, Wilson translation",
+              "RV 10.106.5–8, Wilson translation",
+              "RV 10.162",
+              "RV 10.163",
+              "RV 10.184"
+            ],
+            "coverage_consequence": "The appendix is materially required for edition coverage. Four RV10.61 stanzas remain Latin-only in this witness."
+          },
+          {
+            "kind": "scan_page_gap_ancillary_only",
+            "missing_printed_pages": [
+              667,
+              668,
+              669,
+              670
+            ],
+            "between_objects": [
+              672,
+              673
+            ],
+            "left_printed_page": 666,
+            "right_printed_page": 671,
+            "evidence": "OBJECT 672 index ends in Vibhidaka/Vibhitaka, mid-entry. OBJECT 673 begins Corrigenda, and OBJECT 674 is printed672. Four names-index pages are absent.",
+            "coverage_consequence": "Names index incomplete. This gap does not on present evidence remove translation-body pages."
+          }
+        ],
+        "body_ocr_objects": 609,
+        "empty_body_objects": 2
+      },
+      "notes": [
+        "Uncorrected historical OCR. Spelling, Sanskrit transliteration, numerals, layout and scan completeness require comparison with the source images.",
+        "This page retains translation, running headers and translator commentary. These are distinct from the Sanskrit primary wording.",
+        "Edition page capture does not establish verse-level alignment, an all-English rendering of every passage, or completed project study.",
+        "RV 10.61.5–9, RV 10.106.5–8, RV 10.162, RV 10.163, RV 10.184: The appendix is materially required for edition coverage. Four RV10.61 stanzas remain Latin-only in this witness.",
+        "Names index incomplete. This gap does not on present evidence remove translation-body pages.",
+        "Griffith Book VIII ordering differs from the selected Śākala Sanskrit numbering. Equal hymn numbers must not be assumed equivalent.",
+        "OBJECT 3 title prints Second Edition and 1897. Contents at OBJECT 5 list Books VII, VIII, Vālakhilya, IX, X and appendices.",
+        "Opening OBJECT 7 is Book VII hymn I. Final body OBJECT 615 has RV 10.190 and all four stanzas of RV 10.191, ending the translation. OBJECT 616 has no OCR WORD text.",
+        "Appendix must be retained as source text, including English translations by Wilson where attributed. Latin text does not count toward English-language coverage.",
+        "No missing body pages were identified in this bounded audit. This is not a verse-by-verse completeness or OCR-accuracy certification.",
+        "OCR-empty body OBJECTs 108, 264 are excluded from English content counts. Empty OCR does not by itself establish whether a scan page is blank or text recognition is missing."
+      ],
+      "reader_priority": 20
+    },
+    {
+      "id": "ia-griffith-atharvaveda-1895-v1",
+      "label": "Griffith, Atharvaveda Saṃhitā, Śaunaka, Books I–IX (1895), original-edition OCR",
+      "url": "https://archive.org/details/dli.csl.4712",
+      "license": "Public-domain historical edition in the United States (1895 publication)",
+      "license_url": "https://www.copyright.gov/circs/circ15a.pdf",
+      "derived_text_license": "Public-domain historical translation and mechanical OCR, no new exclusive text licence asserted",
+      "rights_evidence": [
+        {
+          "url": "https://archive.org/details/dli.csl.4712",
+          "local_path": "corpus/vendor/internet-archive/dli.csl.4712/4712_djvu.xml",
+          "selector": "DjVu OBJECT index 1, printed title page",
+          "statement": "The captured title identifies Ralph T. H. Griffith, Hymns of the Atharva-Veda. Translated with a Popular Commentary by Ralph T. H. Griffith. Vol. I, 1895. Only this historical edition is used, without modern editorial additions."
+        },
+        {
+          "url": "https://www.copyright.gov/circs/circ15a.pdf",
+          "statement": "U.S. Copyright Office duration guidance. This published historical edition is past the U.S. copyright term. The public-domain description is jurisdiction-scoped, not a worldwide licence claim."
+        }
+      ],
+      "local_files": [
+        {
+          "url": "https://archive.org/metadata/dli.csl.4712",
+          "sha256": "385967ef10f099cc2eba735fdf4b18eb03312ec4303c7df3f8a410f34fa9da6e",
+          "bytes": 4285,
+          "path": "corpus/vendor/internet-archive/dli.csl.4712/metadata.json"
+        },
+        {
+          "url": "https://archive.org/download/dli.csl.4712/4712_djvu.txt",
+          "sha256": "1f1cfe3c34bd3fc10f93153a670f760d400625358717cb8d7992af70e9e25ed0",
+          "bytes": 927555,
+          "path": "corpus/vendor/internet-archive/dli.csl.4712/4712_djvu.txt",
+          "upstream_md5": "7d48d5965a5fcfe375eaef22f42ad71f",
+          "upstream_sha1": "39295dc88381326932a8dffcf85ccece1d275afe"
+        },
+        {
+          "url": "https://archive.org/download/dli.csl.4712/4712_scandata.xml",
+          "sha256": "37b670c16c537b35a4117a9b82ef7992a7998175f4f26acc3e0a207cdb781dd4",
+          "bytes": 161215,
+          "path": "corpus/vendor/internet-archive/dli.csl.4712/4712_scandata.xml",
+          "upstream_md5": "b78a20d6ba3656cf3ad8c72c590d304e",
+          "upstream_sha1": "a9ea70461bf277e50ea5e03aebdc4ddeb81f0ada"
+        },
+        {
+          "url": "https://archive.org/download/dli.csl.4712/4712_djvu.xml",
+          "sha256": "bdcc8712e2390dfd2608eac61b1fab447de00771d851992d141d083f5e1d42ce",
+          "bytes": 10279990,
+          "path": "corpus/vendor/internet-archive/dli.csl.4712/4712_djvu.xml",
+          "upstream_md5": "93b4245a1242938f564a750bd2c05f62",
+          "upstream_sha1": "5c49771dcf171e5765466b2f8ac85938bd8c550d"
+        },
+        {
+          "url": "https://archive.org/download/dli.csl.4712/dli.csl.4712_meta.xml",
+          "sha256": "970e3988aaff44ddaca816aa392ff8bb93a308ea78f69f1771c581b047e91c4d",
+          "bytes": 1331,
+          "path": "corpus/vendor/internet-archive/dli.csl.4712/dli.csl.4712_meta.xml",
+          "upstream_md5": "c0223925c1713e3107f40f18b917345d",
+          "upstream_sha1": "5a5de47e77a4458715e46b29c4d265a424caa9b4"
+        }
+      ],
+      "status": "imported",
+      "text_type": "translation",
+      "language": "en",
+      "translator": "Ralph T. H. Griffith",
+      "publication_year": 1895,
+      "retrieved_at": "2026-12-13",
+      "work_ids": [
+        "atharvaveda-samhita-saunaka"
+      ],
+      "attribution": "Ralph T. H. Griffith, Hymns of the Atharva-Veda. Translated with a Popular Commentary by Ralph T. H. Griffith. Vol. I. Volume I, no numbered edition stated on title page, 1895. Original digitized edition hosted by Internet Archive, item dli.csl.4712.",
+      "coverage": {
+        "state": "selected_ocr_files_captured_translation_body_ranges_checked",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 1,
+        "translation_ocr_pages": 468,
+        "source_ocr_pages": 537,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "completeness": "edition_extent_only_with_documented_omissions_and_ocr_limits",
+        "material_omissions": [
+          {
+            "kind": "translator_english_omission_with_latin_replacement",
+            "passages": [
+              "AVŚ 1.11.3–6",
+              "AVŚ 4.4, displayed stanzas3–8",
+              "AVŚ 6.72",
+              "AVŚ 6.101",
+              "AVŚ 6.138.4–5",
+              "AVŚ 7.35",
+              "AVŚ 7.90"
+            ],
+            "appendix_start": 489,
+            "appendix_end": 491,
+            "replacement_language": "lat",
+            "evidence": "OBJECT488 announces Latin version of Hymns and Stanzas omitted in the English Translation. The following three pages print these reference headings and Latin renderings. The OCR header for IV.4 reads3–9 while the displayed numbering stops at8, so it is not silently normalized into an asserted verse9.",
+            "coverage_consequence": "These passages are not supplied in English by this witness. Preserve complete Latin source pages and notes."
+          },
+          {
+            "kind": "unresolved_pagination_discrepancy",
+            "evidence": "468 translation OBJECTs span the intended printed1–470 sequence. BookV begins at OBJECT206, printed187. BookVI begins at OBJECT263, printed245. BookVII begins at OBJECT344, printed327. BookIX begins at OBJECT444, printed427. One numbered position is not represented in BookV interval and another in BookVI interval.",
+            "plausible_explanation": "Blank versos after the ends of BookV andVI, potentially printed244 and326, may have been omitted from the scan. Actual images and complete printed pagination were not audited in this pass. No missing translation page is established solely from this count discrepancy.",
+            "coverage_consequence": "Do not certify full English verse coverage from page totals or volume identity. Preserve this bounded uncertainty."
+          }
+        ]
+      },
+      "notes": [
+        "Uncorrected historical OCR. Spelling, Sanskrit transliteration, numerals, layout and scan completeness require comparison with the source images.",
+        "This page retains translation, running headers and translator commentary. These are distinct from the Sanskrit primary wording.",
+        "Edition page capture does not establish verse-level alignment, an all-English rendering of every passage, or completed project study.",
+        "AVŚ 1.11.3–6, AVŚ 4.4, displayed stanzas3–8, AVŚ 6.72, AVŚ 6.101, AVŚ 6.138.4–5, AVŚ 7.35, AVŚ 7.90: These passages are not supplied in English by this witness. Preserve complete Latin source pages and notes.",
+        "Do not certify full English verse coverage from page totals or volume identity. Preserve this bounded uncertainty.",
+        "OBJECT1 title prints Griffith, Vol.I and1895. OBJECT19 preface is dated1November1894, which is not the publication year. This is the actual Atharvaveda volume and replaces the unrelated magazine wrongly catalogued as dli.bengal.10689.23045.",
+        "Body starts OBJECT20 at BookI hymnI, prayer to Vācaspati, and ends OBJECT487 at BookIX hymnX verse28. OBJECT488 is the appendix title, not translation continuation.",
+        "OBJECTS255 and256 have continuous V.29 stanzas1–12. An earlier snippet-only suggestion of missing3–4 was corrected by reading the full page. Those verses are present.",
+        "OBJECT343 ends the final BookVI hymn with damaged/truncated OCR text. Preserve it without speculative repair. OCR watermarks and cropped or misrecognized headers make many printed page numerals unreadable.",
+        "The appendix names some passages also supplied by the Sanskrit sources. Do not count Latin as English and do not fabricate a Sanskrit-English alignment."
+      ],
+      "reader_priority": 10
+    },
+    {
+      "id": "wikisource-rigveda-griffith-1896",
+      "label": "Ralph T. H. Griffith, The Hymns of the Rigveda (1896–1897), pinned English Wikisource transcription",
+      "url": "https://en.wikisource.org/wiki/The_Hymns_of_the_Rigveda",
+      "license": "CC-BY-SA-4.0 (Wikisource transcription and contributions); public-domain underlying Griffith translation",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "derived_text_license": "CC-BY-SA-4.0 for Wikisource transcription and contributions. Underlying Griffith translation is public domain.",
+      "rights_evidence": [
+        {
+          "url": "https://en.wikisource.org/w/index.php?oldid=14506090",
+          "local_path": "corpus/vendor/wikisource/english-rigveda/revisions-01.json",
+          "selector": "query.pages.8677.revisions[0].slots.main.*",
+          "statement": "Pinned work page applies {{translation license | original = {{PD-old}} | translation = {{PD-old}}}}. The title leaf identifies volume I as the second edition, 1896. Volume II is 1897."
+        },
+        {
+          "url": "https://en.wikisource.org/w/index.php?oldid=15195841",
+          "selector": "Contributors rights and obligations, and opening policy paragraph",
+          "statement": "Wikisource copyright policy states that user contributions are available under Creative Commons Attribution-ShareAlike 4.0 unless otherwise noted. The import records revision and contribution-history links and preserves attribution."
+        }
+      ],
+      "status": "imported",
+      "text_type": "translation",
+      "language": "en",
+      "translator": "Ralph T. H. Griffith",
+      "publication_year": 1896,
+      "retrieved_at": "2026-12-13",
+      "work_ids": [
+        "rigveda-samhita-sakala"
+      ],
+      "attribution": "Ralph T. H. Griffith, translator, The Hymns of the Rigveda, second edition, Benares: E. J. Lazarus and Co., 1896–1897. Digital transcription by English Wikisource contributors. Individual pinned revision and contribution-history links accompany each record.",
+      "local_files": [
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/list-1.json",
+          "sha256": "c6fcfac1e0e561d9de6672e5642d468577c1cdfc497a4c80771f10ce35ffd6cd",
+          "bytes": 37422,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&list=allpages&apprefix=The+Hymns+of+the+Rigveda%2F&aplimit=500"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/list-2.json",
+          "sha256": "cbcd7ce59fd52d3feb47316af24a5104fca98b3f91fd09d7c18d516288b71a11",
+          "bytes": 37064,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&list=allpages&apprefix=The+Hymns+of+the+Rigveda%2F&aplimit=500&apcontinue=The_Hymns_of_the_Rigveda%2FBook_4%2FHymn_17&continue=-%7C%7C"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/list-3.json",
+          "sha256": "6e8ce3c7fb9004ba5c8339361dd53215407876274ec81967757a65af59bc55db",
+          "bytes": 2921,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&list=allpages&apprefix=The+Hymns+of+the+Rigveda%2F&aplimit=500&apcontinue=The_Hymns_of_the_Rigveda%2FBook_9%2FHymn_65&continue=-%7C%7C"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/rendered-transclusion-1.json",
+          "sha256": "f0f14565fa1e77bf2593b18d4a0533bfae2f4c4d2a30c5bc9fd982fa08319ea7",
+          "bytes": 38068,
+          "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&oldid=14506090&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/rendered-transclusion-2.json",
+          "sha256": "63b2c1592414195a11a8f6e8c3660378e6449b5b8b6c7b329c9b30da64b18383",
+          "bytes": 26221,
+          "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&oldid=14400993&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/rendered-transclusion-3.json",
+          "sha256": "7e96fc6b8c963a3ef0d04a4dd6550536200d063492fcd35306ba63d952ddb0ef",
+          "bytes": 29200,
+          "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&oldid=14400997&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/rendered-transclusion-4.json",
+          "sha256": "9ef1a36c0c1381930e3f8393eab76e9d344493d0a4e463177966d4bf340ae301",
+          "bytes": 17702,
+          "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&oldid=14396163&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/rendered-transclusion-5.json",
+          "sha256": "8e2d36bcb96eec8d07b8773ea249f15967c1069050bef17052452c8c12e8e280",
+          "bytes": 23501,
+          "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&oldid=14823744&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/rendered-transclusion-6.json",
+          "sha256": "a9de6ddf612a384998b03527cfe357ce5777289735efc10fa3b1a361c8a79c9b",
+          "bytes": 51657,
+          "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&oldid=14394587&prop=text%7Crevid%7Cdisplaytitle%7Ctemplates"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-01.json",
+          "sha256": "9ac5af8950569d7955b9c701c8c548649778a4f394cbf07ac35eeba802c78c22",
+          "bytes": 114722,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%7CThe+Hymns+of+the+Rigveda%2FBook+1%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+1%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+10%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+100%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+101%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+102%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+103%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+104%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+105%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+106%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+107%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+108%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+109%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+11%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+110%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+111%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+112%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+113%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+114%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+115%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+116%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+117%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+118%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+119%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+12%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+120%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+121%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+122%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+123%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+124%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+125%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+126%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+127%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+128%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+129%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+13%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+130%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+131%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+132"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-02.json",
+          "sha256": "a2ea6739dd0a5d03738bf9a55831fd59fec3a079911bd88897b05a052f3b2513",
+          "bytes": 99666,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+1%2FHymn+133%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+134%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+135%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+136%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+137%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+138%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+139%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+14%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+140%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+141%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+142%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+143%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+144%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+145%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+146%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+147%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+148%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+149%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+15%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+150%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+151%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+152%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+153%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+154%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+155%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+156%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+157%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+158%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+159%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+16%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+160%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+161%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+162%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+163%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+164%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+165%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+166%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+167%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+168%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+169"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-03.json",
+          "sha256": "a76187fe16d59c9507837decd08b1bc0b9a1ba7fb241e0f9f810b87ce1b564a5",
+          "bytes": 81676,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+1%2FHymn+17%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+170%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+171%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+172%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+173%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+174%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+175%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+176%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+177%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+178%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+179%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+18%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+180%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+181%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+182%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+183%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+184%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+185%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+186%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+187%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+188%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+189%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+19%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+190%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+191%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+2%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+20%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+21%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+22%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+23%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+24%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+25%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+26%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+27%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+28%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+29%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+3%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+30%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+31%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+32"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-04.json",
+          "sha256": "dcae2d0790a4a71b5376b934008eb7f5fdaf0b9d1b2244db697d979a398f0cf5",
+          "bytes": 93549,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+1%2FHymn+33%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+34%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+35%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+36%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+37%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+38%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+39%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+4%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+40%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+41%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+42%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+43%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+44%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+45%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+46%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+47%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+48%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+49%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+5%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+50%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+51%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+52%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+53%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+54%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+55%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+56%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+57%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+58%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+59%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+6%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+60%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+61%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+62%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+63%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+64%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+65%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+66%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+67%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+68%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+69"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-05.json",
+          "sha256": "3ff775f6d47c96f8331439d2a8ebfda91d43644f50dbff3bb45d51813f8f7fac",
+          "bytes": 92265,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+1%2FHymn+7%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+70%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+71%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+72%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+73%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+74%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+75%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+76%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+77%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+78%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+79%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+8%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+80%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+81%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+82%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+83%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+84%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+85%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+86%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+87%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+88%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+89%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+9%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+90%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+91%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+92%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+93%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+94%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+95%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+96%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+97%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+98%7CThe+Hymns+of+the+Rigveda%2FBook+1%2FHymn+99%7CThe+Hymns+of+the+Rigveda%2FBook+10%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+1%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+10%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+100%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+101%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+102%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+103"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-06.json",
+          "sha256": "430d6f967c6e0b36dc3669833cbbd6c9388ae96f4858719db877b561ea913b9c",
+          "bytes": 87047,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+10%2FHymn+104%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+105%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+106%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+107%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+108%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+109%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+11%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+110%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+111%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+112%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+113%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+114%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+115%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+116%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+117%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+118%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+119%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+12%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+120%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+121%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+122%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+123%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+124%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+125%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+126%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+127%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+128%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+129%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+13%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+130%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+131%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+132%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+133%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+134%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+135%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+136%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+137%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+138%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+139%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+14"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-07.json",
+          "sha256": "df5603b92ab2382f44ccb349362433724c23c2ba39807fc280b805e0ac4e8adc",
+          "bytes": 59783,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+10%2FHymn+140%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+141%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+142%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+143%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+144%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+145%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+146%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+147%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+148%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+149%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+15%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+150%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+151%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+152%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+153%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+154%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+155%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+156%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+157%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+158%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+159%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+16%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+160%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+161%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+162%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+163%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+164%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+165%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+166%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+167%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+168%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+169%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+17%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+170%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+171%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+172%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+173%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+174%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+175%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+176"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-08.json",
+          "sha256": "ce062aafdb84e432a01e248d16acb3728619e58da447c9c496fe52fcfa5a9c8b",
+          "bytes": 80605,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+10%2FHymn+177%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+178%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+179%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+18%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+180%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+181%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+182%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+183%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+184%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+185%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+186%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+187%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+188%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+189%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+19%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+190%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+191%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+2%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+20%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+21%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+22%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+23%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+24%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+25%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+26%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+27%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+28%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+29%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+3%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+30%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+31%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+32%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+33%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+34%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+35%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+36%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+37%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+38%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+39%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+4"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-09.json",
+          "sha256": "a3ea58c20e46930abb56be241b9f12500126f03224dd5a26789de12b46263d9e",
+          "bytes": 102599,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+10%2FHymn+40%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+41%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+42%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+43%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+44%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+45%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+46%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+47%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+48%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+49%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+5%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+50%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+51%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+52%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+53%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+54%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+55%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+56%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+57%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+58%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+59%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+6%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+60%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+61%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+62%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+63%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+64%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+65%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+66%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+67%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+68%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+69%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+7%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+70%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+71%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+72%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+73%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+74%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+75%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+76"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-10.json",
+          "sha256": "22ca8e05b64f02c1785298bd558aa89c501d69050242662b21d96c252aa8be6a",
+          "bytes": 120907,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+10%2FHymn+77%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+78%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+79%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+8%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+80%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+81%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+82%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+83%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+84%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+85%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+86%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+87%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+88%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+89%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+9%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+90%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+91%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+92%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+93%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+94%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+95%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+96%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+97%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+98%7CThe+Hymns+of+the+Rigveda%2FBook+10%2FHymn+99%7CThe+Hymns+of+the+Rigveda%2FBook+2%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+1%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+10%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+11%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+12%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+13%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+14%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+15%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+16%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+17%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+18%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+19%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+2%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+20%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+21"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-11.json",
+          "sha256": "6b27fd4ec1050f5b5a8fb92d20d3a12914f3a6020ded6cd7232a817cff112e95",
+          "bytes": 88279,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+2%2FHymn+22%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+23%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+24%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+25%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+26%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+27%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+28%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+29%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+3%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+30%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+31%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+32%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+33%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+34%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+35%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+36%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+37%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+38%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+39%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+4%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+40%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+41%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+42%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+43%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+5%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+6%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+7%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+8%7CThe+Hymns+of+the+Rigveda%2FBook+2%2FHymn+9%7CThe+Hymns+of+the+Rigveda%2FBook+3%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+1%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+10%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+11%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+12%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+13%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+14%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+15%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+16%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+17%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+18"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-12.json",
+          "sha256": "fa08defa922897d613ceae78714b2dded35e171e06b768a6748af10c40935d67",
+          "bytes": 94430,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+3%2FHymn+19%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+2%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+20%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+21%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+22%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+23%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+24%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+25%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+26%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+27%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+28%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+29%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+3%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+30%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+31%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+32%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+33%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+34%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+35%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+36%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+37%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+38%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+39%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+4%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+40%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+41%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+42%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+43%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+44%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+45%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+46%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+47%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+48%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+49%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+5%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+50%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+51%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+52%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+53%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+54"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-13.json",
+          "sha256": "6a50f0be0bd55e70ace2b17bdf1f2fddaabbe754443498fca373503f5b08f7a4",
+          "bytes": 101486,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+3%2FHymn+55%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+56%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+57%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+58%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+59%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+6%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+60%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+61%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+62%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+7%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+8%7CThe+Hymns+of+the+Rigveda%2FBook+3%2FHymn+9%7CThe+Hymns+of+the+Rigveda%2FBook+4%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+1%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+10%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+11%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+12%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+13%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+14%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+15%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+16%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+17%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+18%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+19%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+2%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+20%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+21%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+22%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+23%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+24%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+25%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+26%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+27%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+28%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+29%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+3%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+30%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+31%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+32%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+33"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-14.json",
+          "sha256": "d7f095ce67c9eef35b1f910a89170771bb57277486af83cf6e9c9b35d06321d4",
+          "bytes": 77753,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+4%2FHymn+34%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+35%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+36%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+37%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+38%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+39%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+4%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+40%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+41%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+42%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+43%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+44%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+45%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+46%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+47%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+48%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+49%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+5%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+50%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+51%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+52%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+53%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+54%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+55%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+56%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+57%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+58%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+6%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+7%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+8%7CThe+Hymns+of+the+Rigveda%2FBook+4%2FHymn+9%7CThe+Hymns+of+the+Rigveda%2FBook+5%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+1%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+10%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+11%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+12%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+13%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+14%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+15%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+16"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-15.json",
+          "sha256": "3cedb81a7e2100484192db7159c7a5d36d5627ae7dc0f3ba0ef5b553f15d06be",
+          "bytes": 86201,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+5%2FHymn+17%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+18%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+19%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+2%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+20%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+21%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+22%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+23%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+24%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+25%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+26%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+27%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+28%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+29%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+3%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+30%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+31%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+32%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+33%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+34%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+35%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+36%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+37%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+38%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+39%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+4%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+40%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+41%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+42%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+43%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+44%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+45%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+46%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+47%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+48%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+49%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+5%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+50%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+51%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+52"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-16.json",
+          "sha256": "8721a6fd5b7dc9d8c4d729a3b886f872a34634f574b5bfeca2d9db7c3edcf9fa",
+          "bytes": 76340,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+5%2FHymn+53%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+54%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+55%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+56%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+57%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+58%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+59%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+6%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+60%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+61%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+62%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+63%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+64%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+65%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+66%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+67%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+68%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+69%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+7%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+70%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+71%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+72%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+73%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+74%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+75%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+76%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+77%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+78%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+79%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+8%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+80%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+81%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+82%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+83%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+84%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+85%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+86%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+87%7CThe+Hymns+of+the+Rigveda%2FBook+5%2FHymn+9%7CThe+Hymns+of+the+Rigveda%2FBook+6"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-17.json",
+          "sha256": "fca60ef1f09cbd1e103d60d48518758830512e301de7ed979ffc66011a88f195",
+          "bytes": 92877,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+6%2FHymn+1%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+10%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+11%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+12%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+13%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+14%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+15%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+16%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+17%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+18%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+19%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+2%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+20%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+21%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+22%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+23%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+24%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+25%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+26%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+27%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+28%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+29%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+3%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+30%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+31%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+32%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+33%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+34%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+35%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+36%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+37%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+38%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+39%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+4%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+40%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+41%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+42%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+43%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+44%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+45"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-18.json",
+          "sha256": "a8431cdbc88e0eada9d92ab3d527b6a2c897a076b2887646da28596d49e4904f",
+          "bytes": 95386,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+6%2FHymn+46%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+47%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+48%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+49%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+5%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+50%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+51%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+52%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+53%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+54%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+55%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+56%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+57%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+58%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+59%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+6%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+60%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+61%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+62%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+63%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+64%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+65%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+66%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+67%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+68%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+69%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+7%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+70%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+71%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+72%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+73%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+74%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+75%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+8%7CThe+Hymns+of+the+Rigveda%2FBook+6%2FHymn+9%7CThe+Hymns+of+the+Rigveda%2FBook+7%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+1%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+10%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+100%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+101"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-19.json",
+          "sha256": "f9384715ca03fc5945935f1a2f8821f85fd37455ab8c57a4c27e7a30633ff302",
+          "bytes": 88754,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+7%2FHymn+102%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+103%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+104%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+11%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+12%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+13%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+14%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+15%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+16%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+17%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+18%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+19%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+2%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+20%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+21%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+22%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+23%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+24%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+25%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+26%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+27%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+28%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+29%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+3%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+30%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+31%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+32%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+33%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+34%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+35%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+36%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+37%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+38%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+39%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+4%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+40%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+41%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+42%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+43%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+44"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-20.json",
+          "sha256": "176f147278a667fe738934fa499be8c744cf7df82590d6a8c32edca587675858",
+          "bytes": 72155,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+7%2FHymn+45%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+46%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+47%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+48%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+49%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+5%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+50%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+51%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+52%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+53%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+54%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+55%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+56%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+57%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+58%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+59%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+6%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+60%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+61%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+62%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+63%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+64%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+65%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+66%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+67%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+68%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+69%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+7%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+70%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+71%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+72%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+73%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+74%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+75%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+76%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+77%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+78%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+79%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+8%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+80"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-21.json",
+          "sha256": "3fc08425df5ffa574ea909e384e2a836c09df88ad0d3cfcac8bd309a34a637da",
+          "bytes": 99580,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+7%2FHymn+81%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+82%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+83%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+84%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+85%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+86%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+87%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+88%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+89%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+9%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+90%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+91%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+92%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+93%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+94%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+95%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+96%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+97%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+98%7CThe+Hymns+of+the+Rigveda%2FBook+7%2FHymn+99%7CThe+Hymns+of+the+Rigveda%2FBook+8%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+1%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+10%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+100%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+101%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+102%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+103%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+11%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+12%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+13%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+14%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+15%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+16%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+17%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+18%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+19%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+2%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+20%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+21%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+22"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-22.json",
+          "sha256": "94d743cd89c519223de6f0d4322e470bdd891ecca7b52d25c3523f3c89beb3ac",
+          "bytes": 125484,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+8%2FHymn+23%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+24%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+25%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+26%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+27%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+28%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+29%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+3%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+30%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+31%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+32%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+33%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+34%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+35%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+36%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+37%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+38%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+39%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+4%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+40%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+41%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+42%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+43%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+44%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+45%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+46%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+47%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+48%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+49%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+5%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+50%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+51%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+52%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+53%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+54%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+55%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+56%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+57%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+58%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+59"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-23.json",
+          "sha256": "36cccb0b2d768258f60718d26d7c795ed5da8446fd835476d7ef6934931c8389",
+          "bytes": 99953,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+8%2FHymn+6%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+60%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+61%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+62%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+63%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+64%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+65%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+66%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+67%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+68%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+69%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+7%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+70%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+71%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+72%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+73%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+74%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+75%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+76%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+77%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+78%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+79%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+8%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+80%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+81%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+82%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+83%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+84%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+85%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+86%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+87%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+88%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+89%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+9%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+90%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+91%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+92%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+93%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+94%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+95"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-24.json",
+          "sha256": "7bbd2b1ced12ecde90110de69be6032a94d4e6393ce87e4da536d9349cec8e51",
+          "bytes": 70426,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+8%2FHymn+96%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+97%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+98%7CThe+Hymns+of+the+Rigveda%2FBook+8%2FHymn+99%7CThe+Hymns+of+the+Rigveda%2FBook+9%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+1%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+10%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+100%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+101%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+102%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+103%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+104%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+105%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+106%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+107%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+108%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+109%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+11%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+110%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+111%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+112%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+113%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+114%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+12%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+13%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+14%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+15%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+16%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+17%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+18%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+19%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+2%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+20%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+21%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+22%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+23%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+24%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+25%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+26%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+27"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-25.json",
+          "sha256": "6868b3b7b20c2b74bff6ab73dcce3d5c78bf8405e84846315324eaca39c5132b",
+          "bytes": 56777,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+9%2FHymn+28%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+29%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+3%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+30%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+31%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+32%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+33%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+34%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+35%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+36%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+37%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+38%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+39%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+4%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+40%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+41%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+42%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+43%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+44%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+45%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+46%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+47%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+48%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+49%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+5%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+50%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+51%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+52%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+53%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+54%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+55%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+56%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+57%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+58%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+59%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+6%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+60%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+61%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+62%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+63"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/revisions-26.json",
+          "sha256": "5ebd6f2ea6229df86be3dee14b88b771d2e867dd0d4207e22f749f77c29e731d",
+          "bytes": 106944,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=The+Hymns+of+the+Rigveda%2FBook+9%2FHymn+64%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+65%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+66%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+67%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+68%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+69%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+7%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+70%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+71%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+72%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+73%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+74%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+75%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+76%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+77%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+78%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+79%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+8%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+80%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+81%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+82%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+83%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+84%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+85%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+86%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+87%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+88%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+89%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+9%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+90%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+91%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+92%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+93%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+94%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+95%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+96%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+97%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+98%7CThe+Hymns+of+the+Rigveda%2FBook+9%2FHymn+99%7CThe+Hymns+of+the+Rigveda%2FPreface"
+        },
+        {
+          "path": "corpus/vendor/wikisource/english-rigveda/transcluded-page-revisions.json",
+          "sha256": "2c66bcb784fd0d37863eeb6f3d614bbd98cef8b28b0533cba7cd48812f68b6a9",
+          "bytes": 58071,
+          "url": "https://en.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&titles=Page%3AThe+Hymns+of+the+Rigveda+Vol+1.djvu%2F4%7CPage%3AThe+Hymns+of+the+Rigveda+Vol+1.djvu%2F20%7CPage%3AThe+Hymns+of+the+Rigveda+Vol+1.djvu%2F21%7CPage%3AThe+Hymns+of+the+Rigveda+Vol+1.djvu%2F62%7CPage%3AThe+Hymns+of+the+Rigveda+Vol+1.djvu%2F63%7CPage%3AThe+Hymns+of+the+Rigveda+Vol+1.djvu%2F64%7CPage%3AThe+Hymns+of+the+Rigveda+Vol+1.djvu%2F448%7CPage%3AThe+Hymns+of+the+Rigveda+Vol+1.djvu%2F484%7CPage%3AThe+Hymns+of+the+Rigveda+Vol+1.djvu%2F485%7CPage%3AThe+Hymns+of+the+Rigveda+Vol+1.djvu%2F8%7CPage%3AThe+Hymns+of+the+Rigveda+Vol+1.djvu%2F9%7CPage%3AThe+Hymns+of+the+Rigveda+Vol+1.djvu%2F10%7CPage%3AThe+Hymns+of+the+Rigveda+Vol+1.djvu%2F11%7CPage%3AThe+Hymns+of+the+Rigveda+Vol+1.djvu%2F12%7CPage%3AThe+Hymns+of+the+Rigveda+Vol+1.djvu%2F13%7CPage%3AThe+Hymns+of+the+Rigveda+Vol+1.djvu%2F14%7CPage%3AThe+Hymns+of+the+Rigveda+Vol+1.djvu%2F15%7CPage%3AThe+Hymns+of+the+Rigveda+Vol+1.djvu%2F16%7CPage%3AThe+Hymns+of+the+Rigveda+Vol+1.djvu%2F17%7CPage%3AThe+Hymns+of+the+Rigveda+Vol+1.djvu%2F18%7CPage%3AThe+Hymns+of+the+Rigveda+Vol+1.djvu%2F19"
+        }
+      ],
+      "coverage": {
+        "state": "complete_named_hymn_page_capture_with_known_translation_gaps",
+        "counts_as_acquired_primary": false,
+        "hymn_source_pages": 1028,
+        "translation_hymn_bodies": 1027,
+        "source_notices_without_translation": 1,
+        "scan_backed_hymn_bodies": 4,
+        "known_mixed_latin_hymns": [
+          "1.126"
+        ],
+        "complete_english_coverage": false,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "completeness": "all_named_hymn_pages_captured_but_missing_hymn_body_and_latin_verses_prevent_complete_english_claim"
+      },
+      "notes": [
+        "1,028 named hymn pages are present, but RV1.179 is only a source placeholder without its hymn translation.",
+        "RV1.126.6–7 are in Latin in this witness. Other language omissions have not been exhaustively collated.",
+        "Griffith Book8 numbering differs from the current Śākala reference order: the Vālakhilya group follows the regular hymns. Do not equate edition addresses to Sanskrit passage IDs.",
+        "The direct text largely lacks the published commentary. Four scan-backed hymns include commentary, preserved separately in each record.",
+        "Source spelling, typographical defects and explicit source correction suggestions remain recorded. No modern translation quality or philological review is claimed.",
+        "Whole original print editions and their appendices are separate witnesses with their own scan completeness qualifications.",
+        "Raw captures include 12 ancillary work pages and 21 pinned Page revisions. Four captured rendered API responses supply transcluded hymn bodies. Whole raw responses are hashed separately from derived reader text.",
+        "Direct body text is projected from Unicode codepoint spans with markup removal and display-whitespace normalization. For RV10.90, source SIC spelling is retained and correction suggestions recorded without applying them.",
+        "The four scan-backed hymn pages are 1.1, 1.32, 4.27 and 5.1. Their commentary is retained separately. Hymn 1.179 is a direct source notice, not one of the rendered hymn bodies.",
+        "The captured action=parse response is a source snapshot. Live rendering of the same oldid may change when transcluded templates change. Raw Page dependencies are also preserved, without asserting complete pinning of all nested template implementation."
+      ],
+      "provenance_manifest": "data/rigveda-english-witness.json",
+      "import_audit": "data/rigveda-english-import-audit.json",
+      "reader_priority": 0
+    },
+    {
+      "id": "ia-griffith-rigveda-1896-v1-defective",
+      "label": "Griffith, Rigveda volume I, second edition, 1896, defective scan retained without reader promotion",
+      "url": "https://archive.org/details/in.gov.ignca.16311",
+      "license": "Public-domain historical edition in the United States (1896 publication)",
+      "license_url": "https://www.copyright.gov/circs/circ15a.pdf",
+      "derived_text_license": "Public-domain historical translation and mechanical OCR, no new exclusive text licence asserted",
+      "rights_evidence": [
+        {
+          "url": "https://archive.org/details/in.gov.ignca.16311",
+          "local_path": "corpus/vendor/internet-archive/in.gov.ignca.16311/16311_djvu.xml",
+          "selector": "DjVu OBJECT 3, printed title page",
+          "statement": "Printed title identifies Griffith, second edition, volume I, 1896. This is the historical edition, with no modern editorial additions."
+        },
+        {
+          "url": "https://www.copyright.gov/circs/circ15a.pdf",
+          "statement": "The 1896 published edition is past the U.S. copyright term. This is a jurisdiction-scoped assessment."
+        }
+      ],
+      "local_files": [
+        {
+          "url": "https://archive.org/metadata/in.gov.ignca.16311",
+          "sha256": "a1dc37ab26c19ad49e149ebcaa439d6bfb8664b56340426402740a258db7cf45",
+          "bytes": 7156,
+          "path": "corpus/vendor/internet-archive/in.gov.ignca.16311/metadata.json"
+        },
+        {
+          "url": "https://archive.org/download/in.gov.ignca.16311/16311_scandata.xml",
+          "sha256": "1d52e3efa4ff52d93bf37e18a6cbd927d80730aac72e7dc932201774814215af",
+          "bytes": 237433,
+          "path": "corpus/vendor/internet-archive/in.gov.ignca.16311/16311_scandata.xml",
+          "upstream_md5": "761f88336fe9697f9489fb3569da670f",
+          "upstream_sha1": "d51bf45746171e15910f2d5f3a2a74daf45c181b"
+        },
+        {
+          "url": "https://archive.org/download/in.gov.ignca.16311/16311_djvu.txt",
+          "sha256": "77371b56831a65fd552abdcdad884c45c579bc2851aa261baeaa184b4f5511b4",
+          "bytes": 1842746,
+          "path": "corpus/vendor/internet-archive/in.gov.ignca.16311/16311_djvu.txt",
+          "upstream_md5": "bd8884b634663d216942edd06bf7080c",
+          "upstream_sha1": "6c458ffd3b2ca622894dcbd58939524852fc789f"
+        },
+        {
+          "url": "https://archive.org/download/in.gov.ignca.16311/16311_djvu.xml",
+          "sha256": "1697fb681d3aa8b76a6e47b8aa502fb331da8509337d7c96fe9b48b432369949",
+          "bytes": 21544268,
+          "path": "corpus/vendor/internet-archive/in.gov.ignca.16311/16311_djvu.xml",
+          "upstream_md5": "a0eec1f109fc40b661d486953c398c33",
+          "upstream_sha1": "f1676abc27436dba980e7be18ff07723445900f2"
+        },
+        {
+          "url": "https://archive.org/download/in.gov.ignca.16311/in.gov.ignca.16311_meta.xml",
+          "sha256": "60bbcda3c454e57c265fa80ac275e6cb2909f61db90db4557909edfdda08ce77",
+          "bytes": 1456,
+          "path": "corpus/vendor/internet-archive/in.gov.ignca.16311/in.gov.ignca.16311_meta.xml",
+          "upstream_md5": "538a14d68d96dcfbee801403277f3882",
+          "upstream_sha1": "43808104f63d5d855e1b687f0bdd96f8053a2e45"
+        }
+      ],
+      "status": "captured_incomplete_not_promoted",
+      "text_type": "translation",
+      "language": "en",
+      "translator": "Ralph T. H. Griffith",
+      "publication_year": 1896,
+      "retrieved_at": "2026-12-13",
+      "work_ids": [
+        "rigveda-samhita-sakala"
+      ],
+      "attribution": "Ralph T. H. Griffith, The Hymns of the Rigveda, second edition, Vol. I, Benares: E. J. Lazarus and Co., 1896. Digitized edition hosted by Internet Archive, item in.gov.ignca.16311.",
+      "coverage": {
+        "state": "captured_incomplete_not_promoted",
+        "counts_as_acquired_primary": false,
+        "translation_ocr_pages": 0,
+        "source_ocr_pages": 720,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "completeness": "defective_physical_scan_with_confirmed_missing_and_duplicated_pages",
+        "material_omissions": [
+          {
+            "kind": "scan_page_gap",
+            "missing_printed_pages": [
+              4,
+              5
+            ],
+            "between_objects": [
+              21,
+              22
+            ],
+            "left_printed_page": 3,
+            "right_printed_page": 6,
+            "evidence": "OBJECT 21 includes Hymn III opening after the end of Hymn II. OBJECT 22 starts with Hymn IV verse 2. Printed pages and text continuity jump."
+          },
+          {
+            "kind": "scan_page_gap",
+            "missing_printed_pages": [
+              32,
+              33
+            ],
+            "between_objects": [
+              49,
+              50
+            ],
+            "left_printed_page": 31,
+            "right_printed_page": 34,
+            "evidence": "OBJECT 49 is the continuation of Hymn XXIV. OBJECT 50 starts at Hymn XXV verse 21 and then Hymn XXVI."
+          },
+          {
+            "kind": "scan_page_gap",
+            "missing_printed_pages": [
+              124,
+              125
+            ],
+            "between_objects": [
+              139,
+              140
+            ],
+            "left_printed_page": 123,
+            "right_printed_page": 126,
+            "evidence": "OBJECT 139 contains end of Hymn XCIV and Hymn XCV. OBJECT 140 starts Hymn XCVI verse 4. The page headers are misrecognized as 128, but subsequent OBJECT 141 is printed 127 and the body sequence loses two pages."
+          },
+          {
+            "kind": "scan_page_gap",
+            "missing_printed_pages": [
+              430,
+              431
+            ],
+            "between_objects": [
+              443,
+              444
+            ],
+            "left_printed_page": 429,
+            "right_printed_page": 432,
+            "evidence": "OBJECT 443 contains end of RV IV.26 and beginning of IV.27. OBJECT 444 begins RV IV.30 verse 6, followed by OBJECT 445 printed433."
+          },
+          {
+            "kind": "scan_page_gap",
+            "missing_printed_pages": [
+              614,
+              615
+            ],
+            "between_objects": [
+              625,
+              626
+            ],
+            "left_printed_page": 613,
+            "right_printed_page": 616,
+            "evidence": "OBJECT 625 starts RV VI.48 verse2. OBJECT 626 starts within RV VI.49 and continues VI.50. OBJECT 627 is printed617."
+          },
+          {
+            "kind": "duplicate_scan",
+            "printed_page": 10,
+            "objects": [
+              26,
+              27
+            ],
+            "evidence": "Both begin the same text, RV I.7 verse9, Indra who rules with single sway, and repeat the page."
+          },
+          {
+            "kind": "duplicate_scan",
+            "printed_page": 11,
+            "objects": [
+              28,
+              31
+            ],
+            "evidence": "Both begin the same text, RV I.8 verse10, So are his lovely gifts, and repeat the page. The second copy occurs after printed13."
+          },
+          {
+            "kind": "translator_english_omission_with_mixed_appendix",
+            "passages": [
+              "RV 1.126.6–7",
+              "RV 1.179"
+            ],
+            "appendix_start": 659,
+            "appendix_end": 660,
+            "latin_only_passages": [
+              "RV 1.126.6–7",
+              "RV 1.179.3–4"
+            ],
+            "english_appendix_passages": [
+              "RV 1.179.1–2",
+              "RV 1.179.5–6"
+            ],
+            "coverage_consequence": "Preserve the complete mixed-language appendix as raw source material. It is not an all-English replacement."
+          }
+        ]
+      },
+      "notes": [
+        "Retained only as exact source dumps and an acquisition audit. No reader translation record is created from this defective scan.",
+        "OBJECT 3 title prints Second Edition, Complete in Two Volumes, Vol. I, and 1896. The claim Complete belongs to the edition title, not this defective scan.",
+        "Body starts OBJECT 19 at RV 1.1, and ends OBJECT 658 at RV 6.75. The 640 body OBJECTs contain 638 distinct printed pages from an intended 648-page body. Do not count the image-page total as continuous coverage.",
+        "Source images were not inspected for every page. Gap finding uses printed pagination plus discontinuous translation and duplicate text in independently parsed WORD-based page text. No page was fabricated, renumbered, deduplicated, or silently restored.",
+        "Index and appendix text should remain accessible from the raw dump even if this witness is not promoted to the reader."
+      ],
+      "reader_priority": 10
     }
   ]
 }

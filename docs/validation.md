@@ -4,6 +4,37 @@ Validation records for 13 December 2026. Run `python scripts/build.py` and `pyth
 
 ## Latest combined publication gate
 
+The normal build and complete integrity validator passed after the Maitrāyaṇī Sanskrit acquisition, historical English imports, separate English coverage accounting and edition-aware reader changes.
+
+| Check | Current verified result |
+|---|---|
+| Exact acquired files | 162 vendor files, all registered SHA-256 hashes matched |
+| Catalogue and primary source presence | 159 catalogue identities, 125 with acquired primary wording |
+| Structured source records | 45,969 heterogeneous source records across 36 work identities |
+| Separate source views | 142, including the Maitrāyaṇī plain parallel |
+| Maitrāyaṇī analytic witness | 653 sections. All 915,457 parsed body characters preserved, with 656 label occurrences and combined or repeated labels retained |
+| Maitrāyaṇī plain parallel | All 903,054 parsed body characters preserved as a separate source view |
+| English reader content | 4,484 records across 48 work identities: 3,457 OCR pages plus 1,027 Rigveda hymn-scale bodies |
+| English OCR inventories | All 4,227 source OBJECTs accounted for. Twelve empty body objects and 758 ancillary objects do not count as translation content |
+| Independent OCR projection check | All 1,556,641 WORD nodes reached through their LINE structure, without omitted or merged word-node content |
+| English named Upaniṣads | 43 of 108 source captures, with the remaining 65 explicitly listed. All thirteen principal selections have English sources |
+| Rigveda English source coverage | 1,028 captured hymn pages, 1,027 bodies, one notice-only gap, four separately preserved commentary bodies and a known mixed-Latin hymn |
+| Defective Rigveda I | 720 raw OBJECTs retained separately. No reader records and no complete-English claim |
+| Sanskrit or study counts added by translations | Zero |
+| Taittirīya font audit | 8,019 private-use glyph occurrences inventoried, all accounted for. No unproved character substitutions accepted |
+| Rigveda and Māṇḍūkya studies | Earlier counts unchanged. Rigveda remains 60 passages, 583 teaching entries and 579 source Padapāṭha units. Māṇḍūkya retains twelve narrative and twelve source-token studies of the same twelve passages |
+| Reader data and HTTP | All canonical records round-trip exactly. Edition lists, source-specific navigation, search and fallback, attribution, counts and live read-only API checks pass |
+| Current first-load response bodies | 107,887 bytes for interface, metadata and catalogue, 222,420 bytes including the default reading |
+| Independent human philological reviews | Zero |
+
+The English validator reconstructs source pages independently of the importer. It checks exact text, word counts, page hashes, source links, printed-page qualifications, edition attribution and every excluded page. Every OCR record must belong to a declared witness. A source downgraded to a raw-only dump cannot leave stale translation rows outside the reconstruction gate. The separate Vedic audit partitions its eight source files into complete, nonoverlapping OBJECT ranges and agrees with the actual reader totals.
+
+Real-data API and jsdom checks passed eleven edition-navigation scenarios with zero JavaScript errors. Rigveda defaults to the Wikisource Book I transcription. Original Volume II is directly selectable. Keith and Atharvaveda Volume I precede Volume II. Deep links select the correct edition and page, source-only defective scans stay out of the selector, and delayed list responses cannot overwrite a later selection. Source text and separate translator commentary are rendered literally. No pixel-layout verification or image-to-OCR certification is claimed.
+
+The Rigveda source collation also passed its 120 comparisons across sixty mantras and both witnesses. `node --check web/library/app.js`, Python compilation and whitespace checks passed. The current complete result is [validation-results.json](validation-results.json).
+
+## Earlier modular-reader publication gate
+
 The final normal build and complete integrity validator both passed after the Khilāni and Kāṭhaka additions, the Māṇḍūkya source-token ledger, and the modular-reader integration.
 
 | Check | Final verified result |

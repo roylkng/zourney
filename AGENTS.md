@@ -6,6 +6,8 @@ Build a source-grounded, cumulative study of Hindu textual traditions, beginning
 
 The user's current priority is thorough coverage of the Vedas and Upaniṣads before expanding into other Hindu literature. Use `data/study-scope.json` and `data/upanishad-scope-108.json` for the named scope. Include Saṃhitās, Brāhmaṇas, Āraṇyakas and identified Upaniṣads, with recensions and partial witnesses explicit. The Muktikā list is a declared 108-member milestone, not a universal closed inventory. Keep later literature catalogued but defer its acquisition and reading during this milestone.
 
+The immediate phase prioritizes full available Sanskrit and English source collection and preserved dumps, then source-linked understanding and the knowledge map. Consult `data/english-coverage.json` for English gaps. Do not substitute more narrative studies for missing source acquisition. Historical OCR, published translations, project interpretations and independent review have separate completion states.
+
 ## Source integrity
 
 - Read `README.md`, `data/source-register.json`, and the current reading checkpoint before continuing.
@@ -13,6 +15,8 @@ The user's current priority is thorough coverage of the Vedas and Upaniṣads be
 - Record edition, recension, source URL, pinned upstream revision, checksums, and source-specific reuse terms for every import.
 - Preserve Vedic accents and original script. Treat transliteration, tokenization, and normalization as separately described transformations.
 - Do not merge two editions by line number. Retain their own segment labels and align by explicit passage identifiers.
+- Check an acquired book's actual title, volume, translation body and terminal pages. Repository metadata can identify the wrong book. An index with every hymn name can still omit translation text. Record missing scan pages, duplicates and passages rendered in another language.
+- Published English belongs in `corpus/translations/`. It must not increase primary Sanskrit acquisition, normalized Sanskrit passage counts or project-study completion. Keep translator commentary separate where the source supports an explicit boundary.
 - Distinguish primary text, a translator's rendering, a commentator's interpretation, and a project hypothesis.
 - Do not infer a scientific prediction from a verbal resemblance. Comparative hypotheses need a stated textual and historical argument.
 

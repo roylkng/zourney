@@ -1,6 +1,6 @@
 # Sources, reuse terms, and coverage
 
-This collection preserves two accented Ṛgveda digital editions, source-specific GRETIL witnesses and pinned Sanskrit Wikisource revisions. It also records identified sources that have not been imported. Acquisition, source segmentation, narrative study, word analysis and independent review are separate states.
+This collection preserves two accented Ṛgveda digital editions, source-specific GRETIL and TextGrid witnesses, pinned Sanskrit and English Wikisource revisions, and historical English editions. It also records identified sources that have not been imported. Acquisition, source segmentation, narrative study, word analysis and independent review are separate states.
 
 The machine-readable record is [source-register.json](../data/source-register.json). It records source URLs, upstream revision where available, licences, rights evidence, file sizes, SHA-256 checksums, and known limitations. The current verified inventory is reported in [the validation report](validation.md). Acquired files include text editions, batch API responses, HTML representations and provenance documents. Their count is not a count of books.
 
@@ -121,7 +121,17 @@ The Mahānārāyaṇa and Tripādvibhūti-Mahānārāyaṇa identities are separ
 
 No modern English translation has been imported as a project translation. Original provisional English study notes distinguish primary Sanskrit, directly consulted commentarial explanations, dictionary evidence and unresolved interpretation.
 
-## 4. Sources recorded for later work
+## 4. Maitrāyaṇī and historical English editions
+
+The acquired Maitrāyaṇī Saṃhitā analytic and plain witnesses are versioned TextGrid objects `49kjp.0` and `49kn5.0`. Both preserve the GRETIL edition header, contributor credits, CC BY-NC-SA 4.0 declaration and earlier scholarly/noncommercial notice. The selected headers do not contain the no-republication clause found in the excluded Taittirīya candidate. The plain file's sandhi restoration is mechanical and does not establish an independent critical edition. [Acquisition and exact partition](maitrayani-acquisition.md).
+
+Historical English editions are preserved through Internet Archive's original OCR derivatives, bibliographic metadata and available scan metadata. The source register records the actual printed edition year, which can differ from catalogue descriptions or preface dates. Aiyar's 1914 collection contributes thirty named Upaniṣads, and Hume's 1921 collection contributes the thirteen principal selections. Griffith and Keith provide the selected Vedic English witnesses. These historical print editions have jurisdiction-scoped public-domain assessments, supported by their captured title pages and the [U.S. Copyright Office duration guidance](https://www.copyright.gov/circs/circ15a.pdf). No modern replacement edition or modern translation is silently included.
+
+English Wikisource's Rigveda transcription retains its own pinned revisions, contribution-history attribution and CC BY-SA 4.0 terms. The public-domain status of Griffith's underlying printed translation is distinct from the rights attached to a later digital contribution. [Rigveda capture evidence](english-rigveda-acquisition.md).
+
+Exact source bytes remain unchanged. Mechanical OCR projections are identified as uncorrected. Commentary, headers, introductions and Latin appendix text are not relabelled Sanskrit primary wording or original project translation. Source capture does not establish that every passage is available in English. The [Vedic source audit](english-veda-source-audit.md) records actual omissions, defective scans and the unrelated magazine rejected despite its Atharvaveda catalogue title.
+
+## 5. Sources recorded for later work
 
 | Collection | Useful next role | Current reuse decision |
 | --- | --- | --- |

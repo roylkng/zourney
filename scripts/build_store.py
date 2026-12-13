@@ -18,7 +18,7 @@ import tempfile
 import unicodedata
 
 ROOT = Path(__file__).resolve().parents[1]
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
 DEFAULT_DATABASE = Path("build/library.sqlite3")
 
 
@@ -42,7 +42,7 @@ def input_files(root=ROOT):
     names = ["data/text-catalogue.json", "data/source-register.json", "data/collection-config.json"]
     names += ["data/knowledge/entities.json", "data/knowledge/assertions.jsonl", "data/knowledge/relations.jsonl"]
     paths = [root / name for name in names if (root / name).is_file()]
-    for pattern in ("corpus/normalized/*.jsonl", "corpus/source-views/*.jsonl", "data/readings/*.json", "data/narrative-readings/*.json", "data/word-ledgers/*.json"):
+    for pattern in ("corpus/normalized/*.jsonl", "corpus/source-views/*.jsonl", "corpus/translations/*.jsonl", "data/readings/*.json", "data/narrative-readings/*.json", "data/word-ledgers/*.json"):
         paths.extend(root.glob(pattern))
     return sorted(set(paths))
 
@@ -106,7 +106,7 @@ CREATE TABLE works (
  ordinal INTEGER NOT NULL, record_json TEXT NOT NULL,
  passage_count INTEGER NOT NULL DEFAULT 0, reading_count INTEGER NOT NULL DEFAULT 0,
  narrative_count INTEGER NOT NULL DEFAULT 0, token_ledger_count INTEGER NOT NULL DEFAULT 0,
- source_view_count INTEGER NOT NULL DEFAULT 0,
+ source_view_count INTEGER NOT NULL DEFAULT 0, translation_count INTEGER NOT NULL DEFAULT 0,
  acquired_source_count INTEGER NOT NULL DEFAULT 0
 );
 CREATE TABLE sources (id TEXT PRIMARY KEY, label TEXT NOT NULL, status TEXT NOT NULL, record_json TEXT NOT NULL);
@@ -152,6 +152,16 @@ CREATE TABLE source_views (
  record_json TEXT NOT NULL, UNIQUE(work_id,ordinal)
 );
 CREATE INDEX source_views_work ON source_views(work_id,ordinal);
+CREATE TABLE translations (
+ id TEXT PRIMARY KEY, work_id TEXT NOT NULL REFERENCES works(id),
+ source_id TEXT NOT NULL REFERENCES sources(id), ordinal INTEGER NOT NULL,
+ language TEXT NOT NULL, reference TEXT NOT NULL, display_text TEXT NOT NULL,
+ translator TEXT NOT NULL, edition_title TEXT NOT NULL, publication_year TEXT,
+ has_warnings INTEGER NOT NULL, canonical_path TEXT NOT NULL, canonical_line INTEGER NOT NULL,
+ record_json TEXT NOT NULL, UNIQUE(work_id,ordinal)
+);
+CREATE INDEX translations_work ON translations(work_id,ordinal);
+CREATE INDEX translations_source ON translations(work_id,source_id,ordinal);
 CREATE TABLE search_documents (
  id TEXT NOT NULL, kind TEXT NOT NULL, work_id TEXT NOT NULL REFERENCES works(id),
  reference TEXT NOT NULL, body TEXT NOT NULL, UNIQUE(kind,id)
@@ -211,6 +221,7 @@ def build_store(root=ROOT, destination=None, *, enable_fts=True):
             connection.executemany("INSERT INTO sources VALUES(?,?,?,?)",
                 [(source["id"], source.get("label", source.get("title", source["id"])), source.get("status", "unspecified"), encoded(source)) for source in sources])
             known_works = {work["id"] for work in catalogue}
+            source_by_id = {source["id"]: source for source in sources}
             associations = set()
             for source in sources:
                 for work_id in source.get("work_ids", []):
@@ -246,6 +257,27 @@ def build_store(root=ROOT, destination=None, *, enable_fts=True):
                         record["id"], work_id, record["source_id"], view_order[work_id], record.get("reference", record["id"]),
                         record.get("view_type", "scope_unresolved"), text, bool(warning_list(record)),
                         str(path.relative_to(root)), line, encoded(record)))
+                    associations.add((work_id, record["source_id"]))
+
+            translation_order = Counter()
+            for path in sorted(root.glob("corpus/translations/*.jsonl")):
+                for line, record in jsonl_records(path):
+                    if any(record.get(field) is not False for field in
+                           ("counts_as_structured_passage", "counts_as_read", "independently_reviewed")):
+                        raise ValueError(f"Translation {record['id']} must explicitly exclude source-passage, reading and independent-review counts")
+                    source = source_by_id[record["source_id"]]
+                    if (source.get("text_type") != "translation" or
+                            source.get("coverage", {}).get("counts_as_acquired_primary") is not False):
+                        raise ValueError(f"Translation source {source['id']} must be identified separately from acquired primary text")
+                    if record.get("language") != "en" or record.get("unit_kind") not in {"translation_section", "translation_ocr_page"}:
+                        raise ValueError(f"Translation {record['id']} has an unsupported language or unit kind")
+                    work_id = record["work_id"]
+                    translation_order[work_id] += 1
+                    connection.execute("INSERT INTO translations VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (
+                        record["id"], work_id, record["source_id"], translation_order[work_id],
+                        record["language"], record["reference"], record["text"],
+                        record["translator"], record["edition_title"], str(record.get("publication_year", "")),
+                        bool(warning_list(record)), str(path.relative_to(root)), line, encoded(record)))
                     associations.add((work_id, record["source_id"]))
 
             connection.executemany("INSERT INTO work_sources VALUES(?,?)", sorted(associations))
@@ -306,16 +338,21 @@ def build_store(root=ROOT, destination=None, *, enable_fts=True):
                 connection.execute("INSERT INTO search_documents VALUES(?,?,?,?,?)", (row[0], "passage", row[1], row[2], search_normalize(body)))
             for row in connection.execute("SELECT id,work_id,reference,display_text FROM source_views"):
                 connection.execute("INSERT INTO search_documents VALUES(?,?,?,?,?)", (row[0], "source_view", row[1], row[2], search_normalize(row[2] + "\n" + row[3])))
+            for row in connection.execute("SELECT id,work_id,reference,display_text,translator,edition_title FROM translations"):
+                connection.execute("INSERT INTO search_documents VALUES(?,?,?,?,?)", (
+                    row[0], "translation", row[1], row[2], search_normalize("\n".join(row[2:]))))
 
-            acquired_ids = {source["id"] for source in sources if source.get("local_files")}
+            acquired_ids = {source["id"] for source in sources if source.get("local_files")
+                            and source.get("text_type") != "translation"
+                            and source.get("coverage", {}).get("counts_as_acquired_primary") is not False}
             for work in catalogue:
                 work_id = work["id"]
                 read_count = connection.execute("SELECT count(*) FROM readings r JOIN passages p ON p.id=r.passage_id WHERE p.work_id=?", (work_id,)).fetchone()[0]
                 narrative_count = connection.execute("SELECT count(*) FROM narrative_readings n JOIN passages p ON p.id=n.passage_id WHERE p.work_id=?", (work_id,)).fetchone()[0]
                 token_ledger_count = connection.execute("SELECT count(*) FROM word_ledgers l JOIN passages p ON p.id=l.passage_id WHERE p.work_id=?", (work_id,)).fetchone()[0]
                 source_count = sum(source_id in acquired_ids for target, source_id in associations if target == work_id)
-                connection.execute("UPDATE works SET passage_count=?,reading_count=?,narrative_count=?,token_ledger_count=?,source_view_count=?,acquired_source_count=? WHERE id=?",
-                    (order[work_id], read_count, narrative_count, token_ledger_count, view_order[work_id], source_count, work_id))
+                connection.execute("UPDATE works SET passage_count=?,reading_count=?,narrative_count=?,token_ledger_count=?,source_view_count=?,translation_count=?,acquired_source_count=? WHERE id=?",
+                    (order[work_id], read_count, narrative_count, token_ledger_count, view_order[work_id], translation_order[work_id], source_count, work_id))
 
             fts = False
             if enable_fts:
@@ -328,6 +365,7 @@ def build_store(root=ROOT, destination=None, *, enable_fts=True):
                         raise
             counts = {"works": len(catalogue), "sources": len(sources), "structured_passages": sum(order.values()),
                       "structured_works": len(order), "source_views": sum(view_order.values()),
+                      "translation_records": sum(translation_order.values()), "translation_works": sum(value > 0 for value in translation_order.values()),
                       "word_studies": connection.execute("SELECT count(*) FROM readings").fetchone()[0],
                       "word_entries": connection.execute("SELECT coalesce(sum(word_count),0) FROM readings").fetchone()[0],
                       "source_pada_units": connection.execute("SELECT coalesce(sum(source_unit_count),0) FROM readings").fetchone()[0],
@@ -344,7 +382,7 @@ def build_store(root=ROOT, destination=None, *, enable_fts=True):
             metadata = {"schema_version": SCHEMA_VERSION, "as_of": config.get("as_of"), "counts": counts,
                         "fts5": fts, "input_manifest": manifest,
                         "archive_policy": "Versioned source snapshots, normalized JSONL, source register and study/claim records are canonical. This SQLite file is a rebuildable query index.",
-                        "search_policy": "Search folds case and Vedic pitch marks only. Phonemic diacritics and original display/source strings are preserved. Terms are literal, combined with AND. Whole-source views remain separate from structured passages and reading counts."}
+                        "search_policy": "Search folds case and Vedic pitch marks only. Phonemic diacritics and original display/source strings are preserved. Terms are literal, combined with AND. Whole-source views and published translations remain separate from Sanskrit structured passages and project reading counts."}
             connection.executemany("INSERT INTO metadata VALUES(?,?)", [(key, encoded(value)) for key, value in metadata.items()])
         if connection.execute("PRAGMA foreign_key_check").fetchall():
             raise ValueError("Derived store contains broken foreign keys")

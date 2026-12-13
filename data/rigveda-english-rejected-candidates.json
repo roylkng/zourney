@@ -1,0 +1,934 @@
+{
+  "audited_at": "2026-12-13",
+  "target": "A continuous original Griffith Rigveda Volume I body, with edition and OCR status explicit",
+  "result": "No verified continuous replacement from these bounded candidates",
+  "translation_records_added": 0,
+  "complete_english_coverage_claimed": false,
+  "candidates": [
+    {
+      "archive_id": "in.gov.ignca.16311",
+      "source_url": "https://archive.org/details/in.gov.ignca.16311",
+      "actual_edition_year": 1896,
+      "actual_volume": "I",
+      "status": "rejected_as_complete_volume_I",
+      "source_files": [
+        {
+          "url": "https://archive.org/download/in.gov.ignca.16311/16311_djvu.txt",
+          "bytes": 1842746,
+          "sha256": "77371b56831a65fd552abdcdad884c45c579bc2851aa261baeaa184b4f5511b4",
+          "file_name": "16311_djvu.txt",
+          "included_in_repository": true,
+          "repository_path": "corpus/vendor/internet-archive/in.gov.ignca.16311/16311_djvu.txt"
+        },
+        {
+          "url": "https://archive.org/download/in.gov.ignca.16311/16311_djvu.xml",
+          "bytes": 21544268,
+          "sha256": "1697fb681d3aa8b76a6e47b8aa502fb331da8509337d7c96fe9b48b432369949",
+          "file_name": "16311_djvu.xml",
+          "included_in_repository": true,
+          "repository_path": "corpus/vendor/internet-archive/in.gov.ignca.16311/16311_djvu.xml"
+        },
+        {
+          "url": "https://archive.org/download/in.gov.ignca.16311/16311_scandata.xml",
+          "bytes": 237433,
+          "sha256": "1d52e3efa4ff52d93bf37e18a6cbd927d80730aac72e7dc932201774814215af",
+          "file_name": "16311_scandata.xml",
+          "included_in_repository": true,
+          "repository_path": "corpus/vendor/internet-archive/in.gov.ignca.16311/16311_scandata.xml"
+        },
+        {
+          "url": "https://archive.org/download/in.gov.ignca.16311/in.gov.ignca.16311_meta.xml",
+          "bytes": 1456,
+          "sha256": "60bbcda3c454e57c265fa80ac275e6cb2909f61db90db4557909edfdda08ce77",
+          "file_name": "in.gov.ignca.16311_meta.xml",
+          "included_in_repository": true,
+          "repository_path": "corpus/vendor/internet-archive/in.gov.ignca.16311/in.gov.ignca.16311_meta.xml"
+        },
+        {
+          "url": "https://archive.org/metadata/in.gov.ignca.16311",
+          "bytes": 7156,
+          "sha256": "a1dc37ab26c19ad49e149ebcaa439d6bfb8664b56340426402740a258db7cf45",
+          "file_name": "metadata.json",
+          "included_in_repository": true,
+          "repository_path": "corpus/vendor/internet-archive/in.gov.ignca.16311/metadata.json"
+        }
+      ],
+      "ocr_object_count": 720,
+      "empty_ocr_object_indexes": [
+        1,
+        6,
+        272,
+        328,
+        476,
+        666,
+        718
+      ],
+      "known_missing_printed_pages": [
+        4,
+        5,
+        32,
+        33,
+        124,
+        125,
+        430,
+        431,
+        614,
+        615
+      ],
+      "known_duplicated_printed_pages": [
+        10,
+        11
+      ],
+      "gap_evidence": [
+        {
+          "object_index": 19,
+          "opening_lines": [
+            "THE  HYMNS  OF  THE  RIGVED A.",
+            "BOOK  THE  FIRST.",
+            "HYMN  I.  Agni.",
+            "T  i.aud  Agni,  the  chosoh  Priest,  God,  minister  of  sacrifice,",
+            "The  Hotnr,  lavishcst  of  wealth.",
+            "2  Worthy  is  Agni  to  bo  praised  by  living  as  by  ancient  seers  :"
+          ]
+        },
+        {
+          "object_index": 20,
+          "opening_lines": [
+            "THE  HYM2K  OF",
+            "[HOOK  /.",
+            "7  To  thee,  dispeller  of  the  night,  0  Agni,  day  by  day  with  prayer",
+            "Bringing  thee  reverence,  we  come ;",
+            "8  Ruler  of  sacrifices,  guard  of  Law  eternal,  radiant  One,",
+            "Increasing  in  thine  own  hIxmIc."
+          ]
+        },
+        {
+          "object_index": 21,
+          "opening_lines": [
+            "JIYifX  8.]  THE  MOVE  HA.  3",
+            "4  These,  Indra-Vnyu,  liuve  been  shed;  come  for  our  offered",
+            "dainties*  sake :",
+            "The  drops  are  yearning  for  you  both.",
+            ",5  Well  do  ye  murk  libations,  ye  Vayu  und  Iiwlra,  rieli  in  spoil  1",
+            "So  come  ye  swiftly  hitherward."
+          ]
+        },
+        {
+          "object_index": 22,
+          "opening_lines": [
+            "6  THE  BY  MM.  OF  [BOOK  /.",
+            "2  Come  thou  to  our  libations,  drink  of  Soma,  Soma-driukcr  thou!",
+            "The  rich  One’s  rapture  giveth  kine.",
+            "3  So  may  we  be  acquainted  with  thine  innermost  benevolence :",
+            "Neglect  us  not,  come  hitherward.",
+            "4  Go  to  the  wise  unconqucrod  One,  ask  thou  of  Indra,  skilled  in"
+          ]
+        },
+        {
+          "object_index": 23,
+          "opening_lines": [
+            "HYMN  6.J",
+            "7",
+            "THE  RIG  VEDA.",
+            "HYMN  V.  Iudro.",
+            "O  come  ye  hither,  sit  ye  down  ;  to  Indra  sing  ye  forth  your  song,",
+            "Companions,  bringing  hymns  of  praise ;"
+          ]
+        }
+      ],
+      "caveat": "Minimum confirmed defects in the OCR page sequence. This is not an exhaustive image-by-image collation. Empty OCR objects are separately enumerated. No source wording is repaired or merged across editions.",
+      "included_files": [
+        "corpus/vendor/internet-archive/in.gov.ignca.16311/16311_djvu.txt",
+        "corpus/vendor/internet-archive/in.gov.ignca.16311/16311_djvu.xml",
+        "corpus/vendor/internet-archive/in.gov.ignca.16311/16311_scandata.xml",
+        "corpus/vendor/internet-archive/in.gov.ignca.16311/in.gov.ignca.16311_meta.xml",
+        "corpus/vendor/internet-archive/in.gov.ignca.16311/metadata.json"
+      ],
+      "included_file_count": 5,
+      "files_status": "exact_original_files_retained_as_defective_source_dump",
+      "repository_source_id": "ia-griffith-rigveda-1896-v1-defective",
+      "material_omissions": [
+        {
+          "kind": "scan_page_gap",
+          "missing_printed_pages": [
+            4,
+            5
+          ],
+          "between_objects": [
+            21,
+            22
+          ],
+          "left_printed_page": 3,
+          "right_printed_page": 6,
+          "evidence": "OBJECT 21 includes Hymn III opening after the end of Hymn II. OBJECT 22 starts with Hymn IV verse 2. Printed pages and text continuity jump."
+        },
+        {
+          "kind": "scan_page_gap",
+          "missing_printed_pages": [
+            32,
+            33
+          ],
+          "between_objects": [
+            49,
+            50
+          ],
+          "left_printed_page": 31,
+          "right_printed_page": 34,
+          "evidence": "OBJECT 49 is the continuation of Hymn XXIV. OBJECT 50 starts at Hymn XXV verse 21 and then Hymn XXVI."
+        },
+        {
+          "kind": "scan_page_gap",
+          "missing_printed_pages": [
+            124,
+            125
+          ],
+          "between_objects": [
+            139,
+            140
+          ],
+          "left_printed_page": 123,
+          "right_printed_page": 126,
+          "evidence": "OBJECT 139 contains end of Hymn XCIV and Hymn XCV. OBJECT 140 starts Hymn XCVI verse 4. The page headers are misrecognized as 128, but subsequent OBJECT 141 is printed 127 and the body sequence loses two pages."
+        },
+        {
+          "kind": "scan_page_gap",
+          "missing_printed_pages": [
+            430,
+            431
+          ],
+          "between_objects": [
+            443,
+            444
+          ],
+          "left_printed_page": 429,
+          "right_printed_page": 432,
+          "evidence": "OBJECT 443 contains end of RV IV.26 and beginning of IV.27. OBJECT 444 begins RV IV.30 verse 6, followed by OBJECT 445 printed433."
+        },
+        {
+          "kind": "scan_page_gap",
+          "missing_printed_pages": [
+            614,
+            615
+          ],
+          "between_objects": [
+            625,
+            626
+          ],
+          "left_printed_page": 613,
+          "right_printed_page": 616,
+          "evidence": "OBJECT 625 starts RV VI.48 verse2. OBJECT 626 starts within RV VI.49 and continues VI.50. OBJECT 627 is printed617."
+        },
+        {
+          "kind": "duplicate_scan",
+          "printed_page": 10,
+          "objects": [
+            26,
+            27
+          ],
+          "evidence": "Both begin the same text, RV I.7 verse9, Indra who rules with single sway, and repeat the page."
+        },
+        {
+          "kind": "duplicate_scan",
+          "printed_page": 11,
+          "objects": [
+            28,
+            31
+          ],
+          "evidence": "Both begin the same text, RV I.8 verse10, So are his lovely gifts, and repeat the page. The second copy occurs after printed13."
+        },
+        {
+          "kind": "translator_english_omission_with_mixed_appendix",
+          "passages": [
+            "RV 1.126.6–7",
+            "RV 1.179"
+          ],
+          "appendix_start": 659,
+          "appendix_end": 660,
+          "latin_only_passages": [
+            "RV 1.126.6–7",
+            "RV 1.179.3–4"
+          ],
+          "english_appendix_passages": [
+            "RV 1.179.1–2",
+            "RV 1.179.5–6"
+          ],
+          "coverage_consequence": "Preserve the complete mixed-language appendix as raw source material. It is not an all-English replacement."
+        }
+      ],
+      "expanded_gap_audit_source": "data/source-register.json, source ia-griffith-rigveda-1896-v1-defective",
+      "reader_records": 0
+    },
+    {
+      "archive_id": "in.ernet.dli.2015.104118",
+      "source_url": "https://archive.org/details/in.ernet.dli.2015.104118",
+      "actual_edition_year": 1896,
+      "actual_volume": "I",
+      "status": "rejected_as_complete_volume_I",
+      "source_files": [
+        {
+          "url": "https://archive.org/download/in.ernet.dli.2015.104118/2015.104118.Hymns-Of-The-Rigveda-Voli_djvu.txt",
+          "bytes": 1603966,
+          "sha256": "60321142d028d53ab6ede8180f6fdbcca77c0d35106484dc1fca4676eaba60b3",
+          "file_name": "2015.104118.Hymns-Of-The-Rigveda-Voli_djvu.txt",
+          "included_in_repository": false
+        },
+        {
+          "url": "https://archive.org/download/in.ernet.dli.2015.104118/2015.104118.Hymns-Of-The-Rigveda-Voli_djvu.xml",
+          "bytes": 15957449,
+          "sha256": "65b65f53c162312f3cf001e1e63355e11eff5e8c21b4443d299e30148c376458",
+          "file_name": "2015.104118.Hymns-Of-The-Rigveda-Voli_djvu.xml",
+          "included_in_repository": false
+        },
+        {
+          "url": "https://archive.org/download/in.ernet.dli.2015.104118/2015.104118.Hymns-Of-The-Rigveda-Voli_scandata.xml",
+          "bytes": 216127,
+          "sha256": "1fae3165eaed101128dd50dbc3e8a6d11f83124ffd5a24a2d21137f13456d4c4",
+          "file_name": "2015.104118.Hymns-Of-The-Rigveda-Voli_scandata.xml",
+          "included_in_repository": false
+        },
+        {
+          "url": "https://archive.org/download/in.ernet.dli.2015.104118/in.ernet.dli.2015.104118_meta.xml",
+          "bytes": 2143,
+          "sha256": "619e6203baa462c52ff667367e3f89450aa562e280319b7f60f80e04e0c44701",
+          "file_name": "in.ernet.dli.2015.104118_meta.xml",
+          "included_in_repository": false
+        },
+        {
+          "url": "https://archive.org/metadata/in.ernet.dli.2015.104118",
+          "bytes": 5931,
+          "sha256": "4df422a506ee23042b3447a00903c9dc1fbbc47d86d2c16ed7debc4806cc7e6b",
+          "file_name": "metadata.json",
+          "included_in_repository": false
+        }
+      ],
+      "ocr_object_count": 720,
+      "empty_ocr_object_indexes": [
+        1,
+        6,
+        272,
+        328,
+        476,
+        666,
+        718
+      ],
+      "known_missing_printed_pages": [
+        4,
+        5
+      ],
+      "known_duplicated_printed_pages": [
+        10
+      ],
+      "gap_evidence": [
+        {
+          "object_index": 19,
+          "opening_lines": [
+            "THE HYMNS OF THE RIGVEDA,",
+            "BOOK THE FIRST.",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "object_index": 20,
+          "opening_lines": [
+            "2 THE HYMNS OF [BOOK L",
+            "7 To thee, dispeller of the night, 0 Agni, day by day with prayer",
+            "Bringing thee reverence, we come ;",
+            "8 Ruler of sacrifices, guard of Law eternal, radiant One,",
+            "Increasing in thine own abode.",
+            "9 Be to us easy of approach, even as a father to his son :"
+          ]
+        },
+        {
+          "object_index": 21,
+          "opening_lines": [
+            "HYMN 3.] * THE R7QYEDA, %",
+            "4 These, Indra-Vayii, have been shed ; come for onr offered",
+            "dainties’ sake :",
+            "The drops are yearning for you both.",
+            "■5 Well do ye mark libations, ye Viyu and Indr a, rick in spoil \\",
+            "Bo come ye swiftly hitherward."
+          ]
+        },
+        {
+          "object_index": 22,
+          "opening_lines": [
+            "€ the jiymjss, OF [BOOK l",
+            "2 Come thou to our libations, drink of Soma, Soma-drinker thou !",
+            "The l'ich One’s rapture giveth kine.",
+            "3 So may we be acquainted with thine innermost benevolence :",
+            "Neglect us not, come hitherward.",
+            "4 Go to the wise un conquered One, ask thou of Indra, skilled in"
+          ]
+        },
+        {
+          "object_index": 23,
+          "opening_lines": [
+            "HYMN 6.]",
+            "THE RIO VEDA.",
+            "7",
+            "HYMN V.' Indra.",
+            "O come ye hither, sit ye down ; to Indra sing ye forth your song,",
+            "Companions, bringing hymns of praise ;"
+          ]
+        }
+      ],
+      "caveat": "Minimum confirmed defects in the OCR page sequence. This is not an exhaustive image-by-image collation. Empty OCR objects are separately enumerated. No source wording is repaired or merged across editions.",
+      "included_files": [],
+      "included_file_count": 0,
+      "files_status": "no_files_included_in_repository"
+    },
+    {
+      "archive_id": "in.ernet.dli.2015.537225",
+      "source_url": "https://archive.org/details/in.ernet.dli.2015.537225",
+      "actual_edition_year": 1896,
+      "actual_volume": "I",
+      "status": "rejected_as_complete_volume_I",
+      "source_files": [
+        {
+          "url": "https://archive.org/download/in.ernet.dli.2015.537225/2015.537225.hymns-of_djvu.txt",
+          "bytes": 1820015,
+          "sha256": "e666fe5f7ad588d398b792a8e4a1678f921da2f19124010e23c490012c669832",
+          "file_name": "2015.537225.hymns-of_djvu.txt",
+          "included_in_repository": false
+        },
+        {
+          "url": "https://archive.org/download/in.ernet.dli.2015.537225/2015.537225.hymns-of_djvu.xml",
+          "bytes": 22261057,
+          "sha256": "aa95afec11165857f1e7090e153cb5aca9f0528ba3f5ce0dedfaf6b7ce4a848c",
+          "file_name": "2015.537225.hymns-of_djvu.xml",
+          "included_in_repository": false
+        },
+        {
+          "url": "https://archive.org/download/in.ernet.dli.2015.537225/2015.537225.hymns-of_scandata.xml",
+          "bytes": 240731,
+          "sha256": "4dad5180fdb1676f2e844426f2cb3b07b1ce15499f483b1c8f3559c2e2be91e9",
+          "file_name": "2015.537225.hymns-of_scandata.xml",
+          "included_in_repository": false
+        },
+        {
+          "url": "https://archive.org/download/in.ernet.dli.2015.537225/in.ernet.dli.2015.537225_meta.xml",
+          "bytes": 2415,
+          "sha256": "d619d6b15eb65c82e8a99528525f6e0831b0e850356abf0f840155c855531cd6",
+          "file_name": "in.ernet.dli.2015.537225_meta.xml",
+          "included_in_repository": false
+        },
+        {
+          "url": "https://archive.org/metadata/in.ernet.dli.2015.537225",
+          "bytes": 8314,
+          "sha256": "717eaf1ee4cd9f641595691b6645a05409e11d07138639e32969b6d97eec4bde",
+          "file_name": "metadata.json",
+          "included_in_repository": false
+        }
+      ],
+      "ocr_object_count": 720,
+      "empty_ocr_object_indexes": [
+        1,
+        6,
+        272,
+        328,
+        476,
+        666,
+        718
+      ],
+      "known_missing_printed_pages": [
+        4,
+        5
+      ],
+      "known_duplicated_printed_pages": [
+        10
+      ],
+      "gap_evidence": [
+        {
+          "object_index": 19,
+          "opening_lines": [
+            "THE  HYMNS  OF  THE  RIGVEDA,",
+            "BOOK  THE  FIRST.",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "object_index": 20,
+          "opening_lines": [
+            "2 THE  HYMNS  OF  [BOOK  L",
+            "7 To  thee,  dispeiler  of  the  night,  0 Agiii,  day  by  day  with  prayer",
+            "Bringing  thee  reverence,  we  come ;",
+            "8 Ruler  of  sacrifices,  guard  of  Law  eternal,  radiant  One,",
+            "Increasing  in  thine  own  a])ode.",
+            "9 Be  to  ns  easy  of  ayjproach,  even  as  a father  to  his  son  :"
+          ]
+        },
+        {
+          "object_index": 21,
+          "opening_lines": [
+            "HYMNS.]  * THE  MrorSHA,  s",
+            "4 These,  liidra-Yajti,  have  been  shed ; come  for  onr  offered",
+            "dainties’  sake :",
+            "The  drops  are  yearning  for  you  both,",
+            "5 Well  do  ye  mark  libations,  ye  Viyu  and  Indra,  rick  in  spoil !",
+            "^So  come  ye  swiftly  hitherward."
+          ]
+        },
+        {
+          "object_index": 22,
+          "opening_lines": [
+            "4 THE  IIYM^S,OF  [BOOR  I",
+            "2 Come  thou  to  our  libations,  drink  of  Soma,  Sonia-drinker  thou !",
+            "The  lich  One’s  rapture  giveth  kine.",
+            "3 So  may  we  be  acqiiainted  with  thine  innermost  benevolence :",
+            "Neglect  us  not,  come  hitherward.",
+            "4 Go  to  the  wise  unconquered  One,  ask  thou  of  Indra,  skilled  in"
+          ]
+        },
+        {
+          "object_index": 23,
+          "opening_lines": [
+            "6j",
+            "THE  nWVEBA.",
+            "7",
+            "HYMN  Indra.",
+            "O COME  ye  hither,  sit  ye  down ; to  Indra  sing  ye  forth  your  song,",
+            "Companions,  bringing  hymns  of  praise ;"
+          ]
+        }
+      ],
+      "caveat": "Minimum confirmed defects in the OCR page sequence. This is not an exhaustive image-by-image collation. Empty OCR objects are separately enumerated. No source wording is repaired or merged across editions.",
+      "included_files": [],
+      "included_file_count": 0,
+      "files_status": "no_files_included_in_repository"
+    },
+    {
+      "archive_id": "in.ernet.dli.2015.284070",
+      "source_url": "https://archive.org/details/in.ernet.dli.2015.284070",
+      "actual_edition_year": 1920,
+      "actual_volume": "I",
+      "status": "rejected_as_complete_volume_I",
+      "source_files": [
+        {
+          "url": "https://archive.org/download/in.ernet.dli.2015.284070/2015.284070.The-Hymns_djvu.txt",
+          "bytes": 1563051,
+          "sha256": "53e5a085ddcdbd6ce8b1182a015cdb6b74487dd03579a65022777ea9afa914d6",
+          "file_name": "2015.284070.The-Hymns_djvu.txt",
+          "included_in_repository": false
+        },
+        {
+          "url": "https://archive.org/download/in.ernet.dli.2015.284070/2015.284070.The-Hymns_djvu.xml",
+          "bytes": 15795061,
+          "sha256": "49a68d777e5eb5726201808110912c57626beaf44dde87c3a426067e8da57a31",
+          "file_name": "2015.284070.The-Hymns_djvu.xml",
+          "included_in_repository": false
+        },
+        {
+          "url": "https://archive.org/download/in.ernet.dli.2015.284070/2015.284070.The-Hymns_scandata.xml",
+          "bytes": 216727,
+          "sha256": "45d6c183c97bfc7a950db9480d44fa1be527d91b11ff9f9e972924114720d1a1",
+          "file_name": "2015.284070.The-Hymns_scandata.xml",
+          "included_in_repository": false
+        },
+        {
+          "url": "https://archive.org/download/in.ernet.dli.2015.284070/in.ernet.dli.2015.284070_meta.xml",
+          "bytes": 2151,
+          "sha256": "0f22752f783ede71e90cb4b9e3cd5c49155e70c2d610c3ed30c923d9084f84c4",
+          "file_name": "in.ernet.dli.2015.284070_meta.xml",
+          "included_in_repository": false
+        },
+        {
+          "url": "https://archive.org/metadata/in.ernet.dli.2015.284070",
+          "bytes": 5302,
+          "sha256": "749ec8f69ebcd98f2c8fe1886e0fa64cd7854e0565820f1df16787004d7573f2",
+          "file_name": "metadata.json",
+          "included_in_repository": false
+        }
+      ],
+      "ocr_object_count": 722,
+      "empty_ocr_object_indexes": [
+        3,
+        71,
+        273,
+        293,
+        306,
+        329,
+        479,
+        673
+      ],
+      "known_missing_printed_pages": [
+        92,
+        93
+      ],
+      "known_duplicated_printed_pages": [
+        246,
+        247,
+        526,
+        527
+      ],
+      "gap_evidence": [
+        {
+          "object_index": 105,
+          "opening_lines": [
+            "90 THE HYMNS OP [BOOK I.",
+            ". ' HYMN LXV. Agni.",
+            "One-minded, wise, they tracked thee like a thief lurking in",
+            "dark cave with a stolen cow ;",
+            "Thee claiming worship, bearing it to Gods: there nigh to thee",
+            "sate ail the Holy Ones."
+          ]
+        },
+        {
+          "object_index": 106,
+          "opening_lines": [
+            "HYMN 67.] THE RIG VEDA, 91",
+            "2 He offers safety like a pleasant home, like ripened corn, the",
+            "Conqueror of men.",
+            "Like a Seer lauding, famed among the folk; like a steed",
+            "friendly lie vouchsafes us power,",
+            "3 With flame insatiate, like eternal might ; caring for each one"
+          ]
+        },
+        {
+          "object_index": 107,
+          "opening_lines": [
+            "THE HYMNS OF",
+            "[BOOK T",
+            "2 He who is germ of waters, germ of woods, germ of all things",
+            "that move not and that move, ,",
+            "To him even in the rock and m the house: Immortal Une, he",
+            "cares for all mankind."
+          ]
+        },
+        {
+          "object_index": 108,
+          "opening_lines": [
+            "HYMN 71.] THE RlGVEDA. 95",
+            "4 Since M&tarisvan, far-diffused, hath stirred Mm, and he la",
+            "e very house grown bright and noble.",
+            "He, Bhrigu-like, hath gone as his companion, as on commission",
+            "to a greater Sovran.",
+            "5 When man poured juice to Heaven, the mighty Father, he"
+          ]
+        },
+        {
+          "object_index": 109,
+          "opening_lines": [
+            "gg THE HYMN* OP / OOOK 1.",
+            "HYMN LXXIL Agni.",
+            "T house bolding many gifts for men, he humbleth the high<Jr",
+            "powers of each wise ordainer.",
+            "Agni is now the treasure-lord cf treasures, for ever granting",
+            "ail immortal bounties, ■ ■ :"
+          ]
+        }
+      ],
+      "caveat": "Minimum confirmed defects in the OCR page sequence. This is not an exhaustive image-by-image collation. Empty OCR objects are separately enumerated. No source wording is repaired or merged across editions.",
+      "duplicate_evidence": [
+        {
+          "object_index": 259,
+          "opening_lines": [
+            "216",
+            "THE HYMNS OF",
+            "[BOOK /,",
+            "2 Longed for, most Indra-like, mighty, most Marat-like, most",
+            "wonderful in deed, car-borne, best chariotoeis.",
+            "Bring yoar fall chariot Hither heaped *■£ ^ \"\"•> ="
+          ]
+        },
+        {
+          "object_index": 260,
+          "opening_lines": [
+            "HYMN 184] THE RIG VEDA, 247",
+            ".2 Light rolls your easy chariot faring earth- ward, what time, for",
+            "food, ye, full of wisdom, mount it.",
+            "May this song, wondrous fair attend your glory : ye, as ye",
+            "travel, wait on Dawn Heaven's Daughter.",
+            ".3 Ascend your lightly rolling car, approaching the worshipper"
+          ]
+        },
+        {
+          "object_index": 261,
+          "opening_lines": [
+            "21G the HYMNS OF [BOOK i.",
+            "2 Longed for, most Indra-like, mighty, most Marut-Iike, most",
+            "wonderful in deed, car-borne, best charioteers,",
+            "Brino- your full chariot hither heaped with liquid sweet :",
+            "thereon, ye Asvins, come to him who offers gifts.",
+            "3 What make ye there, ye Mighty? Wherefore linger ye with"
+          ]
+        },
+        {
+          "object_index": 262,
+          "opening_lines": [
+            "HYMN 184.] THE RIG VEDA. 247",
+            "2 Light rolls your easy chariot faring earth-ward, what time, for",
+            "food,' ye, full of wisdom, mount it.",
+            "May this song, wondrous fair attend your glory : ye, as ye",
+            "travel, wait on Dawn Heaven's Daughter.",
+            "3 Ascend your lightly rolling* car, approaching the worshipper"
+          ]
+        },
+        {
+          "object_index": 541,
+          "opening_lines": [
+            "2 Strengthen them : that is, the Maruts, with oblations, 3 The*",
+            "exact meaning of the first line is somewhat uncertain. S&yana explains'",
+            "it ; ’As the earth — that is the people of the earth — having a powerful",
+            "master, When oppressed by others, has recourse to him her own master,",
+            "so the army of Maruts comes exulting to us.’ But milhmkmati ( bount-",
+            "eous, liberal, bringing forth abundant fruit) cannot mean prabalaavdmikd*"
+          ]
+        },
+        {
+          "object_index": 542,
+          "opening_lines": [
+            "HYMN 57,] THE RIG VEDA. 527",
+            "6 Bind to your car the bright red mares, yoked the red coursers",
+            "to your car. ’",
+            "Bind to the pole, to draw, the fleet-foot tawny steeds, the",
+            "best at drawing, to the pole.",
+            "7 Yea, and this loudly-neighing bright red vigorous horse who"
+          ]
+        },
+        {
+          "object_index": 543,
+          "opening_lines": [
+            "526",
+            "THE HYMNS OF",
+            "[BOOK T.",
+            "7 -Neither the mountains nor the rivers keep you hack ; whither",
+            "ye have resolved thither ye ? Maruts, go.",
+            "Ye compass round about even the heaven and earth, Their"
+          ]
+        },
+        {
+          "object_index": 544,
+          "opening_lines": [
+            "HYMN 57.] THE RIO VEDA, , 527",
+            "6 Bind to your car the bright red mares, yoked the red coursers",
+            "to your car.",
+            "Bind to the pole, to draw, the fleet-foot tawny steeds, the",
+            "best at drawing, to the pole.",
+            "7 Yea, and this loudly-neighing bright red vigorous horse who"
+          ]
+        }
+      ],
+      "included_files": [],
+      "included_file_count": 0,
+      "files_status": "no_files_included_in_repository"
+    },
+    {
+      "commons_title": "File:The Hymns of the Rigveda Vol 1.djvu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Hymns_of_the_Rigveda_Vol_1.djvu",
+      "actual_edition_year": 1896,
+      "actual_volume": "I",
+      "status": "rejected_as_complete_volume_I",
+      "source_files": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/The_Hymns_of_the_Rigveda_Vol_1.djvu",
+          "bytes": 24016971,
+          "sha256": "2d54a386d00154bc67ea5806b97d44bd53328b06d3a4bb53412edac810ba1708",
+          "file_name": "The_Hymns_of_the_Rigveda_Vol_1.djvu",
+          "included_in_repository": false
+        }
+      ],
+      "metadata_captures": [
+        {
+          "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AThe+Hymns+of+the+Rigveda+Vol+1.djvu&prop=revisions%7Cimageinfo&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&iiprop=url%7Csize%7Csha1%7Cextmetadata",
+          "bytes": 2769,
+          "sha256": "a6044d5767dc5407fedf4c165ca22f8e3c0c837beae5df06c1267e956726cb8f",
+          "file_name": "commons-file.json",
+          "included_in_repository": false
+        },
+        {
+          "url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File%3AThe+Hymns+of+the+Rigveda+Vol+1.djvu&prop=imageinfo&iiprop=timestamp%7Curl%7Csize%7Csha1%7Ccomment%7Cuser&iilimit=50",
+          "bytes": 1317,
+          "sha256": "26a25f8eadc4899d1861d4a46f1688694663110821001cb63652c54de5521a77",
+          "file_name": "commons-file-history.json",
+          "included_in_repository": false
+        }
+      ],
+      "upstream_sha1": "073c75bc52f43d65eb8b3c8c429c11abe1c61378",
+      "upstream_upload_timestamp": "2017-04-03T14:44:39Z",
+      "ocr_object_count": 728,
+      "known_missing_printed_pages": [
+        4,
+        5
+      ],
+      "known_duplicated_printed_pages": [
+        10
+      ],
+      "gap_evidence": [
+        {
+          "object_index": 19,
+          "opening_lines": [
+            "THE HYMNS OF THE RIGVEDA.",
+            "BOOK THE FIRST.",
+            "HYMN I.",
+            "I LAUD Agni, the ehoseü Priest, God, minister of sacrifice,",
+            "r1he Hotar, lavishest of wealth.",
+            "2 Worthy is Agni to be praised by living as by ancient seers:"
+          ]
+        },
+        {
+          "object_index": 20,
+          "opening_lines": [
+            "THE HYM5’ OF [BOOK L",
+            "7 To thee, dispeller of the night, 0 Agni, day by day with prayer",
+            "Bringing thee reverence, we come;",
+            "8 Ruler of sacrifices, guard of Law eternal, radiant One,",
+            "Increasjgin thine own abode.",
+            "9 Be to us easy of approach, eveli as a father to his son:"
+          ]
+        },
+        {
+          "object_index": 21,
+          "opening_lines": [
+            "hYMN 3.] TIlE 2?J&’T’ED..4,",
+            "4 rp15, 1ndra-Vtyu, have been shed; come for our offered",
+            "dainties’ sake:",
+            "rflie drops are yearning for you both.",
+            "5 Well do ye mark libations, ye Vyu end ludra, rich in spoil I",
+            "So conic ye swiftly hitherward."
+          ]
+        },
+        {
+          "object_index": 22,
+          "opening_lines": [
+            "THE HYM&OF",
+            "2 Come thou to our libations, drink of Soma, Sonia-drinkcr thou!",
+            "The rich One’s rapture giveth kine.",
+            "3 So may we be acquainted with thine innermost benevolence:",
+            "Neglect us not, come hitherward.",
+            "4 Go to the wise unconquered One, ask thou of Indra, skilled in"
+          ]
+        },
+        {
+          "object_index": 23,
+          "opening_lines": [
+            "HYMN 6.J HE RIG VEDA. 7",
+            "HYMN V. Indra.",
+            "o cons ye hither, sit ye down; to Iidra sing ye forth your song, Companions, bringing hymns of praise;",
+            "2 To him the richest of the rich, the Lord of treasures excellent,",
+            "Indra, with Soma juice outpoured.",
+            "3 May he stand by us in our need and in abundance for our"
+          ]
+        }
+      ],
+      "empty_ocr_object_indexes": [
+        6,
+        276,
+        482,
+        674
+      ],
+      "derived_xml": {
+        "bytes": 17805859,
+        "sha256": "f9ef103ed81e70dbc9ca40932b5f7bca71697fb9545bc7ee4b707f10864631f4",
+        "derivation": "DjVuLibre 3.5.28, djvutoxml --with-text --without-anno The_Hymns_of_the_Rigveda_Vol_1.djvu The_Hymns_of_the_Rigveda_Vol_1_derived_djvu.xml",
+        "validation_issue": "One &#17; reference in the word ETMN&#17;, is invalid under XML 1.0. Exact emitted XML is preserved and not imported. For audit inspection only, this reference was represented as a visible placeholder in memory.",
+        "invalid_control_reference_count": 1,
+        "file_name": "The_Hymns_of_the_Rigveda_Vol_1_derived_djvu.xml",
+        "included_in_repository": false
+      },
+      "caveat": "The update added eight total pages relative to the DLI source, but did not repair printed pages 4–5. No continuous-body claim follows from a larger file or page count.",
+      "included_files": [],
+      "included_file_count": 0,
+      "files_status": "no_files_included_in_repository"
+    },
+    {
+      "archive_id": "hymnsrigveda00grifgoog",
+      "source_url": "https://archive.org/details/hymnsrigveda00grifgoog",
+      "metadata_date_field": "1920",
+      "actual_edition_year": 1890,
+      "actual_volume": "II",
+      "actual_extent": "Book III hymns 7–62, Books IV–VI, indexes",
+      "status": "rejected_as_replacement_wrong_physical_volume",
+      "source_files": [
+        {
+          "url": "https://archive.org/metadata/hymnsrigveda00grifgoog",
+          "bytes": 6190,
+          "sha256": "0c9a8a5c7968b5794d994e8457ec5b8b1de9c6ce84315ba9d0b86bd3c1d911fc",
+          "file_name": "metadata.json",
+          "included_in_repository": false
+        },
+        {
+          "url": "https://archive.org/download/hymnsrigveda00grifgoog/hymnsrigveda00grifgoog_djvu.txt",
+          "bytes": 776545,
+          "sha256": "ec790dea74666b036dabfe51685d74a05ffeca8c6b82ef24a403a75021b8e411",
+          "file_name": "hymnsrigveda00grifgoog_djvu.txt",
+          "included_in_repository": false
+        }
+      ],
+      "title_and_contents_evidence": "HYMNS OP THE RIGVEDA \n\nTRANSLATED WITH A POPULAR COMMENTARY \n\nBY \n\nRALPH T. H. GRIFFITH, \n\nFORMERLY PRINCIP^JL C(F BEWARES COLLEGE. \n\nVOL. II. \n\n\n\nBENARES: \n\nE. J. LAZARUS AND 00. \n\n1890. \n\n\n\n30/4 \n\nmy \n\nAWOKER-HAfiWRD THEOtOGIGU UHMi \nHARVARD DIVINITY SCHOOL \n\n\n\nTABLE OF CONTENTS. \n\n\n\nVOLUME II. \n\n\n\n\n\n\nPages. \n\n\nBook III. -Hymns VIL— LXII. \n\n\n1-88 \n\n\nBook IV. \n\n\n89—184 \n\n\nBook V. \n\n\n185—306 \n\n\nBook VI. \n\n\n307—431 \n\n\nIndex of Hymns. \n\n\nI. — X \n\n\nIndex of Names, Etc. \n\n\nXL— XIX. \n\n\n\nTHE HYMNS OF THE EIGVEDA. \n\n\n\nBOOK THE THIRD (continued). \n\n\n\nHYMN VII. Agni. \n\nThe seven tones risen from the white-backed viand \n\nhave made their way between the pair of mothers. \nBoth circumjacent parents come together : to yield \n\nus length of days they hasten forward. \n2 The Male who dwells in heaven hath mares and milch- \n\nkine: he came to goddesses who bring sweet treasure. \nTo thee safe resting in the seat of Order the Cow \n\nalone upon her way proceedeth. \n\nThis hymn and the five following are ascribed to the Bishi VisvaV \nmitra. The metre is Trishtup, consisting of four Padas of eleven \nsyllables each. \n\n1 The seven tones, are the hymns sung in seven tones, or metres. \nThe white-bached viand, is the Soma mingled with milk, and the pair of \nmothers are heaven and earth whose intermediate space the hymns \nhave reached. The circumjacent parents, are Heaven and Earth. The \nconstruction in the first half of the stauza is difficult, the masculine \nform ye being apparently used for the feminine. ",
+      "caveat": "Actual title leaf and contents contradict the metadata date field. Neither candidate is Volume I. No further XML or scans acquired after identifying the mismatch.",
+      "included_files": [],
+      "included_file_count": 0,
+      "files_status": "no_files_included_in_repository"
+    },
+    {
+      "archive_id": "hymnsrigveda01grifgoog",
+      "source_url": "https://archive.org/details/hymnsrigveda01grifgoog",
+      "metadata_date_field": "1920",
+      "actual_edition_year": 1891,
+      "actual_volume": "III",
+      "actual_extent": "Books VII–VIII, Vālakhilya, Book IX hymns 1–60, indexes",
+      "status": "rejected_as_replacement_wrong_physical_volume",
+      "source_files": [
+        {
+          "url": "https://archive.org/metadata/hymnsrigveda01grifgoog",
+          "bytes": 87242,
+          "sha256": "298b93f9db68ff0e44741603e9cb6c27d6178a8cf645d00d152088eb71776fa7",
+          "file_name": "metadata.json",
+          "included_in_repository": false
+        },
+        {
+          "url": "https://archive.org/download/hymnsrigveda01grifgoog/hymnsrigveda01grifgoog_djvu.txt",
+          "bytes": 798147,
+          "sha256": "45c838c326c0258984a4ee608d2f94ef717f8b3850eaaf28a2857015bc8a7b10",
+          "file_name": "hymnsrigveda01grifgoog_djvu.txt",
+          "included_in_repository": false
+        }
+      ],
+      "title_and_contents_evidence": "HYMNS  OF  THE  RIGVEDA \n\nTRANSLATED  WITH  A  POPULAR  COMMENTARY \n\n\nBY \n\n\nRALPH  T.  H.  GRIFFITH, \n\nFOBMERLY   PRINCIPAL  OF  BENARES  COLtEGE, \n\nVOL.  III. \n\n\nBENARES : \n\nE.  J.  LAZARUS  AND  CO. \n\n1891. \n\n\nMBOVERHARyARD  THEOLOGICAL  UBRARf \nHARVARD  DIVINITY  SCHOOL  j. \n\n\nAliG^6l892 \n\n\n1/.  3 \n\n\nTABLE  OF  CONTENTS. \n\n\nVOLUME  III. \n\nPages. \n\nBook  VII. \n\n1—130 \n\nBook  VIII. \n\n231_34S \n\nValakhilta. \n\n347—360 \n\nBook  IX. — Hymns  I. — LX. \n\n361—412 \n\nIndex  of  Hymns. \n\nI.— XI. \n\nIndex  of  Names^  Etc. \n\nXIII.— XXI. \n\nPage \n\n\nERRATA. \n\n56            line    8. \n\n136  Note     -     13. \n\n24      •        -17. \n\nFor  Vayu  rtad  V4yu. \nFor  drashta  rtad  drashtft. \nFor  Anavas  read  Anava$. \n\n279      •        •       4. \n316              •     19. \n\nFor  GILyatri  read  Bphatl  and  Satobrihati \n\nalternately. \nFar  Soma  hymns  read  Sftma-hymnst \n\nTHE  HYMNS  OP  THE  EIGVEDA, \n\n\nBOOK  THE  SEVENTH. \n\n\nHYMN  L  AgDi. \n\nThe  men  from  fire-sticks,  with  their  hands'  swift \n\nmovement,    have,  in    deep  l^ought,  engendered \n\nglorious  Agniy \nFar-seen,  with  pointed  flame,  lord  of  the  homestead. \n\n2  The  Yasus  set  that  Agni  in  the  dwelling,  fair  to \n\nbehold,  for  help  from  every  quarter  : \nWho,  in  the  home  for  ever,  must  be  honoured. \n\n3  Shine  thou  before  us,  Agni,  well-enkindled,  with \n\nflame,  most  youthful  god,  that  never  fadeth. \nTo  thee  come  all  our  sacrificial  viands. \n\n4  Among  all  fires  these  fires  hav",
+      "caveat": "Actual title leaf and contents contradict the metadata date field. Neither candidate is Volume I. No further XML or scans acquired after identifying the mismatch.",
+      "included_files": [],
+      "included_file_count": 0,
+      "files_status": "no_files_included_in_repository"
+    }
+  ],
+  "unverified_lead": {
+    "archive_id": "in.ernet.dli.2015.237767",
+    "source_url": "https://archive.org/details/in.ernet.dli.2015.237767",
+    "status": "metadata_and_plain_ocr_only_not_audited_for_continuity",
+    "actual_title_leaf": "Volume I, Third Edition, 1920",
+    "library": "L.B.S. National Academy of Administration, Mussoorie",
+    "note": "This metadata/plain-OCR request was already in flight when search was bounded to the two Google candidates. No XML or scan acquired and no coverage claim made.",
+    "included_files": [],
+    "included_file_count": 0,
+    "files_status": "no_files_included_in_repository",
+    "source_files": [
+      {
+        "file_name": "2015.237767.The-Hymns_djvu.txt",
+        "url": "https://archive.org/download/in.ernet.dli.2015.237767/2015.237767.The-Hymns_djvu.txt",
+        "bytes": 1856469,
+        "sha256": "28a545add336473c593f4c278aa5405d6acf5bd7b6144ed934e246430221b34e",
+        "included_in_repository": false
+      },
+      {
+        "file_name": "metadata.json",
+        "url": "https://archive.org/metadata/in.ernet.dli.2015.237767",
+        "bytes": 8872,
+        "sha256": "a9822fc75ec4998e6448310c751adb0665a440f022f02598ca905a5aee322f59",
+        "included_in_repository": false
+      }
+    ]
+  },
+  "notes": [
+    "The selected 1896 volume contains Books I–VI, a translation appendix on printed pages 649–650, a metre appendix on pages 651–655, indexes on pages 657–704 and corrigenda on pages 705–707. The 1920 third-edition contents retain the translation/appendix pagination and do not list the corrigenda.",
+    "Only the registered defective in.gov.ignca.16311 source has included source files. All other entries document rejected or unverified research candidates, with upstream URLs and checksums but no candidate files included in the repository.",
+    "No replacement was promoted to the reader. The incomplete 1896 original is retained as a source dump with zero reader records and no complete-English coverage claim.",
+    "Missing-page findings use pagination and text discontinuities in the OCR page sequence. OCR-empty pages are separately counted. Exhaustive physical-image and word-by-word collation is not claimed."
+  ],
+  "schema_version": 1
+}

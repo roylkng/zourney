@@ -29,9 +29,9 @@
     {
       "veda": "Yajurveda",
       "catalogued_works": 65,
-      "acquired_works": 56,
-      "structured_works": 11,
-      "structured_passages": 4959,
+      "acquired_works": 57,
+      "structured_works": 12,
+      "structured_passages": 5612,
       "first_pass_passages": 0
     },
     {
@@ -109,13 +109,16 @@
     {
       "work_id": "maitrayani-samhita",
       "title": "Maitrāyaṇī Saṃhitā",
-      "source_acquired": false,
-      "structured_passages": 0,
+      "source_acquired": true,
+      "structured_passages": 653,
       "first_pass_passages": 0,
       "narrative_passages": 0,
-      "source_view_count": 0,
+      "source_view_count": 1,
       "source_token_study_passages": 0,
-      "source_ids": [],
+      "source_ids": [
+        "textgrid-maitrayani-analytic",
+        "textgrid-maitrayani-plain"
+      ],
       "identity_notes": []
     },
     {

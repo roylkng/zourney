@@ -2,7 +2,7 @@
 
 Generated from registered source bytes, normalized records and separate source views. Historical survival evidence remains in [the survival study](vedic-survival-and-gaps.md).
 
-**7 of 12 named Saṃhitā targets have acquired source wording.** This is source presence, not complete critical editions or completed study.
+**8 of 12 named Saṃhitā targets have acquired source wording.** This is source presence, not complete critical editions or completed study.
 
 | Named work or witness | Source status | Structured records | Separate source views |
 |---|---|---:|---:|
@@ -10,7 +10,7 @@ Generated from registered source bytes, normalized records and separate source v
 | Vājasaneyi Saṃhitā, Mādhyandina | Selected witness structured | 1,975 | 0 |
 | Vājasaneyi Saṃhitā, Kāṇva | Acquisition pending | 0 | 0 |
 | Taittirīya Saṃhitā | Selected witness structured | 2,198 | 0 |
-| Maitrāyaṇī Saṃhitā | Acquisition pending | 0 | 0 |
+| Maitrāyaṇī Saṃhitā | Selected witness structured | 653 | 1 |
 | Kāṭhaka Saṃhitā | Source pages captured, extent unverified | 0 | 53 |
 | Kapiṣṭhala-Kaṭha Saṃhitā | Acquisition pending | 0 | 0 |
 | Sāmaveda Saṃhitā, Kauthuma | Selected witness structured | 3,715 | 0 |
@@ -44,10 +44,9 @@ Generated from registered source bytes, normalized records and separate source v
 | Kāṭhaka Āraṇyaka | Acquisition pending | 0 | 0 |
 | Nārāyaṇa Sūkta | Embedded hymn captured | 0 | 1 |
 
-## 5 remaining named Saṃhitā acquisition gaps
+## 4 remaining named Saṃhitā acquisition gaps
 
 - Vājasaneyi Saṃhitā, Kāṇva
-- Maitrāyaṇī Saṃhitā
 - Kapiṣṭhala-Kaṭha Saṃhitā
 - Sāmaveda Saṃhitā, Rāṇāyanīya
 - Sāmaveda Saṃhitā, Jaiminīya

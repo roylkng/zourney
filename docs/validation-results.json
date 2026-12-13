@@ -1,7 +1,7 @@
 {
-  "vendored_files_verified": 74,
+  "vendored_files_verified": 162,
   "catalogue_records": 159,
-  "normalized_passages": 45316,
+  "normalized_passages": 45969,
   "rigveda": {
     "books": 10,
     "hymns": 1028,
@@ -71,6 +71,18 @@
       "explicit_primary_marker_occurrences": 773
     }
   },
+  "taittiriya_glyph_inventory": {
+    "primary_records": 2198,
+    "primary_records_with_pua": 2037,
+    "primary_records_without_pua": 161,
+    "metadata_blocks": 726,
+    "distinct_pua_codepoints": 8,
+    "all_source_pua_occurrences": 8019,
+    "primary_pua_occurrences": 7218,
+    "metadata_pua_occurrences": 801,
+    "unaccounted_pua_occurrences": 0,
+    "mixed_Latin_metadata_blocks": 14
+  },
   "khilani_witness": {
     "source_records": 604,
     "distinct_labels": 588,
@@ -89,6 +101,43 @@
     "audited_source_characters": 821245,
     "structured_passages_added": 0,
     "reading_records_added": 0
+  },
+  "maitrayani_witnesses": {
+    "maitrayani_witnesses": [
+      {
+        "version": "analytic",
+        "body_characters_preserved": 915457,
+        "source_address_clusters": 653,
+        "source_label_occurrences": 656
+      },
+      {
+        "version": "plain",
+        "body_characters_preserved": 903054,
+        "source_address_clusters": 653,
+        "source_label_occurrences": 656
+      }
+    ],
+    "analytic_source_sections": 653,
+    "plain_source_views": 1,
+    "reading_records_added": 0
+  },
+  "english_translation_witnesses": {
+    "translation_records": 4484,
+    "translation_works": 48,
+    "ocr_translation_pages_reconstructed": 3457,
+    "ocr_source_pages_accounted_for": 4227,
+    "empty_body_pages_excluded_from_content": 12,
+    "muktika_english_captures": 43,
+    "sanskrit_or_study_counts_increased_by_translation": false
+  },
+  "english_rigveda_witness": {
+    "rigveda_english_captured_hymn_pages": 1028,
+    "rigveda_english_translation_bodies": 1027,
+    "rigveda_english_direct_bodies_independently_reconstructed": 1023,
+    "rigveda_english_rendered_hymns": 4,
+    "rigveda_english_notice_only_pages": 1,
+    "rigveda_english_known_mixed_latin_hymns": 1,
+    "rigveda_english_complete_coverage": false
   },
   "source_token_ledgers": {
     "mandukya-source-word-ledger": {
@@ -137,19 +186,21 @@
   "source_padapatha_units": 579,
   "independent_reviews": 0,
   "library_store": {
-    "database": "/workspace/scratch/dcfdcd2d4880/zourney/build/library.sqlite3",
+    "database": "/workspace/scratch/43d76aadbd94/zourney/build/library.sqlite3",
     "checks": [
       "Static DOM IDs, JavaScript ID references, form labels, local assets and text-node rendering checks passed",
-      "Every canonical work, source, passage, source view, study, assertion and relation round-trips exactly, with canonical file/line provenance",
-      "Bounded pagination, complete study detail, Sanskrit/Devanagari search, non-FTS fallback, phonemic contrast preservation, and read-only connection verified",
+      "Every canonical work, source, passage, source view, translation, study, assertion and relation round-trips exactly, with canonical file/line provenance",
+      "Bounded pagination, edition-scoped translation navigation, separate translation and primary-text counts, complete study detail, Sanskrit/Devanagari/English search, non-FTS fallback, phonemic contrast preservation, and read-only connection verified",
       "Live HTTP GET/HEAD, static payload budget, JSON detail, 400/404 errors, loopback host restriction, traversal denial and 405 mutation denial verified"
     ],
     "counts": {
       "works": 159,
-      "sources": 152,
-      "structured_passages": 45316,
-      "structured_works": 35,
-      "source_views": 141,
+      "sources": 165,
+      "structured_passages": 45969,
+      "structured_works": 36,
+      "source_views": 142,
+      "translation_records": 4484,
+      "translation_works": 48,
       "word_studies": 60,
       "narrative_studies": 12,
       "source_token_studies": 12,
@@ -165,8 +216,8 @@
       "assertion_relations": 6
     },
     "fts5": true,
-    "initial_static_and_catalogue_bytes": 98589,
-    "initial_with_default_reading_bytes": 134939,
+    "initial_static_and_catalogue_bytes": 107887,
+    "initial_with_default_reading_bytes": 222420,
     "status": "passed"
   },
   "knowledge": {

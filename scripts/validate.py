@@ -442,18 +442,26 @@ def validate_generated_data(root, config, works, sources, records, passages, rea
     source_views = [json.loads(line) for path in sorted((root/'corpus/source-views').glob('*.jsonl'))
                     for line in path.read_text().splitlines() if line.strip()]
     view_counts = Counter(row['work_id'] for row in source_views)
+    translations = [json.loads(line) for path in sorted((root/'corpus/translations').glob('*.jsonl'))
+                    for line in path.read_text(encoding='utf-8').splitlines() if line.strip()]
+    translation_counts = Counter(row['work_id'] for row in translations)
     independent = sum(1 for value in readings.values()
                       if value.get("status") == "independently_reviewed" and value.get("reviewer"))
     acquired = defaultdict(list)
     for source_id, source in sources.items():
         work_id = config["source_to_work"].get(source_id)
-        if work_id and source.get("local_files"):
+        if (work_id and source.get("local_files") and source.get("text_type") != "translation"
+                and source.get("coverage", {}).get("counts_as_acquired_primary") is not False):
             acquired[work_id].append(source_id)
     expected = {"schema_version": 1, "as_of": config["as_of"],
                 "catalogued_works": len(works), "acquired_work_records": len(acquired),
                 "structured_passages": len(records), "first_pass_passages": len(completed),
                 "narrative_passages": len(narratives),
                 "source_views":len(source_views),
+                "translation_records":len(translations),
+                "translation_works":len(translation_counts),
+                "translation_by_work":dict(translation_counts),
+                "translation_records_by_kind":dict(Counter(row['unit_kind'] for row in translations)),
                 "source_token_study_passages":len(token_studies),
                 "source_graphic_tokens_accounted":sum(len(r['source_tokens']) for r in token_studies.values()),
                 "source_token_analysis_groups":sum(len(r['analysis_groups']) for r in token_studies.values()),
@@ -613,10 +621,20 @@ def validate(root, standalone=False):
     vedic_prose = validate_vedic_prose(root)
     from validate_samhitas import validate_samhitas
     samhitas = validate_samhitas(root)
+    from audit_taittiriya_glyphs import build_audit as rebuild_taittiriya_glyph_audit
+    taittiriya_glyphs = rebuild_taittiriya_glyph_audit(root)
+    require(read_json(root / "data/taittiriya-glyph-audit.json") == taittiriya_glyphs,
+            "Taittiriya encoding audit differs from the preserved source")
     from validate_khilani import validate_khilani
     khilani = validate_khilani(root)
     from validate_kathaka_views import validate_kathaka_views
     kathaka_views = validate_kathaka_views(root)
+    from validate_maitrayani import validate_maitrayani
+    maitrayani = validate_maitrayani(root)
+    from validate_english_translations import validate_english_translations
+    english = validate_english_translations(root)
+    from validate_rigveda_english import validate_rigveda_english
+    english_rigveda = validate_rigveda_english(root)
     from validate_word_ledgers import validate_all as validate_word_ledgers
     word_ledgers = validate_word_ledgers(root)
     from validate_upanishads import validate as validate_upanishads
@@ -640,8 +658,12 @@ def validate(root, standalone=False):
             "prose_witnesses": prose, "additional_structured_witnesses": additional,
             "vedic_prose_witnesses": vedic_prose,
             "samhita_witnesses": samhitas,
+            "taittiriya_glyph_inventory":taittiriya_glyphs["counts"],
             "khilani_witness":khilani,
             "kathaka_source_views":kathaka_views,
+            "maitrayani_witnesses":maitrayani,
+            "english_translation_witnesses":english,
+            "english_rigveda_witness":english_rigveda,
             "source_token_ledgers":word_ledgers,
             "upanishad_witnesses": upanishads,
             "upanishad_scope": study,

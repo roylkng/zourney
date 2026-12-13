@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "work_id": "maitrayani-samhita",
+  "witnesses": [
+    {
+      "source_id": "textgrid-maitrayani-analytic",
+      "source_sha256": "ac5925c39670afb4c26701ea650d3dc589c6ca55da75662c48a2a95e5a85cbec",
+      "body_characters": 915457,
+      "body_text_sha256": "1030a47de5989de86f8b18ca13536df3259a0c884df95cd9575f2c0574de3014",
+      "primary_projection_characters": 896077,
+      "primary_projection_sha256": "80aa934712d9a34e7a6d0b8cd97482a22c71d377a7b5056f5cb5f0a0496e24fb",
+      "tei_ab_elements": 5540,
+      "terminal_address_clusters": 653,
+      "source_label_occurrences": 656,
+      "distinct_source_labels": 654,
+      "repeated_source_labels": {
+        "MS_2,1.2": 2,
+        "MS_2,1.3": 2
+      },
+      "combined_label_clusters": [
+        "//MS_2,1.1//MS_2,1.2//MS_2,1.3//",
+        "//MS_3,4.2//MS_3,4.3//"
+      ],
+      "kanda_prapathaka_counts": {
+        "1": 11,
+        "2": 13,
+        "3": 16,
+        "4": 14
+      },
+      "internal_label_gaps": [],
+      "ancillary_counts": {
+        "source_heading": 1,
+        "page_reference": 256,
+        "editorial_note": 351
+      },
+      "source_slot_count": 11085,
+      "unassigned_primary_formatting": [
+        {
+          "body_element_index": 6149,
+          "source_slot": "tail",
+          "start": 915453,
+          "end": 915455,
+          "text": "\n\n"
+        },
+        {
+          "body_element_index": 1,
+          "source_slot": "tail",
+          "start": 915455,
+          "end": 915457,
+          "text": "\n\n"
+        }
+      ],
+      "normalized_records": 653,
+      "normalized_path": "corpus/normalized/maitrayani-samhita-analytic.jsonl"
+    },
+    {
+      "source_id": "textgrid-maitrayani-plain",
+      "source_sha256": "13a92ea2ed66916ccb758f10eeb10750d6337a0f77aec4c274a0cc1d8b6d6bc8",
+      "body_characters": 903054,
+      "body_text_sha256": "cec5d156f2a2ca5c9f982b166736119bf26e84f64c2cbf3594c2dd657dc85de5",
+      "primary_projection_characters": 883680,
+      "primary_projection_sha256": "a872bacb6a63e99827edf5f764c660387e06c9c24310c150e5cb5c24a78c0948",
+      "tei_ab_elements": 5540,
+      "terminal_address_clusters": 653,
+      "source_label_occurrences": 656,
+      "distinct_source_labels": 654,
+      "repeated_source_labels": {
+        "MS_2,1.2": 2,
+        "MS_2,1.3": 2
+      },
+      "combined_label_clusters": [
+        "//MS_2,1.1//MS_2,1.2//MS_2,1.3//",
+        "//MS_3,4.2//MS_3,4.3//"
+      ],
+      "kanda_prapathaka_counts": {
+        "1": 11,
+        "2": 13,
+        "3": 16,
+        "4": 14
+      },
+      "internal_label_gaps": [],
+      "ancillary_counts": {
+        "source_heading": 1,
+        "page_reference": 256,
+        "editorial_note": 351
+      },
+      "source_slot_count": 11085,
+      "source_view_id": "sourceview.maitrayani.plain",
+      "source_view_path": "corpus/source-views/maitrayani-source-views.jsonl"
+    }
+  ],
+  "structured_records_added": 653,
+  "source_views_added": 1,
+  "reading_records_added": 0,
+  "independent_reviews_added": 0
+}

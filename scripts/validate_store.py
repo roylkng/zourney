@@ -109,6 +109,30 @@ def validate_store(root=ROOT, db_path=None, *, check_http=True):
                 require(row["display_text"] == record.get("text", record.get("source_text", "")), "Source-view display differs from canonical text")
         counts["source_views"] = exact_records(connection, "source_views", views)
 
+        translations = []
+        translation_counts = Counter()
+        translation_sources = {source["id"]: source for source in read_json(root / "data/source-register.json")["sources"]}
+        for path in sorted(root.glob("corpus/translations/*.jsonl")):
+            for line_number, record in jsonl_records(path):
+                translations.append(record)
+                translation_counts[record["work_id"]] += 1
+                require(all(record.get(field) is False for field in
+                            ("counts_as_structured_passage", "counts_as_read", "independently_reviewed")),
+                        "An imported translation must not promote Sanskrit passage, reading or review counts")
+                source = translation_sources[record["source_id"]]
+                require(source.get("text_type") == "translation" and
+                        source.get("coverage", {}).get("counts_as_acquired_primary") is False,
+                        "Translation source was confused with acquired primary text")
+                row = connection.execute("SELECT * FROM translations WHERE id=?", (record["id"],)).fetchone()
+                require(row is not None and row["canonical_line"] == line_number and row["canonical_path"] == str(path.relative_to(root)), "Wrong translation canonical location")
+                require(row["display_text"] == record["text"], "Translation display differs from the captured edition")
+                require(row["language"] == record["language"] == "en", "Translation language changed")
+                require(row["translator"] == record["translator"] and row["edition_title"] == record["edition_title"], "Translation attribution changed")
+                require(row["source_id"] == record["source_id"] and row["work_id"] == record["work_id"], "Translation provenance changed")
+                require(row["ordinal"] == translation_counts[record["work_id"]], "Translation section order changed")
+        counts["translation_records"] = exact_records(connection, "translations", translations)
+        counts["translation_works"] = len(translation_counts)
+
         word_records, narrative_records, token_records, document_count = [], [], [], 0
         for kind, pattern, records_key in [("word", "data/readings/*.json", "verses"), ("narrative", "data/narrative-readings/*.json", "passages")]:
             for path in sorted(root.glob(pattern)):
@@ -161,11 +185,18 @@ def validate_store(root=ROOT, db_path=None, *, check_http=True):
             work_id = row["id"]
             require(row["passage_count"] == per_work[work_id], f"Per-work passage count differs: {work_id}")
             require(row["source_view_count"] == view_counts[work_id], f"Per-work source-view count differs: {work_id}")
+            require(row["translation_count"] == translation_counts[work_id], f"Per-work translation count differs: {work_id}")
+            primary_sources = [json.loads(item[0]) for item in connection.execute(
+                "SELECT s.record_json FROM sources s JOIN work_sources w ON w.source_id=s.id WHERE w.work_id=?", (work_id,))]
+            expected_primary = sum(bool(source.get("local_files")) and source.get("text_type") != "translation"
+                                   and source.get("coverage", {}).get("counts_as_acquired_primary") is not False
+                                   for source in primary_sources)
+            require(row["acquired_source_count"] == expected_primary, "Published translations inflated acquired primary-source counts")
             expected_words = connection.execute("SELECT count(*) FROM readings r JOIN passages p ON r.passage_id=p.id WHERE p.work_id=?", (work_id,)).fetchone()[0]
             expected_narratives = connection.execute("SELECT count(*) FROM narrative_readings n JOIN passages p ON n.passage_id=p.id WHERE p.work_id=?", (work_id,)).fetchone()[0]
             expected_tokens = connection.execute("SELECT count(*) FROM word_ledgers l JOIN passages p ON l.passage_id=p.id WHERE p.work_id=?", (work_id,)).fetchone()[0]
             require((row["reading_count"], row["narrative_count"], row["token_ledger_count"]) == (expected_words, expected_narratives, expected_tokens), "Per-work study counts differ")
-        result["checks"].append("Every canonical work, source, passage, source view, study, assertion and relation round-trips exactly, with canonical file/line provenance")
+        result["checks"].append("Every canonical work, source, passage, source view, translation, study, assertion and relation round-trips exactly, with canonical file/line provenance")
 
         require(search_normalize("ś ṣ s ā ī ṛ agním") == "ś ṣ s ā ī ṛ agnim", "Search folding lost phonemic contrasts")
         if first_passage:
@@ -192,6 +223,49 @@ def validate_store(root=ROOT, db_path=None, *, check_http=True):
             if source_view.get("view_type") in {"mixed_primary_commentary", "scope_unresolved"}:
                 detail = query_api(connection, "/api/source-views/" + source_view["id"])
                 require(detail["warnings"] and detail["record"]["counts_as_read"] is False, "Mixed source-view qualification lost")
+        edition_ordinals = Counter()
+        edition_records = {}
+        for translation in translations:
+            detail = query_api(connection, "/api/translations/" + translation["id"])
+            edition_key = (translation["work_id"], translation["source_id"])
+            edition_ordinals[edition_key] += 1
+            edition_records.setdefault(edition_key, []).append(translation)
+            require(detail["record"] == translation and detail["kind"] == "translation", "Translation API changed or misclassified a captured edition")
+            require(detail["edition_ordinal"] == edition_ordinals[edition_key], "Translation deep-link position is not relative to its edition")
+            require(detail["counts_as_structured_passage"] is False and detail["counts_as_read"] is False, "Translation API lost its counting qualification")
+            require(detail["display_versions"] == [{"id": "translation", "language": "en", "text": translation["text"]}], "Translation API display changed")
+            for neighbor in (detail["previous"], detail["next"]):
+                if neighbor:
+                    adjacent = connection.execute("SELECT source_id,work_id FROM translations WHERE id=?", (neighbor["id"],)).fetchone()
+                    require(tuple(adjacent) == (translation["source_id"], translation["work_id"]), "Translation navigation crossed an edition boundary")
+        for work_id in translation_counts:
+            work_detail = query_api(connection, "/api/works/" + work_id)
+            editions = work_detail["translation_editions"]
+            expected_sources = {source_id for candidate, source_id in edition_records if candidate == work_id}
+            require(len(editions) == len(expected_sources) and {edition["source_id"] for edition in editions} == expected_sources,
+                    "Edition selector omits indexed text or offers a dump-only source")
+            require(sum(edition["record_count"] for edition in editions) == translation_counts[work_id], "Edition counts do not partition the work")
+            priorities = [edition["reader_priority"] for edition in editions]
+            require(priorities == sorted(priorities), "Edition selector ignores registered reading order")
+            for edition in editions:
+                records = edition_records[(work_id, edition["source_id"])]
+                source = translation_sources[edition["source_id"]]
+                require(edition["record_count"] == len(records) and edition["first_id"] == records[0]["id"], "Edition entry starts at the wrong record")
+                require(edition["label"] == (source.get("label") or records[0]["edition_title"]), "Edition selector lost the registered label")
+                require(edition["edition_title"] == records[0]["edition_title"] and edition["translator"] == records[0]["translator"], "Edition selector changed attribution")
+                last_page = query_api(connection, "/api/translations", {"work_id": work_id, "source_id": edition["source_id"], "offset": len(records) - 1, "limit": 1})
+                require(last_page["total"] == len(records) and last_page["items"][0]["id"] == records[-1]["id"], "Edition-scoped pagination uses a work-wide position")
+        for translation in translations[:1]:
+            page = query_api(connection, "/api/translations", {"work_id": translation["work_id"], "limit": 1})
+            require(page["total"] == translation_counts[translation["work_id"]] and len(page["items"]) == 1, "Translation pagination lost source sections")
+            require("record_json" not in page["items"][0] and "record" not in page["items"][0], "Translation list embedded a full source record")
+            source_page = query_api(connection, "/api/translations", {"work_id": translation["work_id"], "source_id": translation["source_id"], "limit": 100})
+            require(all(item["source_id"] == translation["source_id"] for item in source_page["items"]), "Translation edition filter crossed sources")
+            for force_fallback in (False, True):
+                results = search_store(connection, {"q": translation["translator"], "kind": "translation", "limit": 3}, force_fallback=force_fallback)
+                require(results["total"] > 0 and all(item["kind"] == "translation" and item["excerpt"] is not None for item in results["items"]), "English translation search failed or returned Sanskrit records")
+            available = query_api(connection, "/api/works", {"available": "translation", "limit": 200})
+            require(available["total"] == len(translation_counts) and all(item["translation_count"] > 0 for item in available["items"]), "Translation availability filter is wrong")
         entity_page = query_api(connection, "/api/knowledge", {"limit": 200})
         assertion_page = query_api(connection, "/api/assertions", {"limit": 100})
         require(entity_page["total"] == counts["entities"] and assertion_page["total"] == counts["assertions"], "Knowledge API counts differ")
@@ -217,7 +291,7 @@ def validate_store(root=ROOT, db_path=None, *, check_http=True):
             require("readonly" in str(error).lower() or "read-only" in str(error).lower(), "Unexpected write rejection")
         else:
             raise AssertionError("API database connection accepted a write")
-        result["checks"].append("Bounded pagination, complete study detail, Sanskrit/Devanagari search, non-FTS fallback, phonemic contrast preservation, and read-only connection verified")
+        result["checks"].append("Bounded pagination, edition-scoped translation navigation, separate translation and primary-text counts, complete study detail, Sanskrit/Devanagari/English search, non-FTS fallback, phonemic contrast preservation, and read-only connection verified")
         result["counts"] = counts
         result["fts5"] = meta["fts5"]
 
@@ -248,6 +322,8 @@ def validate_store(root=ROOT, db_path=None, *, check_http=True):
                 require(request("/notes/../README.md")[0] == 404, "Filesystem traversal was not rejected")
                 require(request("/data/source-register.json")[0] == 404, "Unapproved static file served")
                 require(request("/api/passages/missing")[0] == 404, "Missing passage should return 404")
+                require(request("/api/translations/missing")[0] == 404, "Missing translation should return 404")
+                require(request("/api/translations")[0] == 400, "Translation listing without a work should return 400")
                 require(request("/api/passages?work_id=rigveda-samhita-sakala&limit=999999")[0] == 400, "Unbounded HTTP pagination accepted")
                 for path, count in [("/api/knowledge", counts["entities"]), ("/api/assertions?limit=10", counts["assertions"])]:
                     status, _, body = request(path)
@@ -259,6 +335,12 @@ def validate_store(root=ROOT, db_path=None, *, check_http=True):
                 if first_passage:
                     status, _, body = request("/api/passages/" + quote(first_passage["id"]))
                     require(status == 200 and json.loads(body)["record"] == first_passage, "HTTP source record differs")
+                if translations:
+                    translation = translations[0]
+                    status, _, body = request("/api/translations/" + quote(translation["id"]))
+                    require(status == 200 and json.loads(body)["record"] == translation, "HTTP translation record or attribution differs")
+                    status, _, body = request("/api/translations?work_id=" + quote(translation["work_id"]) + "&limit=1")
+                    require(status == 200 and json.loads(body)["total"] == translation_counts[translation["work_id"]], "HTTP translation listing failed")
                 result["initial_static_and_catalogue_bytes"] = initial_bytes
                 default_bytes = initial_bytes
                 for path in ("/api/works/rigveda-samhita-sakala", "/api/passages?work_id=rigveda-samhita-sakala&limit=20&offset=0&study=all", "/api/passages/rv.01.001.01"):

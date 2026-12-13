@@ -2,13 +2,15 @@
 
 // Source strings are always text nodes. No source or query data becomes HTML.
 const $ = (id) => document.getElementById(id);
-const state = {mode: "library", work: null, works: [], kind: "passage", selected: null,
+const state = {mode: "library", work: null, works: [], kind: "passage", selected: null, translationSourceId: "",
   workOffset: 0, passageOffset: 0, searchOffset: 0, assertionOffset: 0, generation: 0, detailGeneration: 0, listGeneration: 0,
   workListGeneration: 0, searchGeneration: 0, assertionGeneration: 0};
 const number = (value) => Number(value || 0).toLocaleString();
 const readable = (value) => String(value || "").replaceAll("_", " ");
 const asText = (value) => typeof value === "string" ? value : JSON.stringify(value, null, 2);
 const array = (value) => value == null ? [] : Array.isArray(value) ? value : [value];
+const recordEndpoint = (kind) => ({passage: "/api/passages", source_view: "/api/source-views", translation: "/api/translations"})[kind];
+const recordLabel = (kind) => ({passage: "structured passage", source_view: "whole-source view", translation: "English translation"})[kind];
 
 function element(tag, className, text) {
   const node = document.createElement(tag);
@@ -84,6 +86,7 @@ function renderCounts(meta) {
   const values = [
     ["Structured records", meta.counts.structured_passages, ""],
     ["Source views", meta.counts.source_views, ""],
+    ["English records", meta.counts.translation_records, ""],
     ["Catalogue records", meta.counts.works, ""],
     ["Word studies", meta.counts.word_studies, "study-count"],
     ["Source-token studies", meta.counts.source_token_studies, "study-count"],
@@ -95,15 +98,17 @@ function renderCounts(meta) {
   $("index-status").textContent = `Index as of ${meta.as_of || "the current archive"}. ${number(meta.canonical_input_files)} canonical input files. ${meta.fts5 ? "FTS5 literal-term search" : "Literal substring search"}. Fingerprint: ${meta.fingerprint.slice(0, 16)}.`;
 }
 function workSubtitle(work) {
-  if (work.passage_count) return `${number(work.passage_count)} source records${work.reading_count ? ` · ${number(work.reading_count)} word studies` : ""}${work.token_ledger_count ? ` · ${number(work.token_ledger_count)} source-token studies` : ""}${work.narrative_count ? ` · ${number(work.narrative_count)} narrative studies` : ""}`;
-  if (work.source_view_count) return `${number(work.source_view_count)} whole-source view${work.source_view_count === 1 ? "" : "s"} · segmentation pending`;
+  const translations = work.translation_count ? ` · ${number(work.translation_count)} English records` : "";
+  if (work.passage_count) return `${number(work.passage_count)} source records${translations}${work.reading_count ? ` · ${number(work.reading_count)} word studies` : ""}${work.token_ledger_count ? ` · ${number(work.token_ledger_count)} source-token studies` : ""}${work.narrative_count ? ` · ${number(work.narrative_count)} narrative studies` : ""}`;
+  if (work.source_view_count) return `${number(work.source_view_count)} whole-source view${work.source_view_count === 1 ? "" : "s"}${translations} · segmentation pending`;
+  if (work.translation_count) return `${number(work.translation_count)} English translation records · Sanskrit witness ${work.acquired_source_count ? "acquired" : "not acquired"}`;
   return work.acquired_source_count ? "Witness acquired · segmentation pending" : "Catalogue record · source not acquired";
 }
 function renderWorkList(page) {
   clear($("work-list"));
   $("work-count").textContent = `${number(page.total)} records`;
   for (const work of page.items) {
-    const button = action("", () => selectWork(work.id), "work-item");
+    const button = action("", () => selectWork(work.id, {kind: $("availability-filter").value === "translation" && work.translation_count ? "translation" : undefined}), "work-item");
     button.dataset.workId = work.id;
     button.classList.toggle("selected", state.work?.id === work.id);
     button.setAttribute("aria-current", state.work?.id === work.id ? "true" : "false");
@@ -131,7 +136,7 @@ function sourceEntry(source) {
   const urls = [["Source", source.url], ["Repository", source.repository], ["Reuse terms", source.license_url]];
   const links = element("p");
   for (const [label, url] of urls) if (url) add(links, link(label, url), document.createTextNode("  "));
-  add(node, links, definition([["Source ID", source.id], ["Status", source.status], ["License", source.license], ["Text license", source.derived_text_license], ["Pinned revision", source.commit || source.revision_id || source.source_revision_id], ["Attribution", source.attribution]]));
+  add(node, links, definition([["Source ID", source.id], ["Text layer", source.text_type], ["Language", source.language], ["Status", source.status], ["License", source.license], ["Text license", source.derived_text_license], ["Pinned revision", source.commit || source.revision_id || source.source_revision_id], ["Attribution", source.attribution]]));
   if (source.notes?.length) add(node, list(source.notes));
   if (source.warnings?.length) add(node, list(source.warnings));
   if (source.local_files?.length) {
@@ -148,10 +153,16 @@ function renderWork(work) {
   add(node, paragraph(work.family, "eyebrow"), element("h2", "", work.title_iast || work.title));
   add(node, paragraph(record.description || "", "description"));
   const badges = add(element("div", "badges"), badge(`${number(work.passage_count)} structured source records`), badge(`${number(work.source_view_count)} whole-source views`));
+  if (work.translation_count) add(badges, badge(`${number(work.translation_count)} English translation records`));
   if (work.reading_count) add(badges, badge(`${number(work.reading_count)} word studies`, "study"));
   if (work.token_ledger_count) add(badges, badge(`${number(work.token_ledger_count)} source-token studies`, "study"));
   if (work.narrative_count) add(badges, badge(`${number(work.narrative_count)} narrative studies`, "study"));
   add(node, badges);
+  if (work.translation_count) add(node, action("Read English translation", () => {
+    ++state.detailGeneration;
+    $("view-kind").value = "translation";
+    return loadPassages(0, true);
+  }));
   if (!work.reading_count && !work.narrative_count && !work.token_ledger_count) add(node, paragraph("No project reading is recorded for this work. Source availability does not imply study or understanding.", "study-note"));
   if (record.chronology) add(node, details("Dating and catalogue context", definition(Object.entries(record.chronology).map(([k, v]) => [readable(k), v])), definition([["Kind", record.kind], ["Veda association", array(record.veda_association).join(", ")]])));
   if (record.identity_notes?.length) add(node, details("Work identity and extent qualifications", list(record.identity_notes)));
@@ -170,13 +181,26 @@ function renderWork(work) {
     add(node, details("Relations to other works", relations));
   }
   if (record.sources?.length) add(node, details("Catalogue references", citations(record.sources)));
-  if (work.sources.length) add(node, details(`Source witnesses and reuse terms (${work.sources.length})`, add(element("div", "provenance"), work.sources.map(sourceEntry))));
+  if (work.sources.length) add(node, details(`Sources and reuse terms (${work.sources.length})`, add(element("div", "provenance"), work.sources.map(sourceEntry))));
   else add(node, paragraph("No acquired witness is linked to this catalogue record.", "study-note"));
   for (const button of document.querySelectorAll(".work-item")) {
     const selected = button.dataset.workId === work.id;
     button.classList.toggle("selected", selected);
     button.setAttribute("aria-current", selected ? "true" : "false");
   }
+}
+function selectTranslationEdition(sourceId = "") {
+  const editions = state.work?.translation_editions || [];
+  state.translationSourceId = editions.some((edition) => edition.source_id === sourceId) ? sourceId : editions[0]?.source_id || "";
+  $("translation-edition").value = state.translationSourceId;
+}
+function renderTranslationEditions(work, sourceId = "") {
+  clear($("translation-edition"));
+  for (const edition of work.translation_editions || []) {
+    add($("translation-edition"), new Option(`${edition.label} · ${number(edition.record_count)} records`, edition.source_id));
+  }
+  selectTranslationEdition(sourceId);
+  $("translation-edition-controls").hidden = state.kind !== "translation";
 }
 async function selectWork(workId, options = {}) {
   const generation = ++state.generation;
@@ -188,44 +212,50 @@ async function selectWork(workId, options = {}) {
   state.work = work;
   state.selected = null;
   state.passageOffset = 0;
-  state.kind = options.kind || (work.passage_count ? "passage" : "source_view");
+  state.kind = options.kind || (work.passage_count ? "passage" : work.source_view_count ? "source_view" : "translation");
   $("view-kind").value = state.kind;
   $("view-kind").options[0].disabled = !work.passage_count;
   $("view-kind").options[1].disabled = !work.source_view_count;
+  $("view-kind").options[2].disabled = !work.translation_count;
   $("study-filter").value = "all";
-  $("study-filter").disabled = state.kind === "source_view";
+  $("study-filter").disabled = state.kind !== "passage";
   $("reading").hidden = true;
   renderWork(work);
-  $("passage-browser").hidden = !work.passage_count && !work.source_view_count;
-  if (work.passage_count || work.source_view_count) await loadPassages(0, options.openFirst !== false);
-  else tell("Catalogue context is available. No structured text or whole-source view has been indexed for this work.");
+  renderTranslationEditions(work, options.sourceId);
+  $("passage-browser").hidden = !work.passage_count && !work.source_view_count && !work.translation_count;
+  if (work.passage_count || work.source_view_count || work.translation_count) await loadPassages(0, options.openFirst !== false);
+  else tell("Catalogue context is available. No source text or published translation has been indexed for this work.");
   if (generation === state.generation && options.openFirst !== false && !state.selected) routeHash({work: workId});
 }
 async function loadPassages(offset = 0, openFirst = false) {
   if (!state.work) return;
   state.passageOffset = offset;
   state.kind = $("view-kind").value;
-  $("study-filter").disabled = state.kind === "source_view";
+  $("study-filter").disabled = state.kind !== "passage";
+  $("translation-edition-controls").hidden = state.kind !== "translation";
+  if (state.kind === "translation") selectTranslationEdition($("translation-edition").value);
   const generation = state.generation;
   const listGeneration = ++state.listGeneration;
   const workId = state.work.id;
   const kind = state.kind;
-  const path = kind === "source_view" ? "/api/source-views" : "/api/passages";
-  const page = await api(path, {work_id: workId, offset, limit: 20, study: kind === "passage" ? $("study-filter").value : null});
-  if (generation !== state.generation || listGeneration !== state.listGeneration || kind !== state.kind) return;
+  const sourceId = kind === "translation" ? state.translationSourceId : null;
+  const path = recordEndpoint(kind);
+  const page = await api(path, {work_id: workId, source_id: sourceId, offset, limit: 20, study: kind === "passage" ? $("study-filter").value : null});
+  if (generation !== state.generation || listGeneration !== state.listGeneration || kind !== state.kind || (kind === "translation" && sourceId !== state.translationSourceId)) return;
   clear($("passage-list"));
-  $("passage-list-title").textContent = kind === "source_view" ? "Whole-source views" : "Structured passages";
-  $("passage-count").textContent = `${number(page.total)} records`;
+  $("passage-list-title").textContent = kind === "translation" ? "English translation records" : kind === "source_view" ? "Whole-source views" : "Structured passages";
+  $("passage-count").textContent = `${number(page.total)} records${kind === "translation" ? " in this edition" : ""}`;
   for (const item of page.items) {
     const button = action(item.reference, () => openRecord(item.id, kind), "passage-button");
     button.dataset.passageId = item.id;
     button.classList.toggle("selected", state.selected === item.id);
     button.classList.toggle("studied", ["word_study", "narrative_study", "source_token_study"].includes(item.study_status));
     button.classList.toggle("warn", Boolean(item.has_warnings));
-    button.title = `${item.id}${item.study_status ? ` · ${readable(item.study_status)}` : " · source view, not counted as a structured passage"}`;
+    button.title = kind === "translation" ? `${item.reference} · ${item.translator} · ${item.edition_title}` : `${item.id}${item.study_status ? ` · ${readable(item.study_status)}` : " · source view, not counted as a structured passage"}`;
+    if (kind === "translation") add(button, element("small", "edition-label", item.translator));
     add($("passage-list"), button);
   }
-  if (!page.items.length) add($("passage-list"), paragraph("No records match the selected study filter.", "empty"));
+  if (!page.items.length) add($("passage-list"), paragraph("No records match this selection.", "empty"));
   pager($("passage-pager"), page, (next) => loadPassages(next));
   tell(`Loaded ${page.items.length} record summaries. Source text is fetched only when you open a record.`);
   if (openFirst && page.items.length) await openRecord(page.items[0].id, kind);
@@ -367,14 +397,29 @@ function renderRecord(detail) {
   }
   add(node, add(element("header", "reading-header"), heading, navigation));
   if (detail.kind === "source_view") add(node, add(element("div", "warning-box"), paragraph(`Whole-source view: ${readable(record.view_type)}. This record is excluded from structured-passage and reading-completion counts.`)));
+  if (detail.kind === "translation") {
+    add(node, paragraph(record.unit_kind === "translation_ocr_page" ? "Published English translation · OCR page" : "Published English translation", "eyebrow"), element("h3", "", record.edition_title));
+    add(node, paragraph(`${record.translator}${record.publication_year ? ` · ${record.publication_year}` : ""}`, "edition-credit"));
+    add(node, paragraph("This edition retains its own section labels. Its capture does not mark the Sanskrit as studied or establish passage-by-passage alignment.", "study-note"));
+  }
   if (detail.warnings.length) add(node, add(element("div", "warning-box"), element("strong", "", "Source qualifications"), list(detail.warnings)));
   const versions = element("div", `source-texts ${detail.display_versions.length === 2 ? "two-versions" : ""}`);
   for (const version of detail.display_versions) {
-    const text = paragraph(version.text, "sanskrit" + (/Deva/i.test(version.script) ? " devanagari" : ""));
-    text.lang = /Deva/i.test(version.script) ? "sa-Deva" : "sa-Latn";
-    add(versions, add(element("section", "source-text"), element("h3", "", `${version.id === "source" ? "Source text" : version.id} · ${version.script || "source script"}`), text));
+    const translation = detail.kind === "translation";
+    const text = paragraph(version.text, translation ? "english-text" : "sanskrit" + (/Deva/i.test(version.script) ? " devanagari" : ""));
+    text.lang = translation ? "en" : /Deva/i.test(version.script) ? "sa-Deva" : "sa-Latn";
+    const title = translation ? "English · captured transcription" : `${version.id === "source" ? "Source text" : version.id} · ${version.script || "source script"}`;
+    add(versions, add(element("section", "source-text"), element("h3", "", title), text));
   }
   add(node, versions);
+  if (detail.kind === "translation" && record.commentary_text) {
+    const commentary = element("section", "translation-commentary");
+    const text = paragraph(record.commentary_text, "english-text");
+    text.lang = "en";
+    add(commentary, element("h3", "", "Translator’s commentary"), text);
+    add(node, commentary);
+  }
+  if (detail.kind === "translation" && record.notes?.length) add(node, details("Edition and capture notes", list(record.notes)));
   if (record.source_notes?.length) add(node, details("Source and segmentation notes", list(record.source_notes)));
   if (detail.word_reading) add(node, renderStudy(detail.word_reading));
   if (detail.word_ledger) add(node, renderTokenLedger(detail.word_ledger));
@@ -382,7 +427,7 @@ function renderRecord(detail) {
   if (detail.kind === "passage" && !detail.word_reading && !detail.narrative_reading && !detail.word_ledger) add(node, paragraph("This source record has no project translation or reading study yet.", "study-note"));
   if (detail.assertions?.length) add(node, details(`Assertions citing this passage (${detail.assertions.length})`, detail.assertions.map(assertionCard)));
   const provenance = element("div", "provenance");
-  add(provenance, definition([["Normalized record", `${detail.provenance.canonical_path} · line ${detail.provenance.canonical_line}`], ["Source reference", record.source_ref], ["Source path", record.source_path], ["Source SHA-256", record.source_sha256], ["Revision", record.source_revision_id || record.source_revid], ["Source boundary", record.source_span || record.source_spans], ["Source unit kind", record.source_record_kind || record.passage_unit || record.unit_kind]]));
+  add(provenance, definition([["Archive record", `${detail.provenance.canonical_path} · line ${detail.provenance.canonical_line}`], ["Source reference", record.source_ref], ["Source path", record.source_path], ["Source SHA-256", record.source_sha256], ["Revision", record.source_revision_id || record.source_revid], ["Source boundary", record.source_span || record.source_spans], ["Source unit kind", record.source_record_kind || record.passage_unit || record.unit_kind]]));
   if (record.source_url) add(provenance, link("Open upstream source", record.source_url));
   add(provenance, detail.sources.map(sourceEntry));
   add(node, details("Exact provenance, witnesses and reuse terms", provenance));
@@ -395,24 +440,27 @@ function renderRecord(detail) {
 }
 async function openRecord(id, kind = "passage", scroll = false) {
   const generation = ++state.detailGeneration;
+  ++state.listGeneration;
   tell("Loading source text, provenance and any recorded study…");
-  const detail = await api(`${kind === "source_view" ? "/api/source-views/" : "/api/passages/"}${encodeURIComponent(id)}`);
+  const detail = await api(`${recordEndpoint(kind)}/${encodeURIComponent(id)}`);
   if (generation !== state.detailGeneration) return;
   setMode("library");
-  if (state.work?.id !== detail.record.work_id) await selectWork(detail.record.work_id, {openFirst: false, preserveDetail: true, kind});
+  if (state.work?.id !== detail.record.work_id) await selectWork(detail.record.work_id, {openFirst: false, preserveDetail: true, kind, sourceId: kind === "translation" ? detail.record.source_id : undefined});
   if (generation !== state.detailGeneration) return;
   state.kind = kind;
   state.selected = id;
   $("view-kind").value = kind;
-  $("study-filter").disabled = kind === "source_view";
+  $("study-filter").disabled = kind !== "passage";
+  $("translation-edition-controls").hidden = kind !== "translation";
+  if (kind === "translation") selectTranslationEdition(detail.record.source_id);
   if (![...document.querySelectorAll(".passage-button")].some((button) => button.dataset.passageId === id)) {
     $("study-filter").value = "all";
-    await loadPassages(Math.floor((detail.ordinal - 1) / 20) * 20);
+    await loadPassages(Math.floor(((kind === "translation" ? detail.edition_ordinal : detail.ordinal) - 1) / 20) * 20);
     if (generation !== state.detailGeneration) return;
   }
   renderRecord(detail);
-  routeHash({work: detail.record.work_id, [kind === "source_view" ? "view" : "passage"]: id});
-  tell(`Opened ${detail.record.reference || id}. Source text and project interpretation are shown separately.`);
+  routeHash({work: detail.record.work_id, [kind === "translation" ? "translation" : kind === "source_view" ? "view" : "passage"]: id});
+  tell(`Opened ${detail.record.reference || id}${kind === "translation" ? ` · ${detail.record.translator}. Captured wording and edition qualifications are preserved.` : ". Source text and project interpretation are shown separately."}`);
   if (scroll) $("reading").scrollIntoView({block: "start"});
 }
 async function runSearch(offset = 0) {
@@ -427,8 +475,9 @@ async function runSearch(offset = 0) {
   $("search-summary").textContent = `${number(page.total)} matching records. ${page.search_mode === "fts5_literal_terms" ? "All query terms must match." : "Literal substring fallback. All query terms must occur."} Display excerpts retain source spelling.`;
   for (const result of page.items) {
     const card = element("article", "result-card");
-    add(card, paragraph(`${result.work_title} · ${result.kind === "source_view" ? "whole-source view" : "structured passage"}`, "kind-label"));
+    add(card, paragraph(`${result.work_title} · ${recordLabel(result.kind)}`, "kind-label"));
     add(card, add(element("h3"), action(result.reference, () => openRecord(result.id, result.kind, true), "link-button")), paragraph(result.excerpt, "excerpt"));
+    if (result.kind === "translation") add(card, paragraph(`${result.translator} · ${result.edition_title}`, "study-note"));
     add($("search-results"), card);
   }
   if (!page.items.length) add($("search-results"), paragraph("No matching records. Try a shorter term, a passage reference, or the spelling used in the selected witness.", "empty"));
@@ -461,6 +510,7 @@ async function handleRoute() {
   const hash = new URLSearchParams(location.hash.slice(1));
   if (hash.has("passage")) await openRecord(hash.get("passage"));
   else if (hash.has("view")) await openRecord(hash.get("view"), "source_view");
+  else if (hash.has("translation")) await openRecord(hash.get("translation"), "translation");
   else if (hash.has("work")) await selectWork(hash.get("work"));
   else await selectWork("rigveda-samhita-sakala");
 }
@@ -476,6 +526,7 @@ $("search-form").addEventListener("submit", (event) => { event.preventDefault();
 $("assertion-filter").addEventListener("submit", (event) => { event.preventDefault(); loadAssertions().catch(showError); });
 $("view-kind").addEventListener("change", () => { ++state.detailGeneration; loadPassages(0, true).catch(showError); });
 $("study-filter").addEventListener("change", () => { ++state.detailGeneration; loadPassages(0, true).catch(showError); });
+$("translation-edition").addEventListener("change", () => { ++state.detailGeneration; $("reading").hidden = true; loadPassages(0, true).catch(showError); });
 window.addEventListener("hashchange", () => handleRoute().catch(showError));
 
 async function initialize() {
