@@ -1,0 +1,24 @@
+name: Restore approved Journey checkpoint
+
+on:
+  push:
+    branches:
+      - 'publication/restore-eb7bad7-20261213'
+
+permissions:
+  contents: read
+
+jobs:
+  preflight:
+    if: github.repository == 'roylkng/zourney'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify publication transport
+        shell: bash
+        run: |
+          set -euo pipefail
+          git ls-remote https://github.com/roylkng/zourney.git refs/heads/main
+          python3 --version
+          gh --version
+          printf 'Publication transport is available. Main is unchanged.\n'
