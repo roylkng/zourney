@@ -4,6 +4,8 @@
 
 Build a source-grounded, cumulative study of Hindu textual traditions, beginning with Vedic literature. Preserve the larger inventory while reading passages in their textual, linguistic, ritual, and interpretive contexts.
 
+The user's current priority is thorough coverage of the Vedas and Upaniṣads before expanding into other Hindu literature. Use `data/study-scope.json` and `data/upanishad-scope-108.json` for the named scope. Include Saṃhitās, Brāhmaṇas, Āraṇyakas and identified Upaniṣads, with recensions and partial witnesses explicit. The Muktikā list is a declared 108-member milestone, not a universal closed inventory. Keep later literature catalogued but defer its acquisition and reading during this milestone.
+
 ## Source integrity
 
 - Read `README.md`, `data/source-register.json`, and the current reading checkpoint before continuing.

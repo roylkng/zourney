@@ -141,7 +141,7 @@ def load_readings(known_ids):
     return annotations, hymns
 
 
-def browser_passage(record):
+def browser_passage(record, sources=None):
     if record["work_id"] == RV_WORK:
         loc = record["location"]
         return {"id": record["id"], "work_id": RV_WORK,
@@ -154,7 +154,10 @@ def browser_passage(record):
                                    "deva": "Eichler-derived VedaWeb witness"}}
     ref = record.get("reference") or record.get("source_ref", record["id"])
     location = record.get("location", {})
-    if record["work_id"] == "katha-upanishad":
+    if record.get("navigation"):
+        navigation = record["navigation"]
+        group = record["group"]
+    elif record["work_id"] == "katha-upanishad":
         section = int(record["id"].split(".")[1])
         navigation = {"book": "all", "section": str(section),
                       "book_label": "All six vallīs",
@@ -169,19 +172,108 @@ def browser_passage(record):
         navigation = {"book": str(chapter), "section": str(section),
                       "book_label": f"Chapter {chapter}",
                       "group_label": f"Chapter {chapter}" if single_group else f"Section {chapter}.{section}"}
+    devanagari = record.get("script") in {"Deva", "Devanagari", "sa-Deva"}
+    source = (sources or {}).get(record["source_id"], {})
+    edition_label = source.get("label") or source.get("title") or source.get("name") or record["source_id"]
     result = {"id": record["id"], "work_id": record["work_id"],
             "reference": ref, "group": group,
             "group_label": navigation["group_label"], "navigation": navigation,
-            "text_iast": record["text"],
-            "text_deva": "", "source_id": record["source_id"],
-            "edition_labels": {"iast": "GRETIL cited digital witness"}}
+            "text_iast": "" if devanagari else record["text"],
+            "text_deva": record["text"] if devanagari else "", "source_id": record["source_id"],
+            "edition_labels": {"deva" if devanagari else "iast": edition_label}}
     for key in ("source_ref", "source_label", "source_ref_status", "source_notes", "source_warnings",
-                "source_segments", "source_segment_boundaries"):
+                "source_segments", "source_segment_boundaries", "passage_unit", "unit_kind",
+                "source_record_kind", "source_encoding_status", "edition_status"):
         if record.get(key):
             result[key] = record[key]
     related = record.get("related_source_material", [])
     if related:
         result["related_source_material"] = related
+    return result
+
+
+def load_narrative_readings(known_ids):
+    annotations, documents = {}, []
+    for path in sorted((DATA / "narrative-readings").glob("*.json")):
+        document = read_json(path)
+        if document.get("word_by_word_complete") is not False:
+            raise ValueError("Narrative notes must not imply exhaustive word analysis")
+        if not (ROOT / document["note_path"]).is_file():
+            raise ValueError("Narrative reading note is missing")
+        documents.append(document)
+        for passage in document["passages"]:
+            identifier = passage["id"]
+            if identifier not in known_ids or identifier in annotations:
+                raise ValueError("Absent or duplicate narrative passage: " + identifier)
+            annotations[identifier] = {**passage, "work_id": document["work_id"],
+                "status": document["status"], "word_by_word_complete": False,
+                "independently_reviewed": document["independently_reviewed"],
+                "source_refs": document["source_refs"], "note_path": document["note_path"]}
+    return annotations, documents
+
+
+def build_study_progress(works, readings):
+    scope = read_json(DATA / "study-scope.json")
+    membership = read_json(DATA / scope["muktika_membership_file"].split("/")[-1])
+    by_id = {work["id"]: work for work in works}
+    def status(work_id):
+        work = by_id[work_id]
+        return {"work_id": work_id, "title": work.get("title_iast", work["title"]),
+                "source_acquired": bool(work["source_ids"]),
+                "structured_passages": work["structured_passages"],
+                "first_pass_passages": work["first_pass_passages"],
+                "narrative_passages": work["narrative_passages"],
+                "source_ids": work["source_ids"],
+                "identity_notes": work.get("identity_notes", [])}
+    entries = [{**entry, **status(entry["work_id"])} for entry in membership["entries"]]
+    active = [work for work in works if work["family"] in scope["active_families"]]
+    veda_rows = []
+    for veda in scope["four_vedas"]:
+        matching = [work for work in active if veda in work.get("veda_association", [])]
+        veda_rows.append({"veda": veda, "catalogued_works": len(matching),
+                          "acquired_works": sum(bool(work["source_ids"]) for work in matching),
+                          "structured_works": sum(bool(work["structured_passages"]) for work in matching),
+                          "structured_passages": sum(work["structured_passages"] for work in matching),
+                          "first_pass_passages": sum(work["first_pass_passages"] for work in matching)})
+    result = {"schema_version": 1, "as_of": scope["as_of"], "directive": scope["directive"],
+              "completion_requirements": scope["completion_requirements"],
+              "scope_limits": scope["scope_limits"], "veda_coverage": veda_rows,
+              "minimum_samhita_witnesses": [status(key) for key in scope["minimum_samhita_witnesses"]],
+              "principal_upanishads": [status(key) for key in scope["principal_upanishad_selection"]],
+              "upanishads_108": entries,
+              "upanishads_108_counts": {"listed": len(entries),
+                 "with_acquired_source": sum(row["source_acquired"] for row in entries),
+                 "with_structured_passages": sum(bool(row["structured_passages"]) for row in entries),
+                 "with_project_first_pass": sum(bool(row["first_pass_passages"]) for row in entries),
+                 "with_narrative_notes": sum(bool(row["narrative_passages"]) for row in entries)},
+              "active_work_ids": [work["id"] for work in active],
+              "deferred_work_ids": [work["id"] for work in works if work not in active],
+              "independent_review_count": sum(row.get("status") == "independently_reviewed"
+                                              and bool(row.get("reviewer")) for row in readings.values()),
+              "note": "Counts refer to selected digital witnesses and different source units. They are not a claim of finishing the Vedas, all Upanishads, or every recension. Traditional Muktika affiliations and historical school assignments remain separate."}
+    write_json(DATA / "study-progress.json", result)
+    lines = ["# Vedas and Upaniṣads: coverage register", "", f"As of {scope['as_of']}. Generated from the named scope and actual source records.", "",
+             "The current priority is thorough Vedic and Upaniṣadic study before expanding into later Hindu literature. Source capture, structured passages, narrative interpretation and exhaustive word analysis are separate milestones.", "",
+             "## Representative Saṃhitā witnesses", "",
+             "| Witness | Source captured | Structured source units | First-pass passages |",
+             "|---|---:|---:|---:|"]
+    for row in result["minimum_samhita_witnesses"]:
+        lines.append(f"| {row['title']} | {'Yes' if row['source_acquired'] else 'No'} | {row['structured_passages']:,} | {row['first_pass_passages']} |")
+    lines.extend(["", "These five witnesses cover four Vedic traditions and the two Yajurveda branches. They do not exhaust every recension, chant tradition or associated text.", "",
+                  "## The 108-member Muktikā register", "",
+                  "The names and traditional affiliations follow the declared register in `data/upanishad-scope-108.json`. Capture can be partial, mixed with commentary or based on an unverified community transcription. Exact witness limitations remain in the source register.", "",
+                  "| No. | Named member | Traditional Veda | Source captured | Structured units | Word-study passages | Narrative passages |",
+                  "|---:|---|---|---:|---:|---:|---:|"])
+    for row in entries:
+        lines.append(f"| {row['muktika_no']} | {row['title']} | {row['traditional_veda']} | {'Yes' if row['source_acquired'] else 'No'} | {row['structured_passages']:,} | {row['first_pass_passages']} | {row['narrative_passages']} |")
+    lines.extend(["", "## Identity qualifications", ""])
+    for row in entries:
+        for note in row["identity_notes"]:
+            lines.append(f"- **{row['muktika_no']}. {row['title']}:** {note}")
+    lines.extend(["", "## Thorough completion", ""])
+    lines.extend(f"- {item}" for item in scope["completion_requirements"])
+    lines.extend(["", "The live offline reader has a filterable coverage view. A source capture does not automatically change reading or independent-review status.", ""])
+    (ROOT / "docs/study-coverage.md").write_text("\n".join(lines), encoding="utf-8")
     return result
 
 
@@ -228,7 +320,7 @@ def main():
     katha_importer = ROOT / "scripts/import_gretil.py"
     if katha_importer.exists():
         runpy.run_path(str(katha_importer), run_name="__main__")
-    for name in ("import_prose.py", "import_additional.py"):
+    for name in ("import_prose.py", "import_additional.py", "import_vedic_prose.py", "import_samhitas.py", "import_upanishads.py"):
         importer = ROOT / "scripts" / name
         if importer.exists():
             runpy.run_path(str(importer), run_name="__main__")
@@ -239,10 +331,12 @@ def main():
     if len(ids) != len(records):
         raise ValueError("Duplicate normalized passage IDs")
     readings, hymn_readings = load_readings(ids)
+    narrative_readings, narrative_documents = load_narrative_readings(ids)
     by_work = Counter(r["work_id"] for r in records)
     passage_work = {r["id"]: r["work_id"] for r in records}
     read_counts = Counter(passage_work[key]
                           for key, value in readings.items() if value.get("translation"))
+    narrative_counts = Counter(passage_work[key] for key in narrative_readings)
     acquired = defaultdict(list)
     for source in sources:
         work_id = config["source_to_work"].get(source["id"])
@@ -254,10 +348,13 @@ def main():
         work["source_ids"] = acquired.get(work["id"], [])
         work["structured_passages"] = by_work[work["id"]]
         work["first_pass_passages"] = read_counts[work["id"]]
+        work["narrative_passages"] = narrative_counts[work["id"]]
         work["availability"] = ("structured" if by_work[work["id"]]
                                 else "acquired, segmentation pending" if acquired.get(work["id"])
                                 else "catalogued")
-        work["reading_status"] = "in progress" if read_counts[work["id"]] else "unstarted"
+        work["reading_status"] = ("in progress" if read_counts[work["id"]]
+                                  else "narrative first pass, word analysis pending" if narrative_counts[work["id"]]
+                                  else "unstarted")
         works.append(work)
     independent = sum(1 for r in readings.values()
                       if r.get("status") == "independently_reviewed" and r.get("reviewer"))
@@ -265,6 +362,7 @@ def main():
                 "catalogued_works": len(works), "acquired_work_records": len(acquired),
                 "structured_passages": len(records),
                 "first_pass_passages": sum(read_counts.values()),
+                "narrative_passages": len(narrative_readings),
                 "word_annotations": sum(len(r.get("words", [])) for r in readings.values()),
                 "source_padapatha_units_annotated": sum(r.get("source_pada_unit_count", 0) for r in readings.values()),
                 "independently_reviewed_passages": independent,
@@ -275,6 +373,7 @@ def main():
                 "unit_note": "Sanskrit verses, prose divisions, and pedagogical word units are different units. First-pass analysis is provisional, and acquired does not mean read."}
     write_json(DATA / "progress.json", progress)
     write_json(DATA / "collection-index.json", {"schema_version": 1, "works": works})
+    study = build_study_progress(works, readings)
     graph = build_graph(works, readings, records, sources)
     write_json(DATA / "knowledge-graph.json", graph)
     read_ids = set(readings)
@@ -287,10 +386,12 @@ def main():
         "hymn_open_questions": [{"id": h["id"], "questions": h.get("open_questions", [])}
                                 for h in hymn_readings if h.get("open_questions")],
         "note": "Continue sequentially while keeping unresolved earlier questions visible. This checkpoint does not certify mastery."})
+    source_lookup = {s["id"]: s for s in sources}
     bundle = {"meta": {"date": config["as_of"], "scope_note": config["scope_note"]},
               "works": works, "sources": sources, "progress": progress,
-              "readings": readings, "passages": [browser_passage(r) for r in records],
-              "graph": graph}
+              "readings": readings, "narrative_readings": narrative_readings,
+              "passages": [browser_passage(r, source_lookup) for r in records],
+              "graph": graph, "study": study}
     template = (ROOT / "web/template.html").read_text(encoding="utf-8")
     encoded = json.dumps(bundle, ensure_ascii=False, separators=(",", ":"))
     encoded = encoded.replace("&", "\\u0026").replace("<", "\\u003c").replace(">", "\\u003e")
@@ -306,6 +407,7 @@ def main():
                f"- Structured passage records: {len(records):,}.\n"
                f"- Ṛgveda: {audit['counts']['verses']:,} stanza IDs, {audit['counts']['hymns']:,} hymns, two preserved editions.\n"
                f"- First-pass passages with project renderings: {sum(read_counts.values())}.\n"
+               f"- Separate provisional narrative passage studies: {len(narrative_readings)}. These do not count as exhaustive word analysis.\n"
                f"- Pedagogical word-analysis entries: {progress['word_annotations']}.\n"
                f"- Independently reviewed passages: {independent}.\n"
                f"- Next received-order passage: `{next_rv}`.\n\n"

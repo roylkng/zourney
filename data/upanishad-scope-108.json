@@ -1,0 +1,1134 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "scope": "An explicit108-member traditional reading list. This is not an assertion that all Upanishads number108, nor that all entries share an antiquity or one Vedic school history.",
+  "sources": [
+    {
+      "source_id": "wikisource-muktika",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+      "local_path": "corpus/vendor/wikisource/muktika-333651.json",
+      "sha256": "7a1ad4c1f5ddaf4f0f4e012be05a8b522aae1be4b39cd490ad9bdd5746d274a2",
+      "description": "Primary Sanskrit community transcription, pinned revision. Underlying printed edition has not been established."
+    },
+    {
+      "url": "https://theosophylib.com/kna/muktika-upanishad/",
+      "description": "K. Narayanaswami Aiyer, Thirty Minor Upanishads,1914. Translation used to cross-check the sequential enumeration, especially Advayataraka."
+    }
+  ],
+  "traditional_veda_counts": {
+    "Rigveda": 10,
+    "Shukla Yajurveda": 19,
+    "Krishna Yajurveda": 32,
+    "Samaveda": 16,
+    "Atharvaveda": 31
+  },
+  "editorial_note": "Names are editorial expansions of the abbreviated Sanskrit list. Uncertain source identities, combined purva/uttara divisions and source transcription defects remain explicit. Traditional Veda assignments are recorded as claims of Muktika, not independent historical dates or containment relations.",
+  "entries": [
+    {
+      "muktika_no": 1,
+      "work_id": "isa-upanishad",
+      "title_iast": "Īśa Upaniṣad",
+      "title_deva": "ईशावास्य",
+      "traditional_veda": "Shukla Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 2,
+      "work_id": "kena-upanishad",
+      "title_iast": "Kena Upaniṣad",
+      "title_deva": "केन",
+      "traditional_veda": "Samaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 3,
+      "work_id": "katha-upanishad",
+      "title_iast": "Kaṭha Upaniṣad",
+      "title_deva": "कठ",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 4,
+      "work_id": "prasna-upanishad",
+      "title_iast": "Praśna Upaniṣad",
+      "title_deva": "प्रश्न",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 5,
+      "work_id": "mundaka-upanishad",
+      "title_iast": "Muṇḍaka Upaniṣad",
+      "title_deva": "मुण्डक",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 6,
+      "work_id": "mandukya-upanishad",
+      "title_iast": "Māṇḍūkya Upaniṣad",
+      "title_deva": "माण्डूक्य",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 7,
+      "work_id": "taittiriya-upanishad",
+      "title_iast": "Taittirīya Upaniṣad",
+      "title_deva": "तैत्तिरीय",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 8,
+      "work_id": "aitareya-upanishad",
+      "title_iast": "Aitareya Upaniṣad",
+      "title_deva": "ऐतरेय",
+      "traditional_veda": "Rigveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 9,
+      "work_id": "chandogya-upanishad",
+      "title_iast": "Chāndogya Upaniṣad",
+      "title_deva": "छान्दोग्य",
+      "traditional_veda": "Samaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 10,
+      "work_id": "brihadaranyaka-upanishad",
+      "title_iast": "Bṛhadāraṇyaka Upaniṣad",
+      "title_deva": "बृहदारण्यक",
+      "traditional_veda": "Shukla Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 11,
+      "work_id": "brahma-upanishad",
+      "title_iast": "Brahma Upaniṣad",
+      "title_deva": "ब्रह्म",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 12,
+      "work_id": "kaivalya-upanishad",
+      "title_iast": "Kaivalya Upaniṣad",
+      "title_deva": "कैवल्य",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 13,
+      "work_id": "jabala-upanishad",
+      "title_iast": "Jābāla Upaniṣad",
+      "title_deva": "जाबाल",
+      "traditional_veda": "Shukla Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 14,
+      "work_id": "svetasvatara-upanishad",
+      "title_iast": "Śvetāśvatara Upaniṣad",
+      "title_deva": "श्वेताश्वतर",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 15,
+      "work_id": "hamsa-upanishad",
+      "title_iast": "Haṃsa Upaniṣad",
+      "title_deva": "हंस",
+      "traditional_veda": "Shukla Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 16,
+      "work_id": "aruneya-upanishad",
+      "title_iast": "Āruṇeya Upaniṣad",
+      "title_deva": "आरुणेय",
+      "traditional_veda": "Samaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 17,
+      "work_id": "garbha-upanishad",
+      "title_iast": "Garbha Upaniṣad",
+      "title_deva": "गर्भ",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 18,
+      "work_id": "narayana-upanishad",
+      "title_iast": "Nārāyaṇa Upaniṣad",
+      "title_deva": "नारायण",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 19,
+      "work_id": "paramahamsa-upanishad",
+      "title_iast": "Paramahaṃsa Upaniṣad",
+      "title_deva": "परमहंस",
+      "traditional_veda": "Shukla Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 20,
+      "work_id": "amrtabindu-upanishad",
+      "title_iast": "Amṛtabindu Upaniṣad",
+      "title_deva": "अमृतबिन्दु",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 21,
+      "work_id": "amrtanada-upanishad",
+      "title_iast": "Amṛtanāda Upaniṣad",
+      "title_deva": "अमृतनाद",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 22,
+      "work_id": "atharvasiras-upanishad",
+      "title_iast": "Atharvaśiras Upaniṣad",
+      "title_deva": "अथर्वशिरस्",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 23,
+      "work_id": "atharvasikha-upanishad",
+      "title_iast": "Atharvaśikhā Upaniṣad",
+      "title_deva": "अथर्वशिखा",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 24,
+      "work_id": "maitri-upanishad",
+      "title_iast": "Maitrāyaṇī Upaniṣad",
+      "title_deva": "मैत्रायणी",
+      "traditional_veda": "Samaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": [
+        "Muktika assigns this name to Samaveda. The principal Maitri/Maitrayaniya witness is associated with Krishna Yajurveda in other source traditions. Do not overwrite either attribution or equate affiliation with textual containment."
+      ]
+    },
+    {
+      "muktika_no": 25,
+      "work_id": "kausitaki-upanishad",
+      "title_iast": "Kauṣītaki Upaniṣad",
+      "title_deva": "कौषीतकि",
+      "traditional_veda": "Rigveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 26,
+      "work_id": "brhajjabala-upanishad",
+      "title_iast": "Bṛhajjābāla Upaniṣad",
+      "title_deva": "बृहज्जाबाल",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 27,
+      "work_id": "nrsimhatapani-upanishad",
+      "title_iast": "Nṛsiṃhatāpanī Upaniṣad",
+      "title_deva": "नृसिंहतापनी",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": [
+        "Treat purva and uttara parts as one Muktika list membership. A witness of only one part is partial coverage."
+      ]
+    },
+    {
+      "muktika_no": 28,
+      "work_id": "kalagnirudra-upanishad",
+      "title_iast": "Kālāgnirudra Upaniṣad",
+      "title_deva": "कालाग्निरुद्र",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 29,
+      "work_id": "maitreyi-upanishad",
+      "title_iast": "Maitreyī Upaniṣad",
+      "title_deva": "मैत्रेयी",
+      "traditional_veda": "Samaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 30,
+      "work_id": "subala-upanishad",
+      "title_iast": "Subāla Upaniṣad",
+      "title_deva": "सुबाल",
+      "traditional_veda": "Shukla Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 31,
+      "work_id": "ksurika-upanishad",
+      "title_iast": "Kṣurikā Upaniṣad",
+      "title_deva": "क्षुरिका",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 32,
+      "work_id": "mantrika-upanishad",
+      "title_iast": "Mantrikā Upaniṣad",
+      "title_deva": "मन्त्रिका",
+      "traditional_veda": "Shukla Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 33,
+      "work_id": "sarvasara-upanishad",
+      "title_iast": "Sarvasāra Upaniṣad",
+      "title_deva": "सर्वसार",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 34,
+      "work_id": "niralamba-upanishad",
+      "title_iast": "Nirālamba Upaniṣad",
+      "title_deva": "निरालम्ब",
+      "traditional_veda": "Shukla Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 35,
+      "work_id": "sukarahasya-upanishad",
+      "title_iast": "Śukarahasya Upaniṣad",
+      "title_deva": "शुकरहस्य",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 36,
+      "work_id": "vajrasucika-upanishad",
+      "title_iast": "Vajrasūcikā Upaniṣad",
+      "title_deva": "वज्रसूचिका",
+      "traditional_veda": "Samaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 37,
+      "work_id": "tejobindu-upanishad",
+      "title_iast": "Tejobindu Upaniṣad",
+      "title_deva": "तेजोबिन्दु",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 38,
+      "work_id": "nadabindu-upanishad",
+      "title_iast": "Nādabindu Upaniṣad",
+      "title_deva": "नादबिन्दु",
+      "traditional_veda": "Rigveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 39,
+      "work_id": "dhyanabindu-upanishad",
+      "title_iast": "Dhyānabindu Upaniṣad",
+      "title_deva": "ध्यानबिन्दु",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 40,
+      "work_id": "brahmavidya-upanishad",
+      "title_iast": "Brahmavidyā Upaniṣad",
+      "title_deva": "ब्रह्मविद्या",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 41,
+      "work_id": "yogatattva-upanishad",
+      "title_iast": "Yogatattva Upaniṣad",
+      "title_deva": "योगतत्त्व",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 42,
+      "work_id": "atmabodha-upanishad",
+      "title_iast": "Ātmabodha Upaniṣad",
+      "title_deva": "आत्मबोध",
+      "traditional_veda": "Rigveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 43,
+      "work_id": "naradaparivrajaka-upanishad",
+      "title_iast": "Nāradaparivrājaka Upaniṣad",
+      "title_deva": "नारदपरिव्राजक",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 44,
+      "work_id": "trisikhibrahmana-upanishad",
+      "title_iast": "Triśikhi-brāhmaṇa Upaniṣad",
+      "title_deva": "त्रिशिखिब्राह्मण",
+      "traditional_veda": "Shukla Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 45,
+      "work_id": "sita-upanishad",
+      "title_iast": "Sītā Upaniṣad",
+      "title_deva": "सीता",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 46,
+      "work_id": "yogacudamani-upanishad",
+      "title_iast": "Yogacūḍāmaṇi Upaniṣad",
+      "title_deva": "योगचूडामणि",
+      "traditional_veda": "Samaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 47,
+      "work_id": "nirvana-upanishad",
+      "title_iast": "Nirvāṇa Upaniṣad",
+      "title_deva": "निर्वाण",
+      "traditional_veda": "Rigveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 48,
+      "work_id": "mandalabrahmana-upanishad",
+      "title_iast": "Maṇḍala-brāhmaṇa Upaniṣad",
+      "title_deva": "मण्डलब्राह्मण",
+      "traditional_veda": "Shukla Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 49,
+      "work_id": "daksinamurti-upanishad",
+      "title_iast": "Dakṣiṇāmūrti Upaniṣad",
+      "title_deva": "दक्षिणामूर्ति",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 50,
+      "work_id": "sarabha-upanishad",
+      "title_iast": "Śarabha Upaniṣad",
+      "title_deva": "शरभ",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 51,
+      "work_id": "skanda-upanishad",
+      "title_iast": "Skanda Upaniṣad",
+      "title_deva": "स्कन्द",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 52,
+      "work_id": "tripadvibhuti-mahanarayana-upanishad",
+      "title_iast": "Tripādvibhūti-mahānārāyaṇa Upaniṣad",
+      "title_deva": "त्रिपाद्विभूतिमहानारायण",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": [
+        "Expanded title identifies Tripadvibhuti-Mahanarayana. Do not conflate this with the Mahanarayana material in Taittiriya Aranyaka, which has a separate textual history."
+      ]
+    },
+    {
+      "muktika_no": 53,
+      "work_id": "advayataraka-upanishad",
+      "title_iast": "Advayatāraka Upaniṣad",
+      "title_deva": "अद्वयतारक",
+      "traditional_veda": "Shukla Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": [
+        "The pinned Wikisource Muktika verse-list transcription omits the name between Mahanarayana and Ramarahasya. The same witness includes advayataraka in its Shukla-Yajurveda group, and the 1914 Aiyer translation explicitly includes it in sequence. Membership and order here are an editorial reconciliation, not a silent correction of the raw Sanskrit."
+      ]
+    },
+    {
+      "muktika_no": 54,
+      "work_id": "ramarahasya-upanishad",
+      "title_iast": "Rāmarahasya Upaniṣad",
+      "title_deva": "रामरहस्य",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 55,
+      "work_id": "ramatapani-upanishad",
+      "title_iast": "Rāmatāpanī Upaniṣad",
+      "title_deva": "रामतापनी",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": [
+        "Track purva and uttara divisions separately when supplied. A first-part-only witness cannot complete this membership."
+      ]
+    },
+    {
+      "muktika_no": 56,
+      "work_id": "vasudeva-upanishad",
+      "title_iast": "Vāsudeva Upaniṣad",
+      "title_deva": "वासुदेव",
+      "traditional_veda": "Samaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 57,
+      "work_id": "mudgala-upanishad",
+      "title_iast": "Mudgala Upaniṣad",
+      "title_deva": "मुद्गल",
+      "traditional_veda": "Rigveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 58,
+      "work_id": "sandilya-upanishad",
+      "title_iast": "Śāṇḍilya Upaniṣad",
+      "title_deva": "शाण्डिल्य",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 59,
+      "work_id": "paingala-upanishad",
+      "title_iast": "Paiṅgala Upaniṣad",
+      "title_deva": "पैङ्गल",
+      "traditional_veda": "Shukla Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 60,
+      "work_id": "bhiksuka-upanishad",
+      "title_iast": "Bhikṣuka Upaniṣad",
+      "title_deva": "भिक्षुक",
+      "traditional_veda": "Shukla Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 61,
+      "work_id": "mahat-upanishad",
+      "title_iast": "Mahat Upaniṣad",
+      "title_deva": "महत्",
+      "traditional_veda": "Samaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": [
+        "Mahat and Sariraka are separate list entries. Some prose translations run their names together."
+      ]
+    },
+    {
+      "muktika_no": 62,
+      "work_id": "sariraka-upanishad",
+      "title_iast": "Śārīraka Upaniṣad",
+      "title_deva": "शारीरक",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 63,
+      "work_id": "yogasikha-upanishad",
+      "title_iast": "Yogaśikhā Upaniṣad",
+      "title_deva": "योगशिखा",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 64,
+      "work_id": "turiyatitavadhuta-upanishad",
+      "title_iast": "Turīyātītāvadhūta Upaniṣad",
+      "title_deva": "तुरीयातीतावधूत",
+      "traditional_veda": "Shukla Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": [
+        "The short list has turiyatita. Expanded title Turiyatitavadhuta needs witness-level identity checking."
+      ]
+    },
+    {
+      "muktika_no": 65,
+      "work_id": "sannyasa-upanishad",
+      "title_iast": "Saṃnyāsa Upaniṣad",
+      "title_deva": "संन्यास",
+      "traditional_veda": "Samaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 66,
+      "work_id": "paramahamsaparivrajaka-upanishad",
+      "title_iast": "Paramahaṃsaparivrājaka Upaniṣad",
+      "title_deva": "परमहंसपरिव्राजक",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 67,
+      "work_id": "aksamalika-upanishad",
+      "title_iast": "Akṣamālikā Upaniṣad",
+      "title_deva": "अक्षमालिका",
+      "traditional_veda": "Rigveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 68,
+      "work_id": "avyakta-upanishad",
+      "title_iast": "Avyakta Upaniṣad",
+      "title_deva": "अव्यक्त",
+      "traditional_veda": "Samaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 69,
+      "work_id": "ekaksara-upanishad",
+      "title_iast": "Ekākṣara Upaniṣad",
+      "title_deva": "एकाक्षर",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 70,
+      "work_id": "annapurna-upanishad",
+      "title_iast": "Annapūrṇā Upaniṣad",
+      "title_deva": "अन्नपूर्णा",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 71,
+      "work_id": "surya-upanishad",
+      "title_iast": "Sūrya Upaniṣad",
+      "title_deva": "सूर्य",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 72,
+      "work_id": "aksi-upanishad",
+      "title_iast": "Akṣi Upaniṣad",
+      "title_deva": "अक्षि",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 73,
+      "work_id": "adhyatma-upanishad",
+      "title_iast": "Adhyātma Upaniṣad",
+      "title_deva": "अध्यात्म",
+      "traditional_veda": "Shukla Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 74,
+      "work_id": "kundika-upanishad",
+      "title_iast": "Kuṇḍikā Upaniṣad",
+      "title_deva": "कुण्डिका",
+      "traditional_veda": "Samaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 75,
+      "work_id": "savitri-upanishad",
+      "title_iast": "Sāvitrī Upaniṣad",
+      "title_deva": "सावित्री",
+      "traditional_veda": "Samaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 76,
+      "work_id": "atma-upanishad",
+      "title_iast": "Ātmā Upaniṣad",
+      "title_deva": "आत्मा",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 77,
+      "work_id": "pasupatabrahma-upanishad",
+      "title_iast": "Pāśupatabrahma Upaniṣad",
+      "title_deva": "पाशुपतब्रह्म",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 78,
+      "work_id": "parabrahma-upanishad",
+      "title_iast": "Parabrahma Upaniṣad",
+      "title_deva": "परब्रह्म",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 79,
+      "work_id": "avadhuta-upanishad",
+      "title_iast": "Avadhūta Upaniṣad",
+      "title_deva": "अवधूत",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 80,
+      "work_id": "tripuratapini-upanishad",
+      "title_iast": "Tripurātāpinī Upaniṣad",
+      "title_deva": "त्रिपुरातापिनी",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 81,
+      "work_id": "devi-upanishad",
+      "title_iast": "Devī Upaniṣad",
+      "title_deva": "देवी",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 82,
+      "work_id": "tripura-upanishad",
+      "title_iast": "Tripurā Upaniṣad",
+      "title_deva": "त्रिपुरा",
+      "traditional_veda": "Rigveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 83,
+      "work_id": "katharudra-upanishad",
+      "title_iast": "Kaṭharudra Upaniṣad",
+      "title_deva": "कठरुद्र",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": [
+        "The short list says Katha. This later Katharudra membership must remain separate from the principal Katha at number3."
+      ]
+    },
+    {
+      "muktika_no": 84,
+      "work_id": "bhavana-upanishad",
+      "title_iast": "Bhāvanā Upaniṣad",
+      "title_deva": "भावना",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 85,
+      "work_id": "rudrahrdaya-upanishad",
+      "title_iast": "Rudrahṛdaya Upaniṣad",
+      "title_deva": "रुद्रहृदय",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 86,
+      "work_id": "yogakundalini-upanishad",
+      "title_iast": "Yogakuṇḍalinī Upaniṣad",
+      "title_deva": "योगकुण्डलिनी",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 87,
+      "work_id": "bhasmajabala-upanishad",
+      "title_iast": "Bhasmajābāla Upaniṣad",
+      "title_deva": "भस्मजाबाल",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": [
+        "The verse list abbreviates this to bhasma. The pinned Veda-group transcription has brahmajabala. Record the variant and check named editions rather than silently rewriting it."
+      ]
+    },
+    {
+      "muktika_no": 88,
+      "work_id": "rudraksajabala-upanishad",
+      "title_iast": "Rudrākṣajābāla Upaniṣad",
+      "title_deva": "रुद्राक्षजाबाल",
+      "traditional_veda": "Samaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 89,
+      "work_id": "ganapati-upanishad",
+      "title_iast": "Gaṇapati Upaniṣad",
+      "title_deva": "गणपति",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 90,
+      "work_id": "darsana-upanishad",
+      "title_iast": "Darśana Upaniṣad",
+      "title_deva": "दर्शन",
+      "traditional_veda": "Samaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 91,
+      "work_id": "tarasara-upanishad",
+      "title_iast": "Tārasāra Upaniṣad",
+      "title_deva": "तारसार",
+      "traditional_veda": "Shukla Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 92,
+      "work_id": "mahavakya-upanishad",
+      "title_iast": "Mahāvākya Upaniṣad",
+      "title_deva": "महावाक्य",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 93,
+      "work_id": "pancabrahma-upanishad",
+      "title_iast": "Pañcabrahma Upaniṣad",
+      "title_deva": "पञ्चब्रह्म",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 94,
+      "work_id": "pranagnihotra-upanishad",
+      "title_iast": "Prāṇāgnihotra Upaniṣad",
+      "title_deva": "प्राणाग्निहोत्र",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 95,
+      "work_id": "gopalatapani-upanishad",
+      "title_iast": "Gopālatāpanī Upaniṣad",
+      "title_deva": "गोपालतापनी",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": [
+        "Track Gopala purva and uttara Tapani parts, rather than treating a single part as the whole membership."
+      ]
+    },
+    {
+      "muktika_no": 96,
+      "work_id": "krsna-upanishad",
+      "title_iast": "Kṛṣṇa Upaniṣad",
+      "title_deva": "कृष्ण",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 97,
+      "work_id": "yajnavalkya-upanishad",
+      "title_iast": "Yājñavalkya Upaniṣad",
+      "title_deva": "याज्ञवल्क्य",
+      "traditional_veda": "Shukla Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 98,
+      "work_id": "varaha-upanishad",
+      "title_iast": "Varāha Upaniṣad",
+      "title_deva": "वराह",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 99,
+      "work_id": "satyayani-upanishad",
+      "title_iast": "Śāṭyāyanī Upaniṣad",
+      "title_deva": "शाट्यायनी",
+      "traditional_veda": "Shukla Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": [
+        "The primary list explicitly has Satyayani before Hayagriva. The community index with Hayagriva repeated at99 and100 is not adopted."
+      ]
+    },
+    {
+      "muktika_no": 100,
+      "work_id": "hayagriva-upanishad",
+      "title_iast": "Hayagrīva Upaniṣad",
+      "title_deva": "हयग्रीव",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 101,
+      "work_id": "dattatreya-upanishad",
+      "title_iast": "Dattātreya Upaniṣad",
+      "title_deva": "दत्तात्रेय",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 102,
+      "work_id": "garuda-upanishad",
+      "title_iast": "Gāruḍa Upaniṣad",
+      "title_deva": "गारुड",
+      "traditional_veda": "Atharvaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 103,
+      "work_id": "kalisantarana-upanishad",
+      "title_iast": "Kalisantaraṇa Upaniṣad",
+      "title_deva": "कलिसन्तरण",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 104,
+      "work_id": "jabali-upanishad",
+      "title_iast": "Jābāli Upaniṣad",
+      "title_deva": "जाबालि",
+      "traditional_veda": "Samaveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": [
+        "Jabali is distinct from Jabala at13 and the several Jabala compounds."
+      ]
+    },
+    {
+      "muktika_no": 105,
+      "work_id": "saubhagyalaksmi-upanishad",
+      "title_iast": "Saubhāgyalakṣmī Upaniṣad",
+      "title_deva": "सौभाग्यलक्ष्मी",
+      "traditional_veda": "Rigveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 106,
+      "work_id": "sarasvatirahasya-upanishad",
+      "title_iast": "Sarasvatīrahasya Upaniṣad",
+      "title_deva": "सरस्वतीरहस्य",
+      "traditional_veda": "Krishna Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 107,
+      "work_id": "bahvrca-upanishad",
+      "title_iast": "Bahvṛca Upaniṣad",
+      "title_deva": "बह्वृच",
+      "traditional_veda": "Rigveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": []
+    },
+    {
+      "muktika_no": 108,
+      "work_id": "muktika-upanishad",
+      "title_iast": "Muktikā Upaniṣad",
+      "title_deva": "मुक्तिका",
+      "traditional_veda": "Shukla Yajurveda",
+      "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
+      "status": "catalogued",
+      "identity_notes": [
+        "The list includes its own source text. This does not establish108 as the total number of all surviving Upanishads."
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "scope_note": "An initial expandable map of 50 named works or recension records, not a complete Hindu canon. Embedded sections and larger works intentionally overlap. Catalogued means identified from references, not downloaded, read, translated or mastered. Historical dating is approximate and distinct from traditional sacred status. Relationship edges distinguish textual containment from school affiliation and parallel recensions.",
+  "scope_note": "Expandable map focused first on Vedic Samhitas, Brahmanas, Aranyakas and Upanishads. Includes all108 named Muktika-list members plus additional textual witnesses. Embedded works and recensions overlap. Catalogue membership is not acquisition, reading or an absolute dating claim.",
   "works": [
     {
       "id": "rigveda-samhita-sakala",
@@ -728,6 +728,12 @@
           "target_id": "shatapatha-brahmana-kanva",
           "source_url": "https://vedicheritage.gov.in/upanishads/brihadaranyakopanishad/",
           "note": "Kanva recension-specific containment. Do not reuse Madhyandina locators automatically."
+        },
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 10 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
         }
       ],
       "sources": [
@@ -739,7 +745,10 @@
           "url": "https://sites.utexas.edu/sanskrit/resources/early-upanisads-olivelle-edition/",
           "label": "University of Texas, Olivelle early Upanishads edition"
         }
-      ]
+      ],
+      "muktika_no": 10,
+      "muktika_traditional_veda": "Shukla Yajurveda",
+      "identity_notes": []
     },
     {
       "id": "chandogya-upanishad",
@@ -762,6 +771,12 @@
           "target_id": "chandogya-brahmana",
           "source_url": "https://vedicheritage.gov.in/brahmanas/chandogyopanishad-brahmana/",
           "note": "Chapters 3 to 10 of the larger Chandogya Brahmana."
+        },
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 9 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
         }
       ],
       "sources": [
@@ -773,7 +788,10 @@
           "url": "https://sites.utexas.edu/sanskrit/resources/early-upanisads-olivelle-edition/",
           "label": "University of Texas, Olivelle early Upanishads edition"
         }
-      ]
+      ],
+      "muktika_no": 9,
+      "muktika_traditional_veda": "Samaveda",
+      "identity_notes": []
     },
     {
       "id": "taittiriya-upanishad",
@@ -796,6 +814,12 @@
           "target_id": "taittiriya-aranyaka",
           "source_url": "https://vedicheritage.gov.in/aranyakas/taittiriya-aranyaka/",
           "note": "Chapters 7 to 9 of the Taittiriya Aranyaka."
+        },
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 7 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
         }
       ],
       "sources": [
@@ -811,7 +835,10 @@
           "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_taittirIyopaniSad-zaMkarabhASya.xml",
           "label": "Acquired GRETIL witness: Taittirīya-Upaniṣad with Śaṃkarabhāṣya"
         }
-      ]
+      ],
+      "muktika_no": 7,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
     },
     {
       "id": "aitareya-upanishad",
@@ -834,6 +861,12 @@
           "target_id": "aitareya-aranyaka",
           "source_url": "https://vedicheritage.gov.in/aranyakas/aitareyaranyaka/",
           "note": "Aitareya Aranyaka 2.4 to 2.6."
+        },
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 8 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
         }
       ],
       "sources": [
@@ -849,7 +882,10 @@
           "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_aitareyopaniSad-comm.xml",
           "label": "Acquired GRETIL witness: Aitareyopaniṣad with the commentary ascribed to Śaṃkara"
         }
-      ]
+      ],
+      "muktika_no": 8,
+      "muktika_traditional_veda": "Rigveda",
+      "identity_notes": []
     },
     {
       "id": "kausitaki-upanishad",
@@ -872,6 +908,12 @@
           "target_id": "sankhayana-aranyaka",
           "source_url": "https://vedicheritage.gov.in/aranyakas/sankhyayana-aranyaka/",
           "note": "Chapters 3 to 6 of the Shankhayana Aranyaka."
+        },
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 25 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
         }
       ],
       "sources": [
@@ -883,7 +925,10 @@
           "url": "https://sites.utexas.edu/sanskrit/resources/early-upanisads-olivelle-edition/",
           "label": "University of Texas, Olivelle early Upanishads edition"
         }
-      ]
+      ],
+      "muktika_no": 25,
+      "muktika_traditional_veda": "Rigveda",
+      "identity_notes": []
     },
     {
       "id": "kena-upanishad",
@@ -906,6 +951,12 @@
           "target_id": "jaiminiya-upanishad-brahmana",
           "source_url": "https://www.ms.uky.edu/~sohum/sanskrit/vedica.pdf",
           "note": "Kena is contained in the Jaiminiya Upanishad Brahmana. Passage mapping requires edition selection."
+        },
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 2 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
         }
       ],
       "sources": [
@@ -921,7 +972,10 @@
           "url": "https://www.ms.uky.edu/~sohum/sanskrit/vedica.pdf",
           "label": "Stephanie Jamison and Michael Witzel, Vedic Hinduism, 1992"
         }
-      ]
+      ],
+      "muktika_no": 2,
+      "muktika_traditional_veda": "Samaveda",
+      "identity_notes": []
     },
     {
       "id": "isa-upanishad",
@@ -950,6 +1004,12 @@
           "target_id": "vajasaneyi-samhita-kanva",
           "source_url": "https://vedicheritage.gov.in/Upanishads/",
           "note": "Chapter 40. Preserve recension-specific readings and verse order."
+        },
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 1 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
         }
       ],
       "sources": [
@@ -969,7 +1029,10 @@
           "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm.xml",
           "label": "Acquired GRETIL witness: Īśopaniṣad (or Īśāvāsyopaniṣad), Kāṇva recension with the commentary ascribed to Śaṃkara"
         }
-      ]
+      ],
+      "muktika_no": 1,
+      "muktika_traditional_veda": "Shukla Yajurveda",
+      "identity_notes": []
     },
     {
       "id": "katha-upanishad",
@@ -986,7 +1049,14 @@
         "historical": "Later early-Upanishadic group. Dates and internal strata are disputed.",
         "certainty": "relative_only"
       },
-      "relationships": [],
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 3 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
       "sources": [
         {
           "url": "https://vedicheritage.gov.in/Upanishads/",
@@ -996,7 +1066,10 @@
           "url": "https://sites.utexas.edu/sanskrit/resources/early-upanisads-olivelle-edition/",
           "label": "University of Texas, Olivelle early Upanishads edition"
         }
-      ]
+      ],
+      "muktika_no": 3,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
     },
     {
       "id": "svetasvatara-upanishad",
@@ -1013,7 +1086,14 @@
         "historical": "Later early-Upanishadic group. Dates and internal strata are disputed.",
         "certainty": "relative_only"
       },
-      "relationships": [],
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 14 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
       "sources": [
         {
           "url": "https://vedicheritage.gov.in/Upanishads/",
@@ -1027,7 +1107,10 @@
           "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zvetAzvataropaniSad-alt.xml",
           "label": "Acquired GRETIL witness: Śvetāśvataropaniṣad"
         }
-      ]
+      ],
+      "muktika_no": 14,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
     },
     {
       "id": "maitri-upanishad",
@@ -1050,6 +1133,12 @@
           "target_id": "maitrayani-samhita",
           "source_url": "https://vedicheritage.gov.in/upanishads/maitrayani-upanishad/",
           "note": "Maitrayani school affiliation. Do not convert this into a claim of containment in the Samhita."
+        },
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 24 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
         }
       ],
       "sources": [
@@ -1061,6 +1150,11 @@
           "url": "https://vedicheritage.gov.in/Upanishads/",
           "label": "IGNCA Vedic Heritage, Upanishads"
         }
+      ],
+      "muktika_no": 24,
+      "muktika_traditional_veda": "Samaveda",
+      "identity_notes": [
+        "Muktika assigns this name to Samaveda. The principal Maitri/Maitrayaniya witness is associated with Krishna Yajurveda in other source traditions. Do not overwrite either attribution or equate affiliation with textual containment."
       ]
     },
     {
@@ -1078,7 +1172,14 @@
         "historical": "Later early-Upanishadic group. Dates and internal strata are disputed.",
         "certainty": "relative_only"
       },
-      "relationships": [],
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 5 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
       "sources": [
         {
           "url": "https://vedicheritage.gov.in/Upanishads/",
@@ -1088,7 +1189,10 @@
           "url": "https://sites.utexas.edu/sanskrit/resources/early-upanisads-olivelle-edition/",
           "label": "University of Texas, Olivelle early Upanishads edition"
         }
-      ]
+      ],
+      "muktika_no": 5,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
     },
     {
       "id": "prasna-upanishad",
@@ -1105,7 +1209,14 @@
         "historical": "Later early-Upanishadic group. Dates and internal strata are disputed.",
         "certainty": "relative_only"
       },
-      "relationships": [],
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 4 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
       "sources": [
         {
           "url": "https://vedicheritage.gov.in/Upanishads/",
@@ -1119,7 +1230,10 @@
           "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_praznopaniSad-comm.xml",
           "label": "Acquired GRETIL witness: Praśnopaniṣad with the commentary ascribed to Śaṃkara"
         }
-      ]
+      ],
+      "muktika_no": 4,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
     },
     {
       "id": "mandukya-upanishad",
@@ -1136,7 +1250,14 @@
         "historical": "Later early-Upanishadic group. Dates and internal strata are disputed.",
         "certainty": "relative_only"
       },
-      "relationships": [],
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 6 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
       "sources": [
         {
           "url": "https://vedicheritage.gov.in/Upanishads/",
@@ -1154,7 +1275,10 @@
           "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mANDUkyopaniSad-alt.xml",
           "label": "Acquired GRETIL witness: Māṇḍūkyopaniṣad"
         }
-      ]
+      ],
+      "muktika_no": 6,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
     },
     {
       "id": "muktika-upanishad",
@@ -1181,6 +1305,11 @@
           "url": "https://vedicheritage.gov.in/Upanishads/",
           "label": "IGNCA Vedic Heritage, Upanishads"
         }
+      ],
+      "muktika_no": 108,
+      "muktika_traditional_veda": "Shukla Yajurveda",
+      "identity_notes": [
+        "The list includes its own source text. This does not establish108 as the total number of all surviving Upanishads."
       ]
     },
     {
@@ -1455,6 +1584,3831 @@
           "url": "https://pluralism.org/sites/g/files/omnuum10836/files/pluralism/files/veda-scripture_and_authority_1.pdf",
           "label": "Harvard Pluralism Project, Veda: Scripture and Authority"
         }
+      ]
+    },
+    {
+      "id": "brahma-upanishad",
+      "title": "Brahma Upaniṣad",
+      "title_iast": "Brahma Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 11 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 11 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 11,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "kaivalya-upanishad",
+      "title": "Kaivalya Upaniṣad",
+      "title_iast": "Kaivalya Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 12 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 12 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 12,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "jabala-upanishad",
+      "title": "Jābāla Upaniṣad",
+      "title_iast": "Jābāla Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 13 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 13 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 13,
+      "muktika_traditional_veda": "Shukla Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "hamsa-upanishad",
+      "title": "Haṃsa Upaniṣad",
+      "title_iast": "Haṃsa Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 15 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 15 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 15,
+      "muktika_traditional_veda": "Shukla Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "aruneya-upanishad",
+      "title": "Āruṇeya Upaniṣad",
+      "title_iast": "Āruṇeya Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 16 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 16 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 16,
+      "muktika_traditional_veda": "Samaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "garbha-upanishad",
+      "title": "Garbha Upaniṣad",
+      "title_iast": "Garbha Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 17 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 17 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 17,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "narayana-upanishad",
+      "title": "Nārāyaṇa Upaniṣad",
+      "title_iast": "Nārāyaṇa Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 18 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 18 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 18,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "paramahamsa-upanishad",
+      "title": "Paramahaṃsa Upaniṣad",
+      "title_iast": "Paramahaṃsa Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 19 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 19 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 19,
+      "muktika_traditional_veda": "Shukla Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "amrtabindu-upanishad",
+      "title": "Amṛtabindu Upaniṣad",
+      "title_iast": "Amṛtabindu Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 20 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 20 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 20,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "amrtanada-upanishad",
+      "title": "Amṛtanāda Upaniṣad",
+      "title_iast": "Amṛtanāda Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 21 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 21 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 21,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "atharvasiras-upanishad",
+      "title": "Atharvaśiras Upaniṣad",
+      "title_iast": "Atharvaśiras Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 22 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 22 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 22,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "atharvasikha-upanishad",
+      "title": "Atharvaśikhā Upaniṣad",
+      "title_iast": "Atharvaśikhā Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 23 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 23 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 23,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "brhajjabala-upanishad",
+      "title": "Bṛhajjābāla Upaniṣad",
+      "title_iast": "Bṛhajjābāla Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 26 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 26 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 26,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "nrsimhatapani-upanishad",
+      "title": "Nṛsiṃhatāpanī Upaniṣad",
+      "title_iast": "Nṛsiṃhatāpanī Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 27 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 27 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 27,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": [
+        "Treat purva and uttara parts as one Muktika list membership. A witness of only one part is partial coverage."
+      ]
+    },
+    {
+      "id": "kalagnirudra-upanishad",
+      "title": "Kālāgnirudra Upaniṣad",
+      "title_iast": "Kālāgnirudra Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 28 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 28 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 28,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "maitreyi-upanishad",
+      "title": "Maitreyī Upaniṣad",
+      "title_iast": "Maitreyī Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 29 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 29 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 29,
+      "muktika_traditional_veda": "Samaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "subala-upanishad",
+      "title": "Subāla Upaniṣad",
+      "title_iast": "Subāla Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 30 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 30 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 30,
+      "muktika_traditional_veda": "Shukla Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "ksurika-upanishad",
+      "title": "Kṣurikā Upaniṣad",
+      "title_iast": "Kṣurikā Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 31 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 31 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 31,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "mantrika-upanishad",
+      "title": "Mantrikā Upaniṣad",
+      "title_iast": "Mantrikā Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 32 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 32 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 32,
+      "muktika_traditional_veda": "Shukla Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "sarvasara-upanishad",
+      "title": "Sarvasāra Upaniṣad",
+      "title_iast": "Sarvasāra Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 33 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 33 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 33,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "niralamba-upanishad",
+      "title": "Nirālamba Upaniṣad",
+      "title_iast": "Nirālamba Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 34 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 34 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 34,
+      "muktika_traditional_veda": "Shukla Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "sukarahasya-upanishad",
+      "title": "Śukarahasya Upaniṣad",
+      "title_iast": "Śukarahasya Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 35 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 35 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 35,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "vajrasucika-upanishad",
+      "title": "Vajrasūcikā Upaniṣad",
+      "title_iast": "Vajrasūcikā Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 36 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 36 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 36,
+      "muktika_traditional_veda": "Samaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "tejobindu-upanishad",
+      "title": "Tejobindu Upaniṣad",
+      "title_iast": "Tejobindu Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 37 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 37 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 37,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "nadabindu-upanishad",
+      "title": "Nādabindu Upaniṣad",
+      "title_iast": "Nādabindu Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Rigveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 38 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 38 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 38,
+      "muktika_traditional_veda": "Rigveda",
+      "identity_notes": []
+    },
+    {
+      "id": "dhyanabindu-upanishad",
+      "title": "Dhyānabindu Upaniṣad",
+      "title_iast": "Dhyānabindu Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 39 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 39 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 39,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "brahmavidya-upanishad",
+      "title": "Brahmavidyā Upaniṣad",
+      "title_iast": "Brahmavidyā Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 40 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 40 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 40,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "yogatattva-upanishad",
+      "title": "Yogatattva Upaniṣad",
+      "title_iast": "Yogatattva Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 41 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 41 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 41,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "atmabodha-upanishad",
+      "title": "Ātmabodha Upaniṣad",
+      "title_iast": "Ātmabodha Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Rigveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 42 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 42 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 42,
+      "muktika_traditional_veda": "Rigveda",
+      "identity_notes": []
+    },
+    {
+      "id": "naradaparivrajaka-upanishad",
+      "title": "Nāradaparivrājaka Upaniṣad",
+      "title_iast": "Nāradaparivrājaka Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 43 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 43 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 43,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "trisikhibrahmana-upanishad",
+      "title": "Triśikhi-brāhmaṇa Upaniṣad",
+      "title_iast": "Triśikhi-brāhmaṇa Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 44 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 44 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 44,
+      "muktika_traditional_veda": "Shukla Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "sita-upanishad",
+      "title": "Sītā Upaniṣad",
+      "title_iast": "Sītā Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 45 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 45 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 45,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "yogacudamani-upanishad",
+      "title": "Yogacūḍāmaṇi Upaniṣad",
+      "title_iast": "Yogacūḍāmaṇi Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 46 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 46 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 46,
+      "muktika_traditional_veda": "Samaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "nirvana-upanishad",
+      "title": "Nirvāṇa Upaniṣad",
+      "title_iast": "Nirvāṇa Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Rigveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 47 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 47 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 47,
+      "muktika_traditional_veda": "Rigveda",
+      "identity_notes": []
+    },
+    {
+      "id": "mandalabrahmana-upanishad",
+      "title": "Maṇḍala-brāhmaṇa Upaniṣad",
+      "title_iast": "Maṇḍala-brāhmaṇa Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 48 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 48 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 48,
+      "muktika_traditional_veda": "Shukla Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "daksinamurti-upanishad",
+      "title": "Dakṣiṇāmūrti Upaniṣad",
+      "title_iast": "Dakṣiṇāmūrti Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 49 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 49 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 49,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "sarabha-upanishad",
+      "title": "Śarabha Upaniṣad",
+      "title_iast": "Śarabha Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 50 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 50 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 50,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "skanda-upanishad",
+      "title": "Skanda Upaniṣad",
+      "title_iast": "Skanda Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 51 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 51 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 51,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "tripadvibhuti-mahanarayana-upanishad",
+      "title": "Tripādvibhūti-mahānārāyaṇa Upaniṣad",
+      "title_iast": "Tripādvibhūti-mahānārāyaṇa Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 52 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 52 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 52,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": [
+        "Expanded title identifies Tripadvibhuti-Mahanarayana. Do not conflate this with the Mahanarayana material in Taittiriya Aranyaka, which has a separate textual history."
+      ]
+    },
+    {
+      "id": "advayataraka-upanishad",
+      "title": "Advayatāraka Upaniṣad",
+      "title_iast": "Advayatāraka Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 53 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 53 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 53,
+      "muktika_traditional_veda": "Shukla Yajurveda",
+      "identity_notes": [
+        "The pinned Wikisource Muktika verse-list transcription omits the name between Mahanarayana and Ramarahasya. The same witness includes advayataraka in its Shukla-Yajurveda group, and the 1914 Aiyer translation explicitly includes it in sequence. Membership and order here are an editorial reconciliation, not a silent correction of the raw Sanskrit."
+      ]
+    },
+    {
+      "id": "ramarahasya-upanishad",
+      "title": "Rāmarahasya Upaniṣad",
+      "title_iast": "Rāmarahasya Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 54 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 54 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 54,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "ramatapani-upanishad",
+      "title": "Rāmatāpanī Upaniṣad",
+      "title_iast": "Rāmatāpanī Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 55 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 55 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 55,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": [
+        "Track purva and uttara divisions separately when supplied. A first-part-only witness cannot complete this membership."
+      ]
+    },
+    {
+      "id": "vasudeva-upanishad",
+      "title": "Vāsudeva Upaniṣad",
+      "title_iast": "Vāsudeva Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 56 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 56 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 56,
+      "muktika_traditional_veda": "Samaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "mudgala-upanishad",
+      "title": "Mudgala Upaniṣad",
+      "title_iast": "Mudgala Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Rigveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 57 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 57 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 57,
+      "muktika_traditional_veda": "Rigveda",
+      "identity_notes": []
+    },
+    {
+      "id": "sandilya-upanishad",
+      "title": "Śāṇḍilya Upaniṣad",
+      "title_iast": "Śāṇḍilya Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 58 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 58 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 58,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "paingala-upanishad",
+      "title": "Paiṅgala Upaniṣad",
+      "title_iast": "Paiṅgala Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 59 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 59 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 59,
+      "muktika_traditional_veda": "Shukla Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "bhiksuka-upanishad",
+      "title": "Bhikṣuka Upaniṣad",
+      "title_iast": "Bhikṣuka Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 60 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 60 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 60,
+      "muktika_traditional_veda": "Shukla Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "mahat-upanishad",
+      "title": "Mahat Upaniṣad",
+      "title_iast": "Mahat Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 61 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 61 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 61,
+      "muktika_traditional_veda": "Samaveda",
+      "identity_notes": [
+        "Mahat and Sariraka are separate list entries. Some prose translations run their names together."
+      ]
+    },
+    {
+      "id": "sariraka-upanishad",
+      "title": "Śārīraka Upaniṣad",
+      "title_iast": "Śārīraka Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 62 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 62 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 62,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "yogasikha-upanishad",
+      "title": "Yogaśikhā Upaniṣad",
+      "title_iast": "Yogaśikhā Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 63 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 63 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 63,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "turiyatitavadhuta-upanishad",
+      "title": "Turīyātītāvadhūta Upaniṣad",
+      "title_iast": "Turīyātītāvadhūta Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 64 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 64 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 64,
+      "muktika_traditional_veda": "Shukla Yajurveda",
+      "identity_notes": [
+        "The short list has turiyatita. Expanded title Turiyatitavadhuta needs witness-level identity checking."
+      ]
+    },
+    {
+      "id": "sannyasa-upanishad",
+      "title": "Saṃnyāsa Upaniṣad",
+      "title_iast": "Saṃnyāsa Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 65 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 65 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 65,
+      "muktika_traditional_veda": "Samaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "paramahamsaparivrajaka-upanishad",
+      "title": "Paramahaṃsaparivrājaka Upaniṣad",
+      "title_iast": "Paramahaṃsaparivrājaka Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 66 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 66 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 66,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "aksamalika-upanishad",
+      "title": "Akṣamālikā Upaniṣad",
+      "title_iast": "Akṣamālikā Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Rigveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 67 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 67 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 67,
+      "muktika_traditional_veda": "Rigveda",
+      "identity_notes": []
+    },
+    {
+      "id": "avyakta-upanishad",
+      "title": "Avyakta Upaniṣad",
+      "title_iast": "Avyakta Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 68 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 68 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 68,
+      "muktika_traditional_veda": "Samaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "ekaksara-upanishad",
+      "title": "Ekākṣara Upaniṣad",
+      "title_iast": "Ekākṣara Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 69 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 69 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 69,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "annapurna-upanishad",
+      "title": "Annapūrṇā Upaniṣad",
+      "title_iast": "Annapūrṇā Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 70 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 70 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 70,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "surya-upanishad",
+      "title": "Sūrya Upaniṣad",
+      "title_iast": "Sūrya Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 71 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 71 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 71,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "aksi-upanishad",
+      "title": "Akṣi Upaniṣad",
+      "title_iast": "Akṣi Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 72 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 72 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 72,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "adhyatma-upanishad",
+      "title": "Adhyātma Upaniṣad",
+      "title_iast": "Adhyātma Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 73 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 73 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 73,
+      "muktika_traditional_veda": "Shukla Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "kundika-upanishad",
+      "title": "Kuṇḍikā Upaniṣad",
+      "title_iast": "Kuṇḍikā Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 74 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 74 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 74,
+      "muktika_traditional_veda": "Samaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "savitri-upanishad",
+      "title": "Sāvitrī Upaniṣad",
+      "title_iast": "Sāvitrī Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 75 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 75 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 75,
+      "muktika_traditional_veda": "Samaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "atma-upanishad",
+      "title": "Ātmā Upaniṣad",
+      "title_iast": "Ātmā Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 76 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 76 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 76,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "pasupatabrahma-upanishad",
+      "title": "Pāśupatabrahma Upaniṣad",
+      "title_iast": "Pāśupatabrahma Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 77 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 77 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 77,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "parabrahma-upanishad",
+      "title": "Parabrahma Upaniṣad",
+      "title_iast": "Parabrahma Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 78 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 78 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 78,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "avadhuta-upanishad",
+      "title": "Avadhūta Upaniṣad",
+      "title_iast": "Avadhūta Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 79 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 79 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 79,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "tripuratapini-upanishad",
+      "title": "Tripurātāpinī Upaniṣad",
+      "title_iast": "Tripurātāpinī Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 80 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 80 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 80,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "devi-upanishad",
+      "title": "Devī Upaniṣad",
+      "title_iast": "Devī Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 81 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 81 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 81,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "tripura-upanishad",
+      "title": "Tripurā Upaniṣad",
+      "title_iast": "Tripurā Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Rigveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 82 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 82 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 82,
+      "muktika_traditional_veda": "Rigveda",
+      "identity_notes": []
+    },
+    {
+      "id": "katharudra-upanishad",
+      "title": "Kaṭharudra Upaniṣad",
+      "title_iast": "Kaṭharudra Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 83 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 83 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 83,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": [
+        "The short list says Katha. This later Katharudra membership must remain separate from the principal Katha at number3."
+      ]
+    },
+    {
+      "id": "bhavana-upanishad",
+      "title": "Bhāvanā Upaniṣad",
+      "title_iast": "Bhāvanā Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 84 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 84 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 84,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "rudrahrdaya-upanishad",
+      "title": "Rudrahṛdaya Upaniṣad",
+      "title_iast": "Rudrahṛdaya Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 85 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 85 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 85,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "yogakundalini-upanishad",
+      "title": "Yogakuṇḍalinī Upaniṣad",
+      "title_iast": "Yogakuṇḍalinī Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 86 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 86 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 86,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "bhasmajabala-upanishad",
+      "title": "Bhasmajābāla Upaniṣad",
+      "title_iast": "Bhasmajābāla Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 87 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 87 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 87,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": [
+        "The verse list abbreviates this to bhasma. The pinned Veda-group transcription has brahmajabala. Record the variant and check named editions rather than silently rewriting it."
+      ]
+    },
+    {
+      "id": "rudraksajabala-upanishad",
+      "title": "Rudrākṣajābāla Upaniṣad",
+      "title_iast": "Rudrākṣajābāla Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 88 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 88 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 88,
+      "muktika_traditional_veda": "Samaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "ganapati-upanishad",
+      "title": "Gaṇapati Upaniṣad",
+      "title_iast": "Gaṇapati Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 89 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 89 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 89,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "darsana-upanishad",
+      "title": "Darśana Upaniṣad",
+      "title_iast": "Darśana Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 90 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 90 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 90,
+      "muktika_traditional_veda": "Samaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "tarasara-upanishad",
+      "title": "Tārasāra Upaniṣad",
+      "title_iast": "Tārasāra Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 91 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 91 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 91,
+      "muktika_traditional_veda": "Shukla Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "mahavakya-upanishad",
+      "title": "Mahāvākya Upaniṣad",
+      "title_iast": "Mahāvākya Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 92 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 92 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 92,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "pancabrahma-upanishad",
+      "title": "Pañcabrahma Upaniṣad",
+      "title_iast": "Pañcabrahma Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 93 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 93 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 93,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "pranagnihotra-upanishad",
+      "title": "Prāṇāgnihotra Upaniṣad",
+      "title_iast": "Prāṇāgnihotra Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 94 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 94 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 94,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "gopalatapani-upanishad",
+      "title": "Gopālatāpanī Upaniṣad",
+      "title_iast": "Gopālatāpanī Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 95 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 95 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 95,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": [
+        "Track Gopala purva and uttara Tapani parts, rather than treating a single part as the whole membership."
+      ]
+    },
+    {
+      "id": "krsna-upanishad",
+      "title": "Kṛṣṇa Upaniṣad",
+      "title_iast": "Kṛṣṇa Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 96 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 96 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 96,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "yajnavalkya-upanishad",
+      "title": "Yājñavalkya Upaniṣad",
+      "title_iast": "Yājñavalkya Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 97 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 97 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 97,
+      "muktika_traditional_veda": "Shukla Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "varaha-upanishad",
+      "title": "Varāha Upaniṣad",
+      "title_iast": "Varāha Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 98 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 98 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 98,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "satyayani-upanishad",
+      "title": "Śāṭyāyanī Upaniṣad",
+      "title_iast": "Śāṭyāyanī Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 99 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 99 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 99,
+      "muktika_traditional_veda": "Shukla Yajurveda",
+      "identity_notes": [
+        "The primary list explicitly has Satyayani before Hayagriva. The community index with Hayagriva repeated at99 and100 is not adopted."
+      ]
+    },
+    {
+      "id": "hayagriva-upanishad",
+      "title": "Hayagrīva Upaniṣad",
+      "title_iast": "Hayagrīva Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 100 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 100 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 100,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "dattatreya-upanishad",
+      "title": "Dattātreya Upaniṣad",
+      "title_iast": "Dattātreya Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 101 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 101 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 101,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "garuda-upanishad",
+      "title": "Gāruḍa Upaniṣad",
+      "title_iast": "Gāruḍa Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 102 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 102 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 102,
+      "muktika_traditional_veda": "Atharvaveda",
+      "identity_notes": []
+    },
+    {
+      "id": "kalisantarana-upanishad",
+      "title": "Kalisantaraṇa Upaniṣad",
+      "title_iast": "Kalisantaraṇa Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 103 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 103 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 103,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "jabali-upanishad",
+      "title": "Jābāli Upaniṣad",
+      "title_iast": "Jābāli Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 104 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 104 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 104,
+      "muktika_traditional_veda": "Samaveda",
+      "identity_notes": [
+        "Jabali is distinct from Jabala at13 and the several Jabala compounds."
+      ]
+    },
+    {
+      "id": "saubhagyalaksmi-upanishad",
+      "title": "Saubhāgyalakṣmī Upaniṣad",
+      "title_iast": "Saubhāgyalakṣmī Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Rigveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 105 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 105 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 105,
+      "muktika_traditional_veda": "Rigveda",
+      "identity_notes": []
+    },
+    {
+      "id": "sarasvatirahasya-upanishad",
+      "title": "Sarasvatīrahasya Upaniṣad",
+      "title_iast": "Sarasvatīrahasya Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 106 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 106 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 106,
+      "muktika_traditional_veda": "Krishna Yajurveda",
+      "identity_notes": []
+    },
+    {
+      "id": "bahvrca-upanishad",
+      "title": "Bahvṛca Upaniṣad",
+      "title_iast": "Bahvṛca Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [
+        "Rigveda"
+      ],
+      "kind": "upanishad",
+      "description": "Member 107 of the Muktika list. Traditional affiliation is recorded separately from historical school identity and physical containment.",
+      "chronology": {
+        "traditional": "Included in the 108-member Muktika list.",
+        "historical": "Individual composition date has not been established in this catalogue. List membership alone does not establish Vedic antiquity.",
+        "certainty": "undated_in_project"
+      },
+      "relationships": [
+        {
+          "type": "listed_in",
+          "target_id": "muktika-upanishad",
+          "source_url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "note": "Position 107 in the editorially identified Muktika 108 sequence. This expresses list membership, not containment in a Samhita or a historical date."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333651",
+          "label": "Muktika Sanskrit enumeration, pinned community revision333651"
+        },
+        {
+          "url": "https://theosophylib.com/kna/muktika-upanishad/",
+          "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        }
+      ],
+      "muktika_no": 107,
+      "muktika_traditional_veda": "Rigveda",
+      "identity_notes": []
+    },
+    {
+      "id": "rigveda-khilani",
+      "title": "Ṛgveda Khilāni",
+      "title_iast": "Ṛgveda Khilāni",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Rigveda"
+      ],
+      "kind": "samhita_supplement",
+      "description": "Supplementary hymns are a distinct witness set and must not be silently appended to the numbered Sakala collection.",
+      "chronology": {
+        "traditional": "Associated with the named Vedic tradition.",
+        "historical": "A work-specific date is not assigned.",
+        "certainty": "unassigned"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil.html#Rvkh",
+          "label": "Named institutional or scholarly source record"
+        }
+      ]
+    },
+    {
+      "id": "rigveda-samhita-asvalayana",
+      "title": "Ṛgveda Saṃhitā, Āśvalāyana",
+      "title_iast": "Ṛgveda Saṃhitā, Āśvalāyana",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Rigveda"
+      ],
+      "kind": "samhita_recension",
+      "description": "A named tradition on the institutional portal. Witness boundaries and relationship to Sakala require source-level identification.",
+      "chronology": {
+        "traditional": "Associated with the named Vedic tradition.",
+        "historical": "A work-specific date is not assigned.",
+        "certainty": "unassigned"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/rigveda/ashvalayana-samhita/",
+          "label": "Named institutional or scholarly source record"
+        }
+      ]
+    },
+    {
+      "id": "sadvimsa-brahmana",
+      "title": "Ṣaḍviṃśa Brāhmaṇa",
+      "title_iast": "Ṣaḍviṃśa Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "brahmana",
+      "description": "Keep its textual extent and relation to Pancavimsa distinct.",
+      "chronology": {
+        "traditional": "Associated with the named Vedic tradition.",
+        "historical": "A work-specific date is not assigned.",
+        "certainty": "unassigned"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/shadavimsa-brahmana/",
+          "label": "Named institutional or scholarly source record"
+        }
+      ]
+    },
+    {
+      "id": "samavidhana-brahmana",
+      "title": "Sāmavidhāna Brāhmaṇa",
+      "title_iast": "Sāmavidhāna Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "brahmana",
+      "description": "Named Samavedic Brahmana.",
+      "chronology": {
+        "traditional": "Associated with the named Vedic tradition.",
+        "historical": "A work-specific date is not assigned.",
+        "certainty": "unassigned"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/samavidhana-brahmana/",
+          "label": "Named institutional or scholarly source record"
+        }
+      ]
+    },
+    {
+      "id": "arseya-brahmana-kauthuma",
+      "title": "Ārṣeya Brāhmaṇa, Kauthuma",
+      "title_iast": "Ārṣeya Brāhmaṇa, Kauthuma",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "brahmana",
+      "description": "Keep Kauthuma and Jaiminiya traditions separate.",
+      "chronology": {
+        "traditional": "Associated with the named Vedic tradition.",
+        "historical": "A work-specific date is not assigned.",
+        "certainty": "unassigned"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/aarsheya-brahmana/",
+          "label": "Named institutional or scholarly source record"
+        }
+      ]
+    },
+    {
+      "id": "devatadhyaya-brahmana",
+      "title": "Devatādhyāya Brāhmaṇa",
+      "title_iast": "Devatādhyāya Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "brahmana",
+      "description": "Named Samavedic Brahmana.",
+      "chronology": {
+        "traditional": "Associated with the named Vedic tradition.",
+        "historical": "A work-specific date is not assigned.",
+        "certainty": "unassigned"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/devatadhyaya-brahmana/",
+          "label": "Named institutional or scholarly source record"
+        }
+      ]
+    },
+    {
+      "id": "samhitopanishad-brahmana",
+      "title": "Saṃhitopaniṣad Brāhmaṇa",
+      "title_iast": "Saṃhitopaniṣad Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "brahmana",
+      "description": "A Brahmana title containing Upanishad. It is not automatically a Muktika-list member.",
+      "chronology": {
+        "traditional": "Associated with the named Vedic tradition.",
+        "historical": "A work-specific date is not assigned.",
+        "certainty": "unassigned"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitopanishad-brahmana/",
+          "label": "Named institutional or scholarly source record"
+        }
+      ]
+    },
+    {
+      "id": "vamsa-brahmana",
+      "title": "Vaṃśa Brāhmaṇa",
+      "title_iast": "Vaṃśa Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "brahmana",
+      "description": "Named Kauthuma Samavedic Brahmana.",
+      "chronology": {
+        "traditional": "Associated with the named Vedic tradition.",
+        "historical": "A work-specific date is not assigned.",
+        "certainty": "unassigned"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/vansha-brahmana/",
+          "label": "Named institutional or scholarly source record"
+        }
+      ]
+    },
+    {
+      "id": "jaiminiya-arseya-brahmana",
+      "title": "Jaiminīya Ārṣeya Brāhmaṇa",
+      "title_iast": "Jaiminīya Ārṣeya Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "brahmana",
+      "description": "Named in the institutional Vedic tree. Detailed witness identification remains pending.",
+      "chronology": {
+        "traditional": "Associated with the named Vedic tradition.",
+        "historical": "A work-specific date is not assigned.",
+        "certainty": "unassigned"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://vedicheritage.gov.in/Upanishads/",
+          "label": "Named institutional or scholarly source record"
+        }
+      ]
+    },
+    {
+      "id": "kathaka-brahmana-remnants",
+      "title": "Kāṭhaka Brāhmaṇa, remnants",
+      "title_iast": "Kāṭhaka Brāhmaṇa, remnants",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "fragmentary_brahmana",
+      "description": "The index explicitly calls these remnants. No complete surviving witness is inferred.",
+      "chronology": {
+        "traditional": "Associated with the named Vedic tradition.",
+        "historical": "A work-specific date is not assigned.",
+        "certainty": "unassigned"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil.html#KathBr",
+          "label": "Named institutional or scholarly source record"
+        }
+      ]
+    },
+    {
+      "id": "kathaka-aranyaka",
+      "title": "Kāṭhaka Āraṇyaka",
+      "title_iast": "Kāṭhaka Āraṇyaka",
+      "family": "Vedic Aranyakas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "aranyaka",
+      "description": "The cited digital index identifies Brahmana sections. Extent must be recorded per witness.",
+      "chronology": {
+        "traditional": "Associated with the named Vedic tradition.",
+        "historical": "A work-specific date is not assigned.",
+        "certainty": "unassigned"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil.html#KathAr",
+          "label": "Named institutional or scholarly source record"
+        }
+      ]
+    },
+    {
+      "id": "brahmabindu-upanishad",
+      "title": "Brahmabindu Upaniṣad",
+      "title_iast": "Brahmabindu Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [],
+      "kind": "upanishad_witness_identity",
+      "description": "A named GRETIL witness. Its relation to the Amrtabindu list member requires textual comparison, so the identities are not silently merged.",
+      "chronology": {
+        "traditional": "Named Upanishad witness. Exact affiliation remains source-specific.",
+        "historical": "No individual composition date is assigned.",
+        "certainty": "unassigned"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_brahmabindUpaniSad.xml",
+          "label": "Exact acquired source witness"
+        }
+      ],
+      "identity_notes": [
+        "A named GRETIL witness. Its relation to the Amrtabindu list member requires textual comparison, so the identities are not silently merged."
+      ]
+    },
+    {
+      "id": "sivasamkalpa-upanishad",
+      "title": "Śivasaṃkalpa Upaniṣad",
+      "title_iast": "Śivasaṃkalpa Upaniṣad",
+      "family": "Upanishads",
+      "veda_association": [],
+      "kind": "upanishad_witness_identity",
+      "description": "A named GRETIL witness outside the declared108 membership. Longer textual forms must be distinguished from the six Sivasamkalpa mantras in Vajasaneyi34.",
+      "chronology": {
+        "traditional": "Named Upanishad witness. Exact affiliation remains source-specific.",
+        "historical": "No individual composition date is assigned.",
+        "certainty": "unassigned"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zivasaMkalpopaniSad.xml",
+          "label": "Exact acquired source witness"
+        }
+      ],
+      "identity_notes": [
+        "A named GRETIL witness outside the declared108 membership. Longer textual forms must be distinguished from the six Sivasamkalpa mantras in Vajasaneyi34."
+      ]
+    },
+    {
+      "id": "mahanarayana-upanishad",
+      "title": "Mahānārāyaṇa Upaniṣad, Taittirīya-associated witness",
+      "title_iast": "Mahānārāyaṇa Upaniṣad, Taittirīya-associated witness",
+      "family": "Upanishads",
+      "veda_association": [],
+      "kind": "upanishad_witness_identity",
+      "description": "This acquired text is distinct from the Tripadvibhuti-Mahanarayana membership at Muktika52. The index title alone did not establish that identity.",
+      "chronology": {
+        "traditional": "Named Upanishad witness. Exact affiliation remains source-specific.",
+        "historical": "No individual composition date is assigned.",
+        "certainty": "unassigned"
+      },
+      "relationships": [],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=400459",
+          "label": "Exact acquired source witness"
+        }
+      ],
+      "identity_notes": [
+        "This acquired text is distinct from the Tripadvibhuti-Mahanarayana membership at Muktika52. The index title alone did not establish that identity."
       ]
     }
   ]

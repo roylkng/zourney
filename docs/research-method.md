@@ -10,11 +10,21 @@ The stages are independent:
 2. **Acquired**: source bytes are stored with provenance, reuse terms, and hashes.
 3. **Structured**: passages are identified and the import passes integrity checks.
 4. **First pass**: the whole selected passage has a provisional rendering and contextual notes.
-5. **Word accounted**: each pedagogical unit has a recorded analysis or an explicit unresolved entry.
+5. **Word accounted**: every declared source unit is mapped to pedagogical entries with recorded analysis or an explicit unresolved issue. Splitting one source unit into two teaching entries does not create a second source unit.
 6. **Compared**: relevant editions, translations, and commentaries have actually been compared.
 7. **Independently reviewed**: a named review has checked the analysis. This is not implied by an AI-generated first pass.
 
 Do not collapse these into one completion percentage. A fully acquired edition may have almost no reviewed reading. An annotated word can still have unresolved grammar or meaning.
+
+Narrative studies are stored separately in `data/narrative-readings/`. They can cover a complete short work through translations, sentence analysis and selected compounds without yet establishing exhaustive word accounting. The twelve Māṇḍūkya passage studies use that separate layer. They never inflate the Rigveda word-study totals.
+
+## Current priority and the meaning of all
+
+Complete the Vedic and Upaniṣadic study before broadening into later literature. The active scope includes Saṃhitās, Brāhmaṇas, Āraṇyakas and Upaniṣads, with recension and school identities retained. The five representative Saṃhitā witnesses cover four traditions and both Yajurveda branches, but do not exhaust those traditions. Other identified recensions remain explicit work ahead.
+
+The 108-name Muktikā register is a named collection with a source-based membership record. Its traditional Veda affiliations are stored separately from historical school affiliations. The catalogue remains extensible beyond that list. A page title or navigation link alone is insufficient evidence that the linked Sanskrit is the requested work.
+
+All captured primary wording must eventually receive an edition and extent check, source-preserving segmentation, translation, complete word analysis, documented comparisons and review. Raw imports, long source blocks, edition-specific subdivisions, canonical verses and actual passage studies remain different measurements.
 
 ## What accompanies a passage
 

@@ -17,22 +17,23 @@
     <section class="opening" aria-labelledby="opening-title">
       <div>
         <p class="eyebrow">THE STUDY BEGINS HERE</p>
-        <h1 id="opening-title">Begin with the Rigveda.</h1>
+        <h1 id="opening-title">The Vedas and Upaniṣads.</h1>
         <p id="opening-description" class="opening-description">Read the original text. Examine each word. Keep the questions open.</p>
       </div>
       <a id="start-reading" class="button button-primary" href="#desk=rv.01.001.01">Study the opening hymn <span aria-hidden="true">↗</span></a>
     </section>
     <dl class="progress-strip" aria-label="Collection and reading progress">
       <div><dt>Text units collected</dt><dd id="stat-collected">0</dd></div>
-      <div><dt>First-pass readings</dt><dd id="stat-first-pass">0</dd></div>
+      <div><dt>Word-study passages</dt><dd id="stat-first-pass">0</dd></div>
       <div><dt>Word annotations</dt><dd><span id="stat-words">0</span><span id="stat-source-units" class="stat-sub"></span></dd></div>
       <div><dt>Independent reviews</dt><dd id="stat-reviewed">0</dd></div>
     </dl>
-    <p class="progress-explanation">A collected passage is available to read. A first pass records an initial interpretation. Independent review is counted separately.</p>
+    <p class="progress-explanation">Source capture, narrative interpretation, word analysis and independent review are separate milestones. Coverage shows the remaining work for all four Vedas and the named 108 Upaniṣads.</p>
     <nav class="view-nav" aria-label="Reading room views">
       <button type="button" data-view="reader" aria-current="page"><span class="nav-number" aria-hidden="true">01</span>Read the texts</button>
       <button type="button" data-view="desk"><span class="nav-number" aria-hidden="true">02</span>Reading desk</button>
       <button type="button" data-view="collection"><span class="nav-number" aria-hidden="true">03</span>Collection &amp; connections</button>
+      <button type="button" data-view="scope"><span class="nav-number" aria-hidden="true">04</span>Coverage &amp; remaining work</button>
     </nav>
     <main id="main-content" tabindex="-1">
       <section id="view-reader" class="view" aria-labelledby="reader-heading">
@@ -67,6 +68,14 @@
         <div class="collection-controls"><label class="field search-field" for="collection-filter">Find a work<input id="collection-filter" type="search" autocomplete="off" placeholder="Title, Veda, genre or recension"></label><label class="field" for="collection-family">Text family<select id="collection-family"><option value="">All families</option></select></label></div>
         <p id="collection-count" class="field-help" role="status" aria-live="polite"></p>
         <div class="collection-layout"><aside id="collection-tree" class="collection-tree" aria-label="Works grouped by textual family"></aside><article id="work-detail" class="work-detail panel" aria-live="polite"></article></div>
+      </section>
+      <section id="view-scope" class="view" aria-labelledby="scope-heading" hidden>
+        <div class="section-heading"><div><p class="eyebrow">THE WHOLE STUDY</p><h2 id="scope-heading">Coverage and remaining work</h2><p class="section-intro">Follow all four Vedic traditions and every named member of the Muktikā list. Source acquisition, close reading and review have separate milestones.</p></div></div>
+        <div id="study-overview"></div>
+        <div class="collection-controls"><label class="field search-field" for="scope-filter">Find an Upaniṣad<input id="scope-filter" type="search" placeholder="Name, list number or traditional Veda"></label><label class="field" for="scope-status">Coverage<select id="scope-status"><option value="all">All 108 members</option><option value="missing">Source still needed</option><option value="acquired">Source acquired</option><option value="structured">Available in reader</option></select></label></div>
+        <p id="scope-count" class="field-help" role="status" aria-live="polite"></p>
+        <div id="scope-members"></div>
+        <div id="study-method"></div>
       </section>
     </main>
     <footer class="footer"><p>JOURNEY <span aria-hidden="true">/</span> Text, interpretation, questions.</p><p id="scope-note"></p><details id="source-terms" class="source-disclosure source-terms"><summary>Text attribution, source credits and reuse terms</summary><div id="source-terms-content"></div></details><p>This reading room works offline. External source links open when a connection is available.</p></footer>

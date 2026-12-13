@@ -56,3 +56,45 @@ Collection progress:
 The source-boundary and acquisition audits record exact findings. The source integrity gate and reader checks are documented in `docs/validation.md`. Substantive next work is RV 1.4 with continuing open questions, followed by a justified Praśna separation and occurrence-preserving Brāhmaṇa import. No claim of completing all Hindu texts is made.
 
 Final verification passed after all reading edits: the reproducible build, independent corpus validator, JavaScript syntax check and fifteen DOM interaction assertions. Additional AI cross-reviews found no blocking Sanskrit or source-unit coverage defect in RV 1.2 or 1.3. The dhenā alternatives now distinguish Müller's discussion from Monier-Williams's uncertain speech/voice attribution to Sāyaṇa, whose commentary passage has not been directly verified here. Independent human review remains zero and browser pixel layout remains unverified.
+
+## 2026-12-13 · Vedas and Upaniṣads take priority
+
+The user explicitly prioritized completing the Vedas and Upaniṣads thoroughly before wider Hindu literature. The active scope now includes Saṃhitās, Brāhmaṇas, Āraṇyakas and identified Upaniṣads. Later literature remains catalogued but deferred. The named Muktikā register is a 108-member acquisition and study milestone, not a claim that the whole Upaniṣadic tradition has a closed inventory.
+
+### Source-presence milestone
+
+All 108 named members now have a captured source containing primary Sanskrit wording. Three navigation pages do not count as acquisition. Misleading source links required substantive identity checks: Śāṭyāyanī was missing behind a duplicated Hayagrīva index link, ordinary Mahānārāyaṇa was linked where Tripādvibhūti-Mahānārāyaṇa was required, and a Jābāla text was labelled as the intended Jābāli. The sources now have separate verified identities. Jābāli's actual source is a bounded, explicitly qualified OCR section.
+
+The Upaniṣad expansion adds 126 witness components and 452 normalized source records. All thirteen members of the declared principal selection have primary representations in the reader. Twenty-two Muktikā members have structured representations. Capture of the other sources does not imply successful segmentation, reliable transcription or complete interpretation. Maitrī's three source versions, Nādabindu's different extents and Advayatāraka's mixed commentary remain open source work.
+
+### Four Vedic traditions represented
+
+Five newly normalized witnesses complement the two existing Śākala Rigveda editions:
+
+- Kauthuma Sāmaveda, 3,715 labelled source lines.
+- Mādhyandina Vājasaneyi, 1,975 numbered occurrences across forty chapters.
+- Taittirīya Saṃhitā, 2,198 primary subdivisions and 726 separately retained recitation metadata blocks.
+- Śaunaka Atharvaveda, 773 source hymn or part blocks at 731 hymn addresses.
+- Paippalāda Atharvaveda, 7,828 source units across twenty kāṇḍas.
+
+These measurements are source units, not a combined canonical verse total. Paippalāda's independent verifier recovered 154 labelled primary lines outside verse containers. Sāmaveda keeps repeated and malformed labels. Taittirīya has unresolved private-use glyphs in 2,037 primary records. Those records are captured but not certified as fully legible Sanskrit.
+
+The Vedic prose import also adds 15,866 occurrence-preserving records from Kauṣītaki Brāhmaṇa, Tāṇḍya or Pañcaviṃśa Brāhmaṇa, Gopatha Brāhmaṇa and Śāṅkhāyana Āraṇyaka. Repeated labels are never overwritten. Śāṅkhāyana chapters 3–6 are a separately identified Kauṣītaki Upaniṣad parallel.
+
+### Reading progress
+
+Rigveda 1.4–1.6 now add thirty mantras. The cumulative six-hymn study has sixty passages, 583 pedagogical entries and 579 exact source Padapāṭha units. Disputed senses and source spellings remain explicit. Concrete morphology corrections include ṛñjate as third plural in 1.6.9, while its lexical and syntactic alternatives remain open. Source `garbha-tvam āīrire` in 1.6.4 stays one supplied separator unit mapped to two teaching entries.
+
+The corrected source-collation script passes 120 comparisons across both Rigveda witnesses. It preserves ś, ṣ and s. An earlier scratch normalization removed an acute mark too broadly, so the six hymns were checked again with vowel-specific pitch removal. This is a source-comparison correction, not an assertion that the provisional grammar is now independently reviewed.
+
+Māṇḍūkya has a complete narrative first pass across its twelve primary passages. Each has exact selected Sanskrit, an original provisional translation, sentence and compound explanation, and unresolved questions. Its separate narrative data layer appears in the offline reader without increasing the word-accounted total.
+
+The primary text distinguishes deep sleep, described as a mass of cognition in passage 5, from the fourth, where passage 7 explicitly rejects that description. The note also separates the universal claims of passage 6 from descriptions of ordinary experience. The 29 interleaved Kārikā verses and the Śaṅkara-attributed explanations are kept separate. The adṛśyam/adṛṣṭam variant is recorded, not silently resolved.
+
+### Integrated verification and next work
+
+The build, independent corpus gate and targeted reader DOM checks pass. The resulting collection has 158 catalogue records, 121 acquired work identities and 44,712 structured records across 34 work identities. All 64 vendor files match their registered hashes. The 108-member coverage view, the twelve Māṇḍūkya narrative notes and the sixty Rigveda word studies remain distinct. Independent human reviews remain zero.
+
+The next received-order Rigveda passage is `rv.01.007.01`. Further thorough work includes exhaustive Māṇḍūkya word accounting, source and edition checks for the captured Upaniṣads, segmentation of the remaining members, and acquisition and study of the other identified Vedic recensions and prose works. The captured material must not be marked complete merely because source presence is now broad.
+
+The research and artifacts are prepared locally. Automatic approval review rejected publishing the earlier reviewed commit 04bc19a to the GitHub default branch because the continuation instruction did not explicitly authorize that publication. No alternate push route was attempted. Publication remains pending explicit approval.

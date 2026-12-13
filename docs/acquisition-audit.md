@@ -1,5 +1,8 @@
 # Additional witness acquisition and unresolved boundaries
 
+Historical checkpoint: this file records the earlier nine-witness acquisition pass. Current normalization and new witnesses are documented in [the Upaniṣad report](upanishad-acquisition.md), [the Saṃhitā report](samhita-acquisition.md) and [the Vedic prose report](vedic-prose-acquisition.md). Earlier statements that Aitareya, Īśa, Māṇḍūkya or the three Brāhmaṇas await segmentation are superseded by those reports. The original Praśna boundary flag remains open.
+
+
 13 December 2026. Exact files, hashes, credits and header evidence are recorded in `data/source-register.json`, `data/additional-witnesses.json` and `data/acquisition-audit.json`.
 
 Nine further GRETIL source witnesses are now preserved. Each downloaded TEI header declares CC BY-NC-SA 4.0. The original XML has not been rewritten. This expands acquisition and does not mark any of these texts read.

@@ -1,0 +1,1859 @@
+{
+  "status": "passed",
+  "normalization_checks": {
+    "sibilants_distinct": true,
+    "decomposed_s_acute_preserved": true,
+    "vowel_pitch_removed": true,
+    "vowel_length_preserved": true,
+    "syllabic_r_pitch_only_removed": true,
+    "long_syllabic_r_preserved": true,
+    "nasal_signs_distinct_without_local_rule": true,
+    "aspirate_spelling_distinct_without_local_rule": true
+  },
+  "reading_packets": 6,
+  "verses": 60,
+  "witness_comparisons": 120,
+  "source_metadata": [
+    {
+      "witness": "aufrecht",
+      "path": "corpus/vendor/vedaweb/rigveda/versions/aufrecht.csv",
+      "sha256": "7b99eb3da956b54bc45a0c77ba825b22599aec35cde794a3a3fe21fedaf21c10",
+      "extra_tsv_fields_preserved": []
+    },
+    {
+      "witness": "eichler",
+      "path": "corpus/vendor/vedaweb/rigveda/versions/eichler.csv",
+      "sha256": "76728d05ab4f400efe0379f25479358f6cc35b4f6f7f396678a19bc01fa1c0e5",
+      "extra_tsv_fields_preserved": [
+        {
+          "source_line": 27,
+          "passage": "01.002.05",
+          "extra_fields": [
+            "a",
+            ""
+          ]
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "passage": "rv.01.001.01",
+      "witness": "aufrecht",
+      "source_lines": [
+        1,
+        2
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.001.01",
+      "witness": "eichler",
+      "source_lines": [
+        1,
+        2
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.001.02",
+      "witness": "aufrecht",
+      "source_lines": [
+        3,
+        4
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": [
+        {
+          "from": "devām̐",
+          "to": "devāṃ",
+          "reason": "Declared candrabindu versus anusvāra notation."
+        }
+      ]
+    },
+    {
+      "passage": "rv.01.001.02",
+      "witness": "eichler",
+      "source_lines": [
+        3,
+        4
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": [
+        {
+          "from": "devām̐",
+          "to": "devāṃ",
+          "reason": "Declared candrabindu versus anusvāra notation."
+        }
+      ]
+    },
+    {
+      "passage": "rv.01.001.03",
+      "witness": "aufrecht",
+      "source_lines": [
+        5,
+        6
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.001.03",
+      "witness": "eichler",
+      "source_lines": [
+        5,
+        6
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.001.04",
+      "witness": "aufrecht",
+      "source_lines": [
+        7,
+        8
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": [
+        {
+          "from": "gachati",
+          "to": "gacchati",
+          "reason": "Declared ch versus cch notation."
+        }
+      ]
+    },
+    {
+      "passage": "rv.01.001.04",
+      "witness": "eichler",
+      "source_lines": [
+        7,
+        8
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.001.05",
+      "witness": "aufrecht",
+      "source_lines": [
+        9,
+        10
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.001.05",
+      "witness": "eichler",
+      "source_lines": [
+        9,
+        10
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.001.06",
+      "witness": "aufrecht",
+      "source_lines": [
+        11,
+        12
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.001.06",
+      "witness": "eichler",
+      "source_lines": [
+        11,
+        12
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.001.07",
+      "witness": "aufrecht",
+      "source_lines": [
+        13,
+        14
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.001.07",
+      "witness": "eichler",
+      "source_lines": [
+        13,
+        14
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.001.08",
+      "witness": "aufrecht",
+      "source_lines": [
+        15,
+        16
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.001.08",
+      "witness": "eichler",
+      "source_lines": [
+        15,
+        16
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.001.09",
+      "witness": "aufrecht",
+      "source_lines": [
+        17,
+        18
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.001.09",
+      "witness": "eichler",
+      "source_lines": [
+        17,
+        18
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.002.01",
+      "witness": "aufrecht",
+      "source_lines": [
+        19,
+        20
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": [
+        {
+          "from": "araṃkṛtāḥ",
+          "to": "araṅkṛtāḥ",
+          "reason": "Declared anusvāra versus homorganic velar nasal."
+        }
+      ]
+    },
+    {
+      "passage": "rv.01.002.01",
+      "witness": "eichler",
+      "source_lines": [
+        19,
+        20
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": [
+        {
+          "from": "araṃkṛtāḥ",
+          "to": "araṅkṛtāḥ",
+          "reason": "Declared anusvāra versus homorganic velar nasal."
+        },
+        {
+          "from": "teṣāṃpāhi",
+          "to": "teṣāmpāhi",
+          "reason": "Declared anusvāra versus final m before p."
+        }
+      ]
+    },
+    {
+      "passage": "rv.01.002.02",
+      "witness": "aufrecht",
+      "source_lines": [
+        21,
+        22
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": [
+        {
+          "from": "achā",
+          "to": "acchā",
+          "reason": "Declared ch versus cch notation."
+        }
+      ]
+    },
+    {
+      "passage": "rv.01.002.02",
+      "witness": "eichler",
+      "source_lines": [
+        21,
+        22
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.002.03",
+      "witness": "aufrecht",
+      "source_lines": [
+        23,
+        24
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.002.03",
+      "witness": "eichler",
+      "source_lines": [
+        23,
+        24
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.002.04",
+      "witness": "aufrecht",
+      "source_lines": [
+        25,
+        26
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.002.04",
+      "witness": "eichler",
+      "source_lines": [
+        25,
+        26
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.002.05",
+      "witness": "aufrecht",
+      "source_lines": [
+        27,
+        28
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.002.05",
+      "witness": "eichler",
+      "source_lines": [
+        27,
+        28
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.002.06",
+      "witness": "aufrecht",
+      "source_lines": [
+        29,
+        30
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": [
+        {
+          "from": "makṣv.itthā",
+          "to": "makṣvitthā",
+          "reason": "Declared recitation dot omitted only here."
+        }
+      ]
+    },
+    {
+      "passage": "rv.01.002.06",
+      "witness": "eichler",
+      "source_lines": [
+        29,
+        30
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": [
+        {
+          "from": "makṣvi१tthā",
+          "to": "makṣvitthā",
+          "reason": "Declared numeric recitation sign omitted only here."
+        }
+      ]
+    },
+    {
+      "passage": "rv.01.002.07",
+      "witness": "aufrecht",
+      "source_lines": [
+        31,
+        32
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.002.07",
+      "witness": "eichler",
+      "source_lines": [
+        31,
+        32
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.002.08",
+      "witness": "aufrecht",
+      "source_lines": [
+        33,
+        34
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.002.08",
+      "witness": "eichler",
+      "source_lines": [
+        33,
+        34
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": [
+        {
+          "from": "kratuṃbṛhantam",
+          "to": "kratumbṛhantam",
+          "reason": "Declared anusvāra versus final m before b."
+        }
+      ]
+    },
+    {
+      "passage": "rv.01.002.09",
+      "witness": "aufrecht",
+      "source_lines": [
+        35,
+        36
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.002.09",
+      "witness": "eichler",
+      "source_lines": [
+        35,
+        36
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.003.01",
+      "witness": "aufrecht",
+      "source_lines": [
+        37,
+        38
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.003.01",
+      "witness": "eichler",
+      "source_lines": [
+        37,
+        38
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.003.02",
+      "witness": "aufrecht",
+      "source_lines": [
+        39,
+        40
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.003.02",
+      "witness": "eichler",
+      "source_lines": [
+        39,
+        40
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.003.03",
+      "witness": "aufrecht",
+      "source_lines": [
+        41,
+        42
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.003.03",
+      "witness": "eichler",
+      "source_lines": [
+        41,
+        42
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.003.04",
+      "witness": "aufrecht",
+      "source_lines": [
+        43,
+        44
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.003.04",
+      "witness": "eichler",
+      "source_lines": [
+        43,
+        44
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.003.05",
+      "witness": "aufrecht",
+      "source_lines": [
+        45,
+        46
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.003.05",
+      "witness": "eichler",
+      "source_lines": [
+        45,
+        46
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.003.06",
+      "witness": "aufrecht",
+      "source_lines": [
+        47,
+        48
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.003.06",
+      "witness": "eichler",
+      "source_lines": [
+        47,
+        48
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.003.07",
+      "witness": "aufrecht",
+      "source_lines": [
+        49,
+        50
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.003.07",
+      "witness": "eichler",
+      "source_lines": [
+        49,
+        50
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.003.08",
+      "witness": "aufrecht",
+      "source_lines": [
+        51,
+        52
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.003.08",
+      "witness": "eichler",
+      "source_lines": [
+        51,
+        52
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.003.09",
+      "witness": "aufrecht",
+      "source_lines": [
+        53,
+        54
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.003.09",
+      "witness": "eichler",
+      "source_lines": [
+        53,
+        54
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.003.10",
+      "witness": "aufrecht",
+      "source_lines": [
+        55,
+        56
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.003.10",
+      "witness": "eichler",
+      "source_lines": [
+        55,
+        56
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.003.11",
+      "witness": "aufrecht",
+      "source_lines": [
+        57,
+        58
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.003.11",
+      "witness": "eichler",
+      "source_lines": [
+        57,
+        58
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.003.12",
+      "witness": "aufrecht",
+      "source_lines": [
+        59,
+        60
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.003.12",
+      "witness": "eichler",
+      "source_lines": [
+        59,
+        60
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.004.01",
+      "witness": "aufrecht",
+      "source_lines": [
+        61,
+        62
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.004.01",
+      "witness": "eichler",
+      "source_lines": [
+        61,
+        62
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.004.02",
+      "witness": "aufrecht",
+      "source_lines": [
+        63,
+        64
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.004.02",
+      "witness": "eichler",
+      "source_lines": [
+        63,
+        64
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.004.03",
+      "witness": "aufrecht",
+      "source_lines": [
+        65,
+        66
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.004.03",
+      "witness": "eichler",
+      "source_lines": [
+        65,
+        66
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.004.04",
+      "witness": "aufrecht",
+      "source_lines": [
+        67,
+        68
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": [
+        {
+          "from": "pṛchā",
+          "to": "pṛcchā",
+          "reason": "Single-ch versus cch notation in the verb of asking. The original source spelling is preserved."
+        }
+      ]
+    },
+    {
+      "passage": "rv.01.004.04",
+      "witness": "eichler",
+      "source_lines": [
+        67,
+        68
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": [
+        {
+          "from": "indraṃpṛcchā",
+          "to": "indrampṛcchā",
+          "reason": "Anusvāra versus written final m before the following consonant. This is a local orthographic comparison, not a change to either text."
+        }
+      ]
+    },
+    {
+      "passage": "rv.01.004.05",
+      "witness": "aufrecht",
+      "source_lines": [
+        69,
+        70
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.004.05",
+      "witness": "eichler",
+      "source_lines": [
+        69,
+        70
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.004.06",
+      "witness": "aufrecht",
+      "source_lines": [
+        71,
+        72
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": [
+        {
+          "from": "subhagām̐",
+          "to": "subhagāṃ",
+          "reason": "The two acquired witnesses use a candrabindu representation of the nasalized vowel. The unaccented GRETIL aid uses anusvāra. This comparison does not certify their recitational equivalence."
+        }
+      ]
+    },
+    {
+      "passage": "rv.01.004.06",
+      "witness": "eichler",
+      "source_lines": [
+        71,
+        72
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": [
+        {
+          "from": "subhagām̐",
+          "to": "subhagāṃ",
+          "reason": "The two acquired witnesses use a candrabindu representation of the nasalized vowel. The unaccented GRETIL aid uses anusvāra. This comparison does not certify their recitational equivalence."
+        }
+      ]
+    },
+    {
+      "passage": "rv.01.004.07",
+      "witness": "aufrecht",
+      "source_lines": [
+        73,
+        74
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.004.07",
+      "witness": "eichler",
+      "source_lines": [
+        73,
+        74
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.004.08",
+      "witness": "aufrecht",
+      "source_lines": [
+        75,
+        76
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.004.08",
+      "witness": "eichler",
+      "source_lines": [
+        75,
+        76
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.004.09",
+      "witness": "aufrecht",
+      "source_lines": [
+        77,
+        78
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.004.09",
+      "witness": "eichler",
+      "source_lines": [
+        77,
+        78
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.004.10",
+      "witness": "aufrecht",
+      "source_lines": [
+        79,
+        80
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.004.10",
+      "witness": "eichler",
+      "source_lines": [
+        79,
+        80
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": [
+        {
+          "from": "३",
+          "to": "",
+          "reason": "Numeric recitation sign retained in the acquired Devanagari source but omitted only for this segmental comparison. Its accentual significance is not certified here."
+        },
+        {
+          "from": "mahāntsupāraḥ",
+          "to": "mahānsupāraḥ",
+          "reason": "Eichler writes the t introduced before s after final n. GRETIL and Aufrecht omit that t in their Roman notation. This is a declared sandhi-notation reconciliation."
+        }
+      ]
+    },
+    {
+      "passage": "rv.01.005.01",
+      "witness": "aufrecht",
+      "source_lines": [
+        81,
+        82
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.005.01",
+      "witness": "eichler",
+      "source_lines": [
+        81,
+        82
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": [
+        {
+          "from": "sakhāyaḥstoma",
+          "to": "sakhāyastoma",
+          "reason": "Eichler preserves visarga before stoma, while the Roman Saṃhitā reference omits it. This local notation difference is retained in the source."
+        }
+      ]
+    },
+    {
+      "passage": "rv.01.005.02",
+      "witness": "aufrecht",
+      "source_lines": [
+        83,
+        84
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.005.02",
+      "witness": "eichler",
+      "source_lines": [
+        83,
+        84
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": [
+        {
+          "from": "purūtamaṃpurūṇām",
+          "to": "purūtamampurūṇām",
+          "reason": "Anusvāra versus written final m before p is recorded as a local orthographic difference."
+        }
+      ]
+    },
+    {
+      "passage": "rv.01.005.03",
+      "witness": "aufrecht",
+      "source_lines": [
+        85,
+        86
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": [
+        {
+          "from": "puraṃdhyām",
+          "to": "purandhyām",
+          "reason": "Anusvāra before dh in the acquired witnesses corresponds to homorganic n in the unaccented reference. The local representation is disclosed."
+        }
+      ]
+    },
+    {
+      "passage": "rv.01.005.03",
+      "witness": "eichler",
+      "source_lines": [
+        85,
+        86
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": [
+        {
+          "from": "puraṃdhyām",
+          "to": "purandhyām",
+          "reason": "Anusvāra before dh in the acquired witnesses corresponds to homorganic n in the unaccented reference. The local representation is disclosed."
+        }
+      ]
+    },
+    {
+      "passage": "rv.01.005.04",
+      "witness": "aufrecht",
+      "source_lines": [
+        87,
+        88
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.005.04",
+      "witness": "eichler",
+      "source_lines": [
+        87,
+        88
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.005.05",
+      "witness": "aufrecht",
+      "source_lines": [
+        89,
+        90
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.005.05",
+      "witness": "eichler",
+      "source_lines": [
+        89,
+        90
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.005.06",
+      "witness": "aufrecht",
+      "source_lines": [
+        91,
+        92
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.005.06",
+      "witness": "eichler",
+      "source_lines": [
+        91,
+        92
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.005.07",
+      "witness": "aufrecht",
+      "source_lines": [
+        93,
+        94
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.005.07",
+      "witness": "eichler",
+      "source_lines": [
+        93,
+        94
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.005.08",
+      "witness": "aufrecht",
+      "source_lines": [
+        95,
+        96
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.005.08",
+      "witness": "eichler",
+      "source_lines": [
+        95,
+        96
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.005.09",
+      "witness": "aufrecht",
+      "source_lines": [
+        97,
+        98
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.005.09",
+      "witness": "eichler",
+      "source_lines": [
+        97,
+        98
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.005.10",
+      "witness": "aufrecht",
+      "source_lines": [
+        99,
+        100
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.005.10",
+      "witness": "eichler",
+      "source_lines": [
+        99,
+        100
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.006.01",
+      "witness": "aufrecht",
+      "source_lines": [
+        101,
+        102
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.006.01",
+      "witness": "eichler",
+      "source_lines": [
+        101,
+        102
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": [
+        {
+          "from": "carantaṃpari",
+          "to": "carantampari",
+          "reason": "The Eichler witness uses anusvāra before p where the Roman study reference retains final m. This local notation difference is recorded explicitly."
+        }
+      ]
+    },
+    {
+      "passage": "rv.01.006.02",
+      "witness": "aufrecht",
+      "source_lines": [
+        103,
+        104
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.006.02",
+      "witness": "eichler",
+      "source_lines": [
+        103,
+        104
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.006.03",
+      "witness": "aufrecht",
+      "source_lines": [
+        105,
+        106
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.006.03",
+      "witness": "eichler",
+      "source_lines": [
+        105,
+        106
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.006.04",
+      "witness": "aufrecht",
+      "source_lines": [
+        107,
+        108
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.006.04",
+      "witness": "eichler",
+      "source_lines": [
+        107,
+        108
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.006.05",
+      "witness": "aufrecht",
+      "source_lines": [
+        109,
+        110
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.006.05",
+      "witness": "eichler",
+      "source_lines": [
+        109,
+        110
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.006.06",
+      "witness": "aufrecht",
+      "source_lines": [
+        111,
+        112
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": [
+        {
+          "from": "achā",
+          "to": "acchā",
+          "reason": "The Aufrecht TSV writes áchā with one c before ch. The unaccented reference and Eichler witness use acchā. This local spelling difference is declared, not globally normalized."
+        }
+      ]
+    },
+    {
+      "passage": "rv.01.006.06",
+      "witness": "eichler",
+      "source_lines": [
+        111,
+        112
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.006.07",
+      "witness": "aufrecht",
+      "source_lines": [
+        113,
+        114
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.006.07",
+      "witness": "eichler",
+      "source_lines": [
+        113,
+        114
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.006.08",
+      "witness": "aufrecht",
+      "source_lines": [
+        115,
+        116
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.006.08",
+      "witness": "eichler",
+      "source_lines": [
+        115,
+        116
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.006.09",
+      "witness": "aufrecht",
+      "source_lines": [
+        117,
+        118
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.006.09",
+      "witness": "eichler",
+      "source_lines": [
+        117,
+        118
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.006.10",
+      "witness": "aufrecht",
+      "source_lines": [
+        119,
+        120
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": []
+    },
+    {
+      "passage": "rv.01.006.10",
+      "witness": "eichler",
+      "source_lines": [
+        119,
+        120
+      ],
+      "segment_labels": [
+        "a",
+        "c"
+      ],
+      "match_after_declared_adjustments": true,
+      "local_adjustments": [
+        {
+          "from": "indraṃmaho",
+          "to": "indrammaho",
+          "reason": "The Eichler witness writes anusvāra before the following m where the Aufrecht-derived study reference retains final m. This local nasal notation is declared separately."
+        }
+      ]
+    }
+  ],
+  "unresolved": [],
+  "limits": "Segmental comparison only. Pitch equivalence, recitation, morphology and independent human review are not certified. Original source bytes are read without modification."
+}

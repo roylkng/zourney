@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "witnesses": [
+    {
+      "source_id": "gretil-kausitaki-brahmana",
+      "work_id": "kausitaki-brahmana",
+      "path": "corpus/vendor/gretil/sa_kauSItakibrAhmaNa.xml",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kauSItakibrAhmaNa.xml",
+      "sha256": "59e97f03edd6c49b4a5fdd267acae74943bc88b318199d428b0b7a71c325bcf0",
+      "bytes": 577726,
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "normalization": {
+        "mode": "xml_id",
+        "pattern": "KB_(\\d+)\\.(\\d+)\\.(\\d+)",
+        "id_prefix": "kausitaki-brahmana",
+        "title": "Kauṣītaki Brāhmaṇa",
+        "output_path": "corpus/normalized/kausitaki-brahmana.jsonl"
+      },
+      "edition": "E. R. Sreekrishna Sarma (Wiesbaden 1968; VOHD, Suppl. 9,1)",
+      "attribution": "Kauṣītakibrāhmaṇa (or Śāṅkhāyanabrāhmaṇa) data entry Muneo Tokunaga contribution to GRETIL Muneo Tokunaga initial normalization and conversion to legacy GRETIL formats Reinhold Grünendahl normalization and conversion to TEI-conformant markup Maximilian Mehner"
+    },
+    {
+      "source_id": "gretil-pancavimsa",
+      "work_id": "tandya-brahmana",
+      "path": "corpus/vendor/gretil/sa_paJcaviMzabrAhmaNa.xml",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_paJcaviMzabrAhmaNa.xml",
+      "sha256": "18848e67df62dad3d63ce569cafd2afe3082dc651f2c2322d5b7f3af8f3e7499",
+      "bytes": 450282,
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "normalization": {
+        "mode": "line_label",
+        "pattern": "(?m)^\\(PB (\\d+)\\.(\\d+)\\.(\\d+)\\)",
+        "id_prefix": "pancavimsa",
+        "title": "Pañcaviṃśa Brāhmaṇa",
+        "output_path": "corpus/normalized/tandya-brahmana.jsonl"
+      },
+      "edition": "",
+      "attribution": "Pañcaviṃśabrāhmaṇa data entry Martin Kümmel Arlo Griffiths Masato Kobayashi contribution to GRETIL Martin Kümmel Arlo Griffiths Masato Kobayashi initial normalization and conversion to legacy GRETIL formats Reinhold Grünendahl normalization and conversion to TEI-conformant markup Maximilian Mehner"
+    },
+    {
+      "source_id": "gretil-gopatha",
+      "work_id": "gopatha-brahmana",
+      "path": "corpus/vendor/gretil/sa_gopathabrAhmaNa.xml",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_gopathabrAhmaNa.xml",
+      "sha256": "94d4e75d9db5ae513f189fe820f9bf2919c6dc09ecfa34cc2451ce0182641c69",
+      "bytes": 391724,
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "normalization": {
+        "mode": "line_label",
+        "pattern": "(?m)^\\(GBr_(\\d+)[,.](\\d+)\\.(\\d+)([a-z]*)\\)",
+        "id_prefix": "gopatha",
+        "title": "Gopatha Brāhmaṇa",
+        "output_path": "corpus/normalized/gopatha-brahmana.jsonl"
+      },
+      "edition": "Dieuke Gaastra: Das Gopatha Brāhmaṇa, Leiden : Brill 1919.",
+      "attribution": "Gopathabrāhmaṇa data entry Arlo Griffiths contribution to GRETIL Arlo Griffiths initial normalization and conversion to legacy GRETIL formats Reinhold Grünendahl normalization and conversion to TEI-conformant markup Maximilian Mehner"
+    },
+    {
+      "source_id": "gretil-sankhayana-aranyaka",
+      "work_id": "sankhayana-aranyaka",
+      "path": "corpus/vendor/gretil/sa_zaGkhAyana-AraNyaka.xml",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zaGkhAyana-AraNyaka.xml",
+      "sha256": "f8d2c5d27b7aa5ac12b22610aaad3d1cea1296a4ed2855554871aa5ef17a0e81",
+      "bytes": 114665,
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "normalization": {
+        "mode": "line_label",
+        "pattern": "(?m)^ŚĀ (\\d+),(\\d+)(?:\\s*=\\s*KU \\d+,\\d+)?",
+        "id_prefix": "sankhayana",
+        "title": "Śāṅkhāyana Āraṇyaka",
+        "output_path": "corpus/normalized/sankhayana-aranyaka.jsonl"
+      },
+      "edition": "Bhim Dev, Hoshiarpur 1980 (Vishveshvaranand Indological Series, 70), and the ed. of Adhyāyas 7-15 published as an appendix to A.B. Keith: Aitareya Āraṇyaka, Oxford 1909, pp. 305-328",
+      "attribution": "Śaṅkhāyana-Āraṇyaka data entry Martin Joachim Kümmel contribution to GRETIL Martin Joachim Kümmel initial normalization and conversion to legacy GRETIL formats Reinhold Grünendahl normalization and conversion to TEI-conformant markup Maximilian Mehner"
+    }
+  ]
+}

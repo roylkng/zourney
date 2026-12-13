@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "work_id": "mandukya-upanishad",
+  "title": "Māṇḍūkya Upaniṣad: all twelve primary passages",
+  "status": "provisional_narrative",
+  "word_by_word_complete": false,
+  "independently_reviewed": false,
+  "note_path": "notes/upanishads/mandukya.md",
+  "source_refs": [
+    {
+      "label": "[S1] Acquired Jeff Samuels GRETIL Māṇḍūkya witness. Twelve primary spans separated from twenty-nine Kārikā verses. CC BY-NC-SA 4.0.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mANDUkyopaniSad-alt.xml"
+    },
+    {
+      "label": "[S2] TITUS reference text based on Limaye–Vadekar1958. Reference-only comparison, no imported source bytes.",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/av/upanisad/mandukya/mandut.htm"
+    },
+    {
+      "label": "[S3] GRETIL Sanskrit mūla, Kārikā, and Śaṅkara-attributed commentary compilation. Commentary transcription is explicitly not proofread.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mANDUkyopaniSad-comm.htm"
+    },
+    {
+      "label": "[S4] Cappeller1891 dictionary, GRETIL/CDSL transcription, pravivikta, mi, and miti.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/6_sres/2_dict/cappse_u.htm"
+    },
+    {
+      "label": "[S5] Monier-Williams1899, p.673, pratyaya.",
+      "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/MWScanpdf/mw0673-pratisvana.pdf"
+    },
+    {
+      "label": "[S6] Monier-Williams1899, p.1208, sāra.",
+      "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/MWScanpdf/mw1208-sAr.pdf"
+    },
+    {
+      "label": "[S7] Monier-Williams, prapañca, University of Hyderabad/Cologne edition.",
+      "url": "https://sanskrit.uohyd.ac.in/SKT/MW/169.html"
+    },
+    {
+      "label": "[S8] Monier-Williams, mātrā, University of Hyderabad/Cologne edition.",
+      "url": "https://sanskrit.uohyd.ac.in/SKT/MW/200.html"
+    },
+    {
+      "label": "[S9] Monier-Williams, apīti, University of Hyderabad/Cologne edition.",
+      "url": "https://sanskrit.uohyd.ac.in/SKT/MW/12.html"
+    }
+  ],
+  "passages": [
+    {
+      "id": "mandukya.gretil.01",
+      "translation": "“Oṃ”: this syllable is all this. Its further explanation is this: what has been, what is becoming, and what will be, all is Oṃ alone. Whatever else is beyond the three times is also Oṃ alone.",
+      "analysis": [
+        "The opening is a nominal equation, *etad akṣaram idaṃ sarvam*, without an expressed verb to be. *Om iti* names the utterance. *Akṣaram* is neuter singular and can mean a syllable, while its imperishable sense gives the word a wider possible resonance. The sound sense is secure because passages 8–12 return to its elements.",
+        "*Tasya upavyākhyānam* announces explanation of it. The three substantivized forms distinguish past, present or becoming, and future: *bhūtam*, *bhavat*, *bhaviṣyat*. The present participle *bhavat* becomes *bhavad* before the next voiced sound. *Trikāla-atītam* combines three times with gone beyond. The relative *yat* and demonstrative *tat* connect whatever else with that also.",
+        "The repeated *eva* makes the equation emphatic. The statement includes the temporal totality and what is beyond it. It does not give an origin story in which an audible vibration physically manufactures the universe."
+      ],
+      "key_terms": [
+        "akṣara: syllable, with an imperishable resonance possible",
+        "bhūtam / bhavat / bhaviṣyat: what has been, is becoming, and will be",
+        "trikālātīta: beyond the three times",
+        "eva: emphatic alone or precisely"
+      ],
+      "open_questions": [
+        "Does akṣara intentionally carry both syllable and imperishable, and how should that layered force be retained without expanding the literal sentence?"
+      ]
+    },
+    {
+      "id": "mandukya.gretil.02",
+      "translation": "For all this is brahman. This self is brahman. This very self has four quarters.",
+      "analysis": [
+        "*Sarvam hi etad brahma* resumes the totality in passage 1. *Ayam ātmā brahma* is another nominal equation: *ayam* and *ātmā* are masculine nominative singular, while *brahma* is the neuter noun used as predicate. The written sequence *brahmāyam* contains *brahma + ayam*. It is not a reference to the masculine creator-name Brahmā.",
+        "*Saḥ ayam* means that very same or this very. *Catuṣpāt* is a nominative masculine compound with four as its first member and foot or quarter as its second. The following passages unfold four aspects of the same self. The grammar does not supply four separate selves.",
+        "The scope of *ātman* is the central issue. Rendering it simply as ego would prejudge a question the subsequent descriptions are designed to examine. Rendering it immediately as a fully specified later doctrinal entity would also hide the work done by passages 3–7."
+      ],
+      "key_terms": [
+        "brahma: neuter predicate noun, not the creator-name Brahmā",
+        "ayam ātmā: this self, masculine nominative singular",
+        "catuṣpāt: having four quarters or aspects",
+        "saḥ ayam: this very same"
+      ],
+      "open_questions": [
+        "How does the text intend the demonstrative this to connect immediate self-reference with its universal claim about brahman?"
+      ]
+    },
+    {
+      "id": "mandukya.gretil.03",
+      "translation": "The first quarter is Vaiśvānara: its place is waking, it cognizes outwardly, it has seven limbs and nineteen mouths, and it experiences what is gross.",
+      "analysis": [
+        "The predicates are masculine nominative singular and converge on *vaiśvānaraḥ* and *prathamaḥ pādaḥ*. *Jāgarita-sthānaḥ* is a possessive compound, one whose place or sphere is waking. *Bahiḥ-prajñaḥ* points cognition outward. *Saptāṅgaḥ* means having seven limbs. *Ekonaviṃśati-mukhaḥ* means having one fewer than twenty mouths or openings. *Sthūla-bhuk* uses the agent element from √bhuj, eat or experience, with gross as its object-like first member.",
+        "Vaiśvānara carries an association with all people or the universal human. The passage combines ordinary waking cognition with a larger bodily image. The enumerations prevent reducing it to a bare modern label such as sensory processing.",
+        "**Commentary, kept separate:** The Śaṅkara-attributed explanation connects the seven limbs with the Vaiśvānara imagery of Chāndogya 5.18.2. Its nineteen openings are ten faculties of cognition and action, five vital winds, and mind, intellect, ego-function, and citta. This detailed list comes from the commentary, not from this sentence. [S3, MandUpC_3]"
+      ],
+      "key_terms": [
+        "jāgaritasthāna: having waking as its sphere",
+        "bahiḥprajña: outwardly cognizant",
+        "saptāṅga: having seven limbs",
+        "ekonaviṃśatimukha: having nineteen mouths or openings",
+        "sthūlabhuk: experiencer of gross objects",
+        "Vaiśvānara: the first quarter, associated with all people or the universal human"
+      ],
+      "open_questions": [
+        "How exactly should the universal bodily image relate to the individual waking experiencer? The primary passage states both but does not spell out their connection."
+      ]
+    },
+    {
+      "id": "mandukya.gretil.04",
+      "translation": "The second quarter is Taijasa: its place is dream, it cognizes inwardly, it has seven limbs and nineteen mouths, and it experiences what is separated or subtle.",
+      "analysis": [
+        "*Svapna-sthānaḥ* replaces the waking location with dream. *Antaḥ-prajñaḥ* replaces the outward direction with inward cognition. The seven limbs and nineteen mouths remain, so the description changes the orientation and object of experience without discarding the structural model.",
+        "*Pravivikta-bhuk* is the difficult object-description. *Pravivikta*, from pra + vi + √vic, has separated, detached, or distinguished senses. Subtle is a contextual rendering, not the form’s only lexical meaning. It points to experience separated from the gross objects of passage 3. Cappeller’s entries preserve that separation meaning. [S4]",
+        "*Taijasaḥ* is related to *tejas*, brightness or luminosity. Luminous one retains the name’s association, but the name alone does not establish that dreams consist of a physical light substance. *Dvitīyaḥ pādaḥ* explicitly places the description second within the scheme."
+      ],
+      "key_terms": [
+        "svapnasthāna: having dream as its sphere",
+        "antaḥprajña: inwardly cognizant",
+        "praviviktabhuk: experiencing what is separated or subtle",
+        "Taijasa: the second quarter, a name related to luminosity"
+      ],
+      "open_questions": [
+        "Does pravivikta chiefly mean separated from external gross objects, finely differentiated, or subtle? What is supplied by the later interpretation of dream impressions?"
+      ]
+    },
+    {
+      "id": "mandukya.gretil.05",
+      "translation": "Where a sleeping person desires no desire at all and sees no dream at all, that is deep sleep. The third quarter is Prājña: its place is deep sleep, it has become unified, it is a compact mass of cognition, it is indeed full of bliss, it experiences bliss, and it has awareness as its opening.",
+      "analysis": [
+        "The first sentence defines *suṣuptam* by two negations. *Suptaḥ* is the masculine nominative participle sleeping or asleep. *Na kañcana kāmaṃ kāmayate* denies any desired object, with *kāmayate* a third-person singular middle present. *Na kañcana svapnaṃ paśyati* denies seeing any dream. The relative-locative *yatra* is resumed by *tat*, that is deep sleep.",
+        "The second sentence names *Prājña*. Keep its long initial ā distinct from the short-vowel adjective *prajña*, cognizant. *Ekībhūtaḥ* means having become one or unified. *Prajñāna-ghanaḥ* combines cognition with compact mass. *Ānandamayaḥ* allows full of or consisting of bliss. *Ānanda-bhuk* makes bliss the experienced content. These phrases are assertions of the text, not a laboratory report about all sleepers.",
+        "*Ceto-mukhaḥ* joins *cetas*, awareness or mind, to *mukha*, mouth or opening. Having awareness as its opening is a deliberately close rendering. Gateway to cognition is an influential alternative, but it makes the direction of the gateway more explicit than the compound itself. The source ends with `pādah`, explained here as *pādaḥ*.",
+        "The description leaves a substantive problem: how is a state with no experienced desire or dream described as cognition and bliss? The following passage expands its universal significance. Passage 7 then explicitly excludes this mass-of-cognition description from the fourth."
+      ],
+      "key_terms": [
+        "suṣupta: deep sleep defined by the absence of desired and dreamed contents",
+        "ekībhūta: having become unified",
+        "prajñānaghana: compact mass of cognition",
+        "ānandamaya / ānandabhuk: full of bliss and experiencing bliss",
+        "cetomukha: having awareness as opening, with the gateway relation unresolved",
+        "Prājña: third-quarter name with long initial ā"
+      ],
+      "open_questions": [
+        "How should cetomukha be construed, and what does cognition mean when differentiated dream and waking objects are absent?"
+      ]
+    },
+    {
+      "id": "mandukya.gretil.06",
+      "translation": "This is the lord of all. This is the knower of all. This is the inner controller. This is the source of everything, for it is the arising and the disappearance of beings.",
+      "analysis": [
+        "The repeated *eṣaḥ*, this, is a masculine nominative singular demonstrative. Its nearest named antecedent is Prājña in passage 5. The wording therefore gives the deep-sleep quarter a universal significance within the exposition. Treating the sentence merely as a statement that any sleeping individual consciously knows every fact would ignore the change in level.",
+        "*Sarva-īśvaraḥ* is lord of all. *Sarva-jñaḥ* is knower of all. *Antar-yāmī* is an agentive noun from the controlling or restraining root √yam, qualified by within. *Yoniḥ sarvasya* is source or womb of everything. The predicate’s grammatical gender does not require its referent to become female.",
+        "*Prabhava-apyayau* is a nominative dual coordination: arising and passing away. *Bhūtānām* is genitive plural, of beings. The dual counts the two processes, not two deities. The sentence uses these processes predicatively or as an explanation of sourcehood.",
+        "The philosophical step is substantial. The preceding absence of dream contents alone does not logically prove universal lordship or causality. The text states the relationship. Understanding that assertion and evaluating its argument are separate tasks."
+      ],
+      "key_terms": [
+        "eṣaḥ: this, with Prājña as the nearest named antecedent",
+        "sarveśvara / sarvajña: lord of all and knower of all",
+        "antaryāmin: inner controller",
+        "yoniḥ sarvasya: source of everything",
+        "prabhavāpyayau: nominative dual, arising and disappearance",
+        "bhūtānām: genitive plural, of beings"
+      ],
+      "open_questions": [
+        "Does eṣaḥ identify Prājña directly with the causal universal, or refer through Prājña to the self announced in passage 2? What argument connects the two levels?"
+      ]
+    },
+    {
+      "id": "mandukya.gretil.07",
+      "translation": "They regard the fourth as neither inwardly cognizant, nor outwardly cognizant, nor cognizant in both ways, nor a compact mass of cognition, nor cognizant, nor non-cognizant. It is not perceptible, is beyond ordinary dealings, cannot be grasped, has no identifying mark, cannot be thought out or designated, has awareness of one self as its core, is the calming of manifold manifestation, is peaceful, auspicious, and nondual. That is the self. That is to be understood.",
+      "analysis": [
+        "The finite verb *manyante*, they consider or regard, is present middle third plural. It governs the accusative *caturtham* and the preceding descriptions. The final *sa ātmā sa vijñeyaḥ* shifts to nominative singular. *Vijñeyaḥ*, from vi + √jñā, is a gerundive: to be known or discerned. No named group is supplied for they.",
+        "The first exclusions recall the preceding quarters in a different order: inward cognition, outward cognition, both together, and the compact mass of cognition. The final pair *na prajñam na aprajñam* blocks an easy identification either with ordinary cognition or with mere absence of cognition. It does not, by itself, explain the exact positive sense in which the self is knowable.",
+        "The next terms deny ordinary modes of specification. *Adṛśyam* is the acquired reading, not perceptible. *Avyavahāryam* denies availability for ordinary dealing or transaction. *Agrāhyam* denies graspability. *Alakṣaṇam* denies an identifying mark. *Acintyam* and *avyapadeśyam* deny conceptual capture and designation. The source’s line-broken `avyapa deśyam` is joined only in this explanatory layer.",
+        "*Ekātma-pratyaya-sāram* is the hardest positive compound. One self or self alone, cognition or conviction, and core or basis must be related to one another. The working translation uses awareness of one self as its core. Alternatives include being grounded in the recognition of the same self and being accessible through self-cognition alone. MW’s ranges for *pratyaya* and *sāra* leave those relations open. [S5] [S6]",
+        "*Prapañca-upaśamam* joins manifold manifestation with its calming or cessation. MW explicitly includes expansion and manifestation under *prapañca*. The phrase therefore need not be reduced to stopping discursive thoughts, nor expanded automatically into physical annihilation of the universe. [S7] *Śivam* is auspicious here in a series of adjectives. It does not by itself identify the referent as the later deity Śiva. *Advaitam*, without duality, is present in the primary text and should not be dismissed as a later insertion merely because later Advaita develops it.",
+        "The passage distinguishes the fourth from deep sleep on the face of the wording: it negates *prajñānaghana*, the very expression used in passage 5. A blank state is therefore insufficient as an explanation.",
+        "Textual comparison: the acquired Samuels witness reads adṛśyam. TITUS and the GRETIL commentary’s mūla read adṛṣṭam. The project retains the acquired reading and distinguishes not perceptible from unseen. [S1] [S2] [S3]"
+      ],
+      "key_terms": [
+        "caturtham manyante: they regard the fourth, with accusative predicates",
+        "na prajñam na aprajñam: neither cognizant nor non-cognizant",
+        "adṛśyam: acquired reading not perceptible, distinct from comparison adṛṣṭam unseen",
+        "ekātmapratyayasāra: awareness or recognition of one self as core, compound relation unresolved",
+        "prapañcopaśama: calming or cessation of manifold manifestation",
+        "advaita: without duality",
+        "vijñeya: to be understood or discerned"
+      ],
+      "open_questions": [
+        "What does the self-cognition compound license positively after the exclusions, and how should cognition be predicated without restoring a mode the passage denies?"
+      ]
+    },
+    {
+      "id": "mandukya.gretil.08",
+      "translation": "This same self, considered with respect to the syllable, is Oṃ. Considered with respect to its sound elements, the quarters are the elements, and the elements are the quarters: A, U, and M.",
+      "analysis": [
+        "*Adhyakṣaram* combines adhi with *akṣara* and functions adverbially, with reference to the syllable. *Adhimātram* similarly means with reference to the elements or measures. They mark a shift of description rather than name two additional entities.",
+        "*Pādāḥ mātrāḥ* and *mātrāḥ ca pādāḥ* assert the correspondence in both directions. *Mātrā* can mean a measure, portion, or unit of sound. Here the subsequent names *akāraḥ, ukāraḥ, makāraḥ* specify its local application. The suffix-like naming member *kāra* indicates the sound A, U, or M. [S8]",
+        "The text itself supplies three named sound elements after previously announcing four quarters. Passage 12 addresses that asymmetry with *amātra*, without a measure or sound element. Assigning a fourth ordinary letter now would conceal the structure."
+      ],
+      "key_terms": [
+        "adhyakṣaram / adhimātram: with respect to the syllable and its elements",
+        "pādāḥ / mātrāḥ: quarters and sound elements or measures",
+        "akāra / ukāra / makāra: the named sounds A, U, M"
+      ],
+      "open_questions": [
+        "How should mātrā be translated so that its phonetic role and its relation to measure remain visible through passage 12?"
+      ]
+    },
+    {
+      "id": "mandukya.gretil.09",
+      "translation": "Vaiśvānara, whose place is waking, is A, the first sound element, because of reaching or because of being first. Whoever knows in this way indeed reaches all desired things and becomes first.",
+      "analysis": [
+        "The equation repeats the waking quarter and identifies it with *akāraḥ*. *Prathamā mātrā* is feminine nominative singular, the first element. *Āpteḥ* is an ablative singular, from reaching or pervasion, and *ādimattvāt* is the ablative of having a beginning or priority. *Vā* makes them alternative reasons.",
+        "The sentence then echoes the first reason with *āpnoti*, present active third singular of √āp, reaches. *Sarvān kāmān* is accusative plural, all desired objects or desires. *Ādiḥ ca bhavati* adds becomes first. The acquired witness closes with *ya evaṃ veda*, whoever knows thus, which names the relevant knower. *Veda* is the perfect of √vid with present knows value, not the noun Veda.",
+        "The reasoning links a sound and a quarter through reaching and priority. It is an interpretive association and a promised benefit of knowing it. The project records the promise without converting it into a verified guarantee of wish fulfilment."
+      ],
+      "key_terms": [
+        "āpteḥ: ablative singular, because of reaching or pervasion",
+        "ādimattvāt: because of priority or being first",
+        "āpnoti: present active third singular, reaches",
+        "sarvān kāmān: all desired things, accusative plural",
+        "ya evaṃ veda: whoever knows thus, veda is a finite verb"
+      ],
+      "open_questions": [
+        "Does āpti emphasize pervasion, attainment, or both, and how does the text intend the knowledge of the correspondence to produce the stated benefit?"
+      ]
+    },
+    {
+      "id": "mandukya.gretil.10",
+      "translation": "Taijasa, whose place is dream, is U, the second sound element, because of elevation or because of its relation to both. Whoever knows in this way indeed raises the continuity of knowledge and becomes equal. No one ignorant of brahman is born or exists in that person’s family.",
+      "analysis": [
+        "*Utkarṣāt* and *ubhayatvāt* are ablatives giving two possible grounds for the U correspondence. *Utkarṣa* is elevation or superiority. *Ubhayatva* is the abstract condition of bothness. Its most economical connection within the sequence is the middle position between the first and third members, though the primary sentence does not spell that relation out.",
+        "*Utkarṣati* is present active third singular, raises or advances, and takes *jñāna-santatim*, the continuity, succession, or line of knowledge, as accusative object. The compound does not settle whether this continuity is chiefly mental, pedagogical, or familial. *Samānaḥ ca bhavati* says becomes equal, without expressing an object of comparison.",
+        "The compressed *na asya a-brahma-vit kule bhavati* must keep the two negative elements distinct. *Na* negates the clause. *A-brahma-vit* is a masculine nominative singular, one who does not know brahman. *Asya* is genitive singular, this person’s. *Kule* is locative singular, in the family or lineage. The result is no non-knower in the family, not no knower of brahman. *Ya evaṃ veda* closes the relative construction.",
+        "The statement extends the reward to a lineage. It should be presented as the text’s promise, with *kula* broader than an assumed modern nuclear household."
+      ],
+      "key_terms": [
+        "utkarṣāt / ubhayatvāt: because of elevation or bothness",
+        "jñānasantatim: continuity or succession of knowledge",
+        "samānaḥ: equal, with no expressed comparison",
+        "a-brahma-vit: one who does not know brahman",
+        "na asya abrahmavit kule bhavati: no non-knower exists in this person’s family"
+      ],
+      "open_questions": [
+        "Equal to whom or in what respect? Does jñānasantati refer to a stream of cognition, a transmitted succession of knowledge, or an intentional overlap?"
+      ]
+    },
+    {
+      "id": "mandukya.gretil.11",
+      "translation": "Prājña, whose place is deep sleep, is M, the third sound element, because of measuring or because of entering into dissolution. Whoever knows in this way indeed measures all this and becomes its place of entering or dissolution.",
+      "analysis": [
+        "*Miteḥ* and *apīteḥ* are ablative singulars, giving two grounds. *Miti* means measure or measuring. *Apīti*, from api with √i, concerns entering and can extend to dissolution. It is not derived here from an independent root api meaning dissolve. MW explicitly records both entry and dissolution. [S9]",
+        "*Minoti* is present active third singular, measures or establishes, with *idaṃ sarvam*, all this, as object. Cappeller lists the verb under √mi. The measuring sense links it to *miti*. [S4] The following *apītiḥ ca bhavati* literally says and becomes entry or dissolution. The feminine predicate noun does not change the masculine knower into a female person.",
+        "Place of entering is an explanatory expansion that makes the predicate intelligible in English. An equally close but less idiomatic version is becomes dissolution. The source does not explicitly insert all things into that second clause, so its is supplied by connection with the preceding object.",
+        "The pairing connects the third element’s completion of the sound with the unified condition described in passage 5. It gives reasons internal to the text’s model, not a numerical measurement of a state of consciousness."
+      ],
+      "key_terms": [
+        "miteḥ / apīteḥ: because of measuring or entering into dissolution",
+        "minoti: present active third singular, measures or establishes",
+        "apītiś ca bhavati: becomes entry or dissolution, a difficult predicate",
+        "apīti: related to api plus √i, not an independent root api"
+      ],
+      "open_questions": [
+        "Is the promised apīti chiefly a merging, a destination into which things enter, or a description of recognizing their causal unity?"
+      ]
+    },
+    {
+      "id": "mandukya.gretil.12",
+      "translation": "The fourth is without a sound element or measure, beyond ordinary dealings, the calming of manifold manifestation, auspicious, and nondual. Thus Oṃ is the self itself. Whoever knows in this way enters the self through the self. Whoever knows in this way.",
+      "analysis": [
+        "*Amātraḥ* is a masculine nominative singular privative adjective. The relevant contrast is with the three *mātrās* just analysed. Without a sound element is contextually precise, while measureless preserves a wider possible sense. Neither requires inventing a fourth pronounced phoneme.",
+        "The description repeats *avyavahārya, prapañcopaśama, śiva,* and *advaita* from passage 7, now in nominative forms. That repetition identifies the fourth in the sound analysis with the fourth in the self-analysis. *Evam oṅkāraḥ ātmā eva* returns to the initial equation. *Eva* emphasizes the identity.",
+        "*Saṃviśati* is present active third singular of sam + √viś, enters. *Ātmanā* is instrumental singular, through or by the self. *Ātmānam* is accusative singular, the self entered. The same noun appears in distinct grammatical roles. This compressed formulation can be read as reflexive realization, but its precise non-spatial interpretation requires explanation because the text has already denied ordinary duality.",
+        "The acquired source repeats *ya evaṃ veda*. The second occurrence is retained as a closing reiteration, not counted as a thirteenth passage. A teaching association of the fourth with silence can be useful as an interpretive aid, but silence is not the word supplied by this sentence."
+      ],
+      "key_terms": [
+        "amātra: without a sound element or measure",
+        "oṅkāra ātmaiva: Oṃ is the self itself",
+        "saṃviśati: present active third singular, enters",
+        "ātmanā / ātmānam: through the self and into the self, instrumental and accusative",
+        "ya evaṃ veda: repeated closing refrain in the acquired witness"
+      ],
+      "open_questions": [
+        "How is entry to be understood when the destination is the self and the fourth is nondual? What does amātra exclude beyond an additional sound element?"
+      ]
+    }
+  ]
+}

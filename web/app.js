@@ -54,6 +54,7 @@
   const sources = asArray(data.sources);
   const sourceMap = new Map(sources.map((source) => [textOf(source.id || source.source_id), source]));
   const readings = data.readings && typeof data.readings === 'object' ? data.readings : {};
+  const narrativeReadings = data.narrative_readings && typeof data.narrative_readings === 'object' ? data.narrative_readings : {};
   const passageMap = new Map();
   asArray(data.passages).forEach((passage) => {
     if (passage && passage.id && !passageMap.has(String(passage.id))) passageMap.set(String(passage.id), passage);
@@ -215,7 +216,7 @@
     catch (_) { window.location.hash = hash; }
   }
   function showView(view, updateHash) {
-    if (!['reader', 'desk', 'collection'].includes(view)) view = 'reader';
+    if (!['reader', 'desk', 'collection', 'scope'].includes(view)) view = 'reader';
     state.view = view;
     document.querySelectorAll('.view').forEach((element) => { element.hidden = element.id !== 'view-' + view; });
     document.querySelectorAll('[data-view]').forEach((button) => {
@@ -224,6 +225,7 @@
     });
     if (view === 'desk') renderDesk();
     if (view === 'collection') renderCollection();
+    if (view === 'scope') renderStudy();
     if (updateHash) writeHash('view', view);
   }
   function displayOriginal(container, passage, mode) {
@@ -254,7 +256,7 @@
   }
   function passageStatus(passage) {
     const reading = readings[passage.id];
-    if (!reading) return label('Text collected');
+    if (!reading) return narrativeReadings[passage.id] ? label('Provisional passage study', 'first') : label('Text collected');
     if (statusIsReviewed(reading)) return label('Independently reviewed', 'reviewed');
     return label('First-pass reading', 'first');
   }
@@ -338,6 +340,21 @@
     header.append(make('span', 'passage-reference', passageReference(passage)), passageStatus(passage));
     card.append(header);
     displayOriginal(card, passage, byId('script-mode').value);
+    const narrative = narrativeReadings[passage.id];
+    if (narrative) {
+      const study = make('details', 'source-disclosure narrative-study');
+      study.append(make('summary', '', 'Translation and passage study'));
+      study.append(make('p', 'field-help', 'Provisional narrative interpretation and selected terms. Exhaustive word analysis and independent review remain pending.'));
+      study.append(make('p', 'translation-text', narrative.translation));
+      study.append(notesPanel('Reading the passage', narrative.analysis, false));
+      study.append(notesPanel('Key terms and constructions', narrative.key_terms, false));
+      study.append(notesPanel('Open questions', narrative.open_questions, true));
+      appendSources(study, narrative.source_refs);
+      card.append(study);
+    }
+    const unit = passage.passage_unit || passage.unit_kind || passage.source_record_kind;
+    if (unit) card.append(make('p', 'field-help', 'Source unit: ' + humanize(unit) + '.'));
+    if (passage.source_encoding_status) card.append(make('p', 'field-help', 'Encoding: ' + humanize(passage.source_encoding_status) + '. See the source notes below.'));
     const sourceNotes = [...asArray(passage.source_warnings), ...asArray(passage.source_notes)];
     if (sourceNotes.length || asArray(passage.related_source_material).length || asArray(passage.source_segments).length) {
       const details = make('details', 'source-disclosure');
@@ -347,7 +364,7 @@
       details.append(list);
       if (asArray(passage.source_segments).length) {
         const segments = make('div', 'notes-panel');
-        segments.append(make('p', 'field-help', 'Pādas as marked in this source. The line breaks below expose source divisions without changing the wording.'));
+        segments.append(make('p', 'field-help', 'Segments as marked in this source. These divisions depend on the witness and are not automatically word or verse boundaries.'));
         asArray(passage.source_segments).forEach((part) => {
           segments.append(make('p', 'passage-original text-iast', textOf(part.label) + ' · ' + textOf(part.source_text)));
         });
@@ -371,7 +388,7 @@
     const actions = make('div', 'passage-actions');
     actions.append(internalLink('passage', passage.id, 'Passage link'));
     if (readings[passage.id]) actions.append(internalLink('desk', passage.id, 'Study the words ↗'));
-    else actions.append(make('span', '', 'Reading unstarted'));
+    else actions.append(make('span', '', narrative ? 'Passage study above · word analysis pending' : 'Word study unstarted'));
     footer.append(actions);
     card.append(footer);
     return card;
@@ -597,12 +614,12 @@
   const nodeTitle = (id) => workMap.has(id) ? workTitle(workMap.get(id)) : textOf(graphNodes.get(id)?.label) || humanize(id);
   function workAvailability(work) {
     const count = workPassages.get(work.id)?.length || 0;
-    if (count) return number(count) + ' passages collected';
+    if (count) return number(count) + ' source units in reader';
     return work.availability && work.availability !== 'catalogued' ? humanize(work.availability) : 'Catalogued';
   }
   function workReadStatus(work) {
     const count = workReadingCounts.get(work.id);
-    if (!count) return 'Reading unstarted';
+    if (!count) return work.narrative_passages ? number(work.narrative_passages) + ' provisional passage studies · word analysis pending' : 'Reading unstarted';
     const labels = [];
     if (count.first) labels.push(number(count.first) + ' first-pass passages');
     if (count.reviewed) labels.push(number(count.reviewed) + ' independently reviewed');
@@ -829,6 +846,70 @@
       byId('start-reading').textContent = 'Explore the collection ↗';
     }
   }
+  function studyTable(headers, rows, caption) {
+    const wrapper = make('div', 'table-scroll');
+    const table = make('table', 'word-table scope-table');
+    table.append(make('caption', '', caption));
+    const head = make('thead');
+    const tr = make('tr');
+    headers.forEach((heading) => { const th = make('th', '', heading); th.scope = 'col'; tr.append(th); });
+    head.append(tr);
+    table.append(head);
+    const body = make('tbody');
+    rows.forEach((values) => {
+      const row = make('tr');
+      values.forEach((value) => {
+        const cell = make('td');
+        if (value instanceof Node) cell.append(value);
+        else cell.textContent = textOf(value);
+        row.append(cell);
+      });
+      body.append(row);
+    });
+    table.append(body);
+    wrapper.append(table);
+    return wrapper;
+  }
+  function studyWorkLink(record) {
+    const first = workPassages.get(record.work_id)?.[0];
+    return internalLink(first ? 'passage' : 'work', first?.id || record.work_id, record.title || record.title_iast);
+  }
+  function renderStudy() {
+    const study = data.study;
+    const overview = byId('study-overview');
+    clear(overview);
+    if (!study) { overview.append(make('p', 'field-help', 'The study coverage register has not been generated.')); return; }
+    const counts = study.upanishads_108_counts || {};
+    overview.append(make('p', 'section-intro', number(counts.listed) + ' Muktikā list members identified · ' + number(counts.with_acquired_source) + ' with a captured source · ' + number(counts.with_structured_passages) + ' with passages in the reader.'));
+    overview.append(make('p', 'field-help', study.note));
+    overview.append(studyTable(['Vedic tradition', 'Named works', 'Sources acquired', 'Works in reader', 'Word-study passages'], asArray(study.veda_coverage).map((row) => [row.veda, number(row.catalogued_works), number(row.acquired_works), number(row.structured_works), number(row.first_pass_passages)]), 'Four traditions. Works and recensions overlap. Word studies and narrative passage notes are separate.'));
+    overview.append(studyTable(['Representative Saṃhitā', 'Source', 'Structured units', 'Word-study passages'], asArray(study.minimum_samhita_witnesses).map((row) => [studyWorkLink(row), row.source_acquired ? 'Acquired' : 'Source needed', number(row.structured_passages), number(row.first_pass_passages)]), 'Five named witnesses cover the four Vedas and both Yajurveda branches. Other recensions remain in the catalogue.'));
+    const principal = make('details', 'source-disclosure');
+    principal.append(make('summary', '', 'The thirteen principal Upaniṣads in this study'));
+    principal.append(studyTable(['Upaniṣad', 'Source', 'Structured units', 'Word studies', 'Narrative studies'], asArray(study.principal_upanishads).map((row) => [studyWorkLink(row), row.source_acquired ? 'Acquired' : 'Source needed', number(row.structured_passages), number(row.first_pass_passages), number(row.narrative_passages)]), 'An explicit selection of thirteen. Narrative studies explain whole passages and selected terms. They do not count as exhaustive word coverage.'));
+    overview.append(principal);
+    const query = normalize(byId('scope-filter').value);
+    const status = byId('scope-status').value;
+    const members = asArray(study.upanishads_108).filter((row) => {
+      const matches = normalize([row.muktika_no, row.title, row.title_deva, row.work_id, row.traditional_veda].join(' ')).includes(query);
+      return matches && (status === 'all' || (status === 'missing' && !row.source_acquired) || (status === 'acquired' && row.source_acquired) || (status === 'structured' && row.structured_passages > 0));
+    });
+    byId('scope-count').textContent = number(members.length) + ' of 108 members shown. Traditional Veda assignments below are the Muktikā list’s claims. They are not claims of composition date or textual containment.';
+    const target = byId('scope-members');
+    clear(target);
+    target.append(studyTable(['No.', 'Upaniṣad', 'Traditional Veda', 'Source coverage', 'Reading'], members.map((row) => {
+      const title = make('div');
+      title.append(studyWorkLink(row));
+      asArray(row.identity_notes).forEach((note) => { const details = make('details', 'word-alternatives'); details.append(make('summary', '', 'Identity or source note'), make('p', '', note)); title.append(details); });
+      return [row.muktika_no, title, row.traditional_veda,
+        row.structured_passages ? number(row.structured_passages) + ' source units in reader' : row.source_acquired ? 'Captured, structure or edition review pending' : 'Source still needed',
+        row.first_pass_passages ? number(row.first_pass_passages) + ' provisional word studies' : row.narrative_passages ? number(row.narrative_passages) + ' passage studies, word analysis pending' : 'Close reading unstarted'];
+    }), 'The complete named Muktikā membership register. Captured sources can still be partial, mixed with commentary, or transcriptionally uncertain.'));
+    const method = byId('study-method');
+    clear(method);
+    method.append(notesPanel('What thorough completion requires', study.completion_requirements, false));
+    method.append(notesPanel('Scope qualifications', study.scope_limits, false));
+  }
   function readHash(scroll) {
     let params;
     try { params = new URLSearchParams(window.location.hash.slice(1)); }
@@ -868,6 +949,8 @@
   let filterTimer;
   byId('collection-filter').addEventListener('input', () => { clearTimeout(filterTimer); filterTimer = setTimeout(renderCollectionTree, 150); });
   byId('collection-family').addEventListener('change', renderCollectionTree);
+  byId('scope-filter').addEventListener('input', renderStudy);
+  byId('scope-status').addEventListener('change', renderStudy);
   window.addEventListener('hashchange', () => readHash(true));
   readHash(Boolean(window.location.hash));
 })();

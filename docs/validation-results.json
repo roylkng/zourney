@@ -1,0 +1,111 @@
+{
+  "vendored_files_verified": 64,
+  "catalogue_records": 158,
+  "normalized_passages": 44712,
+  "rigveda": {
+    "books": 10,
+    "hymns": 1028,
+    "verses": 10552
+  },
+  "katha_verses": 119,
+  "prose_witnesses": {
+    "chandogya-upanishad": {
+      "records": 628,
+      "explicit_primary_marker_occurrences": 623,
+      "recovered_addresses": 5,
+      "represented_source_blocks": 626,
+      "passages_with_source_warnings": 6
+    },
+    "brihadaranyaka-upanishad": {
+      "records": 442,
+      "explicit_primary_marker_occurrences": 442,
+      "recovered_addresses": 0,
+      "represented_source_blocks": 445,
+      "passages_with_source_warnings": 2
+    }
+  },
+  "additional_structured_witnesses": {
+    "svetasvatara-upanishad": 113,
+    "taittiriya-upanishad": 51
+  },
+  "vedic_prose_witnesses": {
+    "kausitaki-brahmana": 6914,
+    "tandya-brahmana": 3564,
+    "gopatha-brahmana": 5242,
+    "sankhayana-aranyaka": 146
+  },
+  "samhita_witnesses": {
+    "samaveda-samhita-kauthuma": {
+      "source_records": 3715,
+      "local_files": 1,
+      "passages_with_warnings": 46,
+      "private_use_affected_passages": 0,
+      "explicit_primary_marker_occurrences": 3715
+    },
+    "atharvaveda-samhita-paippalada": {
+      "source_records": 7828,
+      "local_files": 1,
+      "passages_with_warnings": 3462,
+      "private_use_affected_passages": 0,
+      "explicit_primary_marker_occurrences": 7828
+    },
+    "vajasaneyi-samhita-madhyandina": {
+      "source_records": 1975,
+      "local_files": 13,
+      "passages_with_warnings": 32,
+      "private_use_affected_passages": 22,
+      "explicit_primary_marker_occurrences": 1975
+    },
+    "taittiriya-samhita": {
+      "source_records": 2198,
+      "local_files": 3,
+      "passages_with_warnings": 2037,
+      "private_use_affected_passages": 2037,
+      "explicit_primary_marker_occurrences": 2198
+    },
+    "atharvaveda-samhita-saunaka": {
+      "source_records": 773,
+      "local_files": 3,
+      "passages_with_warnings": 11,
+      "private_use_affected_passages": 0,
+      "explicit_primary_marker_occurrences": 773
+    }
+  },
+  "upanishad_witnesses": {
+    "witnesses": 126,
+    "sources": 127,
+    "captured_primary_witnesses": 123,
+    "captured_work_ids": 106,
+    "index_only_sources": [
+      "wikisource-darsana",
+      "wikisource-nrsimhatapani-combined",
+      "wikisource-prasna-index"
+    ],
+    "normalized_witness_components": 34,
+    "normalized_files": 20,
+    "normalized_records": 452,
+    "record_kind_counts": {
+      "numbered_primary": 432,
+      "unnumbered_primary_prose": 1,
+      "unresolved_complete_text_occurrence": 3,
+      "source_work_text_block": 15,
+      "source_scoped_work_block": 1
+    },
+    "audited_source_characters": 443867,
+    "independent_human_review_count": 0,
+    "scope": "Acquired bytes and source segmentation only. Completeness, critical collation, translation and word-by-word reading are not certified."
+  },
+  "upanishad_scope": {
+    "listed": 108,
+    "with_acquired_source": 108,
+    "with_structured_passages": 22,
+    "with_project_first_pass": 0,
+    "with_narrative_notes": 1
+  },
+  "first_pass_passages": 60,
+  "narrative_passages": 12,
+  "pedagogical_entries": 583,
+  "source_padapatha_units": 579,
+  "independent_reviews": 0,
+  "reader_data_matches": true
+}

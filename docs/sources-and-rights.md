@@ -1,12 +1,14 @@
 # Sources, reuse terms, and coverage
 
-This collection preserves two accented Ṛgveda digital editions and twelve additional GRETIL source witnesses. It also records promising collections that have not been imported. Downloading a file, extracting its numbered passages, reading it, and independently checking its text are separate states.
+This collection preserves two accented Ṛgveda digital editions, source-specific GRETIL witnesses and pinned Sanskrit Wikisource revisions. It also records identified sources that have not been imported. Acquisition, source segmentation, narrative study, word analysis and independent review are separate states.
 
-The machine-readable record is [source-register.json](../data/source-register.json). It records source URLs, upstream revision where available, licences, rights evidence, file sizes, SHA-256 checksums, and known limitations. The source register contains nineteen entries. Thirteen entries have acquired files. The twenty acquired upstream files include source texts, HTML representations, and provenance documents, so their count is not a count of books.
+The machine-readable record is [source-register.json](../data/source-register.json). It records source URLs, upstream revision where available, licences, rights evidence, file sizes, SHA-256 checksums, and known limitations. The current verified inventory is reported in [the validation report](validation.md). Acquired files include text editions, batch API responses, HTML representations and provenance documents. Their count is not a count of books.
 
 ## Imported material and its terms
 
-The imported Sanskrit editions are distributed by their respective sources under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Preserve attribution, the licence link, the source's notices, and a description of changes when redistributing them. Redistributed adaptations of these texts must retain compatible share-alike terms. The noncommercial condition remains attached to the imported text and its adaptations.
+The included VedaWeb and GRETIL Sanskrit witnesses carry source-specific declarations under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Preserve attribution, the licence link, the source's notices, and a description of changes when redistributing them. Redistributed adaptations of these texts must retain compatible share-alike terms. The noncommercial condition remains attached to the imported text and its adaptations.
+
+Included Wikisource snapshots carry [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) terms from the preserved site rights declaration. Each page has pinned revision and contributor-history attribution. A site declaration does not independently establish an unnamed printed edition or override a contrary notice within a particular source. Captured candidates were checked for such notices.
 
 These source-text terms do not automatically license project software, unrelated notes, or every text mentioned by the source institutions. VedaWeb's combined TEI header describes resources under several different licences. The two imported edition files have their own explicit CC BY-NC-SA 4.0 declarations.
 
@@ -37,9 +39,9 @@ The rights evidence is in the [pinned TEI header](https://github.com/VedaWebProj
 
 No VedaWeb translations, token annotations, audio, or complete TEI book files have been imported. Their descriptions in the preserved header are not evidence that those files are present locally.
 
-## 2. Upanishads: GRETIL
+## 2. GRETIL witnesses and source boundaries
 
-All twelve acquired GRETIL sources contain explicit CC BY-NC-SA 4.0 declarations in their TEI publication statements. Full XML is preserved for each. The first three witnesses also retain their HTML transformations. These are HTTP snapshots rather than Git revisions, so the register intentionally leaves `commit` and `upstream_blob_sha` null and pins the acquired bytes with SHA-256. Their internal version date is 2020-07-31.
+Each included GRETIL XML contains an explicit CC BY-NC-SA 4.0 declaration in its TEI publication statement. Full XML is preserved for each. The first three witnesses also retain their HTML transformations. These are HTTP snapshots rather than Git revisions. The acquired bytes are pinned with SHA-256. Contributor and edition statements are retained per file. The Sāmaveda file also preserves an older restrictive notice, discussed below.
 
 | Source ID | Digital witness | Current state |
 | --- | --- | --- |
@@ -77,21 +79,43 @@ Bold-only extraction would omit 43 primary markers. Three `p` elements contain t
 
 ### Additional source witnesses
 
-Nine XML witnesses were acquired in this continuation. The exact source headers retain the named editions and contributors. Hashes and rights declarations are in the source register. Their [acquisition audit](acquisition-audit.md) distinguishes usable numbered text from unresolved source boundaries.
+The earlier acquisition checkpoint added nine XML witnesses. Their current states are updated below. Later Saṃhitā, Upaniṣad and Vedic prose additions are documented in their dedicated reports. Exact source headers retain the named editions and contributors. Hashes and rights evidence are in the source register.
 
 | Source ID | Acquired source | Current structured state |
 |---|---|---|
-| `gretil-aitareya` | [Aitareyopaniṣad with the commentary ascribed to Śaṃkara](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_aitareyopaniSad-comm.xml) | Acquired. Segmentation pending |
-| `gretil-isa-kanva` | [Īśopaniṣad (or Īśāvāsyopaniṣad), Kāṇva recension with the commentary ascribed to Śaṃkara](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm.xml) | Acquired. Segmentation pending |
-| `gretil-mandukya-samuels` | [Māṇḍūkyopaniṣad](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mANDUkyopaniSad-alt.xml) | Acquired. Segmentation pending |
+| `gretil-aitareya` | [Aitareyopaniṣad with the commentary ascribed to Śaṃkara](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_aitareyopaniSad-comm.xml) | 33 primary source passages, commentary separate |
+| `gretil-isa-kanva` | [Īśopaniṣad (or Īśāvāsyopaniṣad), Kāṇva recension with the commentary ascribed to Śaṃkara](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_IzopaniSad-or-IzAvAsyopaniSadkANva-recension-comm.xml) | 18 primary source passages, commentary separate |
+| `gretil-mandukya-samuels` | [Māṇḍūkyopaniṣad](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mANDUkyopaniSad-alt.xml) | 12 primary passages, 29 interleaved Kārikā verses retained separately |
 | `gretil-prasna` | [Praśnopaniṣad with the commentary ascribed to Śaṃkara](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_praznopaniSad-comm.xml) | Acquired. Segmentation pending |
 | `gretil-svetasvatara-brzezinski` | [Śvetāśvataropaniṣad](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zvetAzvataropaniSad-alt.xml) | 113 text-bearing source nodes |
 | `gretil-taittiriya` | [Taittirīya-Upaniṣad with Śaṃkarabhāṣya](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_taittirIyopaniSad-zaMkarabhASya.xml) | 51 text-bearing source nodes |
-| `gretil-kausitaki-brahmana` | [Kauṣītakibrāhmaṇa (or Śāṅkhāyanabrāhmaṇa)](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kauSItakibrAhmaNa.xml) | Acquired. Segmentation pending |
-| `gretil-pancavimsa` | [Pañcaviṃśabrāhmaṇa](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_paJcaviMzabrAhmaNa.xml) | Acquired. Segmentation pending |
-| `gretil-gopatha` | [Gopathabrāhmaṇa](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_gopathabrAhmaNa.xml) | Acquired. Segmentation pending |
+| `gretil-kausitaki-brahmana` | [Kauṣītakibrāhmaṇa (or Śāṅkhāyanabrāhmaṇa)](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kauSItakibrAhmaNa.xml) | 6,914 source occurrences, repeated labels preserved |
+| `gretil-pancavimsa` | [Pañcaviṃśabrāhmaṇa](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_paJcaviMzabrAhmaNa.xml) | 3,564 source occurrences, repeated labels preserved |
+| `gretil-gopatha` | [Gopathabrāhmaṇa](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_gopathabrAhmaNa.xml) | 5,242 source occurrences, repeated labels preserved |
 
-## 3. Sources recorded for later work
+## 3. Saṃhitā and expanded Upaniṣad acquisition
+
+The [Saṃhitā report](samhita-acquisition.md) describes Kauthuma Sāmaveda, Paippalāda Atharvaveda, Mādhyandina Vājasaneyi, Taittirīya and Śaunaka Atharvaveda. The [Upaniṣad report](upanishad-acquisition.md) documents the 108-member source-presence milestone and each important qualification. The [Vedic prose report](vedic-prose-acquisition.md) accounts for all labelled and unlabelled source material in four additional prose witnesses.
+
+### Current licences and earlier notices
+
+The current official Sāmaveda TEI explicitly declares CC BY-NC-SA 4.0. Its embedded 1998 editor notice also limits use, modification and publication. Both statements are retained. This project records the current explicit TEI grant as its acquisition basis, while preserving the older notice and avoiding a claim of unrestricted or commercially permissive reuse. The source does not identify an underlying printed edition.
+
+The Paippalāda TEI has its own CC BY-NC-SA 4.0 declaration, detailed editor credits and qualifications about its heterogeneous source editions. Its scholarly corrections and doubtful readings remain explicit. Neither a later edition nor an inferred clean reading is silently substituted.
+
+The Wikisource sources retain exact response bytes, page IDs, revision IDs, revision timestamps, content hashes and contributor-history links. Their site rights API response is also preserved. The Mādhyandina pages identify a 1929 printed edition whose correspondence still needs direct collation. The accented Taittirīya and Śaunaka sources have unresolved edition attribution. Taittirīya also has extensive private-use font characters that cannot be normalized into guessed Sanskrit.
+
+An unaccented Taittirīya candidate containing a TITUS no-republication notice was excluded. The included accented source is a separately identified witness. No source-specific notice is silently replaced by generic site terms.
+
+### Identity and extent remain distinct from acquisition
+
+A primary-bearing source is now captured for every member of the declared Muktikā list. This does not establish a clean or complete edition of each work. Three navigation-only pages, for Praśna, Darśana and Nṛsiṃhatāpani, remain excluded from primary-acquisition counts.
+
+The Mahānārāyaṇa and Tripādvibhūti-Mahānārāyaṇa identities are separate. Jābāla and Jābāli are separate. Jābāli's captured source is a bounded section in an unproofread compilation. Maitrī's three long source occurrences remain separate versions. Nādabindu's short GRETIL and longer community witnesses are not assumed equivalent. Advayatāraka remains an acquired mixed primary/commentary source awaiting separation.
+
+No modern English translation has been imported as a project translation. Original provisional English study notes distinguish primary Sanskrit, directly consulted commentarial explanations, dictionary evidence and unresolved interpretation.
+
+## 4. Sources recorded for later work
 
 | Collection | Useful next role | Current reuse decision |
 | --- | --- | --- |

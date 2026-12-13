@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "directive": "Complete the Vedas and Upanishads thoroughly before expanding into other Hindu literature.",
+  "active_families": [
+    "Vedic Samhitas",
+    "Vedic Brahmanas",
+    "Vedic Aranyakas",
+    "Upanishads"
+  ],
+  "four_vedas": [
+    "Rigveda",
+    "Yajurveda",
+    "Samaveda",
+    "Atharvaveda"
+  ],
+  "minimum_samhita_witnesses": [
+    "rigveda-samhita-sakala",
+    "vajasaneyi-samhita-madhyandina",
+    "taittiriya-samhita",
+    "samaveda-samhita-kauthuma",
+    "atharvaveda-samhita-saunaka"
+  ],
+  "principal_upanishad_selection": [
+    "isa-upanishad",
+    "kena-upanishad",
+    "katha-upanishad",
+    "prasna-upanishad",
+    "mundaka-upanishad",
+    "mandukya-upanishad",
+    "taittiriya-upanishad",
+    "aitareya-upanishad",
+    "chandogya-upanishad",
+    "brihadaranyaka-upanishad",
+    "svetasvatara-upanishad",
+    "maitri-upanishad",
+    "kausitaki-upanishad"
+  ],
+  "muktika_membership_file": "data/upanishad-scope-108.json",
+  "completion_requirements": [
+    "Named edition or recension and source extent recorded",
+    "Every source span accounted for including unnumbered matter",
+    "Every passage has a contextual project rendering",
+    "Every source word or explicit segmentation unit has an analysis or an unresolved entry",
+    "Relevant parallel witnesses and interpretations compared with exact attribution",
+    "Unresolved lexical and textual questions remain visible",
+    "Independent review is tracked separately and never inferred from an AI cross-check"
+  ],
+  "priority_order": [
+    "Close remaining representative Samhita witness gaps",
+    "Resolve principal Upanishad source boundaries",
+    "Preserve and identify all108 list members and extra surviving Upanishads",
+    "Read continuously with exact word accounting",
+    "Compare recensions and commentarial interpretations"
+  ],
+  "scope_limits": [
+    "108 is a declared traditional list, not all texts ever called Upanishad",
+    "Lost and fragmentary traditions cannot be reconstructed as complete texts",
+    "A complete digital witness can still contain transcription defects",
+    "Sama verse text does not exhaust chant performance and recitation traditions"
+  ]
+}

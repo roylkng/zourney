@@ -322,6 +322,8 @@ def validate_additional(root, records, sources):
     for witness in manifest["witnesses"]:
         spec = witness.get("normalization")
         if not spec:
+            if witness.get("normalization_owner") in {"vedic_prose", "upanishads"}:
+                continue  # The separately invoked source validator owns this witness.
             require(not any(r["source_id"] == witness["source_id"] for r in records),
                     f"Uncleared witness unexpectedly normalized: {witness['source_id']}")
             continue
@@ -390,10 +392,45 @@ def validate_additional(root, records, sources):
     return counts
 
 
-def validate_generated_data(root, config, works, sources, records, passages, readings, documents, rv_counts):
+def validate_narrative_readings(root, passages):
+    annotated = {}
+    for path in sorted((root / "data/narrative-readings").glob("*.json")):
+        document = read_json(path)
+        require(document.get("schema_version") == 1, "Unsupported narrative reading schema")
+        require(document.get("word_by_word_complete") is False,
+                "Narrative notes cannot imply exhaustive word coverage")
+        require(document.get("status") == "provisional_narrative"
+                and document.get("independently_reviewed") is False,
+                "Narrative review status lacks a supported review record")
+        note = local_path(root, document["note_path"])
+        require(note.is_file() and len(note.read_text(encoding="utf-8")) > 100,
+                "Narrative note is missing or empty")
+        require(document.get("source_refs") and all(s.get("url", "").startswith("https://")
+                for s in document["source_refs"]), "Narrative source evidence is missing")
+        for passage in document["passages"]:
+            identifier = passage["id"]
+            require(identifier in passages and identifier not in annotated,
+                    "Absent or duplicate narrative passage: " + identifier)
+            require(passages[identifier]["work_id"] == document["work_id"],
+                    "Narrative passage assigned to wrong work")
+            require(passage.get("translation") and passage.get("analysis"),
+                    "Narrative passage lacks a translation or explanation")
+            annotated[identifier] = {**passage, "work_id": document["work_id"],
+                "status": document["status"], "word_by_word_complete": False,
+                "independently_reviewed": document["independently_reviewed"],
+                "source_refs": document["source_refs"], "note_path": document["note_path"]}
+        if document["work_id"] == "mandukya-upanishad":
+            require([row["id"] for row in document["passages"]] ==
+                    [f"mandukya.gretil.{i:02}" for i in range(1, 13)],
+                    "Māṇḍūkya narrative note does not cover exactly the twelve primary passages")
+    return annotated
+
+
+def validate_generated_data(root, config, works, sources, records, passages, readings, documents, rv_counts, narratives):
     by_work = Counter(record["work_id"] for record in records)
     completed = {key for key, value in readings.items() if value.get("translation")}
     read_counts = Counter(passages[key]["work_id"] for key in completed)
+    narrative_counts = Counter(passages[key]["work_id"] for key in narratives)
     independent = sum(1 for value in readings.values()
                       if value.get("status") == "independently_reviewed" and value.get("reviewer"))
     acquired = defaultdict(list)
@@ -404,6 +441,7 @@ def validate_generated_data(root, config, works, sources, records, passages, rea
     expected = {"schema_version": 1, "as_of": config["as_of"],
                 "catalogued_works": len(works), "acquired_work_records": len(acquired),
                 "structured_passages": len(records), "first_pass_passages": len(completed),
+                "narrative_passages": len(narratives),
                 "word_annotations": sum(len(v.get("words", [])) for v in readings.values()),
                 "source_padapatha_units_annotated": sum(v.get("source_pada_unit_count", 0) for v in readings.values()),
                 "independently_reviewed_passages": independent,
@@ -418,9 +456,11 @@ def validate_generated_data(root, config, works, sources, records, passages, rea
     for work_id, original in works.items():
         projected = {**original, "source_ids": acquired.get(work_id, []),
                      "structured_passages": by_work[work_id], "first_pass_passages": read_counts[work_id],
+                     "narrative_passages": narrative_counts[work_id],
                      "availability": "structured" if by_work[work_id] else
                      "acquired, segmentation pending" if acquired.get(work_id) else "catalogued",
-                     "reading_status": "in progress" if read_counts[work_id] else "unstarted"}
+                     "reading_status": "in progress" if read_counts[work_id] else
+                     "narrative first pass, word analysis pending" if narrative_counts[work_id] else "unstarted"}
         require(indexed[work_id] == projected, f"Stale generated catalogue entry: {work_id}")
     checkpoint = read_json(root / "data/reading-checkpoint.json")
     next_rv = next((r["id"] for r in records if r["work_id"] == RV_WORK and r["id"] not in completed), None)
@@ -481,7 +521,7 @@ class ReaderHTML(HTMLParser):
             self.parts.append(data)
 
 
-def validate_html(root, config, sources, records, readings, progress, index, graph):
+def validate_html(root, config, sources, records, readings, progress, index, graph, narratives):
     path = root / "docs/collection.html"
     require(path.is_file(), "Offline reader is missing. Run python scripts/build.py first.")
     html = path.read_text(encoding="utf-8")
@@ -490,7 +530,8 @@ def validate_html(root, config, sources, records, readings, progress, index, gra
     reader = ReaderHTML()
     reader.feed(html)
     require(len(reader.ids) == len(set(reader.ids)), "Offline reader contains duplicate HTML IDs")
-    require({"reader-results", "desk-content", "collection-tree", "work-detail"} <= set(reader.ids),
+    require({"reader-results", "desk-content", "collection-tree", "work-detail",
+             "view-scope", "study-overview", "scope-members", "study-method"} <= set(reader.ids),
             "Offline reader is missing required UI containers")
     data_scripts = [s.strip() for s in reader.scripts if s.strip().startswith("window.ZOURNEY =")]
     require(len(data_scripts) == 1, "Offline reader must embed exactly one collection data bundle")
@@ -499,7 +540,8 @@ def validate_html(root, config, sources, records, readings, progress, index, gra
     require(payload[end:].strip() in ("", ";"), "Unexpected code after embedded collection data")
     for name, value in {"meta": {"date": config["as_of"], "scope_note": config["scope_note"]},
                         "sources": list(sources.values()), "works": index, "progress": progress,
-                        "readings": readings, "graph": graph}.items():
+                        "readings": readings, "narrative_readings": narratives, "graph": graph,
+                        "study": read_json(root / "data/study-progress.json")}.items():
         require(bundle.get(name) == value, f"Offline reader embeds stale {name}")
     displayed = keyed(bundle.get("passages", []), "embedded passage")
     require(list(displayed) == [r["id"] for r in records], "Offline reader passages differ in IDs/order")
@@ -510,6 +552,8 @@ def validate_html(root, config, sources, records, readings, progress, index, gra
         if record["work_id"] == RV_WORK:
             iast = "\n".join(p["text"] for p in record["versions"]["aufrecht"]["segments"])
             deva = "\n".join(p["text"] for p in record["versions"]["eichler"]["segments"])
+        elif record.get("script") in {"Deva", "Devanagari", "sa-Deva"}:
+            iast, deva = "", record["text"]
         else:
             iast, deva = record["text"], ""
         require(shown.get("text_iast") == iast and shown.get("text_deva") == deva,
@@ -517,6 +561,12 @@ def validate_html(root, config, sources, records, readings, progress, index, gra
         for key in ("source_notes", "source_warnings", "related_source_material", "source_segments", "source_segment_boundaries"):
             require(shown.get(key, []) == record.get(key, []),
                     f"Offline reader lost {key}: {record['id']}")
+        for key in ("passage_unit", "unit_kind", "source_record_kind", "source_encoding_status", "edition_status"):
+            require(shown.get(key) == record.get(key),
+                    f"Offline reader lost source-unit qualification {key}: {record['id']}")
+        if record.get("navigation"):
+            require(shown.get("navigation") == record["navigation"],
+                    f"Offline reader changed source navigation: {record['id']}")
     app = (root / "web/app.js").read_text(encoding="utf-8").strip()
     style = (root / "web/styles.css").read_text(encoding="utf-8").strip()
     require(app in [s.strip() for s in reader.scripts], "Offline reader JavaScript is stale or absent")
@@ -538,14 +588,28 @@ def validate(root):
     from validate_prose import validate_prose
     prose = validate_prose(root)
     additional = validate_additional(root, records, sources)
+    from validate_vedic_prose import validate_vedic_prose
+    vedic_prose = validate_vedic_prose(root)
+    from validate_samhitas import validate_samhitas
+    samhitas = validate_samhitas(root)
+    from validate_upanishads import validate as validate_upanishads
+    upanishads = validate_upanishads(root)
     readings, documents = validate_readings(root, passages)
+    narratives = validate_narrative_readings(root, passages)
     progress, index, graph = validate_generated_data(root, config, works, sources, records,
-                                                    passages, readings, documents, rv_counts)
-    validate_html(root, config, sources, records, readings, progress, index, graph)
+                                                    passages, readings, documents, rv_counts, narratives)
+    from validate_study_scope import validate_study_scope
+    study = validate_study_scope(root)
+    validate_html(root, config, sources, records, readings, progress, index, graph, narratives)
     return {"vendored_files_verified": files, "catalogue_records": len(works),
             "normalized_passages": len(records), "rigveda": rv_counts, "katha_verses": 119,
             "prose_witnesses": prose, "additional_structured_witnesses": additional,
+            "vedic_prose_witnesses": vedic_prose,
+            "samhita_witnesses": samhitas,
+            "upanishad_witnesses": upanishads,
+            "upanishad_scope": study,
             "first_pass_passages": progress["first_pass_passages"],
+            "narrative_passages": len(narratives),
             "pedagogical_entries": progress["word_annotations"],
             "source_padapatha_units": progress["source_padapatha_units_annotated"],
             "independent_reviews": progress["independently_reviewed_passages"],
@@ -558,7 +622,7 @@ def main():
     args = parser.parse_args()
     try:
         result = validate(args.root.resolve())
-    except (InvalidCollection, OSError, KeyError, TypeError, ValueError, ET.ParseError) as error:
+    except (InvalidCollection, AssertionError, OSError, KeyError, TypeError, ValueError, ET.ParseError) as error:
         print(f"VALIDATION FAILED: {error}", file=sys.stderr)
         return 1
     print("Collection integrity checks passed.")

@@ -1,0 +1,1152 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-13T05:32:59.823321+00:00",
+  "witnesses": [
+    {
+      "source_id": "gretil-samaveda-kauthuma",
+      "work_id": "samaveda-samhita-kauthuma",
+      "label": "Sāmaveda, Kauthuma",
+      "format": "tei_xml",
+      "path": "corpus/vendor/gretil/sa_sAmavedasaMhitA.xml",
+      "sha256": "91c28c0394e94dccc9bad12a08224fbcde0a1194402b610df26647621ed92456",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_sAmavedasaMhitA.xml",
+      "local_files": [
+        {
+          "path": "corpus/vendor/gretil/sa_sAmavedasaMhitA.xml",
+          "sha256": "91c28c0394e94dccc9bad12a08224fbcde0a1194402b610df26647621ed92456",
+          "bytes": 272261,
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_sAmavedasaMhitA.xml"
+        }
+      ],
+      "retrieved_at": "2026-12-13T05:32:59.823321+00:00",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "attribution": [
+        "data entry Anshuman Pandey",
+        "contribution to GRETIL Anshuman Pandey",
+        "initial normalization and conversion to legacy GRETIL formats Reinhold Grünendahl",
+        "normalization and conversion to TEI-conformant markup Maximilian Mehner"
+      ],
+      "edition_statements": [
+        ""
+      ],
+      "rights_evidence": [
+        {
+          "path": "corpus/vendor/gretil/sa_sAmavedasaMhitA.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "Current official TEI explicitly declares CC BY-NC-SA 4.0."
+        }
+      ],
+      "source_rights_statements": [
+        "\n\t This e-text was provided to GRETIL in good faith that no copyright rights have been infringed.\n\t If anyone wishes to assert copyright over this file, please contact the GRETIL management at gretil(at)sub(dot)uni-goettingen(dot)de.\n\t The file will be immediately removed pending resolution of the claim.\n\n\t Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.\n\t",
+        "\n\t Samaveda-Samhita\n\n Input by Anshuman Pandey (apandey@u.washington.edu)\n Updated on : 08 Marc 1998; complete ed.\n\n Copyright (C) 1998 Anshuman Pandey\n\n This document may only be used for academic and scholarly purposes. No\n modification of this document is in any way authorized. Any publication\n or other use of this document requires written consent of the editor.\n\n ****************************************************************************\n NOTE: The original encoding of this e-text emulates Nagari script.\n Therefore word boundaries are not always spaced.\n\t"
+      ],
+      "normalization": {
+        "kind": "samaveda_lines"
+      },
+      "integration_status": "source_spans_verified",
+      "reading_status": "unstarted",
+      "independently_reviewed": false,
+      "rights_notes": [
+        "Distribution is based on the current official TEI publicationStmt declaration of CC BY-NC-SA 4.0. The same file preserves Anshuman Pandey's stricter 1998 academic-only, no-modification and publication-consent notice in legacyheader. Both notices are retained verbatim in source_rights_statements and the vendor XML. Their difference is disclosed. No universally permissive reuse is asserted."
+      ],
+      "edition_notes": [
+        "The source names Kauthuma śākhā and calls the 1998 file complete, but does not name its underlying printed edition.",
+        "The source warns that its encoding emulates Nagari and word boundaries are not always spaced.",
+        "The four numeric source divisions denote pūrvārcika, āraṇya, mahānāmnya and uttara in this witness. The reader uses neutral source-division labels and does not imply four canonical Ārcikas or a complete musical Gāna corpus."
+      ],
+      "normalized_path": "corpus/normalized/samaveda-samhita-kauthuma.jsonl",
+      "coverage": {
+        "source_records": 3715,
+        "passage_units": {
+          "source_line": 3715
+        },
+        "source_books_or_divisions": 4,
+        "complete_capture_of_selected_source_bytes": true,
+        "all_explicit_primary_source_occurrences_accounted_for": true,
+        "independent_textual_collation": false,
+        "reading_status": "unstarted"
+      },
+      "source_quality": {
+        "edition_status": "underlying_printed_edition_unspecified",
+        "numbering_status": "source_labels_retained_with_reported_anomalies",
+        "encoding_status": "source_unicode_preserved",
+        "passages_with_private_use_glyphs": 0,
+        "independently_reviewed": false
+      },
+      "source_version": "2020-07-31"
+    },
+    {
+      "source_id": "gretil-atharvaveda-paippalada",
+      "work_id": "atharvaveda-samhita-paippalada",
+      "label": "Atharvaveda, Paippalāda",
+      "format": "tei_xml",
+      "path": "corpus/vendor/gretil/sa_paippalAdasaMhitA.xml",
+      "sha256": "c6ffd9e8bae027999794ce90051213888d3b587125af630a7983a496ed657f1d",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_paippalAdasaMhitA.xml",
+      "local_files": [
+        {
+          "path": "corpus/vendor/gretil/sa_paippalAdasaMhitA.xml",
+          "sha256": "c6ffd9e8bae027999794ce90051213888d3b587125af630a7983a496ed657f1d",
+          "bytes": 2490805,
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_paippalAdasaMhitA.xml"
+        }
+      ],
+      "retrieved_at": "2026-12-13T05:32:59.823321+00:00",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "attribution": [
+        "data entry Arlo Griffiths Thomas Zehnder Philipp Kubisch Duccio Lelli Alexander Lubotsky Carmen Spiers Michael Witzel",
+        "contribution to GRETIL Arlo Griffiths",
+        "normalization and conversion to TEI-conformant markup Maximilian Mehner"
+      ],
+      "edition_statements": [
+        "Dipak Bhattacharya The Paippalāda-Saṁhitā of the Atharvaveda. Volume One, Consisting of the first fifteen Kāṇḍas Calcutta The Asiatic Society Dipak Bhattacharya The Paippalāda-Saṁhitā of the Atharvaveda. Volume Two, Consisting of the sixteenth Kāṇḍa Calcutta The Asiatic Society Dipak Bhattacharya The Paippalāda-Saṁhitā of the Atharvaveda. Volume three, consisting of the Seventeenth and Eighteenth Kāṇḍas Calcutta The Asiatic Society Dipak Bhattacharya The Paippalāda-Saṁhitā of the Atharvaveda.Volume Four, Consisting of the nineteenth and twentieth Kāṇḍas Calcutta The Asiatic Society Durgamohan Bhattacharyya Paippalāda Saṁhitā of the Atharvaveda. First Kāṇḍa. Edited from Original Manuscripts with Critical Notes Calcutta Sanskrit College Durgamohan Bhattacharyya Paippalāda Saṁhitā of the Atharvaveda. Volume Two. Edited from Original Manuscripts with Critical Notes Calcutta Sanskrit College Thomas Zehnder Atharvaveda-Paippalāda, Buch 2, Text, Übersetzung, Kommentar Idstein Schulz-Kirchner Alexander Lubotsky Atharvaveda-Paippalāda, Kāṇḍa Five. Text, translation, commentary. Cambridge, Mass. Harvard University Press Arlo Griffiths The Paippalādasaṁhitā of the Atharvaveda, Kāṇḍas 6 and 7: A new edition with translation and commentary Groningen E. Forsten Philipp Kubisch Paippalāda-Saṁhitā Kāṇḍa 20, Sūkta 1-30: Kritische Edition, Übersetzung, Kommentar [PhD Thesis] Bonn Bonn University"
+      ],
+      "rights_evidence": [
+        {
+          "path": "corpus/vendor/gretil/sa_paippalAdasaMhitA.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "Current official TEI explicitly declares CC BY-NC-SA 4.0."
+        }
+      ],
+      "source_rights_statements": [
+        "\n          This e-text was provided to GRETIL in good faith that no copyright rights have been infringed.\n\t  If anyone wishes to assert copyright over this file, please contact the GRETIL management at gretil(at)sub(dot)uni-goettingen(dot)de.\n\t  The file will be immediately removed pending resolution of the claim.\n          Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.\n        "
+      ],
+      "normalization": {
+        "kind": "paippalada_tei"
+      },
+      "integration_status": "source_spans_verified",
+      "reading_status": "unstarted",
+      "independently_reviewed": false,
+      "edition_notes": [
+        "The 2020-02-10 version covers all twenty kāṇḍas with heterogeneous editorial bases. Frontmatter specifies the basis and unincorporated editions for each kāṇḍa.",
+        "Pāda-like prose segmentation is explicitly described as arbitrary in many places. Editorial corrections, corruptions, ellipses and notes remain source features, not project emendations."
+      ],
+      "normalized_path": "corpus/normalized/atharvaveda-samhita-paippalada.jsonl",
+      "coverage": {
+        "source_records": 7828,
+        "passage_units": {
+          "verse_or_prose_section": 7674,
+          "standalone_source_line": 154
+        },
+        "source_books_or_divisions": 20,
+        "complete_capture_of_selected_source_bytes": true,
+        "all_explicit_primary_source_occurrences_accounted_for": true,
+        "independent_textual_collation": false,
+        "reading_status": "unstarted"
+      },
+      "source_quality": {
+        "edition_status": "named_publisher_witness_independent_collation_pending",
+        "numbering_status": "source_labels_retained_with_reported_anomalies",
+        "encoding_status": "source_unicode_preserved",
+        "passages_with_private_use_glyphs": 0,
+        "independently_reviewed": false
+      },
+      "source_version": "2020-02-10"
+    },
+    {
+      "source_id": "wikisource-vajasaneyi-madhyandina",
+      "work_id": "vajasaneyi-samhita-madhyandina",
+      "label": "Vājasaneyi, Mādhyaṃdina",
+      "format": "mediawiki_api",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=415739",
+      "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-01.json",
+      "sha256": "f3f4999b70fdf0ed6c8b00027eaac85e9039a0623fd1ed7792f59232d5c6c541",
+      "local_files": [
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-revision-index-01.json",
+          "url": "https://sa.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids&titles=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%95%E0%A5%8D%E0%A4%95%E0%A4%A5%E0%A4%A8%E0%A4%AE%E0%A5%8D%2C+%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%A3%E0%A4%BF%E0%A4%95%E0%A4%BE+%E0%A4%9A%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A6%E0%A5%A7%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A6%E0%A5%A8%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A6%E0%A5%A9%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A6%E0%A5%AA%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A6%E0%A5%AB%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A6%E0%A5%AC%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A6%E0%A5%AD%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A6%E0%A5%AE",
+          "sha256": "6f61fefeb4dce0a74752261b280f1c44d95ac71cd6e35336327236d7c83782e1",
+          "bytes": 2407,
+          "role": "revision_resolution_evidence"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-01.json",
+          "url": "https://sa.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvslots=main&rvprop=ids%7Ctimestamp%7Ccontent%7Csha1&revids=311135%7C330337%7C333477%7C401318%7C401551%7C403368%7C415446%7C415466%7C415487%7C415739",
+          "sha256": "f3f4999b70fdf0ed6c8b00027eaac85e9039a0623fd1ed7792f59232d5c6c541",
+          "bytes": 2616350
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-revision-index-02.json",
+          "url": "https://sa.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids&titles=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A6%E0%A5%AF%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A7%E0%A5%A6%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A7%E0%A5%A7%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A7%E0%A5%A8%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A7%E0%A5%A9%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A7%E0%A5%AA%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A7%E0%A5%AB%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A7%E0%A5%AC%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A7%E0%A5%AD%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A7%E0%A5%AE",
+          "sha256": "df01f4368ed0e9d2fb8b5fc103d0a68f56bba9574f9fd018b44ceb525dca1845",
+          "bytes": 2360,
+          "role": "revision_resolution_evidence"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-02.json",
+          "url": "https://sa.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvslots=main&rvprop=ids%7Ctimestamp%7Ccontent%7Csha1&revids=290640%7C365607%7C369790%7C369793%7C369832%7C398327%7C399117%7C401041%7C401251%7C401254",
+          "sha256": "04f34b5ce50b73c375b38d84cc3b0d069b476cf7389080f1b5d8066d203d58ed",
+          "bytes": 5093302
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-revision-index-03.json",
+          "url": "https://sa.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids&titles=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A7%E0%A5%AF%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A8%E0%A5%A6%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A8%E0%A5%A7%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A8%E0%A5%A8%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A8%E0%A5%A9%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A8%E0%A5%AA%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A8%E0%A5%AB%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A8%E0%A5%AC%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A8%E0%A5%AD%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A8%E0%A5%AE",
+          "sha256": "6ba675620c8c01b5c35bc23a8f26d018c886e22f612a01ee77d29495e9444a83",
+          "bytes": 2360,
+          "role": "revision_resolution_evidence"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-03.json",
+          "url": "https://sa.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvslots=main&rvprop=ids%7Ctimestamp%7Ccontent%7Csha1&revids=305209%7C305563%7C307606%7C310687%7C325317%7C335695%7C341508%7C348211%7C371681%7C400449",
+          "sha256": "c24aa8c0bd9ad041d2964a7affa397f9afe05bbca86cfbc26925f8b3ef3fcd07",
+          "bytes": 3533761
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-revision-index-04.json",
+          "url": "https://sa.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids&titles=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A8%E0%A5%AF%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A9%E0%A5%A6%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A9%E0%A5%A7%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A9%E0%A5%A8%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A9%E0%A5%A9%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A9%E0%A5%AA%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A9%E0%A5%AB%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A9%E0%A5%AC%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A9%E0%A5%AD%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A9%E0%A5%AE",
+          "sha256": "efad36b6c3d9fa50d8bb5fb8df1faffd0964c8e047d1141158c7c3eec7df89e8",
+          "bytes": 2360,
+          "role": "revision_resolution_evidence"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-04.json",
+          "url": "https://sa.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvslots=main&rvprop=ids%7Ctimestamp%7Ccontent%7Csha1&revids=310333%7C310472%7C310590%7C310631%7C315837%7C321120%7C366847%7C368920%7C401215%7C401216",
+          "sha256": "bf129f81390fd8b53a858888bee3040cd00e342686334427efe9b888cf121450",
+          "bytes": 2363092
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-revision-index-05.json",
+          "url": "https://sa.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids&titles=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A9%E0%A5%AF%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%AA%E0%A5%A6",
+          "sha256": "b4d81893582ed4aa099191bd17e6375d30fe75a4308bee92eabcfde35d602264",
+          "bytes": 504,
+          "role": "revision_resolution_evidence"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-05.json",
+          "url": "https://sa.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvslots=main&rvprop=ids%7Ctimestamp%7Ccontent%7Csha1&revids=310965%7C312683",
+          "sha256": "db18c04c8f29b1ff4e5971bff2d803abf6ff0dc394d0e006f3f40b73e4257b11",
+          "bytes": 253345
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/siteinfo-rights.json",
+          "url": "https://sa.wikisource.org/w/api.php?action=query&format=json&meta=siteinfo&siprop=rightsinfo",
+          "sha256": "b366938388c49843131dcbf219c15a2a9498bda78d82498dcc4693cd835aceb1",
+          "bytes": 162
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-redirect-index.json",
+          "sha256": "f16ce9969e18f8b51301d48517313616c813445f19cda5a2af867d66cf3fbe30",
+          "bytes": 718,
+          "url": "https://sa.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids&titles=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A8%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A9%7C%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%AC"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-redirect-targets.json",
+          "sha256": "16266e099e42c03dd7d520fad53b4eca5c37c0596515323b79652f13ad58ff78",
+          "bytes": 1251653,
+          "url": "https://sa.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvslots=main&rvprop=ids%7Ctimestamp%7Ccontent%7Csha1&revids=415445%7C415465%7C415486"
+        }
+      ],
+      "pages": [
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-01.json",
+          "sha256": "f3f4999b70fdf0ed6c8b00027eaac85e9039a0623fd1ed7792f59232d5c6c541",
+          "pageid": 56470,
+          "title": "शुक्लयजुर्वेदः/अध्यायः ०१",
+          "revid": 401551,
+          "timestamp": "2024-03-30T20:20:23Z",
+          "mediawiki_sha1": "b2fd6a5803df1756a31307b5f34adad9eba75633",
+          "content_sha256": "af2b265c8af440cb2a9c3706a8837c0e8907166a954cae1b7afd67456ea701aa",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=401551",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A6%E0%A5%A7&action=history",
+          "json_pointer": "/query/pages/56470/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-redirect-targets.json",
+          "sha256": "16266e099e42c03dd7d520fad53b4eca5c37c0596515323b79652f13ad58ff78",
+          "pageid": 54646,
+          "title": "शुक्लयजुर्वेदः/अध्यायः २",
+          "revid": 415486,
+          "timestamp": "2026-03-19T12:25:01Z",
+          "mediawiki_sha1": "c65863b4e5b8bf5db593c9702160e4dec37c331a",
+          "content_sha256": "09aa6f29493c2d31c50996320401dea70fd26cc6b90c5409aaf0f043567d7087",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=415486",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A8&action=history",
+          "json_pointer": "/query/pages/54646/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-redirect-targets.json",
+          "sha256": "16266e099e42c03dd7d520fad53b4eca5c37c0596515323b79652f13ad58ff78",
+          "pageid": 14506,
+          "title": "शुक्लयजुर्वेदः/अध्यायः ३",
+          "revid": 415465,
+          "timestamp": "2026-03-12T13:18:03Z",
+          "mediawiki_sha1": "d40eb43067e67dad7731c064c7a3c91720acd10c",
+          "content_sha256": "c0a8285ff6af2550f30d6d5e29378dfd6f8f16d0a470656aa40056f284dd3ac0",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=415465",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A9&action=history",
+          "json_pointer": "/query/pages/14506/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-01.json",
+          "sha256": "f3f4999b70fdf0ed6c8b00027eaac85e9039a0623fd1ed7792f59232d5c6c541",
+          "pageid": 56510,
+          "title": "शुक्लयजुर्वेदः/अध्यायः ०४",
+          "revid": 333477,
+          "timestamp": "2022-03-09T04:34:44Z",
+          "mediawiki_sha1": "1acdd3c99115b61211bebd3b191ae3752b4d5c71",
+          "content_sha256": "93fe33d4e9376dbba8c3badd619d5072565c31dd5c3d86caf23f3d2ff5e2dd21",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=333477",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A6%E0%A5%AA&action=history",
+          "json_pointer": "/query/pages/56510/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-01.json",
+          "sha256": "f3f4999b70fdf0ed6c8b00027eaac85e9039a0623fd1ed7792f59232d5c6c541",
+          "pageid": 17675,
+          "title": "शुक्लयजुर्वेदः/अध्यायः ०५",
+          "revid": 403368,
+          "timestamp": "2024-06-27T18:19:43Z",
+          "mediawiki_sha1": "66db56bb826dbf58870eefbc1cfce979faf7cb4a",
+          "content_sha256": "67ef767de46bd9488345767394e0c93a75b3e5c28710166f18b1052c05d97d0b",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=403368",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A6%E0%A5%AB&action=history",
+          "json_pointer": "/query/pages/17675/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-redirect-targets.json",
+          "sha256": "16266e099e42c03dd7d520fad53b4eca5c37c0596515323b79652f13ad58ff78",
+          "pageid": 56511,
+          "title": "शुक्लयजुर्वेदः/अध्यायः ६",
+          "revid": 415445,
+          "timestamp": "2026-03-08T14:00:55Z",
+          "mediawiki_sha1": "31a08641db460c0681a8697cbcd9158c5ddfa52b",
+          "content_sha256": "bbbdec16782d9f4b64e0622fe7cc54c69060160b1b6cbe9431638ced3ce0f89d",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=415445",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%AC&action=history",
+          "json_pointer": "/query/pages/56511/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-01.json",
+          "sha256": "f3f4999b70fdf0ed6c8b00027eaac85e9039a0623fd1ed7792f59232d5c6c541",
+          "pageid": 56512,
+          "title": "शुक्लयजुर्वेदः/अध्यायः ०७",
+          "revid": 401318,
+          "timestamp": "2024-03-29T23:14:01Z",
+          "mediawiki_sha1": "13eee9ad4ca5726a861b2e4c3eaad7e4c61e1387",
+          "content_sha256": "488c2e1a6e1c9ac21cc05c44e534b31a24f539e42ff478b9d3a6e94c4e0d49df",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=401318",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A6%E0%A5%AD&action=history",
+          "json_pointer": "/query/pages/56512/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-01.json",
+          "sha256": "f3f4999b70fdf0ed6c8b00027eaac85e9039a0623fd1ed7792f59232d5c6c541",
+          "pageid": 56513,
+          "title": "शुक्लयजुर्वेदः/अध्यायः ०८",
+          "revid": 330337,
+          "timestamp": "2022-01-27T22:23:31Z",
+          "mediawiki_sha1": "4b307edbda29aa190ce7006e65c4892665572b4a",
+          "content_sha256": "12e7a28a7d160397e4d25c6938afae9b878b179c5cff6254d4bf6b950d8e8fc8",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=330337",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A6%E0%A5%AE&action=history",
+          "json_pointer": "/query/pages/56513/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-02.json",
+          "sha256": "04f34b5ce50b73c375b38d84cc3b0d069b476cf7389080f1b5d8066d203d58ed",
+          "pageid": 56514,
+          "title": "शुक्लयजुर्वेदः/अध्यायः ०९",
+          "revid": 290640,
+          "timestamp": "2020-11-11T23:39:13Z",
+          "mediawiki_sha1": "fce4b67ee881026eabe5ff1be1f8108a33d54fd9",
+          "content_sha256": "3f1b1d1bef2defe3597edd1102c34ed2ba44416df1b94598eb285fad7f592329",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=290640",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A6%E0%A5%AF&action=history",
+          "json_pointer": "/query/pages/56514/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-02.json",
+          "sha256": "04f34b5ce50b73c375b38d84cc3b0d069b476cf7389080f1b5d8066d203d58ed",
+          "pageid": 56515,
+          "title": "शुक्लयजुर्वेदः/अध्यायः १०",
+          "revid": 401041,
+          "timestamp": "2024-03-10T22:42:27Z",
+          "mediawiki_sha1": "54fa045199ad9a44d5a540e237ff0d84b00c9627",
+          "content_sha256": "abbf1e44dd8ddc9f974d2219ff2c1d3c6eca360fc60329e38a1851290e7db513",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=401041",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A7%E0%A5%A6&action=history",
+          "json_pointer": "/query/pages/56515/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-02.json",
+          "sha256": "04f34b5ce50b73c375b38d84cc3b0d069b476cf7389080f1b5d8066d203d58ed",
+          "pageid": 56516,
+          "title": "शुक्लयजुर्वेदः/अध्यायः ११",
+          "revid": 369790,
+          "timestamp": "2023-03-30T01:01:51Z",
+          "mediawiki_sha1": "408acac5d60702e649d9a742a0d83143c96dbfda",
+          "content_sha256": "7504f37554d57ad456ad5859f1d7994d7cf7a6565c5c2f7ab72b67ed40b023b3",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=369790",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A7%E0%A5%A7&action=history",
+          "json_pointer": "/query/pages/56516/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-02.json",
+          "sha256": "04f34b5ce50b73c375b38d84cc3b0d069b476cf7389080f1b5d8066d203d58ed",
+          "pageid": 56517,
+          "title": "शुक्लयजुर्वेदः/अध्यायः १२",
+          "revid": 369832,
+          "timestamp": "2023-03-31T01:35:17Z",
+          "mediawiki_sha1": "ec700ea6e327647d92e0ebb764c902d6292b4675",
+          "content_sha256": "a22fa16d5e435a703174763cf7ac9db0807ae8faa01c33a3f9353d79af54052b",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=369832",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A7%E0%A5%A8&action=history",
+          "json_pointer": "/query/pages/56517/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-02.json",
+          "sha256": "04f34b5ce50b73c375b38d84cc3b0d069b476cf7389080f1b5d8066d203d58ed",
+          "pageid": 17674,
+          "title": "शुक्लयजुर्वेदः/अध्यायः १३",
+          "revid": 369793,
+          "timestamp": "2023-03-30T03:25:04Z",
+          "mediawiki_sha1": "e94139e4a1b2cf906f4a424a7b7d5a5bf6a72311",
+          "content_sha256": "0b1ae21224f0f4901ad4ae18ab1c81463bc5970bc0cb95873ca71e2b88201e53",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=369793",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A7%E0%A5%A9&action=history",
+          "json_pointer": "/query/pages/17674/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-02.json",
+          "sha256": "04f34b5ce50b73c375b38d84cc3b0d069b476cf7389080f1b5d8066d203d58ed",
+          "pageid": 56518,
+          "title": "शुक्लयजुर्वेदः/अध्यायः १४",
+          "revid": 401254,
+          "timestamp": "2024-03-25T04:55:23Z",
+          "mediawiki_sha1": "36e764ffc34803094b86fadcd7aae5abaea6dda9",
+          "content_sha256": "e5c5bee721e377d4b90e88fc3dd3f048ebd8c255c602c4551272c9b563826946",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=401254",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A7%E0%A5%AA&action=history",
+          "json_pointer": "/query/pages/56518/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-02.json",
+          "sha256": "04f34b5ce50b73c375b38d84cc3b0d069b476cf7389080f1b5d8066d203d58ed",
+          "pageid": 56519,
+          "title": "शुक्लयजुर्वेदः/अध्यायः १५",
+          "revid": 401251,
+          "timestamp": "2024-03-25T04:36:55Z",
+          "mediawiki_sha1": "b9fe4b694d18bd87a1ceadda33525004afc5bc10",
+          "content_sha256": "975b418ddaafb826277c9e430b57a785f620db2dfbec43c14bd9fd3305f94600",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=401251",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A7%E0%A5%AB&action=history",
+          "json_pointer": "/query/pages/56519/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-02.json",
+          "sha256": "04f34b5ce50b73c375b38d84cc3b0d069b476cf7389080f1b5d8066d203d58ed",
+          "pageid": 17671,
+          "title": "शुक्लयजुर्वेदः/अध्यायः १६",
+          "revid": 399117,
+          "timestamp": "2023-10-21T00:25:43Z",
+          "mediawiki_sha1": "a26eebb7b9acd9d9b8a84e939f167dc3eb5e3e6b",
+          "content_sha256": "059e36d44057ad06dfab60c38885c71e934a01f6e82d7c93a9968251d1658dc4",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=399117",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A7%E0%A5%AC&action=history",
+          "json_pointer": "/query/pages/17671/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-02.json",
+          "sha256": "04f34b5ce50b73c375b38d84cc3b0d069b476cf7389080f1b5d8066d203d58ed",
+          "pageid": 17677,
+          "title": "शुक्लयजुर्वेदः/अध्यायः १७",
+          "revid": 365607,
+          "timestamp": "2023-01-19T04:13:17Z",
+          "mediawiki_sha1": "46eccb40ead76a04ffb5b2a29220d1dac4d1dbc9",
+          "content_sha256": "647daa9d9606e25b128342b0048522765b619d8b3a08b3fbe1c9ed3155d1abef",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=365607",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A7%E0%A5%AD&action=history",
+          "json_pointer": "/query/pages/17677/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-02.json",
+          "sha256": "04f34b5ce50b73c375b38d84cc3b0d069b476cf7389080f1b5d8066d203d58ed",
+          "pageid": 56520,
+          "title": "शुक्लयजुर्वेदः/अध्यायः १८",
+          "revid": 398327,
+          "timestamp": "2023-08-21T08:48:23Z",
+          "mediawiki_sha1": "89dee85dde83d05337774b317ec94c5dd12297d2",
+          "content_sha256": "bf57a6deaef3cd71dcebcfdabba4bde865f15133725469bb53f480d6fa34e891",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=398327",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A7%E0%A5%AE&action=history",
+          "json_pointer": "/query/pages/56520/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-03.json",
+          "sha256": "c24aa8c0bd9ad041d2964a7affa397f9afe05bbca86cfbc26925f8b3ef3fcd07",
+          "pageid": 25313,
+          "title": "शुक्लयजुर्वेदः/अध्यायः १९",
+          "revid": 400449,
+          "timestamp": "2024-02-04T03:25:21Z",
+          "mediawiki_sha1": "2a486b5c3e8a828a5a244ab3ae918d33ddea97be",
+          "content_sha256": "cb7bba58a011d8b5c030ae0b0d31a9a21a0ac0e7c3452c410aa65eb00bcdd274",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=400449",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A7%E0%A5%AF&action=history",
+          "json_pointer": "/query/pages/25313/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-03.json",
+          "sha256": "c24aa8c0bd9ad041d2964a7affa397f9afe05bbca86cfbc26925f8b3ef3fcd07",
+          "pageid": 56521,
+          "title": "शुक्लयजुर्वेदः/अध्यायः २०",
+          "revid": 335695,
+          "timestamp": "2022-04-12T22:42:20Z",
+          "mediawiki_sha1": "349e70cf17cc42dadde7898a6e1840cd18f53af2",
+          "content_sha256": "26dbde7c162de762f5ed7a65d87b405edea30f4365845c2a4e3f53ff3b38da85",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=335695",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A8%E0%A5%A6&action=history",
+          "json_pointer": "/query/pages/56521/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-03.json",
+          "sha256": "c24aa8c0bd9ad041d2964a7affa397f9afe05bbca86cfbc26925f8b3ef3fcd07",
+          "pageid": 56522,
+          "title": "शुक्लयजुर्वेदः/अध्यायः २१",
+          "revid": 305209,
+          "timestamp": "2021-03-26T09:38:33Z",
+          "mediawiki_sha1": "23d3625049b46d48d03e8aa850acc50c9e29b708",
+          "content_sha256": "37d277801e76c148c693423c780de1ee4b1c84de5386f4752d78fe12db5c405b",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=305209",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A8%E0%A5%A7&action=history",
+          "json_pointer": "/query/pages/56522/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-03.json",
+          "sha256": "c24aa8c0bd9ad041d2964a7affa397f9afe05bbca86cfbc26925f8b3ef3fcd07",
+          "pageid": 17669,
+          "title": "शुक्लयजुर्वेदः/अध्यायः २२",
+          "revid": 305563,
+          "timestamp": "2021-03-30T09:52:28Z",
+          "mediawiki_sha1": "4644dc2919b7b4f7709f685082cdc80923c46f34",
+          "content_sha256": "aa9d935dd969fca3626981d38086e97c595677d7e66e2b806e938817f0f24fdf",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=305563",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A8%E0%A5%A8&action=history",
+          "json_pointer": "/query/pages/17669/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-03.json",
+          "sha256": "c24aa8c0bd9ad041d2964a7affa397f9afe05bbca86cfbc26925f8b3ef3fcd07",
+          "pageid": 56523,
+          "title": "शुक्लयजुर्वेदः/अध्यायः २३",
+          "revid": 348211,
+          "timestamp": "2022-08-26T23:29:55Z",
+          "mediawiki_sha1": "d82bb263a4af9176657f6e0439cacddc2f8dea41",
+          "content_sha256": "c073e197b84de284248909355287f721b40abbeae0cd869bbb63d93b5edac9bd",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=348211",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A8%E0%A5%A9&action=history",
+          "json_pointer": "/query/pages/56523/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-03.json",
+          "sha256": "c24aa8c0bd9ad041d2964a7affa397f9afe05bbca86cfbc26925f8b3ef3fcd07",
+          "pageid": 56524,
+          "title": "शुक्लयजुर्वेदः/अध्यायः २४",
+          "revid": 341508,
+          "timestamp": "2022-07-26T23:51:38Z",
+          "mediawiki_sha1": "63d93b100cced086df21b3aa870b022e5ec7dc6d",
+          "content_sha256": "021ecfc04b1d372dcbda8715966a94f962709e1cee8ddc92e010f82d322157bd",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=341508",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A8%E0%A5%AA&action=history",
+          "json_pointer": "/query/pages/56524/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-03.json",
+          "sha256": "c24aa8c0bd9ad041d2964a7affa397f9afe05bbca86cfbc26925f8b3ef3fcd07",
+          "pageid": 56525,
+          "title": "शुक्लयजुर्वेदः/अध्यायः २५",
+          "revid": 325317,
+          "timestamp": "2021-11-20T00:08:57Z",
+          "mediawiki_sha1": "e60e31f66f552944aadcfd09c8f56454558244a6",
+          "content_sha256": "aea728f2798619bfdd977a4c706b2deaa65c5541ec86f04fdddede8d099d8225",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=325317",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A8%E0%A5%AB&action=history",
+          "json_pointer": "/query/pages/56525/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-03.json",
+          "sha256": "c24aa8c0bd9ad041d2964a7affa397f9afe05bbca86cfbc26925f8b3ef3fcd07",
+          "pageid": 56526,
+          "title": "शुक्लयजुर्वेदः/अध्यायः २६",
+          "revid": 310687,
+          "timestamp": "2021-05-22T02:06:54Z",
+          "mediawiki_sha1": "533408c68841fd240af1d346bb6e23354401d366",
+          "content_sha256": "d5f6b84d0539c4bad2a2c537c043fade0ed7df91569f90a0877eec238a7c9c3a",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=310687",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A8%E0%A5%AC&action=history",
+          "json_pointer": "/query/pages/56526/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-03.json",
+          "sha256": "c24aa8c0bd9ad041d2964a7affa397f9afe05bbca86cfbc26925f8b3ef3fcd07",
+          "pageid": 56527,
+          "title": "शुक्लयजुर्वेदः/अध्यायः २७",
+          "revid": 307606,
+          "timestamp": "2021-04-18T03:20:48Z",
+          "mediawiki_sha1": "2cedcfb15907af64866a75e47fcec80c70f188fe",
+          "content_sha256": "3c3c872495ee66e8d6208ee973aa75399dace39223dca5bb87b1a1ec8c8aa4b7",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=307606",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A8%E0%A5%AD&action=history",
+          "json_pointer": "/query/pages/56527/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-03.json",
+          "sha256": "c24aa8c0bd9ad041d2964a7affa397f9afe05bbca86cfbc26925f8b3ef3fcd07",
+          "pageid": 56528,
+          "title": "शुक्लयजुर्वेदः/अध्यायः २८",
+          "revid": 371681,
+          "timestamp": "2023-05-09T23:29:55Z",
+          "mediawiki_sha1": "0cdfe635f0293d4ba0d59c3f6bb6c299c05a7eb9",
+          "content_sha256": "d139d0af2b6f762acf98fd0f8b5d7ffe3e85c414168666195ab03210ea33af13",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=371681",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A8%E0%A5%AE&action=history",
+          "json_pointer": "/query/pages/56528/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-04.json",
+          "sha256": "bf129f81390fd8b53a858888bee3040cd00e342686334427efe9b888cf121450",
+          "pageid": 56529,
+          "title": "शुक्लयजुर्वेदः/अध्यायः २९",
+          "revid": 368920,
+          "timestamp": "2023-03-12T21:27:25Z",
+          "mediawiki_sha1": "c96a67b68328552d90b822e94390ec6f712f20fb",
+          "content_sha256": "53e7d92d758e441a4c33433ee0d04b40b980a8f56469aa62700a65ef81e3211e",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=368920",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A8%E0%A5%AF&action=history",
+          "json_pointer": "/query/pages/56529/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-04.json",
+          "sha256": "bf129f81390fd8b53a858888bee3040cd00e342686334427efe9b888cf121450",
+          "pageid": 56530,
+          "title": "शुक्लयजुर्वेदः/अध्यायः ३०",
+          "revid": 321120,
+          "timestamp": "2021-09-15T03:44:39Z",
+          "mediawiki_sha1": "f6d0d22d0784b8fecf9f43a78a181969020afe2b",
+          "content_sha256": "18a86490bd65273c98e8385fff5424117e96f2de9be196da530ffc0c64e21955",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=321120",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A9%E0%A5%A6&action=history",
+          "json_pointer": "/query/pages/56530/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-04.json",
+          "sha256": "bf129f81390fd8b53a858888bee3040cd00e342686334427efe9b888cf121450",
+          "pageid": 17670,
+          "title": "शुक्लयजुर्वेदः/अध्यायः ३१",
+          "revid": 401216,
+          "timestamp": "2024-03-23T04:01:23Z",
+          "mediawiki_sha1": "56afff0f08fccd72a128e931d1eb380588ac8e00",
+          "content_sha256": "650f0a71a74327cbddd1ce96b8fe0f4350b4c0f09740012bb5f2bce261a132a9",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=401216",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A9%E0%A5%A7&action=history",
+          "json_pointer": "/query/pages/17670/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-04.json",
+          "sha256": "bf129f81390fd8b53a858888bee3040cd00e342686334427efe9b888cf121450",
+          "pageid": 17672,
+          "title": "शुक्लयजुर्वेदः/अध्यायः ३२",
+          "revid": 401215,
+          "timestamp": "2024-03-23T03:59:15Z",
+          "mediawiki_sha1": "57dbc11a8660b383b0ddafdbda7d2fc001c7d2a3",
+          "content_sha256": "6696c84085a339d5335e620e5b19897d9e0ca4eb1106d8203e5bf1870105b02c",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=401215",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A9%E0%A5%A8&action=history",
+          "json_pointer": "/query/pages/17672/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-04.json",
+          "sha256": "bf129f81390fd8b53a858888bee3040cd00e342686334427efe9b888cf121450",
+          "pageid": 56531,
+          "title": "शुक्लयजुर्वेदः/अध्यायः ३३",
+          "revid": 315837,
+          "timestamp": "2021-08-10T23:49:35Z",
+          "mediawiki_sha1": "e837e8c4083fce7b2d054c614e693980f6e77d3f",
+          "content_sha256": "a3fd35fcf338f19cda2cab3fda3eca77d525058d57d0bae24c5dc6616a054c14",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=315837",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A9%E0%A5%A9&action=history",
+          "json_pointer": "/query/pages/56531/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-04.json",
+          "sha256": "bf129f81390fd8b53a858888bee3040cd00e342686334427efe9b888cf121450",
+          "pageid": 56532,
+          "title": "शुक्लयजुर्वेदः/अध्यायः ३४",
+          "revid": 366847,
+          "timestamp": "2023-02-01T05:36:16Z",
+          "mediawiki_sha1": "c962c5281395252c1711f424428bd380af03a9e5",
+          "content_sha256": "d4636a79ae33a69b6fe1a71d9d18106956356f637c58e431bccf10d2b69a1aca",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=366847",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A9%E0%A5%AA&action=history",
+          "json_pointer": "/query/pages/56532/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-04.json",
+          "sha256": "bf129f81390fd8b53a858888bee3040cd00e342686334427efe9b888cf121450",
+          "pageid": 17673,
+          "title": "शुक्लयजुर्वेदः/अध्यायः ३५",
+          "revid": 310333,
+          "timestamp": "2021-05-17T07:13:03Z",
+          "mediawiki_sha1": "bcdcf7d4634d3e4ca24b502aff80493d779f837e",
+          "content_sha256": "b1d5924b496cf8d72d15363048346a570686082286a2cd86624d65593e23a880",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=310333",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A9%E0%A5%AB&action=history",
+          "json_pointer": "/query/pages/17673/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-04.json",
+          "sha256": "bf129f81390fd8b53a858888bee3040cd00e342686334427efe9b888cf121450",
+          "pageid": 56533,
+          "title": "शुक्लयजुर्वेदः/अध्यायः ३६",
+          "revid": 310472,
+          "timestamp": "2021-05-19T07:19:36Z",
+          "mediawiki_sha1": "36b19dc4c67820133dd4bb898cd42ca32493fdc4",
+          "content_sha256": "6d7055f8198015a75f0e944f32d9d2154e0c06e9b2f89674b652036f249672e0",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=310472",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A9%E0%A5%AC&action=history",
+          "json_pointer": "/query/pages/56533/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-04.json",
+          "sha256": "bf129f81390fd8b53a858888bee3040cd00e342686334427efe9b888cf121450",
+          "pageid": 56534,
+          "title": "शुक्लयजुर्वेदः/अध्यायः ३७",
+          "revid": 310590,
+          "timestamp": "2021-05-21T02:47:09Z",
+          "mediawiki_sha1": "f719813ffc23506dfc50e03ca1d991e4824c5617",
+          "content_sha256": "a3265f46e43c383637f0f3bf6fd9246ce0a41a1dd5cdc46643c1db5bdf61bc15",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=310590",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A9%E0%A5%AD&action=history",
+          "json_pointer": "/query/pages/56534/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-04.json",
+          "sha256": "bf129f81390fd8b53a858888bee3040cd00e342686334427efe9b888cf121450",
+          "pageid": 17676,
+          "title": "शुक्लयजुर्वेदः/अध्यायः ३८",
+          "revid": 310631,
+          "timestamp": "2021-05-21T09:54:21Z",
+          "mediawiki_sha1": "771055d7590dabd36f3ac728f9a5dffd311acb05",
+          "content_sha256": "ceb596e1bc23d58e67a3b0001dbbb82794576a319775998e714ebb61940fb64b",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=310631",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A9%E0%A5%AE&action=history",
+          "json_pointer": "/query/pages/17676/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-05.json",
+          "sha256": "db18c04c8f29b1ff4e5971bff2d803abf6ff0dc394d0e006f3f40b73e4257b11",
+          "pageid": 56535,
+          "title": "शुक्लयजुर्वेदः/अध्यायः ३९",
+          "revid": 312683,
+          "timestamp": "2021-06-19T14:57:51Z",
+          "mediawiki_sha1": "e54cdc3b3df25969ef03e1062b77134ae053fbb8",
+          "content_sha256": "dd5a49636247f35ce61b1ae2f58949034bc90cfbf41b4a0b9c8abecb5771e573",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=312683",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A9%E0%A5%AF&action=history",
+          "json_pointer": "/query/pages/56535/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-05.json",
+          "sha256": "db18c04c8f29b1ff4e5971bff2d803abf6ff0dc394d0e006f3f40b73e4257b11",
+          "pageid": 56536,
+          "title": "शुक्लयजुर्वेदः/अध्यायः ४०",
+          "revid": 310965,
+          "timestamp": "2021-05-25T02:16:30Z",
+          "mediawiki_sha1": "2bb98aac83d90be59d06147f828556cc6386fa7a",
+          "content_sha256": "c05a32dc08b9d1b040af4e910e1a780349a1359087400e63f54ce04b30de0ecb",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=310965",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%AA%E0%A5%A6&action=history",
+          "json_pointer": "/query/pages/56536/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-01.json",
+          "sha256": "f3f4999b70fdf0ed6c8b00027eaac85e9039a0623fd1ed7792f59232d5c6c541",
+          "pageid": 93277,
+          "title": "शुक्लयजुर्वेदः",
+          "revid": 415739,
+          "timestamp": "2026-04-29T05:04:40Z",
+          "mediawiki_sha1": "0b20c85a6b3b8b519caa0a262a8f9e4f9ca1973f",
+          "content_sha256": "b7cf6cdf257b2188e33ef2cba30dd28d1a4546b8198364825a73f2d488187970",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=415739",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83&action=history",
+          "json_pointer": "/query/pages/93277/revisions/0/slots/main/*",
+          "role": "context"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-01.json",
+          "sha256": "f3f4999b70fdf0ed6c8b00027eaac85e9039a0623fd1ed7792f59232d5c6c541",
+          "pageid": 106601,
+          "title": "शुक्लयजुर्वेदः/प्राक्कथनम्, विषयानुक्रमणिका च",
+          "revid": 311135,
+          "timestamp": "2021-05-26T09:42:20Z",
+          "mediawiki_sha1": "bfbdaba7ce3a91cab7411dc850cbede70fb6147b",
+          "content_sha256": "7b62a4dd73f179773a566ef65c69c0fe613af2a8021f99e57da1ce7385201593",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=311135",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%95%E0%A5%8D%E0%A4%95%E0%A4%A5%E0%A4%A8%E0%A4%AE%E0%A5%8D%2C+%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A4%AF%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%A3%E0%A4%BF%E0%A4%95%E0%A4%BE+%E0%A4%9A&action=history",
+          "json_pointer": "/query/pages/106601/revisions/0/slots/main/*",
+          "role": "context"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-01.json",
+          "sha256": "f3f4999b70fdf0ed6c8b00027eaac85e9039a0623fd1ed7792f59232d5c6c541",
+          "pageid": 164196,
+          "title": "शुक्लयजुर्वेदः/अध्यायः ०२",
+          "revid": 415487,
+          "timestamp": "2026-03-19T12:25:02Z",
+          "mediawiki_sha1": "ebd26f40573fc626815cd135a128fb8099c5e0d8",
+          "content_sha256": "25e391a2f503bcb7a76bf7f2229be2bc27e8264aabae9bfacbe4a86b81ba8fe7",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=415487",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A6%E0%A5%A8&action=history",
+          "json_pointer": "/query/pages/164196/revisions/0/slots/main/*",
+          "role": "redirect",
+          "redirect_target": "शुक्लयजुर्वेदः/अध्यायः २"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-01.json",
+          "sha256": "f3f4999b70fdf0ed6c8b00027eaac85e9039a0623fd1ed7792f59232d5c6c541",
+          "pageid": 164193,
+          "title": "शुक्लयजुर्वेदः/अध्यायः ०३",
+          "revid": 415466,
+          "timestamp": "2026-03-12T13:18:03Z",
+          "mediawiki_sha1": "01e0199f3e4d234f345e0d46d33c8ae3dcf61b09",
+          "content_sha256": "4ceedfc5e1d357619b2e42865d93d2dd93b32eebc37525ab84ae6d4d9b6fa49c",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=415466",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A6%E0%A5%A9&action=history",
+          "json_pointer": "/query/pages/164193/revisions/0/slots/main/*",
+          "role": "redirect",
+          "redirect_target": "शुक्लयजुर्वेदः/अध्यायः ३"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/vajasaneyi-madhyandina-01.json",
+          "sha256": "f3f4999b70fdf0ed6c8b00027eaac85e9039a0623fd1ed7792f59232d5c6c541",
+          "pageid": 164188,
+          "title": "शुक्लयजुर्वेदः/अध्यायः ०६",
+          "revid": 415446,
+          "timestamp": "2026-03-08T14:00:55Z",
+          "mediawiki_sha1": "b47435f99092a45b7e1d2050612e4db8eea48e1c",
+          "content_sha256": "6afd8e535e9a3065d5c62e1f15dd873801b2cbcbf2e278b697fa314d7d847712",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=415446",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%B2%E0%A4%AF%E0%A4%9C%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83+%E0%A5%A6%E0%A5%AC&action=history",
+          "json_pointer": "/query/pages/164188/revisions/0/slots/main/*",
+          "role": "redirect",
+          "redirect_target": "शुक्लयजुर्वेदः/अध्यायः ६"
+        }
+      ],
+      "retrieved_at": "2026-12-13T05:32:59.823321+00:00",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights_evidence": [
+        {
+          "path": "corpus/vendor/wikisource/samhitas/siteinfo-rights.json",
+          "url": "https://sa.wikisource.org/w/api.php?action=query&format=json&meta=siteinfo&siprop=rightsinfo",
+          "sha256": "b366938388c49843131dcbf219c15a2a9498bda78d82498dcc4693cd835aceb1",
+          "bytes": 162,
+          "statement": "The site API declares CC BY-SA 4.0. Exact revision and contributor-history links retain attribution. This does not certify the underlying edition."
+        }
+      ],
+      "attribution": [
+        "Sanskrit Wikisource contributors. See the pinned revision and page history for each source page."
+      ],
+      "edition_status": "community_transcription_underlying_edition_not_collated",
+      "edition_notes": [
+        "Page content is preserved as a witness. No new transliteration, accent repair or correction is asserted.",
+        "The acquired preface identifies the second Nirṇaya Sāgar edition, Bombay 1929, revised by Vāsudeva Śarmā Paṇśīkar, with Uvaṭa and Mahīdhara commentaries. The relation of the community primary transcription to this printed witness has not been independently collated.",
+        "All forty primary chapter pages were captured, including three explicitly redirected page titles. Three bare verse labels receive a declared chapter from context. Seven repeated labels in chapter 19 and twenty-two primary passages with private-use glyphs remain flagged."
+      ],
+      "normalization": {
+        "kind": "vajasaneyi_wiki"
+      },
+      "integration_status": "source_spans_verified",
+      "reading_status": "unstarted",
+      "independently_reviewed": false,
+      "normalized_path": "corpus/normalized/vajasaneyi-samhita-madhyandina.jsonl",
+      "coverage": {
+        "source_records": 1975,
+        "passage_units": {
+          "numbered_mantra": 1975
+        },
+        "source_books_or_divisions": 40,
+        "complete_capture_of_selected_source_bytes": true,
+        "all_explicit_primary_source_occurrences_accounted_for": true,
+        "independent_textual_collation": false,
+        "reading_status": "unstarted"
+      },
+      "source_quality": {
+        "edition_status": "community_transcription_underlying_edition_not_collated",
+        "numbering_status": "source_labels_retained_with_reported_anomalies",
+        "encoding_status": "private_use_glyphs_unresolved",
+        "passages_with_private_use_glyphs": 22,
+        "independently_reviewed": false
+      }
+    },
+    {
+      "source_id": "wikisource-taittiriya-accented",
+      "work_id": "taittiriya-samhita",
+      "label": "Taittirīya, accented community transcription",
+      "format": "mediawiki_api",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=417990",
+      "path": "corpus/vendor/wikisource/samhitas/taittiriya-accented-01.json",
+      "sha256": "618858489abf2539cfb9959762d9af331a8fabebfcc64fa90882a3acbafc8013",
+      "local_files": [
+        {
+          "path": "corpus/vendor/wikisource/samhitas/taittiriya-accented-revision-index-01.json",
+          "url": "https://sa.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids&titles=%E0%A4%A4%E0%A5%88%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%B0%E0%A5%80%E0%A4%AF%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE-%E0%A5%A7-%E0%A5%AA%7C%E0%A4%A4%E0%A5%88%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%B0%E0%A5%80%E0%A4%AF%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE-%E0%A5%AB-%E0%A5%AD",
+          "sha256": "b9868beb1482d91c3db264289d98b0c509d57ba3274bc09068a4092bca2b4160",
+          "bytes": 432,
+          "role": "revision_resolution_evidence"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/taittiriya-accented-01.json",
+          "url": "https://sa.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvslots=main&rvprop=ids%7Ctimestamp%7Ccontent%7Csha1&revids=417990%7C417991",
+          "sha256": "618858489abf2539cfb9959762d9af331a8fabebfcc64fa90882a3acbafc8013",
+          "bytes": 4541787
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/siteinfo-rights.json",
+          "url": "https://sa.wikisource.org/w/api.php?action=query&format=json&meta=siteinfo&siprop=rightsinfo",
+          "sha256": "b366938388c49843131dcbf219c15a2a9498bda78d82498dcc4693cd835aceb1",
+          "bytes": 162
+        }
+      ],
+      "pages": [
+        {
+          "path": "corpus/vendor/wikisource/samhitas/taittiriya-accented-01.json",
+          "sha256": "618858489abf2539cfb9959762d9af331a8fabebfcc64fa90882a3acbafc8013",
+          "pageid": 13404,
+          "title": "तैत्तिरीयसंहिता-१-४",
+          "revid": 417990,
+          "timestamp": "2026-08-09T09:06:53Z",
+          "mediawiki_sha1": "217a74ee68236d542c2e89497f02586d728f570c",
+          "content_sha256": "c97222ebc1004b360c4006c6b6514ca7c4b78d29ccb5da8b806a6cc0fb076ebc",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=417990",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%A4%E0%A5%88%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%B0%E0%A5%80%E0%A4%AF%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE-%E0%A5%A7-%E0%A5%AA&action=history",
+          "json_pointer": "/query/pages/13404/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/taittiriya-accented-01.json",
+          "sha256": "618858489abf2539cfb9959762d9af331a8fabebfcc64fa90882a3acbafc8013",
+          "pageid": 13405,
+          "title": "तैत्तिरीयसंहिता-५-७",
+          "revid": 417991,
+          "timestamp": "2026-08-09T09:08:21Z",
+          "mediawiki_sha1": "1be25db3604720504639959dab6e8d7cbdcef85f",
+          "content_sha256": "3c01f288f2775c37939faed4ca207ffb9af828f6a53b2be7cb3487fb8a4f8b96",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=417991",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%A4%E0%A5%88%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%B0%E0%A5%80%E0%A4%AF%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE-%E0%A5%AB-%E0%A5%AD&action=history",
+          "json_pointer": "/query/pages/13405/revisions/0/slots/main/*",
+          "role": "primary"
+        }
+      ],
+      "retrieved_at": "2026-12-13T05:32:59.823321+00:00",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights_evidence": [
+        {
+          "path": "corpus/vendor/wikisource/samhitas/siteinfo-rights.json",
+          "url": "https://sa.wikisource.org/w/api.php?action=query&format=json&meta=siteinfo&siprop=rightsinfo",
+          "sha256": "b366938388c49843131dcbf219c15a2a9498bda78d82498dcc4693cd835aceb1",
+          "bytes": 162,
+          "statement": "The site API declares CC BY-SA 4.0. Exact revision and contributor-history links retain attribution. This does not certify the underlying edition."
+        }
+      ],
+      "attribution": [
+        "Sanskrit Wikisource contributors. See the pinned revision and page history for each source page."
+      ],
+      "edition_status": "community_transcription_underlying_edition_not_collated",
+      "edition_notes": [
+        "Page content is preserved as a witness. No new transliteration, accent repair or correction is asserted.",
+        "Two distinct accented source pages, revisions 417990 and 417991, span seven kāṇḍas and forty-four prapāṭhakas. The underlying printed edition and font mapping are not identified. Private-use glyphs occur in 2037 of 2198 primary subdivisions. Raw capture is complete, but legibility and philological correctness are not certified."
+      ],
+      "normalization": {
+        "kind": "taittiriya_wiki"
+      },
+      "integration_status": "source_spans_verified",
+      "reading_status": "unstarted",
+      "independently_reviewed": false,
+      "normalized_path": "corpus/normalized/taittiriya-samhita.jsonl",
+      "coverage": {
+        "source_records": 2198,
+        "passage_units": {
+          "numbered_subdivision": 2198
+        },
+        "source_books_or_divisions": 7,
+        "complete_capture_of_selected_source_bytes": true,
+        "all_explicit_primary_source_occurrences_accounted_for": true,
+        "independent_textual_collation": false,
+        "reading_status": "unstarted"
+      },
+      "source_quality": {
+        "edition_status": "community_transcription_underlying_edition_not_collated",
+        "numbering_status": "source_labels_retained_with_reported_anomalies",
+        "encoding_status": "private_use_glyphs_unresolved",
+        "passages_with_private_use_glyphs": 2037,
+        "independently_reviewed": false
+      }
+    },
+    {
+      "source_id": "wikisource-atharvaveda-saunaka-accented",
+      "work_id": "atharvaveda-samhita-saunaka",
+      "label": "Atharvaveda, Śaunaka, accented community transcription",
+      "format": "mediawiki_api",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=339066",
+      "path": "corpus/vendor/wikisource/samhitas/atharvaveda-saunaka-accented-01.json",
+      "sha256": "b4a49af26b8c4acf4af4ddf02b06649821ca3cb180e7e5c79925cf12765e0032",
+      "local_files": [
+        {
+          "path": "corpus/vendor/wikisource/samhitas/atharvaveda-saunaka-accented-revision-index-01.json",
+          "url": "https://sa.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids&titles=%E0%A4%B6%E0%A5%8C%E0%A4%A8%E0%A4%95%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE+%28%E0%A4%B8%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%B0%E0%A4%BE%29%7C%E0%A4%85%E0%A4%A5%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83",
+          "sha256": "c95dad97c767ad8b80c62e802667de6237d726407e70201e93a13ea130ee5197",
+          "bytes": 377,
+          "role": "revision_resolution_evidence"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/atharvaveda-saunaka-accented-01.json",
+          "url": "https://sa.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvslots=main&rvprop=ids%7Ctimestamp%7Ccontent%7Csha1&revids=323811%7C339066",
+          "sha256": "b4a49af26b8c4acf4af4ddf02b06649821ca3cb180e7e5c79925cf12765e0032",
+          "bytes": 3658252
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/siteinfo-rights.json",
+          "url": "https://sa.wikisource.org/w/api.php?action=query&format=json&meta=siteinfo&siprop=rightsinfo",
+          "sha256": "b366938388c49843131dcbf219c15a2a9498bda78d82498dcc4693cd835aceb1",
+          "bytes": 162
+        }
+      ],
+      "pages": [
+        {
+          "path": "corpus/vendor/wikisource/samhitas/atharvaveda-saunaka-accented-01.json",
+          "sha256": "b4a49af26b8c4acf4af4ddf02b06649821ca3cb180e7e5c79925cf12765e0032",
+          "pageid": 93253,
+          "title": "शौनकसंहिता (सस्वरा)",
+          "revid": 339066,
+          "timestamp": "2022-06-14T10:19:33Z",
+          "mediawiki_sha1": "010a3367d942c5a944d4959e9b7827166013f951",
+          "content_sha256": "72dedef46279b472b6b678508345eb7a0e202d12f518609816ae815ceec0f4ee",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=339066",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%8C%E0%A4%A8%E0%A4%95%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE+%28%E0%A4%B8%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%B0%E0%A4%BE%29&action=history",
+          "json_pointer": "/query/pages/93253/revisions/0/slots/main/*",
+          "role": "primary"
+        },
+        {
+          "path": "corpus/vendor/wikisource/samhitas/atharvaveda-saunaka-accented-01.json",
+          "sha256": "b4a49af26b8c4acf4af4ddf02b06649821ca3cb180e7e5c79925cf12765e0032",
+          "pageid": 23164,
+          "title": "अथर्ववेदः",
+          "revid": 323811,
+          "timestamp": "2021-11-07T12:21:00Z",
+          "mediawiki_sha1": "eb1c91a2487baa82932ee5dea665c0dcc64a1e72",
+          "content_sha256": "bbfe67887c8482173ce8feee3a69eb479b27290168d0593e853434929f5eef09",
+          "url": "https://sa.wikisource.org/w/index.php?oldid=323811",
+          "history_url": "https://sa.wikisource.org/w/index.php?title=%E0%A4%85%E0%A4%A5%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83&action=history",
+          "json_pointer": "/query/pages/23164/revisions/0/slots/main/*",
+          "role": "context"
+        }
+      ],
+      "retrieved_at": "2026-12-13T05:32:59.823321+00:00",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rights_evidence": [
+        {
+          "path": "corpus/vendor/wikisource/samhitas/siteinfo-rights.json",
+          "url": "https://sa.wikisource.org/w/api.php?action=query&format=json&meta=siteinfo&siprop=rightsinfo",
+          "sha256": "b366938388c49843131dcbf219c15a2a9498bda78d82498dcc4693cd835aceb1",
+          "bytes": 162,
+          "statement": "The site API declares CC BY-SA 4.0. Exact revision and contributor-history links retain attribution. This does not certify the underlying edition."
+        }
+      ],
+      "attribution": [
+        "Sanskrit Wikisource contributors. See the pinned revision and page history for each source page."
+      ],
+      "edition_status": "community_transcription_underlying_edition_not_collated",
+      "edition_notes": [
+        "Page content is preserved as a witness. No new transliteration, accent repair or correction is asserted.",
+        "The accented page has 773 explicit hymn/part blocks at 731 distinct hymn addresses. Book 15 contains colon-labelled subdivisions and repeats 15.5:1. Alternate bracketed numbers in book 11 remain source metadata. The page does not identify an independently verified print edition."
+      ],
+      "normalization": {
+        "kind": "saunaka_wiki"
+      },
+      "integration_status": "source_spans_verified",
+      "reading_status": "unstarted",
+      "independently_reviewed": false,
+      "normalized_path": "corpus/normalized/atharvaveda-samhita-saunaka.jsonl",
+      "coverage": {
+        "source_records": 773,
+        "passage_units": {
+          "hymn": 725,
+          "hymn_part": 48
+        },
+        "source_books_or_divisions": 20,
+        "complete_capture_of_selected_source_bytes": true,
+        "all_explicit_primary_source_occurrences_accounted_for": true,
+        "independent_textual_collation": false,
+        "reading_status": "unstarted"
+      },
+      "source_quality": {
+        "edition_status": "community_transcription_underlying_edition_not_collated",
+        "numbering_status": "source_labels_retained_with_reported_anomalies",
+        "encoding_status": "source_unicode_preserved",
+        "passages_with_private_use_glyphs": 0,
+        "independently_reviewed": false
+      }
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "work_id": "taittiriya-samhita",
+      "url": "https://sa.wikisource.org/wiki/तैत्तिरीयसंहिता(विस्वरः)",
+      "reason": "The unaccented transcription's colophon says copied from TITUS and prohibits republication without permission. It was inspected outside the repository and is not redistributed here.",
+      "evidence_page": "https://sa.wikisource.org/w/index.php?oldid=324607"
+    },
+    {
+      "work_id": "atharvaveda-samhita-saunaka",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs_acu.htm",
+      "reason": "Legacy GRETIL HTML refers usage terms back to the source file without an explicit current CC grant. The original was not imported for redistribution."
+    }
+  ],
+  "catalogue_limits": [
+    "These are selected surviving witnesses. No equivalence to all Vedic recensions, every lost śākhā, or completed reading is claimed.",
+    "GRETIL's official index currently lists no converted Taittirīya or Vājasaneyi files. The referenced TITUS downloads have separate restrictions."
+  ]
+}
