@@ -2,6 +2,8 @@
 
 **Provisional close reading · 13 December 2026 · 12 of 12 primary passages translated and discussed · 0 independent human reviews · no word-accounted completion claimed**
 
+This narrative note now has a separate [source-token study](mandukya-word-study.md) covering every graphic token in the twelve selected primary passages. That ledger adds exact source mapping and grammatical analysis without turning these twelve passages into twenty-four studied passages. This note retains its original narrative scope.
+
 The goal of this note is to understand the complete short Upaniṣad through its own sentences and compounds, then identify exactly where commentary supplies further interpretation. These are original project translations. They remain revisable and do not certify learner mastery or a settled philosophical reading.
 
 ## The text’s sequence

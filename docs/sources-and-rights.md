@@ -97,6 +97,12 @@ The earlier acquisition checkpoint added nine XML witnesses. Their current state
 
 The [Saṃhitā report](samhita-acquisition.md) describes Kauthuma Sāmaveda, Paippalāda Atharvaveda, Mādhyandina Vājasaneyi, Taittirīya and Śaunaka Atharvaveda. The [Upaniṣad report](upanishad-acquisition.md) documents the 108-member source-presence milestone and each important qualification. The [Vedic prose report](vedic-prose-acquisition.md) accounts for all labelled and unlabelled source material in four additional prose witnesses.
 
+### Khilāni and Kāṭhaka additions
+
+The Ṛgveda Khilāni witness is GRETIL's transcription of J. Scheftelowitz's 1906 edition, with input credited to Muneo Tokunaga in March 1995. Its complete header and older notice were inspected. The preserved source declares CC BY-NC-SA 4.0 without a conflicting older restriction. The actual XML bytes were retrieved from `tylergneill/gretil-mirror` at revision `8bac5570c5cdaf3fdaeccd5de1e85e7ea8fbaf63`, blob `c3f9e6c2d14445be15c6229339186b8a3dde5818`. The [live GRETIL header](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_RgvedakhilAni.htm) was checked independently, but byte-for-byte identity with the live XML is not claimed. [The witness manifest](../data/khilani-witness.json) records the actual acquisition and source hash. Its 604 parent records, repeated labels, appendix and ancillary wording remain separately identifiable.
+
+The unaccented Kāṭhaka witness comprises all 53 pages linked by Sanskrit Wikisource's pinned index revision `218056`. [Its manifest](../data/kathaka-witness.json) retains page revisions, contributor-history attribution, file hashes and the captured CC BY-SA 4.0 site declaration. The chapter sources were checked for conflicting notices. No TITUS transcription was imported as this witness. The print edition and accuracy remain unverified. One page's unresolved annotation template is visible and explicitly flagged. The 53 chapter views are source-presence evidence, not a certified critical edition or a completed reading.
+
 ### Current licences and earlier notices
 
 The current official Sāmaveda TEI explicitly declares CC BY-NC-SA 4.0. Its embedded 1998 editor notice also limits use, modification and publication. Both statements are retained. This project records the current explicit TEI grant as its acquisition basis, while preserving the older notice and avoiding a claim of unrestricted or commercially permissive reuse. The source does not identify an underlying printed edition.

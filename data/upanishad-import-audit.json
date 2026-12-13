@@ -5455,10 +5455,10 @@
     },
     {
       "source_id": "wikisource-narayana",
-      "work_id": "narayana-upanishad",
+      "work_id": "narayana-sukta",
       "source_path": "corpus/vendor/wikisource/upanishads-batch-09.json",
       "source_sha256": "1348ca3e9025ab7a70796fff329d66838f21a900e56b0639525df3ff38a6ed81",
-      "state": "acquired_structural_review_pending",
+      "state": "acquired_mixed_source_identity_corrected",
       "note": "Exact acquired source retained. No automatic primary-text segmentation, translation, or reading completion is asserted."
     },
     {
@@ -6862,6 +6862,14 @@
       ],
       "reading_count": 0,
       "independent_human_review_count": 0
+    },
+    {
+      "source_id": "wikisource-narayana-compilation",
+      "work_id": "narayana-upanishad",
+      "source_path": "corpus/vendor/wikisource/narayana-compilation-142388.json",
+      "source_sha256": "ce417f176429e764e64fa74495641899a6dd4be501b33b8759d193a3f464ab6b",
+      "state": "acquired_scoped_ocr_primary_witness",
+      "note": "Exact acquired source retained. No automatic primary-text segmentation, translation, or reading completion is asserted."
     }
   ]
 }

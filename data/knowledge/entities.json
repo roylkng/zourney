@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "entities": [
+    {
+      "id": "concept.mandukya.quarters",
+      "label": "The four quarters in Māṇḍūkya",
+      "entity_type": "contextual_concept",
+      "scope": {
+        "work_ids": [
+          "mandukya-upanishad"
+        ]
+      },
+      "description": "The self-analysis in this specific text. This does not assert equivalence with every later use of consciousness or turīya.",
+      "aliases": [
+        "catuṣpāt",
+        "caturtha",
+        "Prājña"
+      ]
+    },
+    {
+      "id": "concept.mandukya.universal-self",
+      "label": "Universal descriptions of self in Māṇḍūkya",
+      "entity_type": "contextual_concept",
+      "scope": {
+        "work_ids": [
+          "mandukya-upanishad"
+        ]
+      },
+      "description": "The text’s own equations and causal descriptions, distinguished from independent confirmation of their world-directed claims.",
+      "aliases": [
+        "ātman",
+        "brahman",
+        "sarveśvara"
+      ]
+    },
+    {
+      "id": "parallel.agni.rigveda-samaveda",
+      "label": "Shared Agni verse wording in Rigveda and Sāmaveda",
+      "entity_type": "textual_parallel",
+      "scope": {
+        "work_ids": [
+          "rigveda-samhita-sakala",
+          "samaveda-samhita-kauthuma"
+        ]
+      },
+      "description": "Inspected segmental parallel between RV6.16.10 and the two opening Kauthuma source lines. The witnesses and performance traditions remain distinct.",
+      "aliases": [
+        "agna ā yāhi"
+      ]
+    },
+    {
+      "id": "lexeme.brahman.contexts",
+      "label": "Brahman forms in distinct textual contexts",
+      "entity_type": "lexical_comparison",
+      "scope": {
+        "work_ids": [
+          "rigveda-samhita-sakala",
+          "mandukya-upanishad"
+        ]
+      },
+      "description": "An explicit comparison of occurrences. Shared lexical form alone does not establish identical meaning or a historical development.",
+      "aliases": [
+        "brahmāṇi",
+        "brahma"
+      ]
+    }
+  ]
+}

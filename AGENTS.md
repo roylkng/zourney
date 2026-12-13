@@ -29,8 +29,10 @@ The user's current priority is thorough coverage of the Vedas and Upaniṣads be
 
 ## Repository workflow
 
-- Use portable UTF-8 JSON/JSONL and Markdown as the source of truth. Generated browser assets are reproducible views.
+- Use portable UTF-8 JSON/JSONL and Markdown as the source of truth. The local SQLite database is a disposable query index. `web/library/` and `scripts/serve.py` provide the default reader.
+- Keep `data/word-ledgers/` graphic-token counts separate from the Rigveda source Padapāṭha units and from narrative-study counts. Multiple study layers can refer to one passage without becoming additional source passages.
 - Run `python scripts/build.py` and `python scripts/validate.py` after changes to source data or reading records.
-- Keep the site usable offline. Do not add a database service, embeddings, or an LLM dependency merely to browse a small collection.
+- Keep the reader usable offline. The standard-library SQLite index is rebuilt from the archive. Do not add a database service, embeddings, or an LLM dependency merely to browse the collection.
+- Use `python scripts/serve.py` for the default reader. The optional `python scripts/build.py --standalone` writes a legacy snapshot to `build/collection.html`. Never restore the old large generated HTML as the canonical archive.
 - Validate source counts, stable IDs, lossless source reconstruction, references, and coverage assertions before committing.
 - Log substantive new findings and unresolved problems in `docs/session-log.md`.

@@ -1,0 +1,1456 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "scope": "Evidence-based survival distinctions and project coverage gaps for Vedic Saṃhitās, Brāhmaṇas and Āraṇyakas. This is an extensible audit, not a closed historical inventory.",
+  "repository_evidence": {
+    "git_head_at_audit": "e34a5b22daf057fca02c2178bfca0c33ca8bb800",
+    "files": [
+      {
+        "path": "data/text-catalogue.json",
+        "sha256": "e45c4ada031d8519f18f24effd4f1daaf679965925d725b13184692361b2af13"
+      },
+      {
+        "path": "data/source-register.json",
+        "sha256": "b360a45694fed6305f63198d14a72d9b04144e417056c8a656c0b6aab282592f"
+      },
+      {
+        "path": "data/study-scope.json",
+        "sha256": "1f06519334f8b6ba6bd4bba9fef8f8fc2f90b35219bf69fa97ce9e8c3f5caca1"
+      },
+      {
+        "path": "data/reading-checkpoint.json",
+        "sha256": "58c948b7fcadf1db3f06a5674d2901cf2101e8ea874984bf2189934856b044b2"
+      }
+    ],
+    "normalized_inventory_rule": "Count JSONL records by work_id. A registered source must have local_files to count as acquired evidence. Embedded children never establish whole-parent capture.",
+    "status": "historical_inputs_at_initial_survival_audit"
+  },
+  "summary": {
+    "vedic_catalogue_identities": 37,
+    "by_family": {
+      "Vedic Samhitas": 14,
+      "Vedic Brahmanas": 17,
+      "Vedic Aranyakas": 6
+    },
+    "project_status_counts": {
+      "normalized_selected_witness": 11,
+      "catalogued_no_registered_whole_work_witness": 24,
+      "captured_source_views_extent_unverified": 1,
+      "captured_embedded_hymn_extent_needs_review": 1
+    },
+    "normalized_vedic_source_records": 43511,
+    "historical_veda_families_represented": 4,
+    "core_samhita_acquisition_gaps": [
+      "vajasaneyi-samhita-kanva",
+      "maitrayani-samhita",
+      "kapisthala-katha-samhita",
+      "samaveda-samhita-ranayaniya",
+      "samaveda-samhita-jaiminiya"
+    ],
+    "knowledge_loss_percentage": null,
+    "knowledge_loss_percentage_reason": "Ancient enumerations, extant texts and living recitation lineages are different units. Branches overlap in wording and vary in scope. No justified common denominator is available.",
+    "normalized_non_embedded_work_identities": 11,
+    "captured_embedded_hymn_identities": 1,
+    "counting_note": "Catalogue identities overlap and include embedded hymns. Structured witnesses and chapter-scale views are distinct. A captured witness does not establish critical completeness or recover its entire transmission history.",
+    "captured_source_view_work_identities": 1,
+    "core_samhita_named_targets": 12,
+    "core_samhita_source_present": 7
+  },
+  "traditional_count_claims": [
+    {
+      "evidence_id": "mahabhasya_paspasa",
+      "classification": "traditional_enumeration_not_census",
+      "Rigveda": 21,
+      "Yajurveda": 101,
+      "Samaveda": 1000,
+      "Atharvaveda": 9,
+      "sum_computed_here": 1131,
+      "wording": [
+        "ekaśatam adhvaryuśākhāḥ",
+        "sahasravartmā sāmavedaḥ",
+        "ekaviṃsatidhā bāhvṛcyam",
+        "navadhā ātharvaṇaḥ vedaḥ"
+      ],
+      "lexical_support": "cappeller_ekasata",
+      "caution": "The passage describes the breadth of language use and explicitly names four Vedas. It does not supply an individually verified branch inventory or 1,131 independent lost books."
+    },
+    {
+      "evidence_id": "muktika_1_11_14",
+      "classification": "different_traditional_enumeration",
+      "Rigveda": 21,
+      "Yajurveda": 109,
+      "Samaveda": 1000,
+      "Atharvaveda": 50,
+      "sum_computed_here": 1180,
+      "caution": "Do not merge this with the Mahābhāṣya count or infer a universal historical count of Upaniṣads."
+    }
+  ],
+  "catalogue_inventory": [
+    {
+      "work_id": "rigveda-samhita-sakala",
+      "label": "Ṛgveda Saṃhitā, Śākala",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Rigveda"
+      ],
+      "kind": "samhita_recension",
+      "project_status": "normalized_selected_witness",
+      "normalized_source_records": 10552,
+      "normalized_paths": [
+        "corpus/normalized/rigveda.jsonl"
+      ],
+      "registered_source_ids": [
+        "vedaweb-rigveda"
+      ],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/rigveda/",
+          "label": "IGNCA Vedic Heritage, Rigveda"
+        },
+        {
+          "url": "https://academic.oup.com/book/33632",
+          "label": "Jamison and Brereton, The Rigveda, Oxford University Press, 2020"
+        },
+        {
+          "url": "https://academic.oup.com/book/33632/chapter-abstract/288152909",
+          "label": "Jamison and Brereton, Dating and Authorship, 2020"
+        }
+      ],
+      "priority": null,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "jamison_brereton_2020"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "vajasaneyi-samhita-madhyandina",
+      "label": "Vājasaneyi Saṃhitā, Mādhyandina",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "samhita_recension",
+      "project_status": "normalized_selected_witness",
+      "normalized_source_records": 1975,
+      "normalized_paths": [
+        "corpus/normalized/vajasaneyi-samhita-madhyandina.jsonl"
+      ],
+      "registered_source_ids": [
+        "wikisource-vajasaneyi-madhyandina"
+      ],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/yajurveda/",
+          "label": "IGNCA Vedic Heritage, Yajurveda"
+        }
+      ],
+      "priority": null,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_yajurveda",
+        "jamison_witzel"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "vajasaneyi-samhita-kanva",
+      "label": "Vājasaneyi Saṃhitā, Kāṇva",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "samhita_recension",
+      "project_status": "catalogued_no_registered_whole_work_witness",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/yajurveda/",
+          "label": "IGNCA Vedic Heritage, Yajurveda"
+        }
+      ],
+      "priority": 1,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_yajurveda",
+        "jamison_witzel"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "taittiriya-samhita",
+      "label": "Taittirīya Saṃhitā",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "samhita_recension",
+      "project_status": "normalized_selected_witness",
+      "normalized_source_records": 2198,
+      "normalized_paths": [
+        "corpus/normalized/taittiriya-samhita.jsonl"
+      ],
+      "registered_source_ids": [
+        "wikisource-taittiriya-accented"
+      ],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/yajurveda/",
+          "label": "IGNCA Vedic Heritage, Yajurveda"
+        }
+      ],
+      "priority": null,
+      "extent_warning": "Capture is extensive but 2,037 of 2,198 primary source records contain unresolved private-use glyphs. Do not infer reliable legibility.",
+      "encoding_status": "private_use_glyphs_unresolved",
+      "passages_with_private_use_glyphs": 2037,
+      "retrieved_overview_evidence_ids": [
+        "ignca_yajurveda",
+        "jamison_witzel"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "maitrayani-samhita",
+      "label": "Maitrāyaṇī Saṃhitā",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "samhita_recension",
+      "project_status": "catalogued_no_registered_whole_work_witness",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/yajurveda/",
+          "label": "IGNCA Vedic Heritage, Yajurveda"
+        }
+      ],
+      "priority": 1,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_yajurveda",
+        "jamison_witzel"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "kathaka-samhita",
+      "label": "Kāṭhaka Saṃhitā",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "samhita_recension",
+      "project_status": "captured_source_views_extent_unverified",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [
+        "wikisource-kathaka-unaccented"
+      ],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/yajurveda/",
+          "label": "IGNCA Vedic Heritage, Yajurveda"
+        }
+      ],
+      "priority": 1,
+      "extent_warning": "All 53 pages linked by the pinned unaccented community index captured: 40 sthānaka and 13 Aśvamedha vacana sections. Printed edition and completeness remain unverified. Sthānaka 37 retains unresolved annotation markup.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_yajurveda",
+        "jamison_witzel"
+      ],
+      "separate_source_views": 53
+    },
+    {
+      "work_id": "kapisthala-katha-samhita",
+      "label": "Kapiṣṭhala-Kaṭha Saṃhitā",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "samhita_recension",
+      "project_status": "catalogued_no_registered_whole_work_witness",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/yajurveda/",
+          "label": "IGNCA Vedic Heritage, Yajurveda"
+        },
+        {
+          "url": "https://www.ms.uky.edu/~sohum/sanskrit/vedica.pdf",
+          "label": "Stephanie Jamison and Michael Witzel, Vedic Hinduism, 1992"
+        }
+      ],
+      "priority": 1,
+      "extent_warning": "Acquire the surviving fragments as fragments. No complete original work is claimed recoverable.",
+      "historical_extent": "fragmentary_remains",
+      "retrieved_overview_evidence_ids": [
+        "ignca_yajurveda",
+        "jamison_witzel",
+        "jamison_witzel"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "samaveda-samhita-kauthuma",
+      "label": "Sāmaveda Saṃhitā, Kauthuma",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "samhita_recension",
+      "project_status": "normalized_selected_witness",
+      "normalized_source_records": 3715,
+      "normalized_paths": [
+        "corpus/normalized/samaveda-samhita-kauthuma.jsonl"
+      ],
+      "registered_source_ids": [
+        "gretil-samaveda-kauthuma"
+      ],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/samaveda-samhitas/",
+          "label": "IGNCA Vedic Heritage, Samaveda"
+        }
+      ],
+      "priority": null,
+      "extent_warning": "Verse source lines do not exhaust Sāman melodies, Gāna books, or performed recitation.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_samaveda"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "samaveda-samhita-ranayaniya",
+      "label": "Sāmaveda Saṃhitā, Rāṇāyanīya",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "samhita_recension",
+      "project_status": "catalogued_no_registered_whole_work_witness",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/samaveda-samhitas/",
+          "label": "IGNCA Vedic Heritage, Samaveda"
+        }
+      ],
+      "priority": 1,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_samaveda"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "samaveda-samhita-jaiminiya",
+      "label": "Sāmaveda Saṃhitā, Jaiminīya",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "samhita_recension",
+      "project_status": "catalogued_no_registered_whole_work_witness",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/samaveda-samhitas/",
+          "label": "IGNCA Vedic Heritage, Samaveda"
+        }
+      ],
+      "priority": 1,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_samaveda"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "atharvaveda-samhita-saunaka",
+      "label": "Atharvaveda Saṃhitā, Śaunaka",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "samhita_recension",
+      "project_status": "normalized_selected_witness",
+      "normalized_source_records": 773,
+      "normalized_paths": [
+        "corpus/normalized/atharvaveda-samhita-saunaka.jsonl"
+      ],
+      "registered_source_ids": [
+        "wikisource-atharvaveda-saunaka-accented"
+      ],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/atharvaveda-samhitas/",
+          "label": "IGNCA Vedic Heritage, Atharvaveda"
+        }
+      ],
+      "priority": null,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_atharvaveda",
+        "uzh_paippalada"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "atharvaveda-samhita-paippalada",
+      "label": "Atharvaveda Saṃhitā, Paippalāda",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "samhita_recension",
+      "project_status": "normalized_selected_witness",
+      "normalized_source_records": 7828,
+      "normalized_paths": [
+        "corpus/normalized/atharvaveda-samhita-paippalada.jsonl"
+      ],
+      "registered_source_ids": [
+        "gretil-atharvaveda-paippalada"
+      ],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/atharvaveda-samhitas/",
+          "label": "IGNCA Vedic Heritage, Atharvaveda"
+        },
+        {
+          "url": "https://www.atharvavedapaippalada.uzh.ch/en.html",
+          "label": "University of Zurich, Paippalada critical-edition project"
+        }
+      ],
+      "priority": null,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_atharvaveda",
+        "uzh_paippalada"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "aitareya-brahmana",
+      "label": "Aitareya Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Rigveda"
+      ],
+      "kind": "brahmana",
+      "project_status": "catalogued_no_registered_whole_work_witness",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/",
+          "label": "IGNCA Vedic Heritage, Brahmanas"
+        }
+      ],
+      "priority": 2,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_brahmanas"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "kausitaki-brahmana",
+      "label": "Kauṣītaki Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Rigveda"
+      ],
+      "kind": "brahmana",
+      "project_status": "normalized_selected_witness",
+      "normalized_source_records": 6914,
+      "normalized_paths": [
+        "corpus/normalized/kausitaki-brahmana.jsonl"
+      ],
+      "registered_source_ids": [
+        "gretil-kausitaki-brahmana"
+      ],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/",
+          "label": "IGNCA Vedic Heritage, Brahmanas"
+        },
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kauSItakibrAhmaNa.xml",
+          "label": "Acquired GRETIL witness: Kauṣītakibrāhmaṇa (or Śāṅkhāyanabrāhmaṇa)"
+        }
+      ],
+      "priority": null,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_brahmanas"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "shatapatha-brahmana-madhyandina",
+      "label": "Śatapatha Brāhmaṇa, Mādhyandina",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "brahmana_recension",
+      "project_status": "catalogued_no_registered_whole_work_witness",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/shatapatha-brahmana/",
+          "label": "IGNCA Vedic Heritage, Madhyandina Shatapatha"
+        },
+        {
+          "url": "https://vedicheritage.gov.in/upanishads/brihadaranyakopanishad/",
+          "label": "IGNCA Vedic Heritage, Brihadaranyaka Upanishad"
+        }
+      ],
+      "priority": 2,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_brahmanas"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "shatapatha-brahmana-kanva",
+      "label": "Śatapatha Brāhmaṇa, Kāṇva",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "brahmana_recension",
+      "project_status": "catalogued_no_registered_whole_work_witness",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/kanva-shatapatha-brahmanas/",
+          "label": "IGNCA Vedic Heritage, Kanva Shatapatha"
+        },
+        {
+          "url": "https://vedicheritage.gov.in/upanishads/brihadaranyakopanishad/",
+          "label": "IGNCA Vedic Heritage, Brihadaranyaka Upanishad"
+        }
+      ],
+      "priority": 2,
+      "extent_warning": "The separately represented embedded Upaniṣad does not establish capture of the complete parent work.",
+      "separately_represented_embedded_work_ids": [
+        "brihadaranyaka-upanishad"
+      ],
+      "retrieved_overview_evidence_ids": [
+        "ignca_brahmanas"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "taittiriya-brahmana",
+      "label": "Taittirīya Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "brahmana",
+      "project_status": "catalogued_no_registered_whole_work_witness",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/",
+          "label": "IGNCA Vedic Heritage, Brahmanas"
+        }
+      ],
+      "priority": 2,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_brahmanas"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "tandya-brahmana",
+      "label": "Tāṇḍya Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "brahmana",
+      "project_status": "normalized_selected_witness",
+      "normalized_source_records": 3564,
+      "normalized_paths": [
+        "corpus/normalized/tandya-brahmana.jsonl"
+      ],
+      "registered_source_ids": [
+        "gretil-pancavimsa"
+      ],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/",
+          "label": "IGNCA Vedic Heritage, Brahmanas"
+        },
+        {
+          "url": "https://www.ms.uky.edu/~sohum/sanskrit/vedica.pdf",
+          "label": "Stephanie Jamison and Michael Witzel, Vedic Hinduism, 1992"
+        },
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_paJcaviMzabrAhmaNa.xml",
+          "label": "Acquired GRETIL witness: Pañcaviṃśabrāhmaṇa"
+        }
+      ],
+      "priority": null,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_brahmanas"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "chandogya-brahmana",
+      "label": "Chāndogya Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "brahmana",
+      "project_status": "catalogued_no_registered_whole_work_witness",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/chandogyopanishad-brahmana/",
+          "label": "IGNCA Vedic Heritage, Chandogya Brahmana"
+        }
+      ],
+      "priority": 2,
+      "extent_warning": "The separately represented embedded Upaniṣad does not establish capture of the complete parent work.",
+      "separately_represented_embedded_work_ids": [
+        "chandogya-upanishad"
+      ],
+      "retrieved_overview_evidence_ids": [
+        "ignca_brahmanas"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "jaiminiya-brahmana",
+      "label": "Jaiminīya Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "brahmana",
+      "project_status": "catalogued_no_registered_whole_work_witness",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/",
+          "label": "IGNCA Vedic Heritage, Brahmanas"
+        }
+      ],
+      "priority": 2,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_brahmanas"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "gopatha-brahmana",
+      "label": "Gopatha Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Atharvaveda"
+      ],
+      "kind": "brahmana",
+      "project_status": "normalized_selected_witness",
+      "normalized_source_records": 5242,
+      "normalized_paths": [
+        "corpus/normalized/gopatha-brahmana.jsonl"
+      ],
+      "registered_source_ids": [
+        "gretil-gopatha"
+      ],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/",
+          "label": "IGNCA Vedic Heritage, Brahmanas"
+        },
+        {
+          "url": "https://www.ms.uky.edu/~sohum/sanskrit/vedica.pdf",
+          "label": "Stephanie Jamison and Michael Witzel, Vedic Hinduism, 1992"
+        },
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_gopathabrAhmaNa.xml",
+          "label": "Acquired GRETIL witness: Gopathabrāhmaṇa"
+        }
+      ],
+      "priority": null,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_brahmanas"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "aitareya-aranyaka",
+      "label": "Aitareya Āraṇyaka",
+      "family": "Vedic Aranyakas",
+      "veda_association": [
+        "Rigveda"
+      ],
+      "kind": "aranyaka",
+      "project_status": "catalogued_no_registered_whole_work_witness",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/aranyakas/aitareyaranyaka/",
+          "label": "IGNCA Vedic Heritage, Aitareya Aranyaka"
+        }
+      ],
+      "priority": 2,
+      "extent_warning": "The separately represented embedded Upaniṣad does not establish capture of the complete parent work.",
+      "separately_represented_embedded_work_ids": [
+        "aitareya-upanishad"
+      ],
+      "retrieved_overview_evidence_ids": [
+        "ignca_aranyakas"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "sankhayana-aranyaka",
+      "label": "Śāṅkhāyana Āraṇyaka",
+      "family": "Vedic Aranyakas",
+      "veda_association": [
+        "Rigveda"
+      ],
+      "kind": "aranyaka",
+      "project_status": "normalized_selected_witness",
+      "normalized_source_records": 146,
+      "normalized_paths": [
+        "corpus/normalized/sankhayana-aranyaka.jsonl"
+      ],
+      "registered_source_ids": [
+        "gretil-sankhayana-aranyaka"
+      ],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/aranyakas/sankhyayana-aranyaka/",
+          "label": "IGNCA Vedic Heritage, Shankhayana Aranyaka"
+        }
+      ],
+      "priority": null,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_aranyakas"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "taittiriya-aranyaka",
+      "label": "Taittirīya Āraṇyaka",
+      "family": "Vedic Aranyakas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "aranyaka",
+      "project_status": "catalogued_no_registered_whole_work_witness",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/aranyakas/taittiriya-aranyaka/",
+          "label": "IGNCA Vedic Heritage, Taittiriya Aranyaka"
+        }
+      ],
+      "priority": 2,
+      "extent_warning": "The separately represented embedded Upaniṣad does not establish capture of the complete parent work.",
+      "separately_represented_embedded_work_ids": [
+        "taittiriya-upanishad"
+      ],
+      "retrieved_overview_evidence_ids": [
+        "ignca_aranyakas"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "jaiminiya-upanishad-brahmana",
+      "label": "Jaiminīya Upaniṣad Brāhmaṇa",
+      "family": "Vedic Aranyakas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "overlapping_brahmana_aranyaka",
+      "project_status": "catalogued_no_registered_whole_work_witness",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/jaiminiyopanishad-brahmana/",
+          "label": "IGNCA Vedic Heritage, Jaiminiya Upanishad Brahmana"
+        },
+        {
+          "url": "https://www.ms.uky.edu/~sohum/sanskrit/vedica.pdf",
+          "label": "Stephanie Jamison and Michael Witzel, Vedic Hinduism, 1992"
+        }
+      ],
+      "priority": 2,
+      "extent_warning": "The separately represented embedded Upaniṣad does not establish capture of the complete parent work.",
+      "separately_represented_embedded_work_ids": [
+        "kena-upanishad"
+      ],
+      "retrieved_overview_evidence_ids": [
+        "ignca_aranyakas"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "rigveda-khilani",
+      "label": "Ṛgveda Khilāni",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Rigveda"
+      ],
+      "kind": "samhita_supplement",
+      "project_status": "normalized_selected_witness",
+      "normalized_source_records": 604,
+      "normalized_paths": [
+        "corpus/normalized/rigveda-khilani.jsonl"
+      ],
+      "registered_source_ids": [
+        "gretil-rigveda-khilani"
+      ],
+      "catalogue_source_links": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil.html#Rvkh",
+          "label": "Named institutional or scholarly source record"
+        }
+      ],
+      "priority": 3,
+      "extent_warning": "604 parent source records, 67 separately preserved ancillary items and a Khila-Khila appendix. All parsed source wording is accounted for. This is not a recovered complete Bāṣkala recension.",
+      "retrieved_overview_evidence_ids": [
+        "jamison_brereton_2020"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "rigveda-samhita-asvalayana",
+      "label": "Ṛgveda Saṃhitā, Āśvalāyana",
+      "family": "Vedic Samhitas",
+      "veda_association": [
+        "Rigveda"
+      ],
+      "kind": "samhita_recension",
+      "project_status": "catalogued_no_registered_whole_work_witness",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitas/rigveda/ashvalayana-samhita/",
+          "label": "Named institutional or scholarly source record"
+        }
+      ],
+      "priority": 3,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "jamison_brereton_2020"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "sadvimsa-brahmana",
+      "label": "Ṣaḍviṃśa Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "brahmana",
+      "project_status": "catalogued_no_registered_whole_work_witness",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/shadavimsa-brahmana/",
+          "label": "Named institutional or scholarly source record"
+        }
+      ],
+      "priority": 3,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_brahmanas"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "samavidhana-brahmana",
+      "label": "Sāmavidhāna Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "brahmana",
+      "project_status": "catalogued_no_registered_whole_work_witness",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/samavidhana-brahmana/",
+          "label": "Named institutional or scholarly source record"
+        }
+      ],
+      "priority": 3,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_brahmanas"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "arseya-brahmana-kauthuma",
+      "label": "Ārṣeya Brāhmaṇa, Kauthuma",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "brahmana",
+      "project_status": "catalogued_no_registered_whole_work_witness",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/aarsheya-brahmana/",
+          "label": "Named institutional or scholarly source record"
+        }
+      ],
+      "priority": 3,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_brahmanas"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "devatadhyaya-brahmana",
+      "label": "Devatādhyāya Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "brahmana",
+      "project_status": "catalogued_no_registered_whole_work_witness",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/devatadhyaya-brahmana/",
+          "label": "Named institutional or scholarly source record"
+        }
+      ],
+      "priority": 3,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_brahmanas"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "samhitopanishad-brahmana",
+      "label": "Saṃhitopaniṣad Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "brahmana",
+      "project_status": "catalogued_no_registered_whole_work_witness",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/samhitopanishad-brahmana/",
+          "label": "Named institutional or scholarly source record"
+        }
+      ],
+      "priority": 3,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_brahmanas"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "vamsa-brahmana",
+      "label": "Vaṃśa Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "brahmana",
+      "project_status": "catalogued_no_registered_whole_work_witness",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/brahmanas/vansha-brahmana/",
+          "label": "Named institutional or scholarly source record"
+        }
+      ],
+      "priority": 3,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_brahmanas"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "jaiminiya-arseya-brahmana",
+      "label": "Jaiminīya Ārṣeya Brāhmaṇa",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Samaveda"
+      ],
+      "kind": "brahmana",
+      "project_status": "catalogued_no_registered_whole_work_witness",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [],
+      "catalogue_source_links": [
+        {
+          "url": "https://vedicheritage.gov.in/Upanishads/",
+          "label": "Named institutional or scholarly source record"
+        }
+      ],
+      "priority": 3,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_brahmanas"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "kathaka-brahmana-remnants",
+      "label": "Kāṭhaka Brāhmaṇa, remnants",
+      "family": "Vedic Brahmanas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "fragmentary_brahmana",
+      "project_status": "catalogued_no_registered_whole_work_witness",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [],
+      "catalogue_source_links": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil.html#KathBr",
+          "label": "Named institutional or scholarly source record"
+        }
+      ],
+      "priority": 3,
+      "extent_warning": "Acquire the surviving fragments as fragments. No complete original work is claimed recoverable.",
+      "historical_extent": "fragmentary_remains",
+      "retrieved_overview_evidence_ids": [
+        "ignca_brahmanas",
+        "jamison_witzel"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "kathaka-aranyaka",
+      "label": "Kāṭhaka Āraṇyaka",
+      "family": "Vedic Aranyakas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "aranyaka",
+      "project_status": "catalogued_no_registered_whole_work_witness",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [],
+      "catalogue_source_links": [
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil.html#KathAr",
+          "label": "Named institutional or scholarly source record"
+        }
+      ],
+      "priority": 3,
+      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "retrieved_overview_evidence_ids": [
+        "ignca_aranyakas"
+      ],
+      "separate_source_views": 0
+    },
+    {
+      "work_id": "narayana-sukta",
+      "priority": null,
+      "label": "Nārāyaṇa Sūkta",
+      "family": "Vedic Aranyakas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "embedded_hymn",
+      "normalized_source_records": 0,
+      "normalized_paths": [],
+      "registered_source_ids": [
+        "wikisource-narayana"
+      ],
+      "catalogue_source_links": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=37926",
+          "label": "Pinned acquired community witness with misleading Nārāyaṇopaniṣad page title"
+        },
+        {
+          "url": "https://ignca.gov.in/Asi_data/23596.pdf",
+          "label": "IGNCA-hosted manuscript catalogue, printed page245, item214"
+        },
+        {
+          "url": "https://vedicheritage.gov.in/aranyakas/taittiriya-aranyaka/",
+          "label": "IGNCA Vedic Heritage, Taittirīya Āraṇyaka"
+        }
+      ],
+      "project_status": "captured_embedded_hymn_extent_needs_review",
+      "whole_work_acquisition_credit": false,
+      "retrieved_overview_evidence_ids": [
+        "ignca_taittiriya_aranyaka",
+        "narayana_sukta_primary",
+        "narayana_anuvaka_manuscript_catalogue"
+      ],
+      "extent_warning": "Acquired Nārāyaṇa Sūkta source interleaves Marathi explanations. This embedded hymn does not establish capture of the complete Taittirīya Āraṇyaka or Mahānārāyaṇa Upaniṣad. Keep the Muktikā Nārāyaṇa Upaniṣad distinct.",
+      "separate_source_views": 1
+    }
+  ],
+  "additional_identified_gaps": [
+    {
+      "gap_id": "vadhula-anvakhyana",
+      "proposed_label": "Vādhūla Anvākhyāna / Brāhmaṇa",
+      "project_status": "not_catalogued",
+      "category": "identified_surviving_textual_material",
+      "evidence_ids": [
+        "ikari_vadhula",
+        "sakamoto_goto_2007"
+      ],
+      "priority": 2,
+      "next_action": "Identify a suitable manuscript-based edition and its surviving extent. Preserve lacunae and distinguish the Anvākhyāna from the Śrautasūtra."
+    },
+    {
+      "gap_id": "sama-gana-and-performance",
+      "proposed_label": "Sāma Gāna books and documented performance traditions",
+      "project_status": "not_represented_as_complete_layers",
+      "category": "oral_and_musical_documentation",
+      "evidence_ids": [
+        "ignca_samaveda",
+        "unesco_chanting"
+      ],
+      "priority": 2,
+      "next_action": "Acquire attributable chant notation and permitted recordings, with performer, school, date and source passage links. Verse text alone cannot supply the melody."
+    },
+    {
+      "gap_id": "vedic-source-collation",
+      "project_status": "pending",
+      "category": "edition_and_witness_comparison",
+      "evidence_paths": [
+        "data/samhita-witnesses.json",
+        "data/samhita-import-audit.json",
+        "data/vedic-prose-witnesses.json"
+      ],
+      "priority": 1,
+      "next_action": "Resolve Taittirīya private-use glyphs against a known font or printed witness, then compare source labels, accents and variants against identifiable editions."
+    },
+    {
+      "gap_id": "context-and-interpretation",
+      "project_status": "largely_unstarted",
+      "category": "reading_translation_grammar_and_review",
+      "evidence_paths": [
+        "data/reading-checkpoint.json",
+        "data/study-scope.json",
+        "docs/study-coverage.md"
+      ],
+      "priority": 1,
+      "next_action": "Continue contextual readings and word accounting, attach named interpretations and independently reviewed disagreements. Source acquisition is not completion of study."
+    }
+  ],
+  "inspected_relationship_examples": [
+    {
+      "relationship_type": "shares_verse_wording",
+      "from_record_id": "rv.06.016.10",
+      "to_record_ids": [
+        "svk.01.01.01.01.01a.occ01",
+        "svk.01.01.01.01.01c.occ01"
+      ],
+      "evidence_paths": [
+        "corpus/normalized/rigveda.jsonl",
+        "corpus/normalized/samaveda-samhita-kauthuma.jsonl"
+      ],
+      "status": "wording_compared_in_selected_digital_witnesses",
+      "independently_reviewed": false,
+      "note": "Match preserves different accents, source numbering and ritual/chant contexts. It is not an identity or audio alignment."
+    },
+    {
+      "relationship_type": "scholar_proposed_parallel_and_reworking",
+      "references": [
+        "Śatapatha Brāhmaṇa Mādhyandina 11.3.1",
+        "Śatapatha Brāhmaṇa Kāṇva 3.1.4",
+        "Jaiminīya Brāhmaṇa 1.19–20",
+        "Vādhūla Anvākhyāna 2.13"
+      ],
+      "evidence_id": "sakamoto_goto_2007",
+      "status": "published_comparative_claim_not_yet_project_collated",
+      "note": "Record the scholar’s argument about a transformed Janaka–Yājñavalkya dialogue separately from the shared characters and textual parallels."
+    }
+  ],
+  "evidence_sources": {
+    "chandogya_7_1_2": {
+      "type": "primary_text",
+      "title": "Chāndogya Upaniṣad 7.1.2, primary text distinguished from the commentary",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_chAndogyopaniSad-comm.htm",
+      "locator": "ChUp_7,1.2",
+      "local_record_id": "chandogya.07.01.02"
+    },
+    "brhadaranyaka_2_4_10": {
+      "type": "primary_text",
+      "title": "Bṛhadāraṇyaka Upaniṣad, Kāṇva 2.4.10",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bRhadAraNyakopaniSadkANva-recension-comm.htm",
+      "locator": "BrhUp_2,4.10",
+      "local_record_id": "brihadaranyaka.02.04.10"
+    },
+    "arthasastra_1_3": {
+      "type": "primary_text",
+      "title": "Kauṭilīya Arthaśāstra 1.3.1–3, Kangle edition transcription",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/5_artha/kautil_u.htm",
+      "locator": "KAZ01.3.01–03"
+    },
+    "mahabhasya_paspasa": {
+      "type": "primary_text",
+      "title": "Patañjali, Mahābhāṣya, Paspaśāhnika, Kielhorn/Abhyankar edition transcription",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/1_gram/pmbhasuu.htm",
+      "locator": "Pas_12, KA_I,8.23–10.3. Enumeration is within this section, commonly cited at volume I, p. 9."
+    },
+    "cappeller_ekasata": {
+      "type": "scholarly_lexicon",
+      "title": "Carl Cappeller, A Sanskrit-English Dictionary (1891), s.v. ekaśata",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/6_sres/2_dict/cappse_u.htm",
+      "locator": "ekaśata [1] n. 101"
+    },
+    "muktika_1_11_14": {
+      "type": "primary_text",
+      "title": "Muktikā Upaniṣad 1.11–14",
+      "url": "https://sanskritdocuments.org/doc_upanishhat/muktika.html",
+      "local_pinned_parallel_url": "https://sa.wikisource.org/w/index.php?oldid=333651"
+    },
+    "natyasastra_1_12_18": {
+      "type": "primary_text",
+      "title": "Nāṭyaśāstra 1.12–18",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/5_poetry/1_natya/bharnatu.htm"
+    },
+    "jamison_witzel": {
+      "type": "academic_survey",
+      "title": "Stephanie Jamison and Michael Witzel, Vedic Hinduism (1992, electronic version with 2003 filename)",
+      "url": "https://www.ms.uky.edu/~sohum/sanskrit/vedica.pdf",
+      "locator": "printed pp. 3, 7–10",
+      "limitation": "Use for textual relationships and fragmentary survival. Its then-current edition/translation status is not a current bibliography."
+    },
+    "jamison_brereton_2020": {
+      "type": "academic_book",
+      "title": "Stephanie Jamison and Joel Brereton, The Rigveda (2020), chapter 10, Canonical Status and the Reception of the R̥gveda",
+      "url": "https://academic.oup.com/book/33632/chapter-abstract/288154602",
+      "doi": "10.1093/oso/9780190633363.003.0010",
+      "locator": "pp. 191–221",
+      "limitation": "Publisher abstract directly retrieved. Detailed assertions requiring the paywalled chapter are not treated as independently read here."
+    },
+    "ignca_yajurveda": {
+      "type": "institutional_overview",
+      "title": "IGNCA Vedic Heritage, Yajurveda, Division and Samhitas",
+      "url": "https://vedicheritage.gov.in/samhitas/yajurveda/"
+    },
+    "ignca_samaveda": {
+      "type": "institutional_overview",
+      "title": "IGNCA Vedic Heritage, Sāmaveda, Nature and Form and Division",
+      "url": "https://vedicheritage.gov.in/samhitas/samaveda-samhitas/"
+    },
+    "ignca_atharvaveda": {
+      "type": "institutional_overview",
+      "title": "IGNCA Vedic Heritage, Atharvaveda Saṃhitās",
+      "url": "https://vedicheritage.gov.in/samhitas/atharvaveda-samhitas/"
+    },
+    "ignca_brahmanas": {
+      "type": "institutional_overview",
+      "title": "Shashi Tiwari, Brāhmaṇas, IGNCA Vedic Heritage",
+      "url": "https://vedicheritage.gov.in/brahmanas/"
+    },
+    "ignca_aranyakas": {
+      "type": "institutional_overview",
+      "title": "Shashi Tiwari, Āraṇyakas, IGNCA Vedic Heritage",
+      "url": "https://vedicheritage.gov.in/aranyakas/"
+    },
+    "unesco_chanting": {
+      "type": "institutional_safeguarding_statement",
+      "title": "UNESCO, Tradition of Vedic chanting",
+      "url": "https://ich.unesco.org/en/RL/vedic-chanting-00062",
+      "reported_count": 13,
+      "unit": "recitation branches",
+      "limitation": "The retrieved statement does not enumerate the thirteen or establish a current worldwide census. Retrieval via indexed UNESCO content, direct page later displayed a bot check."
+    },
+    "msrvvp_board": {
+      "type": "institutional_safeguarding_statement",
+      "title": "MSRVVP, Genesis of Maharshi Sandipani Rashtriya Veda Sanskrit Shiksha Board",
+      "url": "https://msrvvp.ac.in/msrvssb1/",
+      "reported_count": 10,
+      "unit": "śākhās existing in recitation",
+      "breakdown": {
+        "Rigveda": 1,
+        "Yajurveda": 4,
+        "Samaveda": 3,
+        "Atharvaveda": 2
+      },
+      "limitation": "Institutional account, not independently reconciled with UNESCO thirteen."
+    },
+    "uzh_paippalada": {
+      "type": "academic_research_project",
+      "title": "University of Zurich, State of affairs in Paippalāda research",
+      "url": "https://www.atharvavedapaippalada.uzh.ch/en/stateOfArt.html"
+    },
+    "ikari_vadhula": {
+      "type": "primary_manuscript_research",
+      "title": "Yasuke Ikari, On Newly Found Mss. of the Vādhūla School of the Yajurveda",
+      "url": "https://hasp.ub.uni-heidelberg.de/journals/ejvs/article/download/1233/10427",
+      "locator": "Sections 1. K1, 2. M, and 4. C, including notes 14 and 21"
+    },
+    "sakamoto_goto_2007": {
+      "type": "primary_comparative_research",
+      "title": "Junko Sakamoto-Gotō, The Ultimate Agnihotra (1): Vādhūla-Anvākhyāna II 13 (2007)",
+      "url": "https://www.jstage.jst.go.jp/article/ibk1952/55/2/55_2_804/_article/-char/ja",
+      "doi": "10.4259/ibk.55.804",
+      "limitation": "English abstract read. Its argument is an attributed scholarly interpretation, not a project alignment already completed."
+    },
+    "ttd_maitrayani_2022": {
+      "type": "institutional_teaching_report",
+      "title": "TTD, Sri Venkateswara Veda Vignana Peetham, 16 September 2022",
+      "url": "https://news.tirumala.org/sri-venkateswara-veda-vignana-peetham-a-centre-for-the-transfer-of-ancient-knowledge-to-society-_-%E0%B0%A8%E0%B1%88%E0%B0%AA%E0%B1%81%E0%B0%A3%E0%B1%8D%E0%B0%AF%E0%B0%BE%E0%B0%AD%E0%B0%BF/",
+      "limitation": "Documents a 2022 teaching report including Maitrāyaṇī. Not a fresh field census."
+    },
+    "devanathan_count_conflict": {
+      "type": "institutional_hosted_secondary_presentation",
+      "title": "R. Devanathan, Taittirīya Upaniṣad introduction, IGNCA-hosted PDF",
+      "url": "https://vedicheritage.gov.in/pdf/Taittiriya_Upanishad_Prof_Ramanuja_Devanathan.pdf",
+      "limitation": "Prints 100 for ekaśatam and 1,130 total. Recorded as a source discrepancy, not adopted over the primary wording and lexicographical 101."
+    },
+    "ignca_taittiriya_aranyaka": {
+      "type": "institutional_overview",
+      "title": "IGNCA Vedic Heritage, Taittirīya Āraṇyaka",
+      "url": "https://vedicheritage.gov.in/aranyakas/taittiriya-aranyaka/",
+      "locator": "Paragraph identifying chapters 7–9 as Taittirīya Upaniṣad and 10 as Mahānārāyaṇa Upaniṣad."
+    },
+    "narayana_sukta_primary": {
+      "type": "primary_text_transcription",
+      "title": "Nārāyaṇa Sūkta, Rajagopal Iyer transcription, proofread by Iyer and Swami Mahayogananda",
+      "url": "https://sanskritdocuments.org/doc_veda/narayanasukta.html",
+      "locator": "Heading gives Taittirīya Āraṇyaka 10.13.1–2, followed by sahasraśīrṣaṃ devaṃ incipit.",
+      "limitation": "Reading reference only. Exact section numbering is witness-specific and the formatted source is not acquired for republication."
+    },
+    "narayana_anuvaka_manuscript_catalogue": {
+      "type": "primary_manuscript_catalogue",
+      "title": "Descriptive Sanskrit manuscript catalogue hosted by IGNCA, Nārāyaṇānuvāka",
+      "url": "https://ignca.gov.in/Asi_data/23596.pdf#page=146",
+      "locator": "Printed p. 245, item 214.",
+      "finding": "The sahasraśīrṣaṃ devaṃ incipit is identified within anuvākas 11–12 of Yajñikyupaniṣad. The individual manuscript is marked incomplete.",
+      "limitation": "This is a particular manuscript catalogue entry, not proof that every Nārāyaṇa Sūkta liturgical compilation has identical limits."
+    }
+  },
+  "uncertainties": [
+    "No attempt is made to reconcile UNESCO 13 with MSRVVP 10 as a single census.",
+    "The historical number of distinct branches and the percentage of unique content lost are not established.",
+    "Known textual fragments, surviving manuscripts, active recitation and living ritual practice need separate fields.",
+    "A catalogue-only item may be available elsewhere. Its absence here is not historical loss.",
+    "No general claim is made about one historical cause accounting for all losses.",
+    "No claim that every surviving Upaniṣad belongs to the Muktikā 108 or that a captured page is a critically verified edition."
+  ],
+  "identity_audit_notes": [
+    {
+      "work_id": "narayana-sukta",
+      "distinct_from_work_id": "narayana-upanishad",
+      "qualified_association": "Taittirīya Āraṇyaka / Mahānārāyaṇa textual tradition",
+      "evidence_ids": [
+        "ignca_taittiriya_aranyaka",
+        "narayana_sukta_primary",
+        "narayana_anuvaka_manuscript_catalogue"
+      ],
+      "exact_universal_locator": null,
+      "note": "Identify the witness before applying 10.13 or another locator. Separately preserve the previous mistitled source as evidence of its actual hymn and gloss, not as the Muktikā member."
+    }
+  ],
+  "initial_project_summary": {
+    "vedic_catalogue_identities": 37,
+    "by_family": {
+      "Vedic Samhitas": 14,
+      "Vedic Brahmanas": 17,
+      "Vedic Aranyakas": 6
+    },
+    "project_status_counts": {
+      "normalized_selected_witness": 10,
+      "catalogued_no_registered_whole_work_witness": 26,
+      "captured_embedded_hymn_extent_needs_review": 1
+    },
+    "normalized_vedic_source_records": 42907,
+    "historical_veda_families_represented": 4,
+    "core_samhita_acquisition_gaps": [
+      "kapisthala-katha-samhita",
+      "kathaka-samhita",
+      "maitrayani-samhita",
+      "samaveda-samhita-jaiminiya",
+      "samaveda-samhita-ranayaniya",
+      "vajasaneyi-samhita-kanva"
+    ],
+    "knowledge_loss_percentage": null,
+    "knowledge_loss_percentage_reason": "Ancient enumerations, extant texts and living recitation lineages are different units. Branches overlap in wording and vary in scope. No justified common denominator is available.",
+    "normalized_non_embedded_work_identities": 10,
+    "captured_embedded_hymn_identities": 1,
+    "counting_note": "37 catalogue identities include one embedded hymn. Ten non-embedded work/recension identities have structured source records. An embedded hymn never closes a whole-parent acquisition gap."
+  },
+  "current_repository_inputs": [
+    {
+      "path": "data/text-catalogue.json",
+      "sha256": "5d1754cdd8296dcc1ab7a10df8b03499450a45982a216e00d19212c252b3b563"
+    },
+    {
+      "path": "data/source-register.json",
+      "sha256": "86e27a746d32650f0c6b71cd27b9bf42445a782893401455e34641662b76a00f"
+    },
+    {
+      "path": "data/study-scope.json",
+      "sha256": "8b1137be55f17360cbee8e4b96bd95a9c61baa35d9a0b5f892adc9e9d8f890f5"
+    },
+    {
+      "path": "data/reading-checkpoint.json",
+      "sha256": "d3cb405e9536f43352af9d98069339748c5cdafac9bbe17a9ed387d338576167"
+    }
+  ]
+}

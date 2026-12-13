@@ -1,0 +1,651 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-13",
+  "inventory_kind": "evidence_backed_open_research_register",
+  "scope_statement": "Selected attested Upanishad names, textual families, variants and related Vedic collections beyond the declared Muktikā 108 milestone. This is not an exhaustive census and does not establish a universal total.",
+  "independent_human_reviews": 0,
+  "count_policy": {
+    "candidate_entries_are_not_independent_work_total": true,
+    "catalogue_attestation_is_not_primary_acquisition": true,
+    "whole_source_views_are_not_canonical_passages_or_readings": true,
+    "traditional_affiliation_is_separate_from_historical_school_and_containment": true,
+    "aliases_require_textual_comparison": true
+  },
+  "coverage_snapshot": {
+    "declared_muktika_members": 108,
+    "muktika_members_with_normalized_reader_records": 22,
+    "normalized_records_may_be_whole_work_blocks": true,
+    "previously_raw_only_members_with_source_views": 86,
+    "source_views": 88,
+    "source_view_work_identities": 87,
+    "identity_assessment": "Provisional AI identification from internal source colophons and distinctive incipits. No critical-edition collation or universal completeness is certified.",
+    "correction": "The former wikisource-narayana witness is Narayana-sukta with Marathi interpretation. Correct Narayana Upanishad source presence is now supported separately by the scoped wikisource-narayana-compilation witness.",
+    "evidence_paths": [
+      "data/upanishad-scope-108.json",
+      "data/upanishad-witnesses.json",
+      "data/source-view-audit.json",
+      "corpus/source-views/upanishad-source-views.jsonl"
+    ]
+  },
+  "sources": [
+    {
+      "id": "ncc-arseya",
+      "title": "New Catalogus Catalogorum II, Arseyopanisat entry",
+      "authority": "University of Madras scholarly catalogue",
+      "digital_host": "Vande Mataram Library",
+      "url": "https://vmlt.in/ncc/2?page=128",
+      "locator": "Printed pages 181a–b",
+      "use": "research_citation_only"
+    },
+    {
+      "id": "ncc-chagaleya",
+      "title": "New Catalogus Catalogorum VII, Chagaleyopanisad entry",
+      "authority": "University of Madras scholarly catalogue",
+      "digital_host": "Vande Mataram Library",
+      "url": "https://vmlt.in/ncc/7?page=79",
+      "locator": "Printed page 110a",
+      "use": "research_citation_only"
+    },
+    {
+      "id": "ncc-baskala",
+      "title": "New Catalogus Catalogorum XIII, Baskalopanisad entry",
+      "authority": "University of Madras scholarly catalogue",
+      "digital_host": "Vande Mataram Library",
+      "url": "https://vmlt.in/ncc/13?page=171",
+      "locator": "Printed page 309a",
+      "use": "research_citation_only"
+    },
+    {
+      "id": "bori-gode-upanisad-iii",
+      "title": "P. K. Gode, Descriptive Catalogue of Manuscripts, Volume I Part III: Upanisad, serial 26, 1987",
+      "authority": "Bhandarkar Oriental Research Institute",
+      "digital_host": "Jain Quantum third-party reproduction",
+      "url": "https://www.jainqq.org/booktext/Descriptive_Catalogue_Of_Manuscripts_Vol_26/018102",
+      "locator": "Catalogue numbers 884–885, 906–907, 999",
+      "use": "research_citation_only_no_corpus_import"
+    },
+    {
+      "id": "ncc-nilarudra",
+      "title": "New Catalogus Catalogorum X, Nilarudra entries",
+      "authority": "University of Madras scholarly catalogue",
+      "digital_host": "Vande Mataram Library",
+      "url": "https://vmlt.in/ncc/10?page=121",
+      "locator": "Printed page 181b",
+      "use": "research_citation_only"
+    },
+    {
+      "id": "ncc-kaula",
+      "title": "New Catalogus Catalogorum V, Kaulopanisad entry",
+      "authority": "University of Madras scholarly catalogue",
+      "digital_host": "Vande Mataram Library",
+      "url": "https://vmlt.in/ncc/5?page=65",
+      "locator": "Printed pages 114b–115a",
+      "use": "research_citation_only"
+    },
+    {
+      "id": "ncc-ganesa-tapini",
+      "title": "New Catalogus Catalogorum V, Ganesa-tapini and its purva/uttara entries",
+      "authority": "University of Madras scholarly catalogue",
+      "digital_host": "Vande Mataram Library",
+      "url": "https://vmlt.in/ncc/5?page=156",
+      "locator": "Printed page 272a",
+      "use": "research_citation_only"
+    },
+    {
+      "id": "ncc-allo",
+      "title": "New Catalogus Catalogorum I, Allopanisad entry",
+      "authority": "University of Madras scholarly catalogue",
+      "digital_host": "Vande Mataram Library",
+      "url": "https://vmlt.in/ncc/1?page=252",
+      "locator": "Printed page 410b",
+      "use": "research_citation_only"
+    },
+    {
+      "id": "ncc-asrama",
+      "title": "New Catalogus Catalogorum II, Asramopanisad entry",
+      "authority": "University of Madras scholarly catalogue",
+      "digital_host": "Vande Mataram Library",
+      "url": "https://vmlt.in/ncc/2?page=146",
+      "locator": "Printed pages 212a–b",
+      "use": "research_citation_only"
+    },
+    {
+      "id": "ncc-caturveda",
+      "title": "New Catalogus Catalogorum VI, Caturvedopanisad entry",
+      "authority": "University of Madras scholarly catalogue",
+      "digital_host": "Vande Mataram Library",
+      "url": "https://vmlt.in/ncc/6?page=227",
+      "locator": "Printed page 333a",
+      "use": "research_citation_only"
+    },
+    {
+      "id": "ncc-advaita",
+      "title": "New Catalogus Catalogorum I, two Advaitopanisad entries",
+      "authority": "University of Madras scholarly catalogue",
+      "digital_host": "Vande Mataram Library",
+      "url": "https://vmlt.in/ncc/1?page=91",
+      "locator": "Printed page 139b",
+      "use": "research_citation_only"
+    },
+    {
+      "id": "ncc-fifty-two",
+      "title": "New Catalogus Catalogorum I, Atharvavedantargatopanisadah collection",
+      "authority": "University of Madras scholarly catalogue",
+      "digital_host": "Vande Mataram Library",
+      "url": "https://vmlt.in/ncc/1?page=75",
+      "locator": "Printed page 111b",
+      "use": "research_citation_only"
+    },
+    {
+      "id": "gretil-index",
+      "title": "GRETIL institutional text index",
+      "authority": "Göttingen State and University Library",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil.html",
+      "locator": "Brahmana and Upanisad sections",
+      "use": "research_citation_only"
+    },
+    {
+      "id": "olivelle-kena",
+      "title": "Patrick Olivelle, The Early Upanisads, Kena Upanisad chapter, 1998",
+      "authority": "Oxford University Press scholarly edition",
+      "url": "https://academic.oup.com/book/50014/chapter-abstract/422709268",
+      "doi": "10.1093/oso/9780195124354.003.0007",
+      "locator": "Pages 363–371, chapter abstract",
+      "use": "research_citation_only"
+    },
+    {
+      "id": "gretil-brahmabindu",
+      "title": "GRETIL Brahmabindu witness",
+      "authority": "Göttingen State and University Library",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_brahmabindUpaniSad.xml",
+      "use": "already_acquired_see_source_register"
+    },
+    {
+      "id": "gretil-sivasamkalpa",
+      "title": "GRETIL Sivasamkalpa witness",
+      "authority": "Göttingen State and University Library",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zivasaMkalpopaniSad.xml",
+      "use": "already_acquired_see_source_register"
+    },
+    {
+      "id": "wikisource-mahanarayana-taittiriya",
+      "title": "Pinned Taittiriya-associated Mahanarayana witness",
+      "authority": "Community transcription with unverified edition",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=400459",
+      "use": "already_acquired_see_source_register"
+    },
+    {
+      "id": "wikisource-jabali-compilation",
+      "title": "Pinned 120-text compilation, sections 101–110",
+      "authority": "Community OCR transcription with unverified edition",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=142397",
+      "use": "already_acquired_for_scoped_jabali_only"
+    },
+    {
+      "id": "wikisource-narayana",
+      "title": "Misleadingly titled Narayana page containing Narayana-sukta and Marathi explanation",
+      "authority": "Community transcription with unverified edition",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=37926",
+      "use": "already_acquired_identity_corrected"
+    }
+  ],
+  "entries": [
+    {
+      "id": "arseya-upanishad-candidate",
+      "title_iast": "Ārṣeyopaniṣad",
+      "title_deva": "आर्षेयोपनिषद्",
+      "aliases": [],
+      "relation_type": "outside_108_named_candidate",
+      "muktika_no": null,
+      "existing_work_id": null,
+      "evidence": [
+        {
+          "source_id": "ncc-arseya",
+          "locator": "NCC II 181a–b",
+          "summary": "Adyar Upanishad catalogueI 144 and BORI manuscript 5 of 1919–24. A dialogue of five rishis. Adyar's Unpublished Upanishads, 1933, pages 7–9 is cited."
+        }
+      ],
+      "identity_notes": [
+        "Do not equate this title with Arseya Brahmana or the catalogue's uncertain Arseyabrahmanopanisad entry."
+      ],
+      "acquisition_state": "catalogue_attested_not_acquired",
+      "next_evidence_needed": "Licensed or public-domain primary witness and actual incipit/colophon comparison."
+    },
+    {
+      "id": "chagaleya-upanishad-candidate",
+      "title_iast": "Chāgaleyopaniṣad",
+      "title_deva": "छागलेयोपनिषद्",
+      "aliases": [],
+      "relation_type": "outside_108_named_candidate",
+      "muktika_no": null,
+      "existing_work_id": null,
+      "evidence": [
+        {
+          "source_id": "ncc-chagaleya",
+          "locator": "NCC VII 110a",
+          "summary": "Adyar Upanishad catalogueI 181 and BORI manuscript 6 of 1919–24."
+        }
+      ],
+      "traditional_affiliation_claim": {
+        "label": "Yajurveda",
+        "claim_source": "ncc-chagaleya",
+        "historical_school_affiliation_established": false
+      },
+      "identity_notes": [
+        "The similarity to a school name is not evidence that the surviving text has the antiquity of that school."
+      ],
+      "acquisition_state": "catalogue_attested_not_acquired",
+      "next_evidence_needed": "Obtain a specified primary witness and compare its complete extent."
+    },
+    {
+      "id": "baskala-upanishad-candidate",
+      "title_iast": "Bāṣkalopaniṣad",
+      "title_deva": "बाष्कलोपनिषद्",
+      "aliases": [
+        "Bāṣkalamantropaniṣad"
+      ],
+      "relation_type": "outside_108_named_candidate",
+      "muktika_no": null,
+      "existing_work_id": null,
+      "evidence": [
+        {
+          "source_id": "ncc-baskala",
+          "locator": "NCC XIII 309a",
+          "summary": "Adyar Upanishad catalogueI 224 records two manuscripts, one incomplete. Schrader 1908, appendix 307–315, prints a text with vrtti."
+        }
+      ],
+      "identity_notes": [
+        "The two titles are catalogued together. They are not counted as two new independent works.",
+        "A vrtti is a commentary and must remain separate from primary wording."
+      ],
+      "acquisition_state": "catalogue_and_edition_attested_not_acquired",
+      "next_evidence_needed": "Acquire the named primary edition or manuscript under suitable reuse terms."
+    },
+    {
+      "id": "saunaka-upanishad-candidate",
+      "title_iast": "Śaunakopaniṣad",
+      "title_deva": "शौनकोपनिषद्",
+      "aliases": [],
+      "relation_type": "outside_108_named_candidate",
+      "muktika_no": null,
+      "existing_work_id": null,
+      "evidence": [
+        {
+          "source_id": "bori-gode-upanisad-iii",
+          "locator": "Catalogue 999, printed pages 212–213",
+          "summary": "Complete eight-leaf witness with opening and closing transcribed. The opening concerns the devas and asuras. The closing invokes Saunaka."
+        }
+      ],
+      "identity_notes": [
+        "This is a separately catalogued title, not the Saunaka Atharvaveda Samhita. Current manuscript access was not established."
+      ],
+      "acquisition_state": "catalogue_attested_not_acquired",
+      "next_evidence_needed": "Locate the actual named witness or a suitable edition."
+    },
+    {
+      "id": "nilarudra-upanishad-candidate",
+      "title_iast": "Nīlarudropaniṣad",
+      "title_deva": "नीलरुद्रोपनिषद्",
+      "aliases": [],
+      "relation_type": "outside_108_named_candidate",
+      "muktika_no": null,
+      "existing_work_id": null,
+      "evidence": [
+        {
+          "source_id": "ncc-nilarudra",
+          "locator": "NCC X 181b",
+          "summary": "AdyarI 33a records two manuscripts. Alwar 455 is also listed. A Nilarudrasukta has a separate entry on the same page."
+        }
+      ],
+      "identity_notes": [
+        "Do not merge the sukta and Upanishad solely because the names share Nilarudra."
+      ],
+      "acquisition_state": "catalogue_attested_not_acquired",
+      "next_evidence_needed": "Compare exact openings, endings and extent among the named forms."
+    },
+    {
+      "id": "kaula-upanishad-family-candidate",
+      "title_iast": "Kaulopaniṣad textual family",
+      "title_deva": "कौलोपनिषद्",
+      "aliases": [
+        "Kaulikopaniṣad",
+        "Kulopaniṣad",
+        "Mantropaniṣad in one catalogued witness"
+      ],
+      "relation_type": "outside_108_witness_family_candidate",
+      "muktika_no": null,
+      "existing_work_id": null,
+      "evidence": [
+        {
+          "source_id": "ncc-kaula",
+          "locator": "NCC V 114b–115a",
+          "summary": "Adyar Upanishad catalogue 167 lists six manuscripts. BORI 18 of 1895–98 is cited. Some Bikaner witnesses under the same title are explicitly described as different texts."
+        }
+      ],
+      "identity_notes": [
+        "Aliases are search leads pending witness comparison. They are not automatically equivalent and are not separately counted as independent works."
+      ],
+      "acquisition_state": "catalogue_attested_not_acquired",
+      "next_evidence_needed": "Select a specific witness and distinguish same-title textual identities."
+    },
+    {
+      "id": "ganesa-tapini-upanishad-family-candidate",
+      "title_iast": "Gaṇeśatāpinī, pūrva and uttara",
+      "title_deva": "गणेशतापिन्युपनिषद्",
+      "aliases": [
+        "Gaṇeśapūrvatāpinyupaniṣad",
+        "Gaṇeśottaratāpinyupaniṣad",
+        "Varadopaniṣad in a catalogued undivided title"
+      ],
+      "relation_type": "outside_108_witness_family_candidate",
+      "muktika_no": null,
+      "existing_work_id": null,
+      "evidence": [
+        {
+          "source_id": "ncc-ganesa-tapini",
+          "locator": "NCC V 272a",
+          "summary": "Separate purva and uttara entries exist. The undivided title can be ambiguous as to whether it contains one division or both."
+        },
+        {
+          "source_id": "wikisource-jabali-compilation",
+          "locator": "Pinned revision 142397, headings 109 and 110",
+          "summary": "The already retained compilation page contains named purva and uttara sections outside the assigned Jabali source span."
+        }
+      ],
+      "related_muktika_work_ids": [
+        "ganapati-upanishad"
+      ],
+      "identity_notes": [
+        "Do not equate the tapini family with the Ganapati/Atharvasirsa member.",
+        "Incidental bytes in a multi-work snapshot do not establish a separately acquired and validated work."
+      ],
+      "acquisition_state": "catalogue_attested_incidental_raw_sections_unassigned",
+      "incidental_source_path": "corpus/vendor/wikisource/upanishads-batch-11.json",
+      "counts_as_separately_acquired": false,
+      "next_evidence_needed": "Scope each primary section, check its internal identity, record extent and add explicit source-to-work relations before counting acquisition."
+    },
+    {
+      "id": "yogaraja-upanishad-candidate",
+      "title_iast": "Yogarājopaniṣad",
+      "title_deva": "योगराजोपनिषद्",
+      "aliases": [],
+      "relation_type": "outside_108_named_candidate",
+      "muktika_no": null,
+      "existing_work_id": null,
+      "evidence": [
+        {
+          "source_id": "bori-gode-upanisad-iii",
+          "locator": "Catalogue 884–885, printed pages 139–140",
+          "summary": "Two named manuscript records include beginnings and endings."
+        }
+      ],
+      "identity_notes": [
+        "Yogatattva and Yogasikha are distinct existing list members, not substitutes for this title."
+      ],
+      "acquisition_state": "catalogue_attested_not_acquired",
+      "next_evidence_needed": "A specified primary witness and text comparison."
+    },
+    {
+      "id": "radha-tapini-family-candidate",
+      "title_iast": "Rādhātāpinī / Rādhikātāpanī",
+      "title_deva": "राधातापिनी / राधिकातापनी",
+      "aliases": [],
+      "relation_type": "outside_108_witness_family_candidate",
+      "muktika_no": null,
+      "existing_work_id": null,
+      "evidence": [
+        {
+          "source_id": "bori-gode-upanisad-iii",
+          "locator": "Catalogue 906–907, printed pages 151–153",
+          "summary": "Two closely related named witnesses are catalogued in the Upanisad volume, with their incipits and colophons."
+        }
+      ],
+      "identity_notes": [
+        "Retain the family pending a comparison. A catalogued Atharvaveda attribution is not itself a historical composition date."
+      ],
+      "acquisition_state": "catalogue_attested_not_acquired",
+      "next_evidence_needed": "Witness acquisition and comparison of title, content and extent."
+    },
+    {
+      "id": "allo-upanishad-candidate",
+      "title_iast": "Allopaniṣad",
+      "title_deva": "अल्लोपनिषद्",
+      "aliases": [],
+      "relation_type": "outside_108_named_candidate",
+      "muktika_no": null,
+      "existing_work_id": null,
+      "evidence": [
+        {
+          "source_id": "ncc-allo",
+          "locator": "NCC I 410b",
+          "summary": "Manuscripts are recorded and the text is discussed as combining Sanskrit and Islamic religious vocabulary."
+        }
+      ],
+      "identity_notes": [
+        "Include within the history of texts called Upanishad. Do not infer early Vedic composition from the title.",
+        "The catalogue's proposed Akbar context is an interpretation, not an established author/date field here."
+      ],
+      "acquisition_state": "catalogue_attested_not_acquired",
+      "next_evidence_needed": "A primary witness and independent historical assessment."
+    },
+    {
+      "id": "asrama-bhiksuka-extent-comparison",
+      "title_iast": "Āśramopaniṣad and Bhikṣuka extent",
+      "title_deva": "आश्रमोपनिषद्",
+      "aliases": [],
+      "relation_type": "variant_extent_relationship",
+      "muktika_no": null,
+      "existing_work_id": null,
+      "related_muktika_work_ids": [
+        "bhiksuka-upanishad"
+      ],
+      "evidence": [
+        {
+          "source_id": "ncc-asrama",
+          "locator": "NCC II 212a–b",
+          "summary": "Asrama has four sections. Some Bhiksuka witnesses contain the fourth section with differences. The catalogue records differing Atharva and Sukla Yajur affiliations in editions."
+        }
+      ],
+      "identity_notes": [
+        "A longer related witness is an acquisition target, but not automatically a wholly unrelated additional work.",
+        "Record transmitted affiliations by edition rather than overwriting historical school metadata."
+      ],
+      "acquisition_state": "relationship_attested_longer_witness_not_acquired",
+      "next_evidence_needed": "Compare the complete Asrama with the captured Bhiksuka source."
+    },
+    {
+      "id": "caturveda-upanishad-composite-candidate",
+      "title_iast": "Caturvedopaniṣad",
+      "title_deva": "चतुर्वेदोपनिषद्",
+      "aliases": [],
+      "relation_type": "composite_or_variant_relationship",
+      "muktika_no": null,
+      "existing_work_id": null,
+      "related_muktika_work_ids": [
+        "mahat-upanishad",
+        "atharvasiras-upanishad"
+      ],
+      "evidence": [
+        {
+          "source_id": "ncc-caturveda",
+          "locator": "NCC VI 333a",
+          "summary": "Described as a short Mahopanisad version with an Atharvasiras appendix. Adyar's Unpublished Upanishads, 1933, pages 20–21 is cited."
+        }
+      ],
+      "identity_notes": [
+        "Record named composite witness and component relations. Do not add a wholly independent identity merely from its title."
+      ],
+      "acquisition_state": "catalogue_attested_not_acquired",
+      "next_evidence_needed": "Acquire the specified text and align both component spans."
+    },
+    {
+      "id": "advaita-upanishad-title-collision",
+      "title_iast": "Advaitopaniṣad title collision",
+      "title_deva": "अद्वैतोपनिषद्",
+      "aliases": [],
+      "relation_type": "ambiguous_title_or_alias",
+      "muktika_no": null,
+      "existing_work_id": null,
+      "related_muktika_work_ids": [
+        "mandukya-upanishad"
+      ],
+      "evidence": [
+        {
+          "source_id": "ncc-advaita",
+          "locator": "NCC I 139b, two consecutive entries",
+          "summary": "One entry identifies a commented text. Another uses Advaitopanisad for Mandukya/Gaudapada material, sometimes the Karikas alone."
+        }
+      ],
+      "identity_notes": [
+        "A candidate labelled only Advaita is unresolved. Do not create another independent scripture identity before comparing actual contents."
+      ],
+      "acquisition_state": "identity_unresolved_catalogue_lead",
+      "next_evidence_needed": "Incipit and colophon comparison against the named commented text and Karika tradition."
+    },
+    {
+      "id": "brahmabindu-existing-extra-witness",
+      "title_iast": "Brahmabindu Upaniṣad",
+      "title_deva": "ब्रह्मबिन्दूपनिषद्",
+      "aliases": [],
+      "relation_type": "existing_extra_witness_identity",
+      "muktika_no": null,
+      "existing_work_id": "brahmabindu-upanishad",
+      "related_muktika_work_ids": [
+        "amrtabindu-upanishad"
+      ],
+      "evidence": [
+        {
+          "source_id": "gretil-brahmabindu",
+          "locator": "Source title and acquired TEI",
+          "summary": "A separately named source witness is preserved in the repository."
+        }
+      ],
+      "identity_notes": [
+        "Its relation to Amrtabindu requires explicit textual comparison. Existing catalogue separation is not proof of independent composition."
+      ],
+      "acquisition_state": "acquired_structured_named_witness",
+      "next_evidence_needed": "Compare the named witnesses without changing original source labels."
+    },
+    {
+      "id": "sivasamkalpa-existing-extra-witness",
+      "title_iast": "Śivasaṃkalpa Upaniṣad",
+      "title_deva": "शिवसंकल्पोपनिषद्",
+      "aliases": [],
+      "relation_type": "existing_extra_witness_identity",
+      "muktika_no": null,
+      "existing_work_id": "sivasamkalpa-upanishad",
+      "evidence": [
+        {
+          "source_id": "gretil-sivasamkalpa",
+          "locator": "Source title and acquired TEI",
+          "summary": "The source is already acquired and normalized with its own extent."
+        }
+      ],
+      "identity_notes": [
+        "A longer named witness should not automatically be reduced to a shorter Sivasamkalpa mantra selection in another text."
+      ],
+      "acquisition_state": "acquired_structured_named_witness",
+      "next_evidence_needed": "Compare parallel mantra selections and exact source extent."
+    },
+    {
+      "id": "mahanarayana-existing-extra-witness",
+      "title_iast": "Mahānārāyaṇa, Taittirīya-associated witness",
+      "title_deva": "महानारायणोपनिषद्",
+      "aliases": [],
+      "relation_type": "existing_extra_witness_identity",
+      "muktika_no": null,
+      "existing_work_id": "mahanarayana-upanishad",
+      "related_muktika_work_ids": [
+        "tripadvibhuti-mahanarayana-upanishad"
+      ],
+      "evidence": [
+        {
+          "source_id": "wikisource-mahanarayana-taittiriya",
+          "locator": "Pinned revision 400459",
+          "summary": "Repository witness with explicit identity notes distinguishing it from Tripadvibhuti-Mahanarayana."
+        }
+      ],
+      "identity_notes": [
+        "A generic Mahanarayana title does not automatically establish Muktika member52."
+      ],
+      "acquisition_state": "acquired_raw_named_witness_edition_unverified",
+      "next_evidence_needed": "Establish the printed edition, recension and structural extent."
+    },
+    {
+      "id": "jaiminiya-upanishad-brahmana-relationship",
+      "title_iast": "Jaiminīya Upaniṣad Brāhmaṇa",
+      "title_deva": "जैमिनीयोपनिषद्ब्राह्मणम्",
+      "aliases": [
+        "Talavakāra Brāhmaṇa in the GRETIL index"
+      ],
+      "relation_type": "related_vedic_collection_contains_list_member",
+      "muktika_no": null,
+      "existing_work_id": "jaiminiya-upanishad-brahmana",
+      "related_muktika_work_ids": [
+        "kena-upanishad"
+      ],
+      "evidence": [
+        {
+          "source_id": "gretil-index",
+          "locator": "Brahmana section, Jaiminiya-Upanisad-Brahmana entry",
+          "summary": "Institutional index places the named collection under Brahmana."
+        },
+        {
+          "source_id": "olivelle-kena",
+          "locator": "Kena chapter abstract",
+          "summary": "Kena corresponds to Jaiminiya Upanisad Brahmana 4.18–21 in the cited numbering."
+        }
+      ],
+      "identity_notes": [
+        "The whole collection and its Kena portion are related by containment, not interchangeable or two independent versions of Kena."
+      ],
+      "acquisition_state": "catalogued_see_vedic_coverage_register",
+      "next_evidence_needed": "Full named collection acquisition and explicit containment alignment."
+    },
+    {
+      "id": "narayana-sukta-corrected-source",
+      "title_iast": "Nārāyaṇa-sūkta with Marathi interpretation",
+      "title_deva": "नारायणसूक्तम्",
+      "aliases": [],
+      "relation_type": "related_vedic_hymn_mislabel_correction",
+      "muktika_no": null,
+      "existing_work_id": "narayana-sukta",
+      "related_muktika_work_ids": [
+        "narayana-upanishad"
+      ],
+      "evidence": [
+        {
+          "source_id": "wikisource-narayana",
+          "locator": "Pinned revision 37926, actual source content",
+          "summary": "The Sanskrit begins sahasrasirsam devam, interleaved with Marathi interpretation. This is not the distinctive Narayana Upanishad beginning atha puruso ha vai narayano akamayata."
+        }
+      ],
+      "identity_notes": [
+        "This correction removes a false list-member association. It does not add an extra independent Upanishad."
+      ],
+      "acquisition_state": "acquired_mixed_source_view_identity_corrected",
+      "next_evidence_needed": "Named-edition collation and primary/commentary separation if further normalized."
+    }
+  ],
+  "additional_scope_questions": [
+    {
+      "id": "anthology_boundaries",
+      "evidence_source_ids": [
+        "ncc-fifty-two"
+      ],
+      "finding": "A recorded 52-member anthology has a different boundary from Muktikā 108. Collection size is not a universal number of surviving independent works."
+    },
+    {
+      "id": "recensions_within_list",
+      "evidence_paths": [
+        "data/upanishad-witnesses.json",
+        "docs/upanishad-acquisition.md"
+      ],
+      "finding": "Existing list members still need recension and extent comparison, including Isa, Brhadaranyaka, Maitri, Nadabindu and purva/uttara divisions."
+    },
+    {
+      "id": "future_census",
+      "finding": "The catalogue survey is intentionally open. Additional names need the same witness-level identity, extent and rights checks before expanding an acquisition count."
+    }
+  ]
+}

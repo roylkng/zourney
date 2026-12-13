@@ -431,6 +431,17 @@ def validate_generated_data(root, config, works, sources, records, passages, rea
     completed = {key for key, value in readings.items() if value.get("translation")}
     read_counts = Counter(passages[key]["work_id"] for key in completed)
     narrative_counts = Counter(passages[key]["work_id"] for key in narratives)
+    token_studies = {}
+    for path in sorted((root/'data/word-ledgers').glob('*.json')):
+        document = read_json(path)
+        if document.get('source_token_accounting_complete') is True:
+            for row in document['passages']:
+                require(row['id'] in passages and row['id'] not in token_studies, 'Unknown or repeated token-ledger passage')
+                token_studies[row['id']] = {**row, 'work_id':document['work_id']}
+    token_counts = Counter(row['work_id'] for row in token_studies.values())
+    source_views = [json.loads(line) for path in sorted((root/'corpus/source-views').glob('*.jsonl'))
+                    for line in path.read_text().splitlines() if line.strip()]
+    view_counts = Counter(row['work_id'] for row in source_views)
     independent = sum(1 for value in readings.values()
                       if value.get("status") == "independently_reviewed" and value.get("reviewer"))
     acquired = defaultdict(list)
@@ -442,6 +453,11 @@ def validate_generated_data(root, config, works, sources, records, passages, rea
                 "catalogued_works": len(works), "acquired_work_records": len(acquired),
                 "structured_passages": len(records), "first_pass_passages": len(completed),
                 "narrative_passages": len(narratives),
+                "source_views":len(source_views),
+                "source_token_study_passages":len(token_studies),
+                "source_graphic_tokens_accounted":sum(len(r['source_tokens']) for r in token_studies.values()),
+                "source_token_analysis_groups":sum(len(r['analysis_groups']) for r in token_studies.values()),
+                "source_token_teaching_components":sum(len(g['components']) for r in token_studies.values() for g in r['analysis_groups']),
                 "word_annotations": sum(len(v.get("words", [])) for v in readings.values()),
                 "source_padapatha_units_annotated": sum(v.get("source_pada_unit_count", 0) for v in readings.values()),
                 "independently_reviewed_passages": independent,
@@ -457,15 +473,20 @@ def validate_generated_data(root, config, works, sources, records, passages, rea
         projected = {**original, "source_ids": acquired.get(work_id, []),
                      "structured_passages": by_work[work_id], "first_pass_passages": read_counts[work_id],
                      "narrative_passages": narrative_counts[work_id],
+                     "source_token_study_passages":token_counts[work_id],
+                     "source_view_count":view_counts[work_id],
                      "availability": "structured" if by_work[work_id] else
                      "acquired, segmentation pending" if acquired.get(work_id) else "catalogued",
-                     "reading_status": "in progress" if read_counts[work_id] else
+                     "reading_status": "source-token first pass, philological review pending" if token_counts[work_id] else "in progress" if read_counts[work_id] else
                      "narrative first pass, word analysis pending" if narrative_counts[work_id] else "unstarted"}
         require(indexed[work_id] == projected, f"Stale generated catalogue entry: {work_id}")
     checkpoint = read_json(root / "data/reading-checkpoint.json")
     next_rv = next((r["id"] for r in records if r["work_id"] == RV_WORK and r["id"] not in completed), None)
     checks = {"as_of": config["as_of"], "next_passage": next_rv,
               "completed_first_pass": sorted(completed), "independent_review_count": independent,
+              "completed_source_token_first_pass":sorted(token_studies),
+              "source_token_open_questions":[{"passage_id":key,"questions":value.get('open_questions',[])}
+                for key,value in token_studies.items() if value.get('open_questions')],
               "unresolved": [{"passage_id": key, "questions": value["open_questions"]}
                              for key, value in readings.items() if value.get("open_questions")],
               "hymn_open_questions": [{"id": d["id"], "questions": d["open_questions"]}
@@ -522,7 +543,7 @@ class ReaderHTML(HTMLParser):
 
 
 def validate_html(root, config, sources, records, readings, progress, index, graph, narratives):
-    path = root / "docs/collection.html"
+    path = root / "build/collection.html"
     require(path.is_file(), "Offline reader is missing. Run python scripts/build.py first.")
     html = path.read_text(encoding="utf-8")
     require(not any(marker in html for marker in ("__STYLE__", "__DATA__", "__SCRIPT__")),
@@ -573,7 +594,7 @@ def validate_html(root, config, sources, records, readings, progress, index, gra
     require(style in [s.strip() for s in reader.styles], "Offline reader stylesheet is stale or absent")
 
 
-def validate(root):
+def validate(root, standalone=False):
     config = read_json(root / "data/collection-config.json")
     catalogue = read_json(root / "data/text-catalogue.json")
     register = read_json(root / "data/source-register.json")
@@ -592,6 +613,12 @@ def validate(root):
     vedic_prose = validate_vedic_prose(root)
     from validate_samhitas import validate_samhitas
     samhitas = validate_samhitas(root)
+    from validate_khilani import validate_khilani
+    khilani = validate_khilani(root)
+    from validate_kathaka_views import validate_kathaka_views
+    kathaka_views = validate_kathaka_views(root)
+    from validate_word_ledgers import validate_all as validate_word_ledgers
+    word_ledgers = validate_word_ledgers(root)
     from validate_upanishads import validate as validate_upanishads
     upanishads = validate_upanishads(root)
     readings, documents = validate_readings(root, passages)
@@ -600,12 +627,22 @@ def validate(root):
                                                     passages, readings, documents, rv_counts, narratives)
     from validate_study_scope import validate_study_scope
     study = validate_study_scope(root)
-    validate_html(root, config, sources, records, readings, progress, index, graph, narratives)
+    from validate_store import validate_store
+    library_store = validate_store(root=root)
+    from validate_knowledge import validate_knowledge
+    knowledge = validate_knowledge(root=root)
+    from validate_source_views import validate_source_views
+    source_views = validate_source_views(root=root)
+    if standalone:
+        validate_html(root, config, sources, records, readings, progress, index, graph, narratives)
     return {"vendored_files_verified": files, "catalogue_records": len(works),
             "normalized_passages": len(records), "rigveda": rv_counts, "katha_verses": 119,
             "prose_witnesses": prose, "additional_structured_witnesses": additional,
             "vedic_prose_witnesses": vedic_prose,
             "samhita_witnesses": samhitas,
+            "khilani_witness":khilani,
+            "kathaka_source_views":kathaka_views,
+            "source_token_ledgers":word_ledgers,
             "upanishad_witnesses": upanishads,
             "upanishad_scope": study,
             "first_pass_passages": progress["first_pass_passages"],
@@ -613,15 +650,17 @@ def validate(root):
             "pedagogical_entries": progress["word_annotations"],
             "source_padapatha_units": progress["source_padapatha_units_annotated"],
             "independent_reviews": progress["independently_reviewed_passages"],
-            "reader_data_matches": True}
+            "library_store": library_store, "knowledge": knowledge, "source_views": source_views,
+            "standalone_export_checked": standalone}
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=ROOT, help="Repository root (default: this checkout)")
+    parser.add_argument("--standalone", action="store_true", help="Also validate build/collection.html when explicitly exported")
     args = parser.parse_args()
     try:
-        result = validate(args.root.resolve())
+        result = validate(args.root.resolve(), standalone=args.standalone)
     except (InvalidCollection, AssertionError, OSError, KeyError, TypeError, ValueError, ET.ParseError) as error:
         print(f"VALIDATION FAILED: {error}", file=sys.stderr)
         return 1

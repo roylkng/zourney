@@ -21,15 +21,15 @@
     {
       "veda": "Rigveda",
       "catalogued_works": 17,
-      "acquired_works": 13,
-      "structured_works": 6,
-      "structured_passages": 17715,
+      "acquired_works": 14,
+      "structured_works": 7,
+      "structured_passages": 18319,
       "first_pass_passages": 60
     },
     {
       "veda": "Yajurveda",
-      "catalogued_works": 64,
-      "acquired_works": 54,
+      "catalogued_works": 65,
+      "acquired_works": 56,
       "structured_works": 11,
       "structured_passages": 4959,
       "first_pass_passages": 0
@@ -59,6 +59,8 @@
       "structured_passages": 10552,
       "first_pass_passages": 60,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "vedaweb-rigveda"
       ],
@@ -71,9 +73,23 @@
       "structured_passages": 1975,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-vajasaneyi-madhyandina"
       ],
+      "identity_notes": []
+    },
+    {
+      "work_id": "vajasaneyi-samhita-kanva",
+      "title": "Vājasaneyi Saṃhitā, Kāṇva",
+      "source_acquired": false,
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
+      "source_ids": [],
       "identity_notes": []
     },
     {
@@ -83,9 +99,51 @@
       "structured_passages": 2198,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-taittiriya-accented"
       ],
+      "identity_notes": []
+    },
+    {
+      "work_id": "maitrayani-samhita",
+      "title": "Maitrāyaṇī Saṃhitā",
+      "source_acquired": false,
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
+      "source_ids": [],
+      "identity_notes": []
+    },
+    {
+      "work_id": "kathaka-samhita",
+      "title": "Kāṭhaka Saṃhitā",
+      "source_acquired": true,
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "narrative_passages": 0,
+      "source_view_count": 53,
+      "source_token_study_passages": 0,
+      "source_ids": [
+        "wikisource-kathaka-unaccented"
+      ],
+      "identity_notes": [
+        "Captured 40 sthānaka and 13 Aśvamedha vacana source pages. Their printed edition, accents and detailed textual completeness remain unverified."
+      ]
+    },
+    {
+      "work_id": "kapisthala-katha-samhita",
+      "title": "Kapiṣṭhala-Kaṭha Saṃhitā",
+      "source_acquired": false,
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
+      "source_ids": [],
       "identity_notes": []
     },
     {
@@ -95,9 +153,35 @@
       "structured_passages": 3715,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "gretil-samaveda-kauthuma"
       ],
+      "identity_notes": []
+    },
+    {
+      "work_id": "samaveda-samhita-ranayaniya",
+      "title": "Sāmaveda Saṃhitā, Rāṇāyanīya",
+      "source_acquired": false,
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
+      "source_ids": [],
+      "identity_notes": []
+    },
+    {
+      "work_id": "samaveda-samhita-jaiminiya",
+      "title": "Sāmaveda Saṃhitā, Jaiminīya",
+      "source_acquired": false,
+      "structured_passages": 0,
+      "first_pass_passages": 0,
+      "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
+      "source_ids": [],
       "identity_notes": []
     },
     {
@@ -107,8 +191,24 @@
       "structured_passages": 773,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-atharvaveda-saunaka-accented"
+      ],
+      "identity_notes": []
+    },
+    {
+      "work_id": "atharvaveda-samhita-paippalada",
+      "title": "Atharvaveda Saṃhitā, Paippalāda",
+      "source_acquired": true,
+      "structured_passages": 7828,
+      "first_pass_passages": 0,
+      "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
+      "source_ids": [
+        "gretil-atharvaveda-paippalada"
       ],
       "identity_notes": []
     }
@@ -121,6 +221,8 @@
       "structured_passages": 18,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "gretil-isa-kanva"
       ],
@@ -133,6 +235,8 @@
       "structured_passages": 35,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-kena"
       ],
@@ -145,6 +249,8 @@
       "structured_passages": 119,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "gretil-katha"
       ],
@@ -157,6 +263,8 @@
       "structured_passages": 67,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "gretil-prasna",
         "wikisource-prasna-q1",
@@ -175,6 +283,8 @@
       "structured_passages": 64,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-mundaka"
       ],
@@ -187,6 +297,8 @@
       "structured_passages": 12,
       "first_pass_passages": 0,
       "narrative_passages": 12,
+      "source_view_count": 0,
+      "source_token_study_passages": 12,
       "source_ids": [
         "gretil-mandukya-samuels"
       ],
@@ -199,6 +311,8 @@
       "structured_passages": 51,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "gretil-taittiriya"
       ],
@@ -211,6 +325,8 @@
       "structured_passages": 33,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "gretil-aitareya"
       ],
@@ -223,6 +339,8 @@
       "structured_passages": 628,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "gretil-chandogya"
       ],
@@ -235,6 +353,8 @@
       "structured_passages": 442,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "gretil-brihadaranyaka-kanva"
       ],
@@ -247,6 +367,8 @@
       "structured_passages": 113,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "gretil-svetasvatara-brzezinski"
       ],
@@ -259,6 +381,8 @@
       "structured_passages": 3,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-maitri"
       ],
@@ -273,6 +397,8 @@
       "structured_passages": 50,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-kausitaki"
       ],
@@ -294,6 +420,8 @@
       "structured_passages": 18,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "gretil-isa-kanva"
       ]
@@ -312,6 +440,8 @@
       "structured_passages": 35,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-kena"
       ]
@@ -330,6 +460,8 @@
       "structured_passages": 119,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "gretil-katha"
       ]
@@ -348,6 +480,8 @@
       "structured_passages": 67,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "gretil-prasna",
         "wikisource-prasna-q1",
@@ -372,6 +506,8 @@
       "structured_passages": 64,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-mundaka"
       ]
@@ -390,6 +526,8 @@
       "structured_passages": 12,
       "first_pass_passages": 0,
       "narrative_passages": 12,
+      "source_view_count": 0,
+      "source_token_study_passages": 12,
       "source_ids": [
         "gretil-mandukya-samuels"
       ]
@@ -408,6 +546,8 @@
       "structured_passages": 51,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "gretil-taittiriya"
       ]
@@ -426,6 +566,8 @@
       "structured_passages": 33,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "gretil-aitareya"
       ]
@@ -444,6 +586,8 @@
       "structured_passages": 628,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "gretil-chandogya"
       ]
@@ -462,6 +606,8 @@
       "structured_passages": 442,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "gretil-brihadaranyaka-kanva"
       ]
@@ -480,6 +626,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-brahma"
       ]
@@ -498,6 +646,8 @@
       "structured_passages": 27,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "gretil-kaivalya"
       ]
@@ -516,6 +666,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 2,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-jabala",
         "wikisource-jabala-mislabelled-samaveda"
@@ -535,6 +687,8 @@
       "structured_passages": 113,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "gretil-svetasvatara-brzezinski"
       ]
@@ -553,6 +707,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-hamsa"
       ]
@@ -571,6 +727,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-aruneya"
       ]
@@ -589,6 +747,8 @@
       "structured_passages": 12,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "gretil-garbha"
       ]
@@ -601,14 +761,18 @@
       "traditional_veda": "Krishna Yajurveda",
       "membership_source": "Muktika1.30-39 and following Veda-group enumeration",
       "status": "catalogued",
-      "identity_notes": [],
+      "identity_notes": [
+        "Identity corrected2026-12-13. The formerly assigned community page contains Nārāyaṇa Sūkta with Marathi explanation. A separate pinned compilation witness, revision142388, contains this Upaniṣad under its own heading18 and colophon. Its OCR wording and completeness remain uncollated."
+      ],
       "title": "Nārāyaṇa Upaniṣad",
       "source_acquired": true,
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
-        "wikisource-narayana"
+        "wikisource-narayana-compilation"
       ]
     },
     {
@@ -625,6 +789,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-paramahamsa"
       ]
@@ -643,6 +809,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-amrtabindu"
       ]
@@ -661,6 +829,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-amrtanada"
       ]
@@ -679,6 +849,8 @@
       "structured_passages": 45,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "gretil-atharvasiras"
       ]
@@ -697,6 +869,8 @@
       "structured_passages": 1,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-atharvasikha"
       ]
@@ -717,6 +891,8 @@
       "structured_passages": 3,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-maitri"
       ]
@@ -735,6 +911,8 @@
       "structured_passages": 50,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-kausitaki"
       ]
@@ -753,6 +931,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-brhajjabala"
       ]
@@ -773,6 +953,8 @@
       "structured_passages": 2,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-nrsimhatapani-purva",
         "wikisource-nrsimhatapani-uttara"
@@ -792,6 +974,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-kalagnirudra"
       ]
@@ -810,6 +994,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-maitreyi"
       ]
@@ -828,6 +1014,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-subala"
       ]
@@ -846,6 +1034,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-ksurika"
       ]
@@ -864,6 +1054,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-mantrika"
       ]
@@ -882,6 +1074,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-sarvasara"
       ]
@@ -900,6 +1094,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-niralamba"
       ]
@@ -918,6 +1114,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-sukarahasya"
       ]
@@ -936,6 +1134,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-vajrasucika"
       ]
@@ -954,6 +1154,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-tejobindu"
       ]
@@ -972,6 +1174,8 @@
       "structured_passages": 20,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "gretil-nadabindu",
         "wikisource-nadabindu"
@@ -991,6 +1195,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-dhyanabindu"
       ]
@@ -1009,6 +1215,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-brahmavidya"
       ]
@@ -1027,6 +1235,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-yogatattva"
       ]
@@ -1045,6 +1255,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-atmabodha"
       ]
@@ -1063,6 +1275,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-naradaparivrajaka"
       ]
@@ -1081,6 +1295,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-trisikhibrahmana"
       ]
@@ -1099,6 +1315,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-sita"
       ]
@@ -1117,6 +1335,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-yogacudamani"
       ]
@@ -1135,6 +1355,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-nirvana"
       ]
@@ -1153,6 +1375,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-mandalabrahmana"
       ]
@@ -1171,6 +1395,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-daksinamurti"
       ]
@@ -1189,6 +1415,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-sarabha"
       ]
@@ -1207,6 +1435,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-skanda"
       ]
@@ -1227,6 +1457,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-tripadvibhuti-mahanarayana"
       ]
@@ -1247,6 +1479,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-advayataraka"
       ]
@@ -1265,6 +1499,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-ramarahasya"
       ]
@@ -1285,6 +1521,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-ramatapani"
       ]
@@ -1303,6 +1541,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-vasudeva"
       ]
@@ -1321,6 +1561,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-mudgala"
       ]
@@ -1339,6 +1581,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-sandilya"
       ]
@@ -1357,6 +1601,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-paingala"
       ]
@@ -1375,6 +1621,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-bhiksuka"
       ]
@@ -1395,6 +1643,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-mahat"
       ]
@@ -1413,6 +1663,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-sariraka"
       ]
@@ -1431,6 +1683,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-yogasikha"
       ]
@@ -1451,6 +1705,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-turiyatitavadhuta"
       ]
@@ -1469,6 +1725,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-sannyasa"
       ]
@@ -1487,6 +1745,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-paramahamsaparivrajaka"
       ]
@@ -1505,6 +1765,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-aksamalika"
       ]
@@ -1523,6 +1785,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-avyakta"
       ]
@@ -1541,6 +1805,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-ekaksara"
       ]
@@ -1559,6 +1825,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-annapurna"
       ]
@@ -1577,6 +1845,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-surya"
       ]
@@ -1595,6 +1865,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-aksi"
       ]
@@ -1613,6 +1885,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-adhyatma"
       ]
@@ -1631,6 +1905,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-kundika"
       ]
@@ -1649,6 +1925,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-savitri"
       ]
@@ -1667,6 +1945,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-atma"
       ]
@@ -1685,6 +1965,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-pasupatabrahma"
       ]
@@ -1703,6 +1985,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-parabrahma"
       ]
@@ -1721,6 +2005,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-avadhuta"
       ]
@@ -1739,6 +2025,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-tripuratapini"
       ]
@@ -1757,6 +2045,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-devi"
       ]
@@ -1775,6 +2065,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-tripura"
       ]
@@ -1795,6 +2087,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-katharudra"
       ]
@@ -1813,6 +2107,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-bhavana"
       ]
@@ -1831,6 +2127,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-rudrahrdaya"
       ]
@@ -1849,6 +2147,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-yogakundalini"
       ]
@@ -1869,6 +2169,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-bhasmajabala"
       ]
@@ -1887,6 +2189,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-rudraksajabala"
       ]
@@ -1905,6 +2209,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-ganapati"
       ]
@@ -1923,6 +2229,8 @@
       "structured_passages": 11,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-darsana-khanda1",
         "wikisource-darsana-khanda2",
@@ -1950,6 +2258,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-tarasara"
       ]
@@ -1968,6 +2278,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-mahavakya"
       ]
@@ -1986,6 +2298,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-pancabrahma"
       ]
@@ -2004,6 +2318,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-pranagnihotra"
       ]
@@ -2024,6 +2340,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-gopalatapani"
       ]
@@ -2042,6 +2360,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-krsna"
       ]
@@ -2060,6 +2380,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-yajnavalkya"
       ]
@@ -2078,6 +2400,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-varaha"
       ]
@@ -2098,6 +2422,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-satyayani"
       ]
@@ -2116,6 +2442,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-hayagriva"
       ]
@@ -2134,6 +2462,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-dattatreya"
       ]
@@ -2152,6 +2482,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-garuda"
       ]
@@ -2170,6 +2502,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-kalisantarana"
       ]
@@ -2190,6 +2524,8 @@
       "structured_passages": 1,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-jabali-compilation"
       ]
@@ -2208,6 +2544,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-saubhagyalaksmi"
       ]
@@ -2226,6 +2564,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-sarasvatirahasya"
       ]
@@ -2244,6 +2584,8 @@
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 1,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-bahvrca"
       ]
@@ -2264,6 +2606,8 @@
       "structured_passages": 1,
       "first_pass_passages": 0,
       "narrative_passages": 0,
+      "source_view_count": 0,
+      "source_token_study_passages": 0,
       "source_ids": [
         "wikisource-muktika"
       ]
@@ -2274,7 +2618,8 @@
     "with_acquired_source": 108,
     "with_structured_passages": 22,
     "with_project_first_pass": 0,
-    "with_narrative_notes": 1
+    "with_narrative_notes": 1,
+    "with_source_token_studies": 1
   },
   "active_work_ids": [
     "rigveda-samhita-sakala",
@@ -2423,7 +2768,8 @@
     "kathaka-aranyaka",
     "brahmabindu-upanishad",
     "sivasamkalpa-upanishad",
-    "mahanarayana-upanishad"
+    "mahanarayana-upanishad",
+    "narayana-sukta"
   ],
   "deferred_work_ids": [
     "astadhyayi",

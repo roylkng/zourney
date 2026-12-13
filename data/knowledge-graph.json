@@ -792,6 +792,11 @@
       "type": "textual_record"
     },
     {
+      "id": "narayana-sukta",
+      "label": "Nārāyaṇa Sūkta",
+      "type": "textual_record"
+    },
+    {
       "id": "veda:rigveda",
       "label": "Rigveda",
       "type": "vedic_affiliation"
@@ -4732,6 +4737,27 @@
       "target": "veda:yajurveda",
       "type": "affiliated_with",
       "source_url": "https://gretil.sub.uni-goettingen.de/gretil.html#KathAr",
+      "note": "Affiliation does not by itself assert containment."
+    },
+    {
+      "source": "narayana-sukta",
+      "target": "taittiriya-aranyaka",
+      "type": "transmitted_within",
+      "source_url": "https://vedicheritage.gov.in/aranyakas/taittiriya-aranyaka/",
+      "note": "The portal identifies Taittirīya Āraṇyaka10 with Mahānārāyaṇa. The Nārāyaṇānuvāka manuscript catalogue supports the more specific hymn association. Numbering varies by witness."
+    },
+    {
+      "source": "narayana-sukta",
+      "target": "mahanarayana-upanishad",
+      "type": "transmitted_within",
+      "source_url": "https://ignca.gov.in/Asi_data/23596.pdf",
+      "note": "Printed page245, item214, Nārāyaṇānuvāka, begins sahasraśīrṣaṃ devaṃ and is described as anuvākas11–12 of Yājñikyupaniṣad. This is not a universal passage locator."
+    },
+    {
+      "source": "narayana-sukta",
+      "target": "veda:yajurveda",
+      "type": "affiliated_with",
+      "source_url": "https://sa.wikisource.org/w/index.php?oldid=37926",
       "note": "Affiliation does not by itself assert containment."
     },
     {

@@ -152,7 +152,14 @@
         {
           "url": "https://vedicheritage.gov.in/samhitas/yajurveda/",
           "label": "IGNCA Vedic Heritage, Yajurveda"
+        },
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=218056",
+          "label": "Pinned Wikisource index for the acquired unaccented community witness"
         }
+      ],
+      "identity_notes": [
+        "Captured 40 sthānaka and 13 Aśvamedha vacana source pages. Their printed edition, accents and detailed textual completeness remain unverified."
       ]
     },
     {
@@ -1839,11 +1846,17 @@
         {
           "url": "https://theosophylib.com/kna/muktika-upanishad/",
           "label": "K.Narayanaswami Aiyer,1914, sequence cross-check"
+        },
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=142388",
+          "label": "Scoped Nārāyaṇa Upaniṣad witness in a120-text compilation"
         }
       ],
       "muktika_no": 18,
       "muktika_traditional_veda": "Krishna Yajurveda",
-      "identity_notes": []
+      "identity_notes": [
+        "Identity corrected2026-12-13. The formerly assigned community page contains Nārāyaṇa Sūkta with Marathi explanation. A separate pinned compilation witness, revision142388, contains this Upaniṣad under its own heading18 and colophon. Its OCR wording and completeness remain uncollated."
+      ]
     },
     {
       "id": "paramahamsa-upanishad",
@@ -5106,7 +5119,14 @@
         {
           "url": "https://gretil.sub.uni-goettingen.de/gretil.html#Rvkh",
           "label": "Named institutional or scholarly source record"
+        },
+        {
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_RgvedakhilAni.xml",
+          "label": "Acquired GRETIL Scheftelowitz/Tokunaga witness, including a separately labelled Khila-Khila appendix"
         }
+      ],
+      "identity_notes": [
+        "This supplementary collection is distinct from the 10,552 numbered Śākala stanzas. Acquisition does not recover a complete Bāṣkala Saṃhitā."
       ]
     },
     {
@@ -5409,6 +5429,54 @@
       ],
       "identity_notes": [
         "This acquired text is distinct from the Tripadvibhuti-Mahanarayana membership at Muktika52. The index title alone did not establish that identity."
+      ]
+    },
+    {
+      "id": "narayana-sukta",
+      "title": "Nārāyaṇa Sūkta",
+      "title_iast": "Nārāyaṇa Sūkta",
+      "family": "Vedic Aranyakas",
+      "veda_association": [
+        "Yajurveda"
+      ],
+      "kind": "embedded_hymn",
+      "description": "Hymn transmitted within the Taittirīya Āraṇyaka and Mahānārāyaṇa textual tradition. Its numbering and extent are witness-specific. The acquired community source interleaves Marathi explanations.",
+      "chronology": {
+        "traditional": "Received in the Taittirīya and Mahānārāyaṇa textual tradition.",
+        "historical": "No individual composition date is assigned in this project.",
+        "certainty": "unassigned"
+      },
+      "relationships": [
+        {
+          "type": "transmitted_within",
+          "target_id": "taittiriya-aranyaka",
+          "source_url": "https://vedicheritage.gov.in/aranyakas/taittiriya-aranyaka/",
+          "note": "The portal identifies Taittirīya Āraṇyaka10 with Mahānārāyaṇa. The Nārāyaṇānuvāka manuscript catalogue supports the more specific hymn association. Numbering varies by witness."
+        },
+        {
+          "type": "transmitted_within",
+          "target_id": "mahanarayana-upanishad",
+          "source_url": "https://ignca.gov.in/Asi_data/23596.pdf",
+          "note": "Printed page245, item214, Nārāyaṇānuvāka, begins sahasraśīrṣaṃ devaṃ and is described as anuvākas11–12 of Yājñikyupaniṣad. This is not a universal passage locator."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sa.wikisource.org/w/index.php?oldid=37926",
+          "label": "Pinned acquired community witness with misleading Nārāyaṇopaniṣad page title"
+        },
+        {
+          "url": "https://ignca.gov.in/Asi_data/23596.pdf",
+          "label": "IGNCA-hosted manuscript catalogue, printed page245, item214"
+        },
+        {
+          "url": "https://vedicheritage.gov.in/aranyakas/taittiriya-aranyaka/",
+          "label": "IGNCA Vedic Heritage, Taittirīya Āraṇyaka"
+        }
+      ],
+      "identity_notes": [
+        "Corrected on2026-12-13 from a title-based misassignment to Muktikā member18. This source begins sahasraśīrṣaṃ devaṃ. It cannot substantiate the distinct Nārāyaṇa Upaniṣad beginning atha puruṣo ha vai nārāyaṇo akāmayata.",
+        "The complete underlying Āraṇyaka is not thereby acquired. This is an embedded hymn identity, not another whole Veda."
       ]
     }
   ]

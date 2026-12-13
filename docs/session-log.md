@@ -98,3 +98,37 @@ The build, independent corpus gate and targeted reader DOM checks pass. The resu
 The next received-order Rigveda passage is `rv.01.007.01`. Further thorough work includes exhaustive Māṇḍūkya word accounting, source and edition checks for the captured Upaniṣads, segmentation of the remaining members, and acquisition and study of the other identified Vedic recensions and prose works. The captured material must not be marked complete merely because source presence is now broad.
 
 The research and artifacts are prepared locally. Automatic approval review rejected publishing the earlier reviewed commit 04bc19a to the GitHub default branch because the continuation instruction did not explicitly authorize that publication. No alternate push route was attempted. Publication remains pending explicit approval.
+
+## 2026-12-13 · Recovery, modular reader and source-accounted Māṇḍūkya
+
+The user subsequently explicitly authorized GitHub publication and asked for a durable structure beyond one HTML file. The continuation recovered the newer local archive at `e34a5b2`, including its uncommitted source views and knowledge model, into the current checkout while preserving the original checkout. The historical publication block above describes the earlier authorization state.
+
+### Archive and reader
+
+Canonical UTF-8 JSON, JSONL, Markdown and exact vendor snapshots remain the archive. A disposable local SQLite index supports the modular reader in `web/library/`, served with `python scripts/serve.py`. Source pages, catalogue qualifications, study layers and exact evidence links are loaded on demand. The approximately 48 MB generated HTML is removed from the tracked head. An optional legacy export can still be built under `build/`.
+
+The knowledge model has four entities, nine assertions, sixteen exact evidence spans and six assertion relations. These are a small starting model, not a complete account of Vedic knowledge. Primary textual claims, interpretations and project hypotheses remain separate and can disagree. The source of truth is the traceable evidence record and its version history, not a forced reconciliation of every tradition.
+
+### Two additional witnesses
+
+The acquired GRETIL Ṛgveda Khilāni witness yields 604 labelled parent records at 588 distinct labels. All repeated occurrences remain separate. The importer also accounts for eighteen unlabelled elements, forty-nine orphan text slots containing 3,733 characters, and 686 formatting slots. Its independent verifier reconstructs all 94,060 characters of the parsed body. The source includes two four-part labels. No segment is discarded merely because it falls outside an expected verse container. These supplements are not presented as a recovered complete Bāṣkala Saṃhitā.
+
+The unaccented Kāṭhaka Saṃhitā witness preserves all fifty-three pages linked by the pinned Sanskrit Wikisource index, comprising forty sthānaka and thirteen Aśvamedha vacana sections. Each page has a pinned revision, source hash, history attribution and exact source partition. The pages are fifty-three whole-source views, not fifty-three mantras and not reading progress. Sthānaka 37 retains an unresolved source annotation template with an explicit warning. The printed edition and transcription accuracy remain unverified.
+
+### Māṇḍūkya source-token study
+
+The new ledger covers all twelve selected primary passages through 152 graphic source tokens, 138 analysis groups and 209 teaching components. Source text, spans, token membership and character partitions are checked against the acquired witness. Grammar and compound analysis remain a separately described teaching layer. The existing twelve narrative studies are retained alongside the token studies, not counted as twelve additional source passages. Independent human review remains zero.
+
+The ledger preserves material distinctions: `brahmāyamātmā` contains `brahma + ayam + ātmā`, the broken source spelling `avyapa deśyam` remains two graphic tokens with a joined teaching analysis, both negations in `nāsyābrahmavitkule` are explained, and passage 11's emphatic particle is distinguished from its separate disjunctive `vā`. Variant readings and uncertain grammatical choices remain open.
+
+### Current coverage and continuation
+
+The combined archive has 159 catalogue identities, 124 identities with acquired primary wording, 45,316 normalized source records across thirty-five identities and 141 whole-source views. All 108 members of the declared Muktikā list have a captured primary witness, while only twenty-two have normalized passages. This is a source-presence milestone, not completion of the Upaniṣads.
+
+Seven of twelve named Saṃhitā targets have acquired wording. The five remaining acquisition targets are Vājasaneyi Kāṇva, Maitrāyaṇī, Kapiṣṭhala-Kaṭha, Sāmaveda Rāṇāyanīya and Sāmaveda Jaiminīya. Brāhmaṇa and Āraṇyaka gaps, source-quality limitations and the unresolved Taittirīya glyphs also remain. The current coverage report is generated from the canonical archive, while earlier source-research findings retain their original date and qualifications.
+
+The Rigveda study remains sixty passages, 583 teaching entries and 579 source Padapāṭha units. Its next received-order passage is `rv.01.007.01`. The new witness captures do not advance that checkpoint. The full build and integrity gate must pass before publication, and the current machine-readable result is retained in `docs/validation-results.json`.
+
+Final review also found that the new coverage updater initially aliased its historical summary to the mutable current summary. The updater now takes an independent deep copy, and the baseline was restored from the unchanged original survival-audit snapshot. Current acquisition updates must not rewrite that baseline.
+
+The corrected final build and full validation gate passed. All 74 vendor files match their registered hashes. The new witness reconstructions, source-token partitions, canonical-to-index comparisons, source search, HTTP read API and generated progress agree. A focused first-run and repeated-run check confirms that refreshing coverage preserves the original historical summary. Full results are recorded in `docs/validation-results.json`; independent philological review and rendered pixel-layout verification remain outside this software gate.

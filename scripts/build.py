@@ -6,6 +6,7 @@ has been imported. The separate data/readings records determine reading status.
 """
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
 import re
@@ -212,6 +213,22 @@ def load_narrative_readings(known_ids):
     return annotations, documents
 
 
+def load_word_ledgers(known_ids):
+    """Keep source-token accounting separate from the Rigvedic Padapāṭha ledger."""
+    rows = {}
+    for path in sorted((DATA / 'word-ledgers').glob('*.json')):
+        document = read_json(path)
+        if document.get('source_token_accounting_complete') is not True:
+            continue
+        for passage in document['passages']:
+            identifier = passage['id']
+            if identifier not in known_ids or identifier in rows:
+                raise ValueError('Absent or duplicate source-token ledger passage: ' + identifier)
+            rows[identifier] = {**passage, 'work_id': document['work_id'],
+                'note_path': document['note_path'], 'status': document['status']}
+    return rows
+
+
 def build_study_progress(works, readings):
     scope = read_json(DATA / "study-scope.json")
     membership = read_json(DATA / scope["muktika_membership_file"].split("/")[-1])
@@ -223,6 +240,8 @@ def build_study_progress(works, readings):
                 "structured_passages": work["structured_passages"],
                 "first_pass_passages": work["first_pass_passages"],
                 "narrative_passages": work["narrative_passages"],
+                "source_view_count": work["source_view_count"],
+                "source_token_study_passages": work["source_token_study_passages"],
                 "source_ids": work["source_ids"],
                 "identity_notes": work.get("identity_notes", [])}
     entries = [{**entry, **status(entry["work_id"])} for entry in membership["entries"]]
@@ -245,7 +264,8 @@ def build_study_progress(works, readings):
                  "with_acquired_source": sum(row["source_acquired"] for row in entries),
                  "with_structured_passages": sum(bool(row["structured_passages"]) for row in entries),
                  "with_project_first_pass": sum(bool(row["first_pass_passages"]) for row in entries),
-                 "with_narrative_notes": sum(bool(row["narrative_passages"]) for row in entries)},
+                 "with_narrative_notes": sum(bool(row["narrative_passages"]) for row in entries),
+                 "with_source_token_studies": sum(bool(row["source_token_study_passages"]) for row in entries)},
               "active_work_ids": [work["id"] for work in active],
               "deferred_work_ids": [work["id"] for work in works if work not in active],
               "independent_review_count": sum(row.get("status") == "independently_reviewed"
@@ -254,18 +274,18 @@ def build_study_progress(works, readings):
     write_json(DATA / "study-progress.json", result)
     lines = ["# Vedas and Upaniṣads: coverage register", "", f"As of {scope['as_of']}. Generated from the named scope and actual source records.", "",
              "The current priority is thorough Vedic and Upaniṣadic study before expanding into later Hindu literature. Source capture, structured passages, narrative interpretation and exhaustive word analysis are separate milestones.", "",
-             "## Representative Saṃhitā witnesses", "",
-             "| Witness | Source captured | Structured source units | First-pass passages |",
-             "|---|---:|---:|---:|"]
+             "## Named Saṃhitā witness targets", "",
+             "| Witness | Source captured | Structured source units | Separate source views | First-pass passages |",
+             "|---|---:|---:|---:|---:|"]
     for row in result["minimum_samhita_witnesses"]:
-        lines.append(f"| {row['title']} | {'Yes' if row['source_acquired'] else 'No'} | {row['structured_passages']:,} | {row['first_pass_passages']} |")
-    lines.extend(["", "These five witnesses cover four Vedic traditions and the two Yajurveda branches. They do not exhaust every recension, chant tradition or associated text.", "",
+        lines.append(f"| {row['title']} | {'Yes' if row['source_acquired'] else 'No'} | {row['structured_passages']:,} | {row['source_view_count']} | {row['first_pass_passages']} |")
+    lines.extend(["", "These twelve named targets cover four Vedic traditions and both Yajurveda branches. Capture means selected source wording is available. It does not certify a complete critical edition. Kapiṣṭhala survives fragmentarily. Supplements, chant books and associated prose remain separate targets.", "",
                   "## The 108-member Muktikā register", "",
                   "The names and traditional affiliations follow the declared register in `data/upanishad-scope-108.json`. Capture can be partial, mixed with commentary or based on an unverified community transcription. Exact witness limitations remain in the source register.", "",
-                  "| No. | Named member | Traditional Veda | Source captured | Structured units | Word-study passages | Narrative passages |",
-                  "|---:|---|---|---:|---:|---:|---:|"])
+                  "| No. | Named member | Traditional Veda | Source captured | Structured units | Padapāṭha studies | Source-token studies | Narrative passages |",
+                  "|---:|---|---|---:|---:|---:|---:|---:|"])
     for row in entries:
-        lines.append(f"| {row['muktika_no']} | {row['title']} | {row['traditional_veda']} | {'Yes' if row['source_acquired'] else 'No'} | {row['structured_passages']:,} | {row['first_pass_passages']} | {row['narrative_passages']} |")
+        lines.append(f"| {row['muktika_no']} | {row['title']} | {row['traditional_veda']} | {'Yes' if row['source_acquired'] else 'No'} | {row['structured_passages']:,} | {row['first_pass_passages']} | {row['source_token_study_passages']} | {row['narrative_passages']} |")
     lines.extend(["", "## Identity qualifications", ""])
     for row in entries:
         for note in row["identity_notes"]:
@@ -312,6 +332,9 @@ def build_graph(works, readings, passages, sources):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--standalone", action="store_true", help="Also export the legacy complete HTML snapshot to build/collection.html")
+    args = parser.parse_args()
     config = read_json(DATA / "collection-config.json")
     catalogue = read_json(DATA / "text-catalogue.json")
     source_register = read_json(DATA / "source-register.json")
@@ -320,7 +343,7 @@ def main():
     katha_importer = ROOT / "scripts/import_gretil.py"
     if katha_importer.exists():
         runpy.run_path(str(katha_importer), run_name="__main__")
-    for name in ("import_prose.py", "import_additional.py", "import_vedic_prose.py", "import_samhitas.py", "import_upanishads.py"):
+    for name in ("import_prose.py", "import_additional.py", "import_vedic_prose.py", "import_samhitas.py", "import_upanishads.py", "import_khilani.py", "import_source_views.py", "import_kathaka_views.py"):
         importer = ROOT / "scripts" / name
         if importer.exists():
             runpy.run_path(str(importer), run_name="__main__")
@@ -332,6 +355,11 @@ def main():
         raise ValueError("Duplicate normalized passage IDs")
     readings, hymn_readings = load_readings(ids)
     narrative_readings, narrative_documents = load_narrative_readings(ids)
+    token_studies = load_word_ledgers(ids)
+    token_counts = Counter(row['work_id'] for row in token_studies.values())
+    source_views = [json.loads(line) for path in sorted((ROOT / 'corpus/source-views').glob('*.jsonl'))
+                    for line in path.read_text().splitlines() if line.strip()]
+    view_counts = Counter(row['work_id'] for row in source_views)
     by_work = Counter(r["work_id"] for r in records)
     passage_work = {r["id"]: r["work_id"] for r in records}
     read_counts = Counter(passage_work[key]
@@ -349,10 +377,13 @@ def main():
         work["structured_passages"] = by_work[work["id"]]
         work["first_pass_passages"] = read_counts[work["id"]]
         work["narrative_passages"] = narrative_counts[work["id"]]
+        work["source_token_study_passages"] = token_counts[work["id"]]
+        work["source_view_count"] = view_counts[work["id"]]
         work["availability"] = ("structured" if by_work[work["id"]]
                                 else "acquired, segmentation pending" if acquired.get(work["id"])
                                 else "catalogued")
-        work["reading_status"] = ("in progress" if read_counts[work["id"]]
+        work["reading_status"] = ("source-token first pass, philological review pending" if token_counts[work["id"]]
+                                  else "in progress" if read_counts[work["id"]]
                                   else "narrative first pass, word analysis pending" if narrative_counts[work["id"]]
                                   else "unstarted")
         works.append(work)
@@ -363,6 +394,11 @@ def main():
                 "structured_passages": len(records),
                 "first_pass_passages": sum(read_counts.values()),
                 "narrative_passages": len(narrative_readings),
+                "source_views": len(source_views),
+                "source_token_study_passages": len(token_studies),
+                "source_graphic_tokens_accounted": sum(len(r['source_tokens']) for r in token_studies.values()),
+                "source_token_analysis_groups": sum(len(r['analysis_groups']) for r in token_studies.values()),
+                "source_token_teaching_components": sum(len(g['components']) for r in token_studies.values() for g in r['analysis_groups']),
                 "word_annotations": sum(len(r.get("words", [])) for r in readings.values()),
                 "source_padapatha_units_annotated": sum(r.get("source_pada_unit_count", 0) for r in readings.values()),
                 "independently_reviewed_passages": independent,
@@ -381,34 +417,41 @@ def main():
     write_json(DATA / "reading-checkpoint.json", {
         "schema_version": 1, "as_of": config["as_of"], "next_passage": next_rv,
         "completed_first_pass": sorted(read_ids), "independent_review_count": independent,
+        "completed_source_token_first_pass": sorted(token_studies),
+        "source_token_open_questions": [{"passage_id": key, "questions": value.get('open_questions', [])}
+            for key,value in token_studies.items() if value.get('open_questions')],
         "unresolved": [{"passage_id": key, "questions": value.get("open_questions", [])}
                        for key, value in readings.items() if value.get("open_questions")],
         "hymn_open_questions": [{"id": h["id"], "questions": h.get("open_questions", [])}
                                 for h in hymn_readings if h.get("open_questions")],
         "note": "Continue sequentially while keeping unresolved earlier questions visible. This checkpoint does not certify mastery."})
-    source_lookup = {s["id"]: s for s in sources}
-    bundle = {"meta": {"date": config["as_of"], "scope_note": config["scope_note"]},
-              "works": works, "sources": sources, "progress": progress,
-              "readings": readings, "narrative_readings": narrative_readings,
-              "passages": [browser_passage(r, source_lookup) for r in records],
-              "graph": graph, "study": study}
-    template = (ROOT / "web/template.html").read_text(encoding="utf-8")
-    encoded = json.dumps(bundle, ensure_ascii=False, separators=(",", ":"))
-    encoded = encoded.replace("&", "\\u0026").replace("<", "\\u003c").replace(">", "\\u003e")
-    html = template.replace("__STYLE__", (ROOT / "web/styles.css").read_text(encoding="utf-8"))
-    html = html.replace("__DATA__", encoded)
-    html = html.replace("__SCRIPT__", (ROOT / "web/app.js").read_text(encoding="utf-8"))
-    if any(marker in html for marker in ("__STYLE__", "__DATA__", "__SCRIPT__")):
-        raise ValueError("An unresolved template marker remains")
-    (ROOT / "docs/collection.html").write_text(html, encoding="utf-8")
+    if args.standalone:
+        source_lookup = {s["id"]: s for s in sources}
+        bundle = {"meta": {"date": config["as_of"], "scope_note": config["scope_note"]},
+                  "works": works, "sources": sources, "progress": progress,
+                  "readings": readings, "narrative_readings": narrative_readings,
+                  "passages": [browser_passage(r, source_lookup) for r in records],
+                  "graph": graph, "study": study}
+        template = (ROOT / "web/template.html").read_text(encoding="utf-8")
+        encoded = json.dumps(bundle, ensure_ascii=False, separators=(",", ":"))
+        encoded = encoded.replace("&", "\\u0026").replace("<", "\\u003c").replace(">", "\\u003e")
+        html = template.replace("__STYLE__", (ROOT / "web/styles.css").read_text(encoding="utf-8"))
+        html = html.replace("__DATA__", encoded)
+        html = html.replace("__SCRIPT__", (ROOT / "web/app.js").read_text(encoding="utf-8"))
+        if any(marker in html for marker in ("__STYLE__", "__DATA__", "__SCRIPT__")):
+            raise ValueError("An unresolved template marker remains")
+        (ROOT / "build").mkdir(parents=True, exist_ok=True)
+        (ROOT / "build/collection.html").write_text(html, encoding="utf-8")
     summary = (f"# Coverage snapshot\n\nAs of {config['as_of']}. Generated by `python scripts/build.py`.\n\n"
                f"- Catalogue records: {len(works)}. These include overlapping works and recensions.\n"
                f"- Work records with acquired witnesses: {len(acquired)}.\n"
                f"- Structured passage records: {len(records):,}.\n"
+               f"- Separate whole-source views: {len(source_views)}. These do not add to structured-passage or reading totals.\n"
                f"- Ṛgveda: {audit['counts']['verses']:,} stanza IDs, {audit['counts']['hymns']:,} hymns, two preserved editions.\n"
                f"- First-pass passages with project renderings: {sum(read_counts.values())}.\n"
                f"- Separate provisional narrative passage studies: {len(narrative_readings)}. These do not count as exhaustive word analysis.\n"
                f"- Pedagogical word-analysis entries: {progress['word_annotations']}.\n"
+               f"- Separate source-token studies: {len(token_studies)} passages, {progress['source_graphic_tokens_accounted']} graphic source tokens, {progress['source_token_teaching_components']} teaching components. These are not Padapāṭha counts.\n"
                f"- Independently reviewed passages: {independent}.\n"
                f"- Next received-order passage: `{next_rv}`.\n\n"
                "These are different measurements. Full import coverage does not imply full reading or understanding.\n\n"
@@ -416,7 +459,10 @@ def main():
                f"The import preserves {len(audit['extra_field_issues'])} source row with extra TSV fields. "
                "See `data/import-audit.json` for the exact records.\n")
     (ROOT / "docs/coverage.md").write_text(summary, encoding="utf-8")
-    print(json.dumps(progress, ensure_ascii=False))
+    runpy.run_path(str(ROOT/'scripts/update_vedic_coverage.py'), run_name='__main__')
+    from build_store import build_store
+    store_result = build_store(root=ROOT)
+    print(json.dumps({"progress": progress, "store": store_result, "standalone_export": args.standalone}, ensure_ascii=False))
 
 
 if __name__ == "__main__":

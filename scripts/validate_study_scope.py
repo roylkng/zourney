@@ -33,7 +33,7 @@ def validate_study_scope(root=ROOT):
         work = works[work_id]
         require(record["work_id"] == work_id, "Coverage row mapped to wrong work")
         require(record["source_acquired"] == bool(work["source_ids"]), "Source capture count differs")
-        for key in ("structured_passages", "first_pass_passages", "narrative_passages", "source_ids"):
+        for key in ("structured_passages", "first_pass_passages", "narrative_passages", "source_view_count", "source_token_study_passages", "source_ids"):
             require(record[key] == work[key], "Coverage status differs: " + key)
     for original, generated in zip(entries, study["upanishads_108"]):
         check_status(generated, original["work_id"])
@@ -46,7 +46,8 @@ def validate_study_scope(root=ROOT):
         "with_acquired_source": sum(row["source_acquired"] for row in expected_members),
         "with_structured_passages": sum(bool(row["structured_passages"]) for row in expected_members),
         "with_project_first_pass": sum(bool(row["first_pass_passages"]) for row in expected_members),
-        "with_narrative_notes": sum(bool(row["narrative_passages"]) for row in expected_members)}, "Muktika dashboard totals differ")
+        "with_narrative_notes": sum(bool(row["narrative_passages"]) for row in expected_members),
+        "with_source_token_studies":sum(bool(row["source_token_study_passages"]) for row in expected_members)}, "Muktika dashboard totals differ")
     for key, configured in (("minimum_samhita_witnesses", "minimum_samhita_witnesses"),
                             ("principal_upanishads", "principal_upanishad_selection")):
         require([row["work_id"] for row in study[key]] == scope[configured], "Declared reading selection changed")

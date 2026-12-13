@@ -1,10 +1,53 @@
 # Collection verification
 
-Verified on 13 December 2026. The complete machine-readable gate result is in [validation-results.json](validation-results.json).
+Validation records for 13 December 2026. Run `python scripts/build.py` and `python scripts/validate.py` against the current archive. The latest full machine-readable gate result is in [validation-results.json](validation-results.json). Source-specific historical checks below retain the scope of their original run.
 
-## Integrated result
+## Latest combined publication gate
 
-The reproducible build, independent corpus validator and raw-source Rigveda collation completed successfully. Source validators inspect the acquired bytes independently of their importers.
+The final normal build and complete integrity validator both passed after the Khilāni and Kāṭhaka additions, the Māṇḍūkya source-token ledger, and the modular-reader integration.
+
+| Check | Final verified result |
+|---|---|
+| Exact acquired files | 74 vendor files, all registered hashes matched |
+| Catalogue and source presence | 159 catalogue identities, 124 with acquired primary wording |
+| Structured source records | 45,316 records across 35 work identities |
+| Separate source views | 141, including all 53 linked Kāṭhaka sections |
+| Khilāni source reconstruction | 604 parent records, 67 ancillary items, 49 outside text slots and 686 formatting slots. All 94,060 parsed body characters reconstructed |
+| Kāṭhaka source reconstruction | 53 pinned page revisions, 40 sthānaka plus 13 Aśvamedha vacana sections, 821,245 source characters accounted for |
+| Rigveda study | 60 passages, 583 teaching entries, 579 source Padapāṭha units |
+| Māṇḍūkya source-token study | All 12 selected primary passages, 152 graphic tokens, 138 analysis groups, 209 teaching components |
+| Māṇḍūkya narrative study | The same 12 source passages, retained as a separate study layer |
+| Evidence model | 4 entities, 9 assertions, 16 exact source spans, 6 assertion relations |
+| Reader index and API | Exact canonical round-trips, counts, foreign keys, search and fallback, live read-only HTTP checks passed |
+| Initial reader response bodies | 98,589 bytes for interface, metadata and catalogue, 134,939 bytes including the default reading |
+| Independent human philological reviews | Zero |
+
+The coverage updater also passed a focused first-run and repeated-run check using the real archive in a temporary root. Its original survival-audit summary remains unchanged while current coverage updates to 43,511 Vedic source records and seven of twelve named Saṃhitā targets with acquired wording. This check caught and corrected an initial shared-object bug. The original historical summary was restored before publication.
+
+The source-unit totals are not a uniform verse count. The final API gate covers the combined archive. The separately described executed DOM check below retains its earlier integration-snapshot scope, and no rendered pixel-layout verification is claimed.
+
+## Modular-reader integration check
+
+The schema-v2 reader was checked against an isolated copy of the archive while source acquisition continued in the main working tree. The snapshot contained 44,712 structured records, 88 whole-source views, sixty Rigveda word studies, twelve Māṇḍūkya narrative studies and twelve separate source-token ledgers. The source-token ledger covered 152 graphic tokens, 138 analysis groups and 209 teaching components. The Rigveda counts remained 583 teaching entries and 579 Padapāṭha units. Independent human reviews remained zero.
+
+`validate_store.py` passed exact canonical-to-SQLite comparison, preserved source ordering, full study-document and record round-trips, per-work counts, foreign keys, SQLite integrity, read-only queries, Sanskrit search and the non-FTS fallback. The API checks explicitly preserve a narrative study and source-token ledger on the same passage. The `tokens` study filter returns the ledgers, and those passages are excluded from the `unread` filter.
+
+The HTTP run measured **98,582 response-body bytes** for static assets, metadata and the catalogue, and **134,932 bytes** including the first work, twenty passage summaries and its selected Rigveda study. These are measurements of this integration snapshot. The final full validation result reports the numbers after later source additions.
+
+An executed **jsdom 26.1.0** check reported **zero JavaScript errors** and verified:
+
+- The initial Rigveda passage and seven separate collection/study counters.
+- All twelve Māṇḍūkya source-token studies, their grammatical rows, exact mapping, existing narrative studies and working Markdown note link.
+- Source-identity qualifications, cited containment relations and navigation to the parent work.
+- Whole-source views' explicit exclusion from structured-passage and reading counts.
+- Cross-corpus search and delayed-request cases in which an older search or catalogue query must not overwrite the user's latest result.
+- Knowledge evidence links opening their exact cited source passage.
+
+Python compilation and `node --check web/library/app.js` passed. This is an execution and data-integrity check. It does not certify pixel layout or philological correctness. jsdom is a temporary verification dependency, not a reader runtime dependency.
+
+## Earlier integrated source checkpoint
+
+This table records the acquisition checkpoint at commit `e34a5b2`, before the modular-reader migration and later source additions. Its counts are historical. The reproducible build, independent corpus validator and raw-source Rigveda collation completed successfully for that checkpoint. Source validators inspect the acquired bytes independently of their importers.
 
 | Check | Verified result |
 |---|---|
@@ -56,7 +99,9 @@ Māṇḍūkya's narrative file maps exactly to `mandukya.gretil.01` through `ma
 
 The explicit flags `word_by_word_complete: false` and `independently_reviewed: false` prevent a narrative first pass from becoming an exhaustive word or human-review claim. The source's 29 interleaved Kārikā verses remain separate. The variants adṛśyam/adṛṣṭam and the selected source's visible transcription irregularities remain disclosed.
 
-## Reader behavior
+## Earlier standalone-reader behavior
+
+The following checks describe the previous embedded HTML export. The default reader now uses `web/library/` and the local read API.
 
 `node --check web/app.js` passed. A temporary jsdom 26.1.0 execution of the final standalone HTML reported **zero JavaScript errors** and verified:
 
@@ -74,6 +119,6 @@ Earlier DOM checks covered accent-tolerant search, pagination, catalogue filters
 
 ## Limits
 
-The standalone HTML is approximately 48.4 MB because it carries its corpus and provenance offline. DOM behavior has been checked. Actual browser layout, font rendering and performance on the user's device remain unverified. In particular, font-specific source glyphs cannot be made reliable by a successful JavaScript test.
+The normal reader loads a small interface and fetches the selected source record. The older approximately 48.4 MB standalone HTML is an optional legacy export. DOM behavior and live HTTP responses can be checked without establishing browser pixel layout, font rendering or performance on the user's device. The available Chromium launcher does not have its underlying executable, so no rendered-browser certification is claimed. In particular, font-specific source glyphs cannot be made reliable by a successful JavaScript test.
 
-Source integrity does not settle historical dating, disputed Sanskrit, philosophical interpretation or completeness across recensions. Full word study remains limited to the documented Rigveda packets. Māṇḍūkya has a complete provisional narrative first pass, not an expert-certified or exhaustively segmented edition. Independent human review remains outstanding.
+Source integrity does not settle historical dating, disputed Sanskrit, philosophical interpretation or completeness across recensions. Rigveda word packets use named source Padapāṭha units. Māṇḍūkya's separate source-token ledger accounts for all characters and graphic tokens in twelve selected passages, alongside its existing narrative study. This validates the accounting of one witness, while grammar, interpretation and wider manuscript comparison remain provisional. Independent human review remains outstanding.

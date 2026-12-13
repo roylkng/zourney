@@ -1,7 +1,7 @@
 {
-  "vendored_files_verified": 64,
-  "catalogue_records": 158,
-  "normalized_passages": 44712,
+  "vendored_files_verified": 74,
+  "catalogue_records": 159,
+  "normalized_passages": 45316,
   "rigveda": {
     "books": 10,
     "hymns": 1028,
@@ -71,11 +71,39 @@
       "explicit_primary_marker_occurrences": 773
     }
   },
+  "khilani_witness": {
+    "source_records": 604,
+    "distinct_labels": 588,
+    "repeated_extra_occurrences": 16,
+    "ancillary_blocks": 67,
+    "outside_text_spans": 49,
+    "outside_text_characters": 3733,
+    "outside_formatting_spans": 686,
+    "body_characters_reconstructed": 94060,
+    "reading_records_added": 0
+  },
+  "kathaka_source_views": {
+    "source_pages": 53,
+    "sthanaka_sections": 40,
+    "asvamedha_vacana_sections": 13,
+    "audited_source_characters": 821245,
+    "structured_passages_added": 0,
+    "reading_records_added": 0
+  },
+  "source_token_ledgers": {
+    "mandukya-source-word-ledger": {
+      "passages": 12,
+      "source_graphic_tokens": 152,
+      "analysis_groups": 138,
+      "teaching_components": 209,
+      "independent_reviews": 0
+    }
+  },
   "upanishad_witnesses": {
-    "witnesses": 126,
-    "sources": 127,
-    "captured_primary_witnesses": 123,
-    "captured_work_ids": 106,
+    "witnesses": 127,
+    "sources": 128,
+    "captured_primary_witnesses": 124,
+    "captured_work_ids": 107,
     "index_only_sources": [
       "wikisource-darsana",
       "wikisource-nrsimhatapani-combined",
@@ -100,12 +128,72 @@
     "with_acquired_source": 108,
     "with_structured_passages": 22,
     "with_project_first_pass": 0,
-    "with_narrative_notes": 1
+    "with_narrative_notes": 1,
+    "with_source_token_studies": 1
   },
   "first_pass_passages": 60,
   "narrative_passages": 12,
   "pedagogical_entries": 583,
   "source_padapatha_units": 579,
   "independent_reviews": 0,
-  "reader_data_matches": true
+  "library_store": {
+    "database": "/workspace/scratch/dcfdcd2d4880/zourney/build/library.sqlite3",
+    "checks": [
+      "Static DOM IDs, JavaScript ID references, form labels, local assets and text-node rendering checks passed",
+      "Every canonical work, source, passage, source view, study, assertion and relation round-trips exactly, with canonical file/line provenance",
+      "Bounded pagination, complete study detail, Sanskrit/Devanagari search, non-FTS fallback, phonemic contrast preservation, and read-only connection verified",
+      "Live HTTP GET/HEAD, static payload budget, JSON detail, 400/404 errors, loopback host restriction, traversal denial and 405 mutation denial verified"
+    ],
+    "counts": {
+      "works": 159,
+      "sources": 152,
+      "structured_passages": 45316,
+      "structured_works": 35,
+      "source_views": 141,
+      "word_studies": 60,
+      "narrative_studies": 12,
+      "source_token_studies": 12,
+      "source_graphic_tokens": 152,
+      "token_analysis_groups": 138,
+      "token_teaching_components": 209,
+      "word_entries": 583,
+      "source_pada_units": 579,
+      "independent_reviews": 0,
+      "entities": 4,
+      "assertions": 9,
+      "evidence_links": 16,
+      "assertion_relations": 6
+    },
+    "fts5": true,
+    "initial_static_and_catalogue_bytes": 98589,
+    "initial_with_default_reading_bytes": 134939,
+    "status": "passed"
+  },
+  "knowledge": {
+    "entities": 4,
+    "assertions": 9,
+    "evidence_spans": 16,
+    "relations": 6,
+    "independent_reviews": 0,
+    "scope": "Exact citation and provenance integrity. Interpretation and empirical truth are not certified."
+  },
+  "source_views": {
+    "source_views": 88,
+    "source_view_works": 87,
+    "muktika_works_with_source_views": 86,
+    "view_types": {
+      "primary_text_block": 86,
+      "mixed_primary_commentary": 2
+    },
+    "identity_statuses": {
+      "internal_colophon_match_incipit_recorded": 81,
+      "distinctive_primary_incipit_match": 6,
+      "corrected_from_misidentified_upanishad_title": 1
+    },
+    "audited_source_characters": 928988,
+    "structured_passages_added": 0,
+    "reading_records_added": 0,
+    "independent_human_reviews_added": 0
+  },
+  "standalone_export_checked": false
 }
