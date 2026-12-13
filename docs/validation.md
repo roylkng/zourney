@@ -1,8 +1,38 @@
 # Collection verification
 
-Validation records for 13 December 2026. Run `python scripts/build.py` and `python scripts/validate.py` against the current archive. The latest full machine-readable gate result is in [validation-results.json](validation-results.json). Source-specific historical checks below retain the scope of their original run.
+Validation records for 14 December 2026. Run `python scripts/build.py` and `python scripts/validate.py` against the current archive. The latest full machine-readable gate result is in [validation-results.json](validation-results.json). Source-specific historical checks below retain the scope of their original run.
 
-## Latest combined publication gate
+## Latest combined source-acquisition gate
+
+The normal build and complete integrity validator passed after the Śatapatha, historical Sanskrit, Wilson and fifteen additional English Upaniṣad acquisitions. The result is preserved in [validation-results.json](validation-results.json).
+
+| Check | Current verified result |
+|---|---|
+| Exact acquired files | 300 vendor files, all registered SHA-256 hashes matched |
+| Catalogue and primary source presence | 159 catalogue identities, 128 with acquired primary wording |
+| Structured source records | 53,163 heterogeneous records across 37 work identities |
+| Separate source views | 704, including 533 historical Sanskrit pages and 29 Śatapatha book twelve brāhmaṇa pages |
+| Śatapatha TextGrid books | 13 pinned components, 7,194 source-labelled units, all 1,622,693 parsed body characters reconstructed. Book twelve is absent from this series |
+| Śatapatha Wikisource book twelve | 29 primary pages, 30 poem blocks, all 102,131 source characters accounted for, 458 literal numeric labels retained and 173 contributor-history revisions captured |
+| Historical Sanskrit scans | Three witnesses, fifteen exact files, 1,196 OCR objects accounted for. The abbreviated Jaiminīya volume stays reference-only |
+| English reader content | 4,947 records across 63 work identities. These comprise 3,793 OCR pages, 1,027 Rigveda hymn bodies and 127 newly selected English excerpts |
+| Ordinary English OCR inventories | All 4,611 source OBJECTs accounted for. Twelve empty body objects stay outside content counts |
+| New historical English Upaniṣads | Six source components, fifteen identities, 127 exact excerpts on 99 pages, 1,664 source pages inventoried |
+| English named-list coverage | 58 of 108 have acquired wording, fifty lack it, and three acquired identities have specifically recorded omissions |
+| English exclusion boundaries | Three commentary-only pages and three Sanskrit-only pages do not count as new English content. Every projected source character is assigned to a nonoverlapping span |
+| Wilson second Aṣṭaka | 384 source objects, 336 nonempty reader pages, 335 supplied body pagination labels checked and eight scan-linked verse transcriptions |
+| Rigveda source collation | All 120 comparisons pass across sixty mantras and both witnesses |
+| Study and evidence | Existing Rigveda, Māṇḍūkya and knowledge-model counts remain unchanged. Independent human philological reviews remain zero |
+| Reader data and live HTTP | Exact canonical record round-trips, work and edition navigation, search, attribution, counts and live read-only API checks pass |
+| Current first-load response bodies | 107,950 bytes for interface, metadata and catalogue, 232,585 bytes including the default reading |
+
+Independent source review caught a material Śatapatha boundary defect: twenty-one section labels in book fourteen introduce wording without finer paragraph labels. The corrected importer assigns them their own source units instead of attaching them to preceding paragraphs. A second implementation then compared all 7,194 labels and their following wording. Malformed labels, repeated labels and the unresolved fused book-one prefix remain explicit.
+
+The historical English review separately checked the three known partial-work cases and every selected Gopālatāpanī excerpt. A focused negative case found that the coverage validator could trust a generated source-ID list that had itself lost a source and its omission warning. The validator now reconstructs those IDs independently from the source register. Repeating that negative case is rejected with “English source inventory differs from the source register”. The generator preserves all three known-gap records and never certifies complete English works.
+
+`node --check web/library/app.js`, Python compilation and `git diff --check` passed. The reader's existing live API gate checks every new source record and exact canonical content. Earlier executed DOM scenarios below retain their original snapshot scope. No new rendered pixel-layout verification, image-to-OCR certification or human philological approval is claimed.
+
+## Earlier Maitrāyaṇī and English-reader gate
 
 The normal build and complete integrity validator passed after the Maitrāyaṇī Sanskrit acquisition, historical English imports, separate English coverage accounting and edition-aware reader changes.
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "directive": "Complete the Vedas and Upanishads thoroughly before expanding into other Hindu literature.",
   "completion_requirements": [
     "Named edition or recension and source extent recorded",
@@ -29,15 +29,15 @@
     {
       "veda": "Yajurveda",
       "catalogued_works": 65,
-      "acquired_works": 57,
-      "structured_works": 12,
-      "structured_passages": 5612,
+      "acquired_works": 59,
+      "structured_works": 13,
+      "structured_passages": 12806,
       "first_pass_passages": 0
     },
     {
       "veda": "Samaveda",
       "catalogued_works": 29,
-      "acquired_works": 17,
+      "acquired_works": 18,
       "structured_works": 6,
       "structured_passages": 7954,
       "first_pass_passages": 0
@@ -83,13 +83,15 @@
     {
       "work_id": "vajasaneyi-samhita-kanva",
       "title": "Vājasaneyi Saṃhitā, Kāṇva",
-      "source_acquired": false,
+      "source_acquired": true,
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
-      "source_view_count": 0,
+      "source_view_count": 369,
       "source_token_study_passages": 0,
-      "source_ids": [],
+      "source_ids": [
+        "ia-kanva-samhita-agadi-1915"
+      ],
       "identity_notes": []
     },
     {
@@ -166,13 +168,15 @@
     {
       "work_id": "samaveda-samhita-ranayaniya",
       "title": "Sāmaveda Saṃhitā, Rāṇāyanīya",
-      "source_acquired": false,
+      "source_acquired": true,
       "structured_passages": 0,
       "first_pass_passages": 0,
       "narrative_passages": 0,
-      "source_view_count": 0,
+      "source_view_count": 164,
       "source_token_study_passages": 0,
-      "source_ids": [],
+      "source_ids": [
+        "ia-benfey-samaveda-ranayaniya-1848"
+      ],
       "identity_notes": []
     },
     {

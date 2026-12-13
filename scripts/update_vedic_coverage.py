@@ -14,6 +14,7 @@ def main():
     data = json.loads(path.read_text())
     register = json.loads((ROOT/'data/source-register.json').read_text())['sources']
     config = json.loads((ROOT/'data/collection-config.json').read_text())
+    data['as_of'] = config['as_of']
     scope = json.loads((ROOT/'data/study-scope.json').read_text())
     catalogue = json.loads((ROOT/'data/text-catalogue.json').read_text())['works']
     existing = {row['work_id']:row for row in data['catalogue_inventory']}
@@ -62,6 +63,12 @@ def main():
             row['extent_warning'] = 'All 53 pages linked by the pinned unaccented community index captured: 40 sthānaka and 13 Aśvamedha vacana sections. Printed edition and completeness remain unverified. Sthānaka 37 retains unresolved annotation markup.'
         if work == 'rigveda-khilani':
             row['extent_warning'] = '604 parent source records, 67 separately preserved ancillary items and a Khila-Khila appendix. All parsed source wording is accounted for. This is not a recovered complete Bāṣkala recension.'
+        if work == 'vajasaneyi-samhita-kanva' and acquired[work]:
+            row['extent_warning'] = 'The 1915 scan jumps from the opening of chapter 39 to the end of chapter 40 verse 14. Source presence is substantial, but this witness is incomplete. Four blank body scan pages are excluded from OCR-content views.'
+        if work == 'samaveda-samhita-ranayaniya' and acquired[work]:
+            row['extent_warning'] = 'The 1848 Benfey Sanskrit body has two repeated printed pages. All copies are preserved. Source views do not certify full collation or acquisition of the songbooks and oral tradition.'
+        if work == 'samaveda-samhita-jaiminiya':
+            row['extent_warning'] = 'Caland 1907 is preserved as an abbreviated concordance and selected-verse reference. It has no primary source views and does not close the full Saṃhitā acquisition gap.'
     inventory = data['catalogue_inventory']
     summary = data['summary']
     summary['vedic_catalogue_identities'] = len(inventory)
@@ -90,9 +97,13 @@ def main():
         '- Kāṭhaka: all 53 linked pages are captured. One source view retains unresolved annotation markup. No accents or printed-edition completeness are certified.',
         '- Khilāni: 604 parent records plus ancillary wording and the appendix are preserved. The raw edition is distinct from the numbered Śākala collection.',
         '- Taittirīya: 2,037 of 2,198 structured records still contain unresolved private-use glyphs.',
+        '- Kāṇva: the acquired 1915 scan has a demonstrated gap across chapters 39–40. Ten named targets with source presence does not mean ten complete texts.',
+        '- Rāṇāyanīya: the 1848 Sanskrit body repeats printed pages 54–55. Both copies remain explicit.',
+        '- Jaiminīya: the acquired 1907 Caland volume abbreviates most verses. It remains a reference source and does not count as full Saṃhitā acquisition.',
+        '- Śatapatha: TextGrid/GRETIL books 1–11 and 13–14 are separate pinned components. Book 12 is absent from that series and any supplementary witness retains its own identity.',
         '- An embedded Upaniṣad or hymn does not acquire the whole Brāhmaṇa or Āraṇyaka that contains it.',
         '- Source records use different units. No sum here is a uniform mantra count.',
-        '', 'See [next witness sources](next-witness-sources.md), [study coverage](study-coverage.md), and the [machine-readable audit](../data/vedic-coverage-gaps.json).','']
+        '', 'See [historical Sanskrit scans](historical-sanskrit-scan-acquisition.md), [Śatapatha sources](satapatha-acquisition.md), [study coverage](study-coverage.md), and the [machine-readable audit](../data/vedic-coverage-gaps.json).','']
     (ROOT/'docs/current-vedic-coverage.md').write_text('\n'.join(lines))
 
 

@@ -2,23 +2,23 @@
 
 Generated from the acquired source register and actual English reader records.
 
-The reader has **4,484 English source records** across **48 work identities**. The records are OCR pages and edition-level sections, not a combined verse total.
+The reader has **4,947 English source records** across **63 work identities**. The records are OCR pages and edition-level sections, not a combined verse total.
 
-English edition files are captured for **43 of the 108 named Upaniṣads**. **65 remain without a captured English edition**. All 13 members of the principal selection have an English source capture. These are acquisition figures, not declarations of translation accuracy or completed study.
+Some published English source text is captured for **58 of the 108 named Upaniṣads**. **50 remain without a captured English edition**. At least **3 captured identities have specifically recorded missing portions**. All 13 members of the principal selection have an English source capture. These are source-presence figures. Complete English works, translation accuracy and completed study are not certified.
 
 ## Saṃhitā witness targets
 
 | Target | Sanskrit primary wording | English edition files | English reader records |
 |---|---:|---:|---:|
-| Ṛgveda Saṃhitā, Śākala | Captured | Captured with qualifications | 1,634 |
+| Ṛgveda Saṃhitā, Śākala | Captured | Captured with qualifications | 1,970 |
 | Vājasaneyi Saṃhitā, Mādhyandina | Captured | Captured with qualifications | 308 |
-| Vājasaneyi Saṃhitā, Kāṇva | Missing | Missing | 0 |
+| Vājasaneyi Saṃhitā, Kāṇva | Captured | Missing | 0 |
 | Taittirīya Saṃhitā | Captured | Captured with qualifications | 637 |
 | Maitrāyaṇī Saṃhitā | Captured | Missing | 0 |
 | Kāṭhaka Saṃhitā | Captured | Missing | 0 |
 | Kapiṣṭhala-Kaṭha Saṃhitā | Missing | Missing | 0 |
 | Sāmaveda Saṃhitā, Kauthuma | Captured | Missing | 0 |
-| Sāmaveda Saṃhitā, Rāṇāyanīya | Missing | Captured with qualifications | 333 |
+| Sāmaveda Saṃhitā, Rāṇāyanīya | Captured | Captured with qualifications | 333 |
 | Sāmaveda Saṃhitā, Jaiminīya | Missing | Missing | 0 |
 | Atharvaveda Saṃhitā, Śaunaka | Captured | Captured with qualifications | 914 |
 | Atharvaveda Saṃhitā, Paippalāda | Captured | Missing | 0 |
@@ -29,68 +29,68 @@ English files do not fill a missing Sanskrit witness. In particular, Griffith id
 
 | Muktikā number | Work | English edition files | English reader pages or sections |
 |---:|---|---|---:|
-| 1 | Īśa Upaniṣad | Captured, OCR unproofread | 4 |
-| 2 | Kena Upaniṣad | Captured, OCR unproofread | 6 |
-| 3 | Kaṭha Upaniṣad | Captured, OCR unproofread | 21 |
-| 4 | Praśna Upaniṣad | Captured, OCR unproofread | 13 |
-| 5 | Muṇḍaka Upaniṣad | Captured, OCR unproofread | 12 |
-| 6 | Māṇḍūkya Upaniṣad | Captured, OCR unproofread | 3 |
-| 7 | Taittirīya Upaniṣad | Captured, OCR unproofread | 19 |
-| 8 | Aitareya Upaniṣad | Captured, OCR unproofread | 8 |
-| 9 | Chāndogya Upaniṣad | Captured, OCR unproofread | 98 |
-| 10 | Bṛhadāraṇyaka Upaniṣad | Captured, OCR unproofread | 104 |
-| 11 | Brahma Upaniṣad | Captured, OCR unproofread | 4 |
-| 12 | Kaivalya Upaniṣad | Captured, OCR unproofread | 3 |
-| 13 | Jābāla Upaniṣad | Not acquired | 0 |
-| 14 | Śvetāśvatara Upaniṣad | Captured, OCR unproofread | 18 |
-| 15 | Haṃsa Upaniṣad | Captured, OCR unproofread | 4 |
+| 1 | Īśa Upaniṣad | Captured, extent not certified | 4 |
+| 2 | Kena Upaniṣad | Captured, extent not certified | 6 |
+| 3 | Kaṭha Upaniṣad | Captured, extent not certified | 21 |
+| 4 | Praśna Upaniṣad | Captured, extent not certified | 13 |
+| 5 | Muṇḍaka Upaniṣad | Captured, extent not certified | 12 |
+| 6 | Māṇḍūkya Upaniṣad | Captured, extent not certified | 3 |
+| 7 | Taittirīya Upaniṣad | Captured, extent not certified | 19 |
+| 8 | Aitareya Upaniṣad | Captured, extent not certified | 8 |
+| 9 | Chāndogya Upaniṣad | Captured, extent not certified | 98 |
+| 10 | Bṛhadāraṇyaka Upaniṣad | Captured, extent not certified | 104 |
+| 11 | Brahma Upaniṣad | Captured, extent not certified | 4 |
+| 12 | Kaivalya Upaniṣad | Captured, extent not certified | 3 |
+| 13 | Jābāla Upaniṣad | Captured, extent not certified | 4 |
+| 14 | Śvetāśvatara Upaniṣad | Captured, extent not certified | 18 |
+| 15 | Haṃsa Upaniṣad | Captured, extent not certified | 4 |
 | 16 | Āruṇeya Upaniṣad | Not acquired | 0 |
-| 17 | Garbha Upaniṣad | Captured, OCR unproofread | 8 |
-| 18 | Nārāyaṇa Upaniṣad | Captured, OCR unproofread | 2 |
+| 17 | Garbha Upaniṣad | Captured, extent not certified | 8 |
+| 18 | Nārāyaṇa Upaniṣad | Captured, extent not certified | 2 |
 | 19 | Paramahaṃsa Upaniṣad | Not acquired | 0 |
-| 20 | Amṛtabindu Upaniṣad | Captured, OCR unproofread | 3 |
-| 21 | Amṛtanāda Upaniṣad | Captured, OCR unproofread | 4 |
-| 22 | Atharvaśiras Upaniṣad | Not acquired | 0 |
-| 23 | Atharvaśikhā Upaniṣad | Not acquired | 0 |
-| 24 | Maitrī Upaniṣad | Captured, OCR unproofread | 47 |
-| 25 | Kauṣītaki Upaniṣad | Captured, OCR unproofread | 33 |
-| 26 | Bṛhajjābāla Upaniṣad | Not acquired | 0 |
+| 20 | Amṛtabindu Upaniṣad | Captured, extent not certified | 3 |
+| 21 | Amṛtanāda Upaniṣad | Captured, extent not certified | 4 |
+| 22 | Atharvaśiras Upaniṣad | Captured, extent not certified | 6 |
+| 23 | Atharvaśikhā Upaniṣad | Captured, extent not certified | 3 |
+| 24 | Maitrī Upaniṣad | Captured, extent not certified | 47 |
+| 25 | Kauṣītaki Upaniṣad | Captured, extent not certified | 33 |
+| 26 | Bṛhajjābāla Upaniṣad | Captured, known missing portions | 17 |
 | 27 | Nṛsiṃhatāpanī Upaniṣad | Not acquired | 0 |
-| 28 | Kālāgnirudra Upaniṣad | Not acquired | 0 |
-| 29 | Maitreyī Upaniṣad | Captured, OCR unproofread | 7 |
-| 30 | Subāla Upaniṣad | Captured, OCR unproofread | 17 |
+| 28 | Kālāgnirudra Upaniṣad | Captured, extent not certified | 2 |
+| 29 | Maitreyī Upaniṣad | Captured, extent not certified | 7 |
+| 30 | Subāla Upaniṣad | Captured, extent not certified | 17 |
 | 31 | Kṣurikā Upaniṣad | Not acquired | 0 |
 | 32 | Mantrikā Upaniṣad | Not acquired | 0 |
-| 33 | Sarvasāra Upaniṣad | Captured, OCR unproofread | 5 |
-| 34 | Nirālamba Upaniṣad | Captured, OCR unproofread | 6 |
+| 33 | Sarvasāra Upaniṣad | Captured, extent not certified | 5 |
+| 34 | Nirālamba Upaniṣad | Captured, extent not certified | 6 |
 | 35 | Śukarahasya Upaniṣad | Not acquired | 0 |
-| 36 | Vajrasūcikā Upaniṣad | Captured, OCR unproofread | 3 |
-| 37 | Tejobindu Upaniṣad | Captured, OCR unproofread | 28 |
-| 38 | Nādabindu Upaniṣad | Captured, OCR unproofread | 6 |
-| 39 | Dhyānabindu Upaniṣad | Captured, OCR unproofread | 10 |
+| 36 | Vajrasūcikā Upaniṣad | Captured, extent not certified | 3 |
+| 37 | Tejobindu Upaniṣad | Captured, extent not certified | 28 |
+| 38 | Nādabindu Upaniṣad | Captured, extent not certified | 6 |
+| 39 | Dhyānabindu Upaniṣad | Captured, extent not certified | 10 |
 | 40 | Brahmavidyā Upaniṣad | Not acquired | 0 |
-| 41 | Yogatattva Upaniṣad | Captured, OCR unproofread | 10 |
-| 42 | Ātmabodha Upaniṣad | Captured, OCR unproofread | 4 |
-| 43 | Nāradaparivrājaka Upaniṣad | Captured, OCR unproofread | 39 |
+| 41 | Yogatattva Upaniṣad | Captured, extent not certified | 10 |
+| 42 | Ātmabodha Upaniṣad | Captured, extent not certified | 4 |
+| 43 | Nāradaparivrājaka Upaniṣad | Captured, extent not certified | 39 |
 | 44 | Triśikhi-brāhmaṇa Upaniṣad | Not acquired | 0 |
 | 45 | Sītā Upaniṣad | Not acquired | 0 |
-| 46 | Yogacūḍāmaṇi Upaniṣad | Not acquired | 0 |
+| 46 | Yogacūḍāmaṇi Upaniṣad | Captured, extent not certified | 6 |
 | 47 | Nirvāṇa Upaniṣad | Not acquired | 0 |
-| 48 | Maṇḍala-brāhmaṇa Upaniṣad | Captured, OCR unproofread | 11 |
-| 49 | Dakṣiṇāmūrti Upaniṣad | Not acquired | 0 |
-| 50 | Śarabha Upaniṣad | Not acquired | 0 |
-| 51 | Skanda Upaniṣad | Captured, OCR unproofread | 2 |
+| 48 | Maṇḍala-brāhmaṇa Upaniṣad | Captured, extent not certified | 11 |
+| 49 | Dakṣiṇāmūrti Upaniṣad | Captured, known missing portions | 9 |
+| 50 | Śarabha Upaniṣad | Captured, extent not certified | 4 |
+| 51 | Skanda Upaniṣad | Captured, extent not certified | 2 |
 | 52 | Tripādvibhūti-mahānārāyaṇa Upaniṣad | Not acquired | 0 |
 | 53 | Advayatāraka Upaniṣad | Not acquired | 0 |
 | 54 | Rāmarahasya Upaniṣad | Not acquired | 0 |
 | 55 | Rāmatāpanī Upaniṣad | Not acquired | 0 |
-| 56 | Vāsudeva Upaniṣad | Not acquired | 0 |
+| 56 | Vāsudeva Upaniṣad | Captured, extent not certified | 4 |
 | 57 | Mudgala Upaniṣad | Not acquired | 0 |
-| 58 | Śāṇḍilya Upaniṣad | Captured, OCR unproofread | 19 |
-| 59 | Paiṅgala Upaniṣad | Captured, OCR unproofread | 12 |
-| 60 | Bhikṣuka Upaniṣad | Captured, OCR unproofread | 2 |
+| 58 | Śāṇḍilya Upaniṣad | Captured, extent not certified | 19 |
+| 59 | Paiṅgala Upaniṣad | Captured, extent not certified | 12 |
+| 60 | Bhikṣuka Upaniṣad | Captured, extent not certified | 2 |
 | 61 | Mahat Upaniṣad | Not acquired | 0 |
-| 62 | Śārīraka Upaniṣad | Captured, OCR unproofread | 3 |
+| 62 | Śārīraka Upaniṣad | Captured, extent not certified | 3 |
 | 63 | Yogaśikhā Upaniṣad | Not acquired | 0 |
 | 64 | Turīyātītāvadhūta Upaniṣad | Not acquired | 0 |
 | 65 | Saṃnyāsa Upaniṣad | Not acquired | 0 |
@@ -101,7 +101,7 @@ English files do not fill a missing Sanskrit witness. In particular, Griffith id
 | 70 | Annapūrṇā Upaniṣad | Not acquired | 0 |
 | 71 | Sūrya Upaniṣad | Not acquired | 0 |
 | 72 | Akṣi Upaniṣad | Not acquired | 0 |
-| 73 | Adhyātma Upaniṣad | Captured, OCR unproofread | 6 |
+| 73 | Adhyātma Upaniṣad | Captured, extent not certified | 6 |
 | 74 | Kuṇḍikā Upaniṣad | Not acquired | 0 |
 | 75 | Sāvitrī Upaniṣad | Not acquired | 0 |
 | 76 | Ātmā Upaniṣad | Not acquired | 0 |
@@ -113,30 +113,38 @@ English files do not fill a missing Sanskrit witness. In particular, Griffith id
 | 82 | Tripurā Upaniṣad | Not acquired | 0 |
 | 83 | Kaṭharudra Upaniṣad | Not acquired | 0 |
 | 84 | Bhāvanā Upaniṣad | Not acquired | 0 |
-| 85 | Rudrahṛdaya Upaniṣad | Not acquired | 0 |
-| 86 | Yogakuṇḍalinī Upaniṣad | Captured, OCR unproofread | 13 |
-| 87 | Bhasmajābāla Upaniṣad | Not acquired | 0 |
-| 88 | Rudrākṣajābāla Upaniṣad | Not acquired | 0 |
+| 85 | Rudrahṛdaya Upaniṣad | Captured, extent not certified | 4 |
+| 86 | Yogakuṇḍalinī Upaniṣad | Captured, extent not certified | 13 |
+| 87 | Bhasmajābāla Upaniṣad | Captured, extent not certified | 12 |
+| 88 | Rudrākṣajābāla Upaniṣad | Captured, extent not certified | 6 |
 | 89 | Gaṇapati Upaniṣad | Not acquired | 0 |
 | 90 | Darśana Upaniṣad | Not acquired | 0 |
-| 91 | Tārasāra Upaniṣad | Captured, OCR unproofread | 4 |
+| 91 | Tārasāra Upaniṣad | Captured, extent not certified | 4 |
 | 92 | Mahāvākya Upaniṣad | Not acquired | 0 |
-| 93 | Pañcabrahma Upaniṣad | Not acquired | 0 |
+| 93 | Pañcabrahma Upaniṣad | Captured, extent not certified | 4 |
 | 94 | Prāṇāgnihotra Upaniṣad | Not acquired | 0 |
-| 95 | Gopālatāpanī Upaniṣad | Not acquired | 0 |
+| 95 | Gopālatāpanī Upaniṣad | Captured, known missing portions | 43 |
 | 96 | Kṛṣṇa Upaniṣad | Not acquired | 0 |
 | 97 | Yājñavalkya Upaniṣad | Not acquired | 0 |
-| 98 | Varāha Upaniṣad | Captured, OCR unproofread | 23 |
+| 98 | Varāha Upaniṣad | Captured, extent not certified | 23 |
 | 99 | Śāṭyāyanī Upaniṣad | Not acquired | 0 |
 | 100 | Hayagrīva Upaniṣad | Not acquired | 0 |
 | 101 | Dattātreya Upaniṣad | Not acquired | 0 |
 | 102 | Gāruḍa Upaniṣad | Not acquired | 0 |
-| 103 | Kalisantaraṇa Upaniṣad | Captured, OCR unproofread | 2 |
-| 104 | Jābāli Upaniṣad | Not acquired | 0 |
+| 103 | Kalisantaraṇa Upaniṣad | Captured, extent not certified | 2 |
+| 104 | Jābāli Upaniṣad | Captured, extent not certified | 3 |
 | 105 | Saubhāgyalakṣmī Upaniṣad | Not acquired | 0 |
 | 106 | Sarasvatīrahasya Upaniṣad | Not acquired | 0 |
 | 107 | Bahvṛca Upaniṣad | Not acquired | 0 |
-| 108 | Muktikā Upaniṣad | Captured, OCR unproofread | 12 |
+| 108 | Muktikā Upaniṣad | Captured, extent not certified | 12 |
+
+## Specifically recorded English gaps
+
+- **Bṛhajjābāla Upaniṣad** (ia-sastri-deepika-1911-1912): Printed pages 520–521 of volume XII are absent. The volume XIII continuation starts at Brahmana IV and does not supply them.
+- **Bṛhajjābāla Upaniṣad** (ia-sastri-deepika-1912-1913): Printed pages 520–521 of volume XII are absent. The volume XIII continuation starts at Brahmana IV and does not supply them.
+- **Dakṣiṇāmūrti Upaniṣad** (ia-mahadeva-daksinamurti-1920): The 1920 translation deliberately withholds five mantras, explicitly described on printed page 217.
+- **Gopālatāpanī Upaniṣad** (ia-sastri-gopalatapani-1899-jan): The January and February 1899 installments contain Pūrva only. Uttara is not included.
+- **Gopālatāpanī Upaniṣad** (ia-sastri-gopalatapani-1899-feb): The January and February 1899 installments contain Pūrva only. Uttara is not included.
 
 ## Captured editions
 
@@ -281,6 +289,81 @@ English files do not fill a missing Sanskrit witness. In particular, Griffith id
 - Body starts OBJECT 19 at RV 1.1, and ends OBJECT 658 at RV 6.75. The 640 body OBJECTs contain 638 distinct printed pages from an intended 648-page body. Do not count the image-page total as continuous coverage.
 - Source images were not inspected for every page. Gap finding uses printed pagination plus discontinuous translation and duplicate text in independently parsed WORD-based page text. No page was fabricated, renumbered, deduplicated, or silently restored.
 - Index and appendix text should remain accessible from the raw dump even if this witness is not promoted to the reader.
+
+### Wilson, Rigveda, second Aṣṭaka, RV 1.122–3.6 (1854), original-edition OCR
+
+[Source](https://archive.org/details/rigvedasanhitc02wils). Reader records: 336.
+
+- Uncorrected historical OCR. Page words, footnotes, spelling and Sanskrit transliteration remain as acquired.
+- This page preserves Wilson’s translation and commentary together. Neither is the Sanskrit primary wording.
+- The volume covers the second Aṣṭaka, corresponding to RV 1.122–3.6. This is not a complete Rigveda translation.
+- Main text has 336 nonempty OCR pages. Extent and metadata agreement do not certify every scan word or every Sanskrit-English equivalence.
+- Wilson interprets the text through Sāyaṇa. His explanatory additions and inherited readings remain his translation choices, not project conclusions.
+- The captured title image at leaf 5 reads H. H. Wilson, second Ashtaka, Wm. H. Allen and Co., London, 1854. Series-level Archive metadata gives 1854–1888 and Trübner, which is not the publisher/date of this volume.
+- OBJECT 34 starts printed page 1 at hymn CXXII (RV 1.122). OBJECT 369 ends printed page 336 at RV 3.6.11 with END OF THE SECOND ASHTAKA. The following objects are indexes and library matter.
+- All 335 supplied numeric scan page labels for the translation-body objects match the declared 1–336 sequence. Printed page 1 is inferred from its opening position and the following labelled page 2.
+- The scan metadata lists 394 leaves, of which ten are excluded from access derivatives: six marked Delete (0, 42, 43, 52, 53, 389) and four colour/white calibration cards (390–393). The remaining 384 leaves exactly match the OCR OBJECT usemaps. Interior omitted leaves 42, 43, 52 and 53 do not imply four missing printed pages. No text was fabricated for excluded leaves.
+- Printed pages 17–19 and 174–175 were visually compared with captured page images. RV 1.126.6–7 is English on page 18, and all six verses of RV 1.179 are English on pages 174–175. Eight selected scan transcriptions are kept in a separate evidence ledger, without changing the raw OCR or completed-study counts.
+- All 384 OCR OBJECTs are accounted for. The 34 front-matter objects include title, introduction and errata. The 14 trailing objects include hymn/name indexes and library matter.
+
+### The Light of Truth or Siddhanta Dipika and Agamic Review, volume XII (July 1911–June 1912) · R. A. Sastry
+
+[Source](https://archive.org/details/SiddhantaDeepikaVolume12). Reader records: 49.
+
+- Uncorrected historical OCR. Diacritics, numerals, spelling and non-Latin scripts can be corrupt. Exact acquired XML and text dumps are retained.
+- These are source-page excerpts, not Sanskrit verse alignments or newly written translations. Related material remains in exact dumps. Per-section notes identify layers retained within an excerpt or separated by explicit boundaries.
+- An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation.
+- Only the specified Upanishad article spans are reader translation records. All other pages remain preserved and inventoried as unselected source material.
+- INCOMPLETE SOURCE: printed pages 520–521 are missing between OCR OBJECTs 529 and 530. The text breaks mid-sentence. Do not represent the combined volume XII–XIII excerpts as a complete Bṛhajjābāla translation.
+
+### The Light of Truth or Siddhanta Dipika and Agamic Review, volume XIII (selected July–September 1912 installments) · R. A. Sastry
+
+[Source](https://archive.org/details/SiddhantaDeepikaVolume13). Reader records: 20.
+
+- Uncorrected historical OCR. Diacritics, numerals, spelling and non-Latin scripts can be corrupt. Exact acquired XML and text dumps are retained.
+- These are source-page excerpts, not Sanskrit verse alignments or newly written translations. Related material remains in exact dumps. Per-section notes identify layers retained within an excerpt or separated by explicit boundaries.
+- An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation.
+- Only the specified Upanishad article spans are reader translation records. All other pages remain preserved and inventoried as unselected source material.
+- PARTIAL COMBINED WITNESS: this continuation does not replace the missing printed pages 520–521 in volume XII.
+
+### The Vedanta Doctrine of Sri Sankaracharya, second edition, Dakshinamurti-Upanishad appendix · A. Mahadeva Sastri
+
+[Source](https://archive.org/details/in.ernet.dli.2015.92950). Reader records: 9.
+
+- Uncorrected historical OCR. Diacritics, numerals, spelling and non-Latin scripts can be corrupt. Exact acquired XML and text dumps are retained.
+- These are source-page excerpts, not Sanskrit verse alignments or newly written translations. Related material remains in exact dumps. Per-section notes identify layers retained within an excerpt or separated by explicit boundaries.
+- An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation.
+- Only the specified Upanishad article spans are reader translation records. All other pages remain preserved and inventoried as unselected source material.
+- TRANSLATOR OMISSION: printed page 217 explicitly withholds five mantras of 24, 9, 18, 12 and 32 syllables. This edition is not a complete English rendering of all the Sanskrit wording.
+
+### The Theosophist, volume XII, no. 10, July 1891 · Two members of Kumbakonam T. S.
+
+[Source](https://archive.org/details/IAPSOP-theosophist_v12_n10_july_1891). Reader records: 6.
+
+- Uncorrected historical OCR. Diacritics, numerals, spelling and non-Latin scripts can be corrupt. Exact acquired XML and text dumps are retained.
+- These are source-page excerpts, not Sanskrit verse alignments or newly written translations. Related material remains in exact dumps. Per-section notes identify layers retained within an excerpt or separated by explicit boundaries.
+- An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation.
+- Only the specified Upanishad article spans are reader translation records. All other pages remain preserved and inventoried as unselected source material.
+
+### The Theosophist, volume XX, no. 4, January 1899 · R. Ananthakrishna Sastri
+
+[Source](https://archive.org/details/IAPSOP-theosophist_v20_n04_january_1899). Reader records: 15.
+
+- Uncorrected historical OCR. Diacritics, numerals, spelling and non-Latin scripts can be corrupt. Exact acquired XML and text dumps are retained.
+- These are source-page excerpts, not Sanskrit verse alignments or newly written translations. Related material remains in exact dumps. Per-section notes identify layers retained within an excerpt or separated by explicit boundaries.
+- An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation.
+- Only the specified Upanishad article spans are reader translation records. All other pages remain preserved and inventoried as unselected source material.
+- PARTIAL WORK: these January and February 1899 installments end explicitly at the Pūrva Gopālatāpanī. They do not contain the Uttara text.
+
+### The Theosophist, volume XX, no. 5, February 1899 · R. Ananthakrishna Sastri
+
+[Source](https://archive.org/details/IAPSOP-theosophist_v20_n05_february_1899). Reader records: 28.
+
+- Uncorrected historical OCR. Diacritics, numerals, spelling and non-Latin scripts can be corrupt. Exact acquired XML and text dumps are retained.
+- These are source-page excerpts, not Sanskrit verse alignments or newly written translations. Related material remains in exact dumps. Per-section notes identify layers retained within an excerpt or separated by explicit boundaries.
+- An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation.
+- Only the specified Upanishad article spans are reader translation records. All other pages remain preserved and inventoried as unselected source material.
+- PARTIAL WORK: these January and February 1899 installments end explicitly at the Pūrva Gopālatāpanī. They do not contain the Uttara text.
 
 ## What remains
 

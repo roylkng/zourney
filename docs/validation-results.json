@@ -1,7 +1,7 @@
 {
-  "vendored_files_verified": 162,
+  "vendored_files_verified": 300,
   "catalogue_records": 159,
-  "normalized_passages": 45969,
+  "normalized_passages": 53163,
   "rigveda": {
     "books": 10,
     "hymns": 1028,
@@ -121,14 +121,59 @@
     "plain_source_views": 1,
     "reading_records_added": 0
   },
+  "satapatha_witnesses": {
+    "book_components": 13,
+    "missing_books": [
+      12
+    ],
+    "source_units": 7194,
+    "body_characters_reconstructed": 1622693,
+    "malformed_labels_retained": 20,
+    "unbracketed_labels_retained": 64,
+    "inline_numeric_anomalies_retained": 1,
+    "reading_records_added": 0,
+    "independent_reviews_added": 0
+  },
+  "satapatha_wikisource_book12": {
+    "source_pages": 29,
+    "chapter_indexes": 9,
+    "primary_poem_blocks": 30,
+    "audited_source_characters": 102131,
+    "source_numbering_labels": 458,
+    "excluded_reference_notes": 2,
+    "excluded_image_links": 7,
+    "excluded_trailing_commentaries": 2,
+    "captured_history_revisions": 173,
+    "structured_passages_added": 0,
+    "reading_records_added": 0
+  },
+  "historical_sanskrit_scans": {
+    "source_witnesses": 3,
+    "exact_source_files": 15,
+    "accounted_ocr_objects": 1196,
+    "source_views": 533,
+    "structured_passages_added": 0,
+    "reading_records_added": 0
+  },
   "english_translation_witnesses": {
-    "translation_records": 4484,
-    "translation_works": 48,
-    "ocr_translation_pages_reconstructed": 3457,
-    "ocr_source_pages_accounted_for": 4227,
+    "translation_records": 4947,
+    "translation_works": 63,
+    "ocr_translation_pages_reconstructed": 3793,
+    "ocr_source_pages_accounted_for": 4611,
     "empty_body_pages_excluded_from_content": 12,
-    "muktika_english_captures": 43,
+    "muktika_english_captures": 58,
     "sanskrit_or_study_counts_increased_by_translation": false
+  },
+  "historical_upanishad_english": {
+    "sources": 6,
+    "translation_excerpts": 127,
+    "translation_pages": 99,
+    "source_pages": 1664,
+    "work_identities": 15,
+    "known_partial_work_identities": 3,
+    "commentary_only_pages_excluded": 3,
+    "non_english_only_pages_excluded": 3,
+    "all_source_pages_and_projected_characters_accounted_for": true
   },
   "english_rigveda_witness": {
     "rigveda_english_captured_hymn_pages": 1028,
@@ -138,6 +183,14 @@
     "rigveda_english_notice_only_pages": 1,
     "rigveda_english_known_mixed_latin_hymns": 1,
     "rigveda_english_complete_coverage": false
+  },
+  "wilson_rigveda_supplements": {
+    "source_id": "ia-wilson-rigveda-1854-v2",
+    "source_objects": 384,
+    "nonempty_translation_pages": 336,
+    "metadata_pagination_labels_checked": 335,
+    "scan_evidence_linked_verse_transcriptions": 8,
+    "source_or_study_counts_added_by_supplement_ledger": 0
   },
   "source_token_ledgers": {
     "mandukya-source-word-ledger": {
@@ -186,7 +239,7 @@
   "source_padapatha_units": 579,
   "independent_reviews": 0,
   "library_store": {
-    "database": "/workspace/scratch/43d76aadbd94/zourney/build/library.sqlite3",
+    "database": "/workspace/scratch/b5751a694eaa/zourney/build/library.sqlite3",
     "checks": [
       "Static DOM IDs, JavaScript ID references, form labels, local assets and text-node rendering checks passed",
       "Every canonical work, source, passage, source view, translation, study, assertion and relation round-trips exactly, with canonical file/line provenance",
@@ -195,12 +248,12 @@
     ],
     "counts": {
       "works": 159,
-      "sources": 165,
-      "structured_passages": 45969,
-      "structured_works": 36,
-      "source_views": 142,
-      "translation_records": 4484,
-      "translation_works": 48,
+      "sources": 189,
+      "structured_passages": 53163,
+      "structured_works": 37,
+      "source_views": 704,
+      "translation_records": 4947,
+      "translation_works": 63,
       "word_studies": 60,
       "narrative_studies": 12,
       "source_token_studies": 12,
@@ -216,8 +269,8 @@
       "assertion_relations": 6
     },
     "fts5": true,
-    "initial_static_and_catalogue_bytes": 107887,
-    "initial_with_default_reading_bytes": 222420,
+    "initial_static_and_catalogue_bytes": 107950,
+    "initial_with_default_reading_bytes": 232585,
     "status": "passed"
   },
   "knowledge": {

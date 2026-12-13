@@ -1,6 +1,6 @@
 # Vedas and Upaniṣads: coverage register
 
-As of 2026-12-13. Generated from the named scope and actual source records.
+As of 2026-12-14. Generated from the named scope and actual source records.
 
 The current priority is thorough Vedic and Upaniṣadic study before expanding into later Hindu literature. Source capture, structured passages, narrative interpretation and exhaustive word analysis are separate milestones.
 
@@ -10,13 +10,13 @@ The current priority is thorough Vedic and Upaniṣadic study before expanding i
 |---|---:|---:|---:|---:|
 | Ṛgveda Saṃhitā, Śākala | Yes | 10,552 | 0 | 60 |
 | Vājasaneyi Saṃhitā, Mādhyandina | Yes | 1,975 | 0 | 0 |
-| Vājasaneyi Saṃhitā, Kāṇva | No | 0 | 0 | 0 |
+| Vājasaneyi Saṃhitā, Kāṇva | Yes | 0 | 369 | 0 |
 | Taittirīya Saṃhitā | Yes | 2,198 | 0 | 0 |
 | Maitrāyaṇī Saṃhitā | Yes | 653 | 1 | 0 |
 | Kāṭhaka Saṃhitā | Yes | 0 | 53 | 0 |
 | Kapiṣṭhala-Kaṭha Saṃhitā | No | 0 | 0 | 0 |
 | Sāmaveda Saṃhitā, Kauthuma | Yes | 3,715 | 0 | 0 |
-| Sāmaveda Saṃhitā, Rāṇāyanīya | No | 0 | 0 | 0 |
+| Sāmaveda Saṃhitā, Rāṇāyanīya | Yes | 0 | 164 | 0 |
 | Sāmaveda Saṃhitā, Jaiminīya | No | 0 | 0 | 0 |
 | Atharvaveda Saṃhitā, Śaunaka | Yes | 773 | 0 | 0 |
 | Atharvaveda Saṃhitā, Paippalāda | Yes | 7,828 | 0 | 0 |

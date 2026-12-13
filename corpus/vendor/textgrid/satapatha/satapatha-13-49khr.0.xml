@@ -1,0 +1,3650 @@
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="veda_sb_13">
+  <teiHeader xml:lang="en">
+  <fileDesc>
+  <titleStmt>
+	<title>Śatapatha-Brāhmaṇa, Mādhyaṃdina, 13</title>
+	<author/>
+	<respStmt>
+	 <resp>data entry</resp>
+	 <name>H.S. Ananthanarayana</name>
+	 <name>W. P. Lehman</name>
+	</respStmt>
+	<respStmt>
+	 <resp>initial normalization and conversion to legacy GRETIL formats</resp>
+	  <name xml:id="RG" ref="gnd:1254542736">Reinhold Grünendahl</name>
+	</respStmt>
+	<respStmt>
+	 <resp>normalization and conversion to TEI-conformant markup</resp>
+	  <name xml:id="MM" ref="gnd:133215709">Maximilian Mehner</name>
+	</respStmt>
+    <respStmt><resp>Update in TEI encoding</resp><name xml:id="JCT" ref="gnd:1243174773">José Calvo Tello</name></respStmt>
+    <respStmt><resp>Metadata curation</resp><name xml:id="DH" ref="gnd:1348968648">David Herting</name></respStmt>
+  </titleStmt>
+
+  <publicationStmt>
+	<publisher>Göttingen Register of Electronic Texts in Indian Languages (GRETIL), SUB Göttingen</publisher>
+	<availability>
+	 <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.</licence>
+	</availability>
+	<date when-iso="2025-05-07"/>
+  </publicationStmt>
+
+  <notesStmt>
+	<note>This file has been created by mass conversion of GRETIL's Sanskrit corpus from <ref target="http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/2_bra/satapath/sb_13_u.htm"/>. Due to the heterogeneity of the sources the header markup might be suboptimal. For the sake of transparency the header of the legacy file is documented in the <gi>note</gi> element below:</note>
+	<note type="legacyheader"><lb/><lb/>
+
+SATAPATHA-BRAHMANA 13<lb/>
+<lb/>
+Data input by H.S. Ananthanarayana and W. P. Lehman.<lb/>
+<lb/>
+Bracketted numbering added mechanically.<lb/>
+<lb/>
+<lb/>
+<lb/>
+<lb/>
+<lb/>
+
+	</note>
+  </notesStmt>
+
+  <sourceDesc>
+	<bibl/>
+  </sourceDesc>
+  </fileDesc>
+
+  <encodingDesc>
+  <projectDesc>
+	<p>The Göttingen Register of Electronic Texts in Indian Languages (GRETIL) is a resource platform providing standardized machine-readable texts in Indian languages that have been contributed by various individuals and institutions.</p>
+  </projectDesc>
+
+  <editorialDecl>
+	<correction>
+	 <p>Apparent errors have been silently corrected.</p>
+	</correction>
+
+	<normalization>
+	 <p>GRETIL normalizes all texts contributed consistently for each language.
+	 Sanskrit texts are normalized in accordance with the scheme of the International Alphabet of Sanskrit Transliteration (IAST) in order to facilitate word search across its corpus without additional transformations.</p>
+
+	 <p>All characters that were fully equivalent to an IAST-conformant character in the text file contributed have been made to conform to the character list below.
+	 Non-conformant characters with additional information including accents, capitalization, and whitespace have been preserved as <gi>orig</gi> elements inside <gi>choice</gi> elements with their IAST-conformant equivalent in <gi>reg</gi> elements for the creation of a plain text.
+	 These additional informations will be available only in those transformations of this file that display the original information.</p>
+
+	 
+  <p><table>
+<row><cell>description:</cell><cell>multibyte sequence:</cell></row>
+<row><cell>long a</cell><cell>  ā   </cell></row>
+<row><cell>long A</cell><cell>  Ā   </cell></row>
+<row><cell>long i</cell><cell>  ī   </cell></row>
+<row><cell>long I</cell><cell>  Ī   </cell></row>
+<row><cell>long u</cell><cell>  ū   </cell></row>
+<row><cell>long U</cell><cell>  Ū   </cell></row>
+<row><cell>vocalic r</cell><cell>  ṛ  </cell></row>
+<row><cell>vocalic R</cell><cell>  Ṛ  </cell></row>
+<row><cell>long vocalic r</cell><cell>  ṝ  </cell></row>
+<row><cell>vocalic l</cell><cell>  ḷ  </cell></row>
+<row><cell>vocalic L</cell><cell>  Ḷ  </cell></row>
+<row><cell>long vocalic l</cell><cell>  ḹ  </cell></row>
+<row><cell>velar n</cell><cell>  ṅ  </cell></row>
+<row><cell>velar N</cell><cell>  Ṅ  </cell></row>
+<row><cell>palatal n</cell><cell>  ñ   </cell></row>
+<row><cell>palatal N</cell><cell>  Ñ   </cell></row>
+<row><cell>retroflex t</cell><cell>  ṭ  </cell></row>
+<row><cell>retroflex T</cell><cell>  Ṭ  </cell></row>
+<row><cell>retroflex d</cell><cell>  ḍ  </cell></row>
+<row><cell>retroflex D</cell><cell>  Ḍ  </cell></row>
+<row><cell>retroflex n</cell><cell>  ṇ  </cell></row>
+<row><cell>retroflex N</cell><cell>  Ṇ  </cell></row>
+<row><cell>palatal s</cell><cell>  ś   </cell></row>
+<row><cell>palatal S</cell><cell>  Ś   </cell></row>
+<row><cell>retroflex s</cell><cell>  ṣ  </cell></row>
+<row><cell>retroflex S</cell><cell>  Ṣ  </cell></row>
+<row><cell>anusvara</cell><cell>  ṃ  </cell></row>
+<row><cell>visarga</cell><cell>  ḥ  </cell></row>
+<row><cell>long e</cell><cell>  ē   </cell></row>
+<row><cell>long o</cell><cell>  ō   </cell></row>
+<row><cell>l underbar</cell><cell>  ḻ  </cell></row>
+<row><cell>r underbar</cell><cell>  ṟ  </cell></row>
+<row><cell>n underbar</cell><cell>  ṉ  </cell></row>
+<row><cell>k underbar</cell><cell>  ḵ  </cell></row>
+<row><cell>t underbar</cell><cell>  ṯ  </cell></row>
+</table></p>
+
+<p>Text specific remark: NOTE: The original encoding of this e-text emulates Nagari script. Therefore word boundaries are not always spaced.</p>
+
+		</normalization>
+
+  <quotation marks="some">
+	<p>If indicated unambiguously in the text file contributed quotation marks have been replaced with the <gi>q</gi> element and, in case a reference was provided, have been nested inside a <gi>cit</gi> with the respective reference provided in a <gi>ref</gi> element after the quote.</p>
+  </quotation>
+
+  <segmentation>
+	<p>Unnumbered <gi>div</gi> elements are used to structure the text, using the <att>type</att> and <att>n</att> attributes in accordance with the <gi>refsDecl</gi>.</p>
+  </segmentation>
+
+  <interpretation>
+	<p>Interpretive markup which is visible only in analytic transformations of this file consists of:
+	<list>
+	 <item>Highlighting in <gi>hi</gi> elements,</item>
+	 <item>Corruptions in <gi>sic</gi> elements,</item>
+	 <item>Remarks in <gi>note</gi> elements with the @resp attribute identifying the agency.</item>
+	</list></p>
+  </interpretation>
+  </editorialDecl>
+
+  <refsDecl>
+  <p>A reference is given in the <att>xml:id</att> attributes consisting of
+  <list>
+	<item>a pragmatic abbreviation of the <label>title</label>: Bhairavastava = AgBhaist,</item>
+	<item>the number of the <label/> in arabic numerals,</item>
+	<item>the number of the <label>verse</label> in arabic numerals.</item>
+  </list>
+  </p>
+  </refsDecl>
+  </encodingDesc>
+
+  <profileDesc>
+  <langUsage>
+  <language ident="san">Sanskrit</language>
+  </langUsage>
+
+  <textClass>
+  <keywords scheme="http://gretil.sub.uni-goettingen.de/">
+	<term type="categories"/>
+  <term type="collection">veda</term></keywords>
+  <keywords scheme="http://textgrid.info/namespaces/metadata/core/2010#genre"><term>other</term></keywords><keywords scheme="http://uri.gbv.de/terminology/bk/"><term key="18.67" ref="http://uri.gbv.de/terminology/bk/18.67">Sanskrit: Language and literature </term><term key="11.91" ref="http://uri.gbv.de/terminology/bk/11.91">Vedism. Brahmanism</term></keywords><keywords scheme="https://d-nb.info/gnd/"><term ref="https://d-nb.info/gnd/4225616-1">Brāhmaṇa</term><term ref="http://d-nb.info/gnd/4062426-2">Veda</term><term ref="http://d-nb.info/gnd/4051642-8">Sanskrit</term></keywords></textClass>
+  </profileDesc>
+
+  <revisionDesc>
+  <listChange>
+  <change when-iso="2025-02-07" who="#JCT">TEI encoding by mass conversion</change>
+  <change when-iso="2025-02-27" who="#DH">metadata structuring</change>
+  <change when-iso="2025-05-07" who="#JCT">Added several metadata fields.</change></listChange>
+  </revisionDesc>
+
+</teiHeader>
+
+<text>
+<body>
+<div>
+<head>13.1.1.[1]</head>
+
+<ab>brahmaudanam pacati  reta eva taddhatte yadājyamuciṣyate tena</ab>
+<ab>raśanāmabhyajyādatte tejo vā ājyam prājāpatyo'śvaḥ prajāpatimeva tejasā</ab>
+<ab>samardhayatyapūto vā eṣo'medhyo yadaśvaḥ </ab>
+
+
+
+<ab>13.1.1.[2]</ab>
+
+<ab>darbhamayī raśanā bhavati  pavitraṃ vai darbhāḥ punātyevainam pūtamevainam</ab>
+<ab>medhyamālabhate</ab>
+
+
+
+<ab>13.1.1.[3]</ab>
+
+<ab>aśvasya vā ālabdhasya  reta udakrāmattatsuvarṇaṃ hiraṇyamabhavadyatsuvarṇaṃ</ab>
+<ab>hiraṇyaṃ dadātyaśvameva retasā samardhayati </ab>
+
+
+
+<ab>13.1.1.[4]</ab>
+
+<ab>prajāpatiryajñamasṛjata  tasya mahimāpākrāmatsa mahartvijaḥ prāviśattam</ab>
+<ab>mahartvigbhiranvaicattam mahartvigbhiranvavindadyanmahartvijo brahmaudanam</ab>
+<ab>prāśnanti mahimānameva tadyajñasya yajamāno'varunddhe brahmaudane suvarṇaṃ</ab>
+<ab>hiraṇyaṃ dadāti reto vā odano reto hiraṇyaṃ retasaivāsmiṃstadreto dadhāti śatamānam</ab>
+<ab>bhavati śatāyurvai puruṣaḥ śatendriya āyurevendriyaṃ vīryamātmandhatte</ab>
+<ab>catuṣṭayīrapo vasatīvarīrmadhyamāyāhne gṛhṇāti tā digbhyaḥ samāhṛtā bhavanti</ab>
+<ab>dikṣu vā annamannamāpo'nnenaivāsmā annamavarunddhe </ab>
+
+
+
+<ab>13.1.2.[1]</ab>
+
+<ab>vyṛddhamu vā etadyajñasya  yadayajuṣkeṇa kriyata</ab>
+<ab>imāmagṛbhṇanraśanāmṛtasyetyaśvābhidhānīmādatte yajuṣkṛtyai yajñasya samṛddhyai</ab>
+<ab>dvādaśāratnirbhavati dvādaśa māsāḥ saṃvatsaraḥ saṃvatsarameva yajñamāpnoti </ab>
+
+
+
+<ab>13.1.2.[2]</ab>
+
+<ab>tadāhuḥ  dvādaśāratnī raśanā kāryā3 trayodaśāratnī3rityṛṣabho vā eṣa ṛtūnāṃ</ab>
+<ab>yatsaṃvatsarastasya trayodaśo māso viṣṭapamṛṣabha eṣa yajñānāṃ yadaśvamedho</ab>
+<ab>yathā vā ṛṣabhasya viṣṭapamevametasya viṣṭapaṃ trayodaśamaratniṃ</ab>
+<ab>raśanāyāmupādadhyāttadyatha ṛṣabhasya viṣṭapaṃ saṃstriyate tādṛktat </ab>
+
+
+
+<ab>13.1.2.[3]</ab>
+
+<ab>abhidhā asīti  tasmādaśvamedhayājī sarvā diśo'bhijayati bhuvanamasīti bhuvanaṃ</ab>
+<ab>tajjayati yantāsi dharteti yantāramevainaṃ dhartāraṃ karoti sa tvamagniṃ</ab>
+<ab>vaiśvānaramityagnimevainaṃ vaiśvānaraṃ gamayati saprathasaṃ gaceti</ab>
+<ab>prajayaivainam paśubhiḥ prathayati svāhākṛta iti vaṣaṭkāra evāsyaiṣa svagā tvā</ab>
+<ab>devebhya iti devebhya evainaṃ svagā karoti prajāpataya iti prājāpatyo'śvaḥ</ab>
+<ab>svayaivainaṃ devatayā samardhayati </ab>
+
+
+
+<ab>13.1.2.[4]</ab>
+
+<ab>īśvaro vā eṣaḥ  ārtimārtoryo brahmaṇe devebhyo'pratiprocyāśvaṃ badhnāti</ab>
+<ab>brahmannaśvam bhantsyāmi devebhyaḥ prajāpataye tena rādhyāsamiti</ab>
+<ab>brahmāṇamāmantrayate brahmaṇa evainam pratiprocya badhnāti nārtimārcati taṃ</ab>
+<ab>badhāna devebhyaḥ prajāpataye tena rādhnuhīti brahmā prasauti svayaivainaṃ</ab>
+<ab>devatayā samardhayatyatha prokṣatyasāveva bandhuḥ</ab>
+
+
+
+<ab>13.1.2.[5]</ab>
+
+<ab>sa prokṣati  prajāpataye tvā juṣṭam prokṣāmīti prajāpatirvai devānāṃ vīryavattamo</ab>
+<ab>vīryamevāsmindadhāti tasmādaśvaḥ paśūnāṃ vīryavattamaḥ</ab>
+
+
+
+<ab>13.1.2.[6]</ab>
+
+<ab>indrāgnibhyāṃ tvā juṣṭam prokṣāmīti  indrāgnī vai devānāmojasvitamā oja</ab>
+<ab>evāsmindadhāti tasmādaśvaḥ paśūnāmojasvitamaḥ </ab>
+
+
+
+<ab>13.1.2.[7]</ab>
+
+<ab>vāyave tvā juṣṭam prokṣāmīti  vāyurvai devānāmāśiṣṭho javamevāsmindadhāti</ab>
+<ab>tasmādaśvaḥ paśūnāmāśiṣṭhaḥ</ab>
+
+
+
+<ab>13.1.2.[8]</ab>
+
+<ab>viśvebhyastvā devebhyo juṣṭam prokṣāmīti  viśve vai devā devānāṃ yaśasvitamā</ab>
+<ab>yaśa evāsmindadhāti tasmādaśvaḥ paśūnāṃ yaśasvitamaḥ sarvebhyastvā devebhyo</ab>
+<ab>juṣṭam prokṣāmīti</ab>
+
+
+<ab>13.1.2.[9]</ab>
+
+<ab>tadāhuḥ  yatprājāpatyo'śvo'tha kathāpyanyābhyo devatābhyaḥ prokṣatīti sarvā vai</ab>
+<ab>devatā aśvamedhe'nvāyattā yadāha sarvebhyastvā devebhyaḥ prokṣāmīti sarvā</ab>
+<ab>evāsmindevatā anvāyātayati tasmādaśvamedhe sarvā devatā anvāyattāḥ pāpmā vā</ab>
+<ab>etam</ab>
+<ab>bhrātṛvya īpsati yo'śvamedhena yajeta vajro'śvaḥ paro martaḥ paraḥ śveti śvānaṃ</ab>
+<ab>caturakṣaṃ hatvādhaspadamaśvasyopaplāvayati vajreṇaivainamavakrāmati nainam</ab>
+<ab>pāpmā bhrātṛvya āpnoti </ab>
+
+
+
+<ab>13.1.3.[1]</ab>
+
+<ab>yathā vai haviṣo'hutasya skandet  evametatpaśo skandati yaṃ</ab>
+<ab>niktamanālabdhamutsṛjanti yatstokīyā juhoti sarvahutamevainaṃ</ab>
+<ab>juhotyaskandāyāskannaṃ hi tadyaddhutasya skandati sahasraṃ juhoti sahasrasammito</ab>
+<ab>vai svargo lokaḥ svargasya lokasyābhijityai</ab>
+
+
+
+<ab>13.1.3.[2]</ab>
+
+<ab>tadāhuḥ  yanmitā juhuyātparimitamavarundhītetyamitā</ab>
+<ab>juhotyaparimitasyaivāvaruddhyā uvāca ha prajāpati stokīyāsu vā ahamaśvamedhaṃ</ab>
+<ab>saṃsthāpayāmi tena saṃsthitenaivāta ūrdhvaṃ carāmīti </ab>
+
+
+
+<ab>13.1.3.[3]</ab>
+
+<ab>agnaye svāheti  agnaya evainaṃ juhoti somāya svāheti somāyaivainaṃ juhotyapām</ab>
+<ab>modāya svāhetyadbhya evainaṃ juhoti savitre svāheti savitra evainaṃ juhoti vāyave</ab>
+<ab>svāheti vāyava evainaṃ juhoti viṣṇave svāheti viṣṇava evainaṃ juhotīndrāya</ab>
+<ab>svāhetīndrāyaivainaṃ juhoti bṛhaspataye svāheti bṛhaspataya evainaṃ juhoti mitrāya</ab>
+<ab>svāheti mitrāyaivainaṃ juhoti varuṇāya svāheti varuṇāyaivainaṃ juhotyetāvanto vai</ab>
+<ab>sarve devāstebhya evainaṃ juhoti parācīrjuhoti parāṅiva vai svargo lokaḥ svargasya</ab>
+<ab>lokasyābhijityai</ab>
+
+
+
+<ab>13.1.3.[4]</ab>
+
+<ab>īśvaro vā eṣaḥ  parāṅ pradaghoryaḥ parācīrāhutīrjuhoti punarāvartate'sminneva loke</ab>
+<ab>pratitiṣṭhatyetāṃ ha vāva sa yajñasya saṃsthitimuvācāskandāyāskannaṃ hi</ab>
+<ab>tadyaddhutasya skandati</ab>
+
+
+
+<ab>13.1.3.[5]</ab>
+
+<ab>yathā vai haviṣo'hutasya skandet  evametatpaśo skandati yam</ab>
+<ab>prokṣitamanālabdhamutsṛjanti yadrūpāṇi juhoti sarvahutamevainaṃ</ab>
+<ab>juhotyaskandāyāskannaṃ hi tadyaddhutasya skandati hiṅkārāya svāhā hiṅkṛtāya</ab>
+<ab>svāhetyetāni vā aśvasya rūpāṇi tānyevāvarunddhe</ab>
+
+
+<ab>13.1.3.[6]</ab>
+
+<ab>tadāhuḥ  anāhutirvai rūpāṇi naitā hotavyā ityatho khalvāhuratra vā aśvamedhaḥ</ab>
+<ab>saṃtiṣṭhate yadrūpāṇi juhoti hotavyā eveti bahirdhā vā etamāyatanātkaroti</ab>
+<ab>bhrātṛvyamasmai janayati yasyānāyatane'nyatrāgnerāhutīrjuhoti </ab>
+
+
+
+<ab>13.1.3.[7]</ab>
+
+<ab>sāvitryā eveṣṭeḥ  purastādanudrutya sakṛdeva rūpāṇyāhavanīye juhotyāyatana</ab>
+<ab>evāhutīrjuhoti nāsmai bhrātṛvyaṃ janayati yajñamukhe-yajñamukhe juhoti yajñasya</ab>
+<ab>saṃtatyā avyavacedāya </ab>
+
+
+
+<ab>13.1.3.[8]</ab>
+
+<ab>tadāhuḥ  yadyajñamukhe-yajñamukhe juhuyātpaśubhirvyṛdhyeta</ab>
+<ab>pāpoyāntsyātsakṛdeva hotavyā na paśubhirvyṛdhyate na</ab>
+<ab>pāpīyānbhavatyaṣṭācatvāriṃśataṃ juhotyaṣṭācatvāriṃśadakṣarā jagatī jāgatāḥ paśavo</ab>
+<ab>jagatyaivāsmai paśūnavarunddha ekamatiriktaṃ juhoti tasmādekaḥ prajāsvardhukaḥ</ab>
+
+
+
+<ab>13.1.4.[1]</ab>
+
+<ab>prajāpatiraśvamedhamasṛjata  so'smātsṛṣṭaḥ parāṅaitsa diśo'nuprāviśattaṃ devāḥ</ab>
+<ab>praiṣamaicaṃstamiṣṭibhiranuprāyuñjata</ab>
+<ab>tamiṣṭibhiranvaicaṃstamiṣṭibhiranvavindanyadiṣṭibhiryajate'śvameva tanmedhyaṃ</ab>
+<ab>yajamāno'nvicati</ab>
+
+
+
+<ab>13.1.4.[2]</ab>
+
+<ab>sāvitryo bhavanti  iyaṃ vai savitā yo vā asyāṃ nilayate yo'nyatraityasyāṃ vāva</ab>
+<ab>tamanuvindanti na vā imāṃ kaścana tiryaṅnordhvo'tyetumarhati yatsāvitryo</ab>
+<ab>bhavantyaśvasyaivānuvittyai</ab>
+
+
+
+<ab>13.1.4.[3]</ab>
+
+<ab>tadāhuḥ  pra vā etadaśvo mīyate yatparāṅeti na hyenam pratyāvartayantīti yatsāyaṃ</ab>
+<ab>dhṛtīrjuhoti kṣemo vai dhṛtiḥ kṣemo rātriḥ kṣemeṇaivainaṃ dādhāra tasmātsāyam</ab>
+<ab>manuṣyāśca paśavaśca kṣemyā bhavantyatha yatprātariṣṭibhiryajata icatyevainaṃ</ab>
+<ab>tattasmāddivā naṣṭaiṣa eti yadveva sāyaṃ dhṛtīrjuhoti prātariṣṭibhiryajate</ab>
+<ab>yogakṣemameva tadyajamānaḥ kalpayate tasmādyatraitena yajñena yajante kLptaḥ</ab>
+<ab>prajānāṃ yogakṣemo bhavati </ab>
+
+
+
+<ab>13.1.5.[1]</ab>
+
+<ab>apa vā etasmāt  śrī rāṣṭraṃ krāmati yo'śvamedhena yajate yadā vai puruṣaḥ śriyaṃ</ab>
+<ab>gacati vīṇāsmai vādyate brāhmaṇau vīṇāgāthinau saṃvatsaraṃ gāyataḥ śriyai vā</ab>
+<ab>etadrūpaṃ yadvīṇā śriyamevāsmiṃstaddhattaḥ</ab>
+
+
+
+<ab>13.1.5.[2]</ab>
+<ab>tadāhuḥ  yadubhau brāhmaṇau gāyetāmapāsmātkṣatraṃ krāmedbrahmaṇo vā</ab>
+<ab>etadrūpaṃ yadbrāhmaṇo na vai brahmaṇi kṣatraṃ ramata iti </ab>
+
+
+
+<ab>13.1.5.[3]</ab>
+
+<ab>yadubhau rājanyau  apāsmādbrahmavarcasaṃ krāmetkṣatrasya vā etadrūpaṃ</ab>
+<ab>yadrājanyo na vai kṣatre brahmavarcasaṃ ramata iti brāhmaṇo'nyo gāyati</ab>
+<ab>rājanyo'nyo brahma vai brāhmaṇaḥ kṣatraṃ rājanyastadasya brahmaṇā ca kṣatreṇa</ab>
+<ab>cobhayataḥ śrīḥ parigṛhītā bhavati</ab>
+
+
+
+<ab>13.1.5.[4]</ab>
+
+<ab>tadāhuḥ  yadubhau divā gāyetām prabhraṃśukāsmācrīḥ syādbrahmaṇo vā etadrūpaṃ</ab>
+<ab>yadaharyadā vai rājā kāmayate'tha brāhmaṇaṃ jināti pāpīyāṃstu bhavati</ab>
+
+
+
+<ab>13.1.5.[5]</ab>
+
+<ab>yadubhau naktam  apāsmādbrahmavarcasaṃ krāmetkṣatrasya vā etadrūpaṃ</ab>
+<ab>yadrātrirna vai kṣatre brahmavarcasaṃ ramata iti divā brāhmaṇo gāyati naktaṃ</ab>
+<ab>rājanyastatho hāsya brahmaṇā ca kṣatreṇa cobhayataḥ śrīḥ parigṛhītā bhavatīti </ab>
+
+
+
+<ab>13.1.5.[6]</ab>
+
+<ab>ayajatetyadadāditi brāhmaṇo gāyatīṣṭāpūrtaṃ vai brāhmaṇasyeṣṭāpūrtenaivainaṃ sa</ab>
+<ab>samardhayatītyayudhyatetyamuṃ saṃgrāmamajayaditi rājanyo yuddhaṃ vai</ab>
+<ab>rājanyasya vīryaṃ vīryeṇaivainaṃ sa samardhayati tisro'nyo gāthā gāyati tisro'nyaḥ</ab>
+<ab>ṣaṭ sampadyante ṣaḍṛtavaḥ saṃvatsara ṛtuṣveva saṃvatsare pratitiṣṭhati tābhyāṃ</ab>
+<ab>śataṃ dadāti śatāyurvai puruṣaḥ śatendriya āyurevendriyaṃ vīryamātmandhatte </ab>
+
+
+
+<ab>13.1.6.[1]</ab>
+
+<ab>vibhūrmātrā prabhūḥ pitreti  iyaṃ vai mātāsau pitābhyāmevainam paridadātyaśvo'si</ab>
+<ab>hayo'sīti śāstyevainaṃ tattasmāciṣṭāḥ prajā jāyante'tyo'si mayo'sītyatyevainaṃ nayati</ab>
+<ab>tasmādaśvaḥ paśūnāṃ śraiṣṭhyaṃ gacatyarvāsi saptirasi vājyasīti</ab>
+<ab>yathāyajurevaitadvṛṣāsi nṛmaṇā asīti mithunatvāya yayurnāmāsi śiśurnāmāsītyetadvā</ab>
+<ab>aśvasya priyaṃ nāmadheyam priyeṇaivainaṃ nāmnābhivadati tasmādapyāmitrau</ab>
+<ab>saṃgatya nāmnā cedabhivadato'nyo'nyaṃ sameva jānāte</ab>
+
+
+
+<ab>13.1.6.[2]</ab>
+
+<ab>ādityānām patvānvihīti  ādityānevainaṃ gamayati devā āśāpālā etaṃ devebhyo'śvam</ab>
+<ab>medhāya prokṣitaṃ rakṣateti śataṃ vai talpyā rājaputrā āśāpālāstebhya evainam</ab>
+<ab>paridadātīha rantiriha ramatāmiha dhṛtiriha svadhṛtiḥ svāheti</ab>
+<ab>saṃvatsaramāhutīrjuhoti ṣoḍaśa navatīretā vā aśvasya bandhanaṃ tābhirevainam</ab>
+<ab>badhnāti tasmādaśvaḥ pramukto bandhanamāgacati ṣoḍaśa navatīretā vā aśvasya</ab>
+<ab>bandhanaṃ tābhirevainam badhnāti tasmādaśvaḥ pramukto bandhanaṃ na jahāti</ab>
+
+
+
+<ab>13.1.6.[3]</ab>
+
+<ab>rāṣṭraṃ vā aśvamedhaḥ  rāṣṭra ete vyāyacante ye'śvaṃ rakṣanti teṣāṃ ya udṛcaṃ</ab>
+<ab>gacanti rāṣṭreṇaiva te rāṣṭram bhavantyatha ye nodṛcaṃ gacanti rāṣṭrātte</ab>
+<ab>vyavacidyante tasmādrāṣṭryaśvamedhena yajeta parā vā eṣa sicyate</ab>
+<ab>yo'balo'śvamedhena yajate yadyamitrā aśvaṃ vinderanyajño'sya vicidyeta</ab>
+<ab>pāpīyāntsyācataṃ kavacino rakṣanti yajñasya saṃtatyā avyavacedāya na</ab>
+<ab>pāpīyānbhavatyathānyamānīya prokṣeyuḥ saiva tatra prāyaścittiḥ </ab>
+
+
+
+<ab>13.1.7.[1]</ab>
+
+<ab>prajāpatirakāmayata  aśvamedhena yajeyeti so'śrāmyatsa tapo'tapyata tasya śrāntasya</ab>
+<ab>taptasya saptadhātmano devatā apākrāmantsā dīkṣābhavatsa etāni</ab>
+<ab>vaiśvadevānyapaśyattānyajuhottairvai sa dīkṣāmavārunddha yadvaiśvadevāni juhoti</ab>
+<ab>dīkṣāmeva tairyajamāno'varunddhe'nvahaṃ juhotyanvahameva dīkṣāmavarunddhe</ab>
+<ab>sapta juhoti sapta vai tā devatā apākrāmaṃstābhirevāsmai dīkṣāmavarunddhe </ab>
+
+
+
+<ab>13.1.7.[2]</ab>
+
+<ab>apa vā etebhyaḥ prāṇāḥ krāmanti  ye dīkṣāmatirecayanti saptāham pracaranti sapta</ab>
+<ab>vai śīrṣaṇyāḥ prāṇāḥ prāṇā dīkṣā prāṇairevāsmai prāṇāndīkṣāmavarunddhe tredhā</ab>
+<ab>vibhajya devatāṃ juhoti tryāvṛto vai devāstryāvṛta ime lokā ṛddhyāmeva vīrya eṣu</ab>
+<ab>lokeṣu pratitiṣṭhati </ab>
+
+
+
+<ab>13.1.7.[3]</ab>
+
+<ab>ekaviṃśatiḥ sampadyante  dvādaśa māsāḥ pañcartavastraya ime lokā asāvāditya</ab>
+<ab>ekaviṃśastaddaivaṃ kṣatraṃ sā śrīstadādhipatyaṃ tadbradhnasya viṣṭapaṃ</ab>
+<ab>tatsvārājyamaśnute</ab>
+
+
+
+<ab>13.1.7.[4]</ab>
+
+<ab>triṃśatamaudgrabhaṇāni juhoti  triṃśadakṣarā virāḍvirāḍu kṛtsnamannaṃ</ab>
+<ab>kṛtsnasyaivānnādyasyāvaruddhyai catvāryaudgrabhaṇāni juhoti trīṇi vaiśvadevāni</ab>
+<ab>sapta sampadyante sapta vai śīrṣaṇyāḥ prāṇāḥ prāṇā prāṇairevāsmai</ab>
+<ab>prāṇāndīkṣāmavarunddhe pūrṇāhutimuttamāṃ juhoti pratyuttabdhyai sayuktvāya </ab>
+
+
+
+<ab>13.1.8.[1]</ab>
+
+<ab>prajāpatiraśvamedhamasṛjata  sa sṛṣṭaḥ prarcamavlīnātpra sāma taṃ</ab>
+<ab>vaiśvadevānyudayacanyadvaiśvadevāni juhotyaśvamedhasyaivodyatyai</ab>
+
+
+
+<ab>13.1.8.[2]</ab>
+
+<ab>kāya svāhā  kasmai svāhā katamasmai svāheti prājāpatyam mukhyaṃ karoti</ab>
+<ab>prajāpatimukhābhirevainaṃ devatābhirudyacati</ab>
+
+
+
+<ab>13.1.8.[3]</ab>
+
+<ab>svāhādhimādhītāya svāhā  manaḥ prajāpataye svāhā cittaṃ vijñātāyeti yadeva</ab>
+<ab>pūrvāsām brāhmaṇaṃ tadatra</ab>
+
+
+
+<ab>13.1.8.[4]</ab>
+
+<ab>adityai svāhā  adityai mahyai svāhādityai sumṛḍīkāyai svāhetīyaṃ vā</ab>
+<ab>aditiranayaivainamudyacati</ab>
+
+
+
+<ab>13.1.8.[5]</ab>
+
+<ab>sarasvatyai svāhā  sarasvatyai pāvakāyai svāhā sarasvatyai bṛhatyai svāheti vāgvai</ab>
+<ab>sarasvatī vācaivainamudyacati</ab>
+
+
+
+<ab>13.1.8.[6]</ab>
+
+<ab>pūṣṇe svāhā  pūṣṇe prapathyāya svāhā pūṣṇe naraṃdhiṣāya svāheti paśavo vai pūṣā</ab>
+<ab>paśubhirevainamudyacati</ab>
+
+
+
+<ab>13.1.8.[7]</ab>
+
+<ab>tvaṣṭre svāhā  tvaṣṭre turīpāya svāhā tvaṣṭre pururūpāya svāheti tvaṣṭā vai</ab>
+<ab>paśūnām mithunānāṃ rūpakṛdrūpairevainamudyacati </ab>
+
+
+<ab>13.1.8.[8]</ab>
+
+<ab>viṣṇave svāhā  viṣṇave nibhūyapāya svāhā viṣṇave śipiviṣṭāya svāheti yajño vai</ab>
+<ab>viṣṇuryajñenaivainamudyacati viśvo devasya neturiti pūrṇāhutimuttamāṃ juhotīyaṃ</ab>
+<ab>vai pūrṇāhutirasyāmevāntataḥ pratitiṣṭhati</ab>
+
+
+
+<ab>13.1.9.[1]</ab>
+
+<ab>ā brahman  brāhmaṇo brahmavarcasī jāyatāmiti brāhmaṇa eva brahmavarcasaṃ</ab>
+<ab>dadhāti tasmātpurā brāhmaṇo brahmavarcasī jajñe </ab>
+
+
+
+<ab>13.1.9.[2]</ab>
+
+<ab>ā rāṣṭre rājanyaḥ  śūra iṣavyo'tivyādhī mahāratho jāyatāmiti rājanya eva śauryam</ab>
+<ab>mahimānaṃ dadhāti tasmātpurā rājanyaḥ śūra iṣavyo'tivyādhī mahāratho jajñe </ab>
+
+
+
+<ab>13.1.9.[3]</ab>
+
+<ab>dogdhrī dhenuriti  dhenvāmeva payo dadhāti tasmātpurā dhenurdogdhrī jajñe </ab>
+
+
+
+<ab>13.1.9.[4]</ab>
+
+<ab>voḍhānaḍvāniti  anaḍuhyeva balaṃ dadhāti tasmātpurānaḍvānvoḍhā jajñe</ab>
+
+
+
+<ab>13.1.9.[5]</ab>
+
+<ab>āśuḥ saptiriti  aśva eva javaṃ dadhāti tasmātpurāśvaḥ sartā jajñe </ab>
+
+
+
+<ab>13.1.9.[6]</ab>
+
+<ab>puraṃdhiryeṣeti  yoṣityeva rūpaṃ dadhāti tasmādrūpiṇī yuvatiḥ priyā bhāvukā</ab>
+
+
+
+<ab>13.1.9.[7]</ab>
+
+<ab>jiṣṇū ratheṣṭhā iti  rājanya eva jaitram mahimānaṃ dadhāti tasmātpurā rājanyo</ab>
+<ab>jiṣṇurjajñe</ab>
+
+
+
+<ab>13.1.9.[8]</ab>
+
+<ab>sabheyo yuveti  eṣa vai sabheyo yuvā yaḥ prathamavayasī tasmātprathamavayasī</ab>
+<ab>strīṇām priyo bhāvukaḥ</ab>
+
+
+
+<ab>13.1.9.[9]</ab>
+
+<ab>āsya yajamānasya vīro jāyatāmiti  yajamānasyaiva prajāyāṃ vīryaṃ dadhāti</ab>
+<ab>tasmātpurejānasya vīro jajñe</ab>
+
+
+
+<ab>13.1.9.[10]</ab>
+
+<ab>nikāme naḥ parjanyo varṣatviti  nikāmenikāme vai tatra parjanyo varṣati yatraitena</ab>
+<ab>yajñena yajante phalavatyo na oṣadhayaḥ pacyantāmiti phalavatyo vai</ab>
+<ab>tatrauṣadhayaḥ pacyante yatraitena yajñena yajante yogakṣemo naḥ kalpatāmiti</ab>
+<ab>yogakṣemo vai tatra kalpate yatraitena yajñena yajante tasmādyatraitena yajñena</ab>
+<ab>yajante kLptaḥ prajānāṃ yogakṣemo bhavati </ab>
+
+
+<ab>13.2.1.[1]</ab>
+
+<ab>prajāpatirdevebhyo yajñānvyādiśat  sa ātmannaśvamedhamadhatta te devāḥ</ab>
+<ab>prajāpatimabruvanneṣa vai yajño yadaśvamedho'pi no'trāstu bhaga iti tebhya</ab>
+<ab>etānannahomānkalpayadyadannahomānjuhoti devāneva tatprīṇāti </ab>
+
+
+
+<ab>13.2.1.[2]</ab>
+
+<ab>ājyena juhoti  tejo vā ājyaṃ tejasaivāsmiṃstattejo dadhātyājyena juhotyetadvai</ab>
+<ab>devānām priyaṃ dhāma yadājyam priyeṇaivaināndhāmnā samardhayati</ab>
+
+
+
+<ab>13.2.1.[3]</ab>
+
+<ab>saktubhirjuhoti  devānāṃ vā etadrūpaṃ yatsaktavo devāneva tatprīṇāti </ab>
+
+
+
+<ab>13.2.1.[4]</ab>
+
+<ab>dhānābhirjuhoti  ahorātrāṇāṃ vā etadrūpaṃ yaddhānāṃ ahorātrāṇyeva tatprīṇāti </ab>
+
+
+
+<ab>13.2.1.[5]</ab>
+
+<ab>lājairjuhoti  nakṣatrāṇāṃ vā etadrūpaṃ yallajā nakṣatrāṇyeva tatprīṇāti prāṇāya</ab>
+<ab>svāhāpānāya svāheti nāmagrāhaṃ juhoti nāmagrāhamevaināṃstatprīṇātyekasmai svāhā</ab>
+<ab>dvābhyāṃ svāhā śatāya svāhaikaśatāya svāhetyanupūrvaṃ</ab>
+<ab>juhotyanupūrvamevaināṃstatprīṇātyekottarā juhotyekavṛdvai svargo loka</ab>
+<ab>ekadhaivainaṃ svargaṃ lokaṃ gamayati parācīrjuhoti parāṅiva vai svargo lokaḥ</ab>
+<ab>svargasya lokasyābhijityai</ab>
+
+
+
+<ab>13.2.1.[6]</ab>
+
+<ab>īśvaro vā eṣaḥ  parāṅ pradaghoryaḥ parācīrāhutirjuhoti naikaśatamatyeti</ab>
+<ab>yadekaśatamatīyādāyuṣā yajamānaṃ vyardhayedekaśataṃ juhoti śatāyurvai puruṣa</ab>
+<ab>ātmaikaśata āyuṣyevātmanpratitiṣṭhati vyuṣṭyai svāhā svargāya svāhetyuttame āhutī</ab>
+<ab>juhoti rātrirvai vyuṣṭirahaḥ svargo'horātre eva tatprīṇāti</ab>
+
+
+
+<ab>13.2.1.[7]</ab>
+
+<ab>tadāhuḥ  yadubhe divā vā naktaṃ vā juhuyādahorātre mohayedvyuṣṭyai</ab>
+<ab>svāhetyanudita āditye juhoti svargāya svāhetyudite'horātrayoravyatimohāya</ab>
+
+
+
+<ab>13.2.2.[1]</ab>
+
+<ab>rājā vā eṣa yajñānāṃ yadaśvamedhaḥ  yajamāno vā aśdyajñamārabhatevamedho</ab>
+<ab>yajamāno yajño yadaśve paśūnniyunakti yajña eva ta</ab>
+
+
+
+<ab>13.2.2.[2]</ab>
+
+<ab>aśvaṃ tūparaṃ gomṛgamiti  tānmadhyame yūpa ālabhate senāmukhamevāsyaitena</ab>
+<ab>saṃśyati tasmādrājñaḥ senāmukham bhīṣmam bhāvukam </ab>
+
+
+
+<ab>13.2.2.[3]</ab>
+
+<ab>kṛṣṇagrīvamāgneyaṃ rarāṭe purastāt  pūrvāgnimeva taṃ kurute tasmādrājñaḥ</ab>
+<ab>pūrvāgnirbhāvukaḥ</ab>
+
+
+
+<ab>13.2.2.[4]</ab>
+
+<ab>sārasvatīm meṣīmadhastāddhanvoḥ  strīreva tadanugāḥ kurute tasmātstriyaḥ</ab>
+<ab>puṃso'nuvartmāno bhāvukāḥ</ab>
+
+
+
+<ab>13.2.2.[5]</ab>
+
+<ab>āśvināvadhorāmau bāhvoḥ  bāhvoreva balaṃ dhatte tasmādrājā bāhubalī bhāvukaḥ </ab>
+
+
+<ab>13.2.2.[6]</ab>
+
+<ab>saumāpauṣṇaṃ śyāmaṃ nābhyām  pratiṣṭhāmeva tāṃ kuruta iyaṃ vai pūṣāsyāmeva</ab>
+<ab>pratitiṣṭhati </ab>
+
+
+
+<ab>13.2.2.[7]</ab>
+
+<ab>sauryayāmau śvetaṃ ca kṛṣṇaṃ ca pārśvayoḥ  kavace eva te kurute tasmādrājā</ab>
+<ab>saṃnaddho vīryaṃ karoti </ab>
+
+
+
+<ab>13.2.2.[8]</ab>
+
+<ab>tvāṣṭro lomaśasakthau sakthyoḥ  ūrvoreva balaṃ dhatte tasmādrājorubalī bhāvukaḥ </ab>
+
+
+
+<ab>13.2.2.[9]</ab>
+
+<ab>vāyavyaṃ śvetam puce  utsedhameva taṃ kurute tasmādutsedham praj:!</ab>
+<ab>bhaye'bhisaṃśrayantīndrāya svapasyāya vehatam yajñasya sendratāyai vaiṣṇavo</ab>
+<ab>vāmano yajño vai viṣṇuryajña evāntataḥ pratitiṣṭhati </ab>
+
+
+
+<ab>13.2.2.[10]</ab>
+
+<ab>te vā ete  pañcadaśa paryaṅgyāḥ paśavo bhavanti pañcadaśo vai vajro vīryaṃ vajro</ab>
+<ab>vajreṇaivaitadvīryeṇa yajamānaḥ purastātpāpmānamapahate </ab>
+
+
+
+<ab>13.2.2.[11]</ab>
+
+<ab>pañcadaśa pañcadaśo evetareṣu  pañcadaśo vai vajro vīryaṃ vajro</ab>
+<ab>vajreṇavaitadvīryeṇa yajamāno'bhitaḥ pāpmānamapahate </ab>
+
+
+
+<ab>13.2.2.[12]</ab>
+
+<ab>tadāhuḥ  apāhaivaitaiḥ pāpmānaṃ hatā ityakṛtsnaṃ ca tvai prajāpatiṃ saṃskaroti na</ab>
+<ab>cedaṃ sarvamavarunddhe </ab>
+
+
+
+<ab>13.2.2.[13]</ab>
+
+<ab>saptadaśaiva paśūnmadhyame yūpa ālabheta  saptadaśo vai prajāpatim</ab>
+<ab>prajāpatiraśvamedho'śvamedhasyaivāptyai ṣoḍaśa ṣoḍaśetareṣu ṣoḍaśakalaṃ vā</ab>
+<ab>idaṃ sarvaṃ tadidaṃ sarva mavarunddhe</ab>
+
+
+<ab>13.2.2.[14]</ab>
+
+<ab>tānkathamāprīṇīyādityāhuḥ  samiddho añjankṛdaram matīnāmiti</ab>
+<ab>bārhadukthībhirāprīṇīyādbṛhaduktho ha vai vāmadevyo'śvo vā</ab>
+<ab>sāmudriraśvasyāprīrdadarśa tā etāstābhirevainametadāprīṇīma iti vadanto na tathā</ab>
+<ab>kuryājjāmadagnībhirevāprīṇīyātprajāpatirvai jamadagniḥ so'śvamedhaḥ svayaivainaṃ</ab>
+<ab>devatayā samardhayati tasmājjāmadagnībhirevāprīṇīyāt </ab>
+
+
+
+<ab>13.2.2.[15]</ab>
+
+<ab>taddhaike  eteṣām paryaṅgyāṇāṃ nānā yājyāpuro'nuvākyāḥ kurvanti vindāma</ab>
+<ab>eteṣāmavittyetareṣāṃ na kurma iti na tathā kuryātkṣatraṃ vā aśvo viḍitare paśavaḥ</ab>
+<ab>pratipratinīṃ ha te pratyudyāminīṃ kṣatrāya viśaṃ kurvantyatho āyuṣā yajamānaṃ</ab>
+<ab>vyardhayanti ye tathā kurvanti tasmātprājāpatya evāśvo devadevatyā itare</ab>
+<ab>kṣatrāyaiva tadviśaṃ kṛtā?ukarāmanuvartmānaṃ karotyatho āyuṣaiva yajamānaṃ</ab>
+<ab>samardhayati </ab>
+
+
+
+<ab>13.2.2.[16]</ab>
+
+<ab>hiraṇmayo'śvasya śāso bhavati  lohamayāḥ paryaṅgyāṇāmāyasā itareṣāṃ jyotirvai</ab>
+<ab>hiraṇyaṃ rāṣṭramaśvamedho jyotireva tadrāṣṭre dadhātyatho hiraṇyajyotiṣaiva</ab>
+<ab>yajamānaḥ svargaṃ lokametyatho anūkāśameva taṃ kurute svargasya lokasya</ab>
+<ab>samaṣṭyai </ab>
+
+
+
+<ab>13.2.2.[17]</ab>
+
+<ab>atho kṣatraṃ vā aśvaḥ  kṣatrasyaitadrūpaṃ yaddhiraṇyaṃ kṣatrameva tatkṣatreṇa</ab>
+<ab>samardhayati</ab>
+
+
+
+<ab>13.2.2.[18]</ab>
+
+<ab>atha yallohamayāḥ paryaṅgyāṇām  yathā vai rājño rājāno rājakṛtaḥ sūtagrāmaṇya evaṃ</ab>
+<ab>vā ete'śvasya yatparyaṅgyā evamu vā etaddhiraṇyasya yallohaṃ svenaivaināṃstadrūpeṇa</ab>
+<ab>samardhayati </ab>
+
+
+
+<ab>13.2.2.[19]</ab>
+
+<ab>atha yadāyasā itareṣām  viḍvā itare paśavo viśa etadrūpaṃ yadayo viśameva tadviśā</ab>
+<ab>samardhayati vaitasa iṭasūna uttarato'śvasyāvadyantyānuṣṭubho vā aśva</ab>
+<ab>ānuṣṭubhaiṣā dikṣvāyāmevainaṃ taddiśi dadhātyatha yadvaitasa iṭasūne'psuyonirvā</ab>
+<ab>aśvo'psujā vetasaḥ svayaivainaṃ yonyā samardhayati </ab>
+
+
+<ab>13.2.3.[1]</ab>
+
+<ab>devā vā aśvamedhe pavamānaṃ  svargaṃ lokaṃ na prājānaṃstamaśvaḥ</ab>
+<ab>prājānādyadaśvamedhe'śvena pavamānāya sarpanti svargasya lokasya prajñātyai</ab>
+<ab>pucamanvārabhante svargasyaiva lokasya samaṣṭyai na vai manuṣyaḥ svargaṃ</ab>
+<ab>lokamañjasā vedāśvo vai svargaṃ lokamañjasā veda </ab>
+
+
+
+<ab>13.2.3.[2]</ab>
+
+<ab>yadudgātodgāyet  yathākṣetrajño'nyena pathā nayettādṛktadatha</ab>
+<ab>yadudgātāramavarudhyāśvamudgīthāya vṛṇīte yathā kṣetrajño'ñjasā</ab>
+<ab>nayedevamevaitadyajamānamaśvaḥ svargaṃ lokamañjasā nayati hiṅkaroti sāmaiva</ab>
+<ab>taddhiṅkarotyudgītha eva sa vaḍavā uparundhanti saṃśiñjate yathopagātāra</ab>
+<ab>upagāyanti tādṛktaddhiraṇyaṃ dakṣiṇā suvarṇaṃ śatamānaṃ tasyoktam brāhmaṇam </ab>
+
+
+
+<ab>13.2.4.[1]</ab>
+
+<ab>prajāpatirakāmayata  ubhau lokāvabhijayeyaṃ devalokaṃ ca manuṣyalokaṃ ceti sa</ab>
+<ab>etānpaśūnapaśyadgrāmyāṃśca tānālabhata tairimau lokāvavārunddha grāmyaireva</ab>
+<ab>paśubhirimaṃ lokamavārunddhāraṇyairamumayaṃ vai loko manuṣyaloko'thāsau</ab>
+<ab>devaloko yadgrāmyānpaśūnālabhata imameva tairlokaṃ yajamāno'varunddhe</ab>
+<ab>yadāraṇyānamuṃ taiḥ </ab>
+
+
+
+<ab>13.2.4.[2]</ab>
+
+<ab>sa yadgrāmyaiḥ saṃsthāpayet  samadhvānaḥ krāmeyuḥ samantikaṃ</ab>
+<ab>grāmayorgrāmāntau syātāṃ narkṣīkāḥ puruṣavyāghrāḥ parimoṣiṇa</ab>
+<ab>āvyādhinyastaskarā araṇyeṣvājāyeranyadāraṇyairvyadhvānaḥ krāmeyurvidūraṃ</ab>
+<ab>grāmayorgrāmāntau syātāmṛkṣīkāḥ puruṣavyāghrāḥ parimoṣiṇa āvyādhinyastaskarā</ab>
+<ab>araṇyeṣvājāyeran </ab>
+
+
+<ab>13.2.4.[3]</ab>
+
+<ab>tadāhuḥ  apaśurvā eṣa yadāraṇyo naitasya hotavyaṃ yajjuhuyātkṣipraṃ</ab>
+<ab>yajamānamaraṇyam mṛtaṃ hareyuraraṇyabhāgā hyāraṇyāḥ paśavo yanna</ab>
+<ab>juhuyādyajñaveśasaṃ syāditi paryagnikṛtānevotsṛjanti tannaiva hutaṃ nāhutaṃ na</ab>
+<ab>yajamānamaraṇyam mṛtaṃ haranti na yajñaveśasam bhavati</ab>
+
+
+
+<ab>13.2.4.[4]</ab>
+
+<ab>grāmyaiḥ saṃsthāpayati  vi pitāputrāvavasyataḥ samadhvānaḥ krāmanti samantikaṃ</ab>
+<ab>grāmayorgrāmāntau bhavato narkṣīkāḥ puruṣavyāghrāḥ parimoṣiṇa</ab>
+<ab>āvyādhinyastaskarā araṇyeṣvājāyante</ab>
+
+
+<ab>13.2.5.[1]</ab>
+
+<ab>prajāpatiraśvamedhamasṛjata  so'smātsṛṣṭaḥ parāṅaitsa paṅktirbhūtvā saṃvatsaram</ab>
+<ab>prāviśatte'rdhamāsā abhavaṃstam pañcadaśibhiranuprāyuṅkta tamāpnottamāptvā</ab>
+<ab>pañcadaśibhiravārunddhārdhamāsānāṃ vā eṣā pratimā yatpañcadaśino</ab>
+<ab>yatpañcadaśina ālabhate'rdhamāsāneva tairyajamāno'varunddhe</ab>
+
+
+
+<ab>13.2.5.[2]</ab>
+
+<ab>tadāhuḥ  anavaruddho vā etasya saṃvatsaro bhavati yo'nyatra cāturmāsyebhyaḥ</ab>
+<ab>saṃvatsaraṃ tanuta ityeṣa vai sākṣātsaṃvatsaro yaccāturmāsyāni</ab>
+<ab>yaccāturmāsyānpaśūnālabhate sākṣādeva tatsaṃvatsaramavarunddhe vi vā eṣa prajayā</ab>
+<ab>paśubhirṛdhyate'pa svargaṃ lokaṃ rādhnoti yo'nyatraikādaśinebhyaḥ saṃvatsaraṃ</ab>
+<ab>tanuta ityaiṣa vai samprati svargo loko yadekādaśinī prajā vai paśava ekādaśinī</ab>
+<ab>yadaikādaśinānpaśūnālabhate na svargaṃ lokamaparādhnoti na prajayā</ab>
+<ab>paśubhirvyṛdyate </ab>
+
+
+
+<ab>13.2.5.[3]</ab>
+
+<ab>prajāpatirvirājamasṛjata  sāsmātsṛṣṭā parācyetsāśvam medhyam prāviśattāṃ</ab>
+<ab>daśibhiranuprāyuṅkta tāmāpnottāmāptvā daśibhiravārunddha yaddaśina ālabhate</ab>
+<ab>virājameva tairyajamāno'varunddhe śatamālabhate śatāyurvai puruṣaḥ śatendriya</ab>
+<ab>āyurevendriyaṃ vīryamātmandhatte </ab>
+
+
+
+<ab>13.2.5.[4]</ab>
+
+<ab>ekādaśa daśata ālabhate  ekādaśākṣarā vai triṣṭubindriyamu vai vīryaṃ</ab>
+<ab>triṣṭubindriyasyaiva vīryasyāvaruddhyā ekādaśa daśata ālabhate daśa vai paśoḥ prāṇā</ab>
+<ab>ātmaikādaśaḥ prāṇaireva paśūntsamardhayati vaiśvadevā bhavanti vaiśvadevo vā</ab>
+<ab>aśvo'śvasyaiva sarvatvāya bahurūpā bhavanti tasmādbahurūpāḥ paśavo nānārūpā</ab>
+<ab>bhavanti tasmānnānārūpāḥ paśavaḥ </ab>
+
+
+
+<ab>13.2.6.[1]</ab>
+
+<ab>yuñjanti bradhnamaruṣaṃ carantamiti  asau vā ādityo bradhno'ruṣo'mumevāsmā</ab>
+<ab>ādityaṃ yunakti svargasya lokasya samaṣṭyai</ab>
+
+
+
+<ab>13.2.6.[2]</ab>
+
+<ab>tadāhuḥ  parāṅvā etasmādyajña eti yasya paśurupākṛto'nyatra vederetītyetaṃ</ab>
+<ab>stotaranena pathā punaraśvamāvartayāsi na iti vāyurvai stotā tamevāsmā</ab>
+<ab>etatparastāddadhāti tathā nātyeti </ab>
+
+
+
+<ab>13.2.6.[3]</ab>
+
+<ab>apa vā etasmāt  teja indriyam paśavaḥ śrīḥ krāmanti yo'śvamedhena yajate </ab>
+
+
+
+<ab>13.2.6.[4]</ab>
+
+<ab>vasavastvāñjantu  gāyatreṇa candaseti mahiṣyabhyanakti tejo vā ājyaṃ tejo gāyatrī</ab>
+<ab>tejasī evāsmintsamīcī dadhāti </ab>
+
+
+
+<ab>13.2.6.[5]</ab>
+
+<ab>rudrāstvāñjantu  traiṣṭubhena candaseti vāvātā tejo vā ājyamindriyaṃ</ab>
+<ab>triṣṭuptejaścaivāsminnindriyaṃ ca samīcī dadhāti </ab>
+
+
+
+<ab>13.2.6.[6]</ab>
+
+<ab>ādityāstvāñjantu  jāgatena candaseti parivṛktā tejo vā ājyam paśavo jagatī</ab>
+<ab>tejaścaivāsminpaśūṃśca samīcī dadhāti </ab>
+
+
+
+<ab>13.2.6.[7]</ab>
+
+<ab>patnyo'bhyañjanti  śriyai vā etadrūpaṃ yatpatnyaḥ śriyamevāsmiṃstaddadhati</ab>
+<ab>nāsmātteja indriyam paśavaḥ śrīrapakrāmanti </ab>
+
+
+
+<ab>13.2.6.[8]</ab>
+
+<ab>yathā vai haviṣo'hutasya skandet  evametatpaśo skandati yasya niktasya lomāni</ab>
+<ab>śīyante yatkācānāvayanti lomānyevāsya sambharanti hiraṇmayā bhavanti tasyoktaṃ</ab>
+<ab>brāhmaṇamekaśa tamekaśataṃ kācānāvayanti śatāyurvai puruṣa ātmaikaśata</ab>
+<ab>āyuṣyevātmanpratitiṣṭhati bhūrbhuvaḥ svariti prājāpatyābhirāvayanti prājāpatyo'śvaḥ</ab>
+<ab>svayaivainaṃ devatayā samardhayanti lājī3ñcācī3nyavye gavya</ab>
+<ab>ityatiriktamannamaśvāyopāvaharati prajāmevānnādīṃ kuruta etadannamatta devā</ab>
+<ab>etadannamaddhi prajāpata iti prajāmevānnādyena samardhayati</ab>
+
+
+
+<ab>13.2.6.[9]</ab>
+
+<ab>apa vā etasmāt  tejo brahmavarcasaṃ krāmati yo'śvamedhena yajate hotā ca brahmā</ab>
+<ab>ca brahmodyaṃ vadata āgneyo vai hotā bārhaspatyo brahmā brahma</ab>
+<ab>bṛhaspatistejaścaivāsminbrahmavarcasaṃ ca samīcī dhatto yūpamabhito vadato</ab>
+<ab>yajamāno vai yūpo yajamānamevaitattejasā ca brahmavarcasena cobhayataḥ</ab>
+<ab>paridhattaḥ</ab>
+
+
+<ab>13.2.6.[10]</ab>
+
+<ab>kaḥ svidekākī caratīti  asau vā āditya ekākī caratyeṣa brahmavarcasam</ab>
+<ab>brahmavarcasamevāsmiṃstaddhattaḥ</ab>
+
+
+
+<ab>13.2.6.[11]</ab>
+
+<ab>ka u svijjāyate punariti  candramā vai jāyate punarāyurevāsmiṃstaddhattaḥ</ab>
+
+
+
+<ab>13.2.6.[12]</ab>
+
+<ab>kiṃ sviddhimasya bheṣajamiti  agnirvai himasya bheṣajaṃ teja evāsmiṃstaddhattaḥ</ab>
+
+
+
+<ab>13.2.6.[13]</ab>
+
+<ab>kimvāvapanam mahaditi  ayaṃ vai lokaṃ āvapanam mahadasminneva loke</ab>
+<ab>pratitiṣṭhati</ab>
+
+
+
+<ab>13.2.6.[14]</ab>
+
+<ab>kā svidāsītpūrvacittiriti  dyaurvai vṛṣṭiḥ pūrvacittirdivameva vṛṣṭimavarunddhe </ab>
+
+
+
+<ab>13.2.6.[15]</ab>
+
+<ab>kiṃ svidāsīdbṛhadvaya iti  aśvo vai bṛhadvaya āyurevāvarunddhe</ab>
+
+
+
+<ab>13.2.6.[16]</ab>
+
+<ab>kā svidāsītpilippileti  śrīrvai pilippilā śriyamevāvarunddhe </ab>
+
+
+
+<ab>13.2.6.[17]</ab>
+
+<ab>kā svidāsītpiśaṃgileti  ahorātre vai piśaṃgile ahorātrayoreva pratitiṣṭhati</ab>
+
+
+
+<ab>13.2.7.[1]</ab>
+
+<ab>niyukteṣu paśuṣu  prokṣaṇīradhvaryurādatte'śvam prokṣiṣyannanvārabdhe</ab>
+<ab>yajamāna ādhvarikaṃ yajuranudrutyāśvamedhikaṃ yajuḥ pratipadyate</ab>
+
+
+<ab>13.2.7.[2]</ab>
+
+<ab>vāyuṣṭvā pacatairavatviti  vāyurevainam pacatyasitagrīvaścāgairityagnirvā</ab>
+<ab>asitagrīvo'gnirevainaṃ cāgaiḥ pacati </ab>
+
+
+
+<ab>13.2.7.[3]</ab>
+
+<ab>nyagrodhaścamasairiti  yatra vai devā yajñenāyajanta ta etāṃścamasānnyaubjaṃste</ab>
+<ab>nyañco nyagrodhā rohanti</ab>
+
+
+
+<ab>13.2.7.[4]</ab>
+
+<ab>śalmalirvṛddhyeti  śalmalau vṛddhiṃ dadhāti tasmācalmalirvanaspatīnāṃ varṣiṣthaṃ</ab>
+<ab>vardhate </ab>
+
+
+
+<ab>13.2.7.[5]</ab>
+
+<ab>eṣa sya rāthyo vṛṣeti  aśvenaiva rathaṃ sampādayati tasmādaśvo nānyadrathādvahati </ab>
+
+
+
+<ab>13.2.7.[6]</ab>
+
+<ab>ṣaḍbhiścaturbhiredaganniti  tasmādaśvastribhistiṣṭhaṃstiṣṭhatyatha yuktaḥ sarvaiḥ</ab>
+<ab>padbhiḥ samamāyute </ab>
+
+
+
+<ab>13.2.7.[7]</ab>
+
+<ab>brahmākṛṣṇaśca no'vatviti  candramā vai brahmākṛṣṇaścandramasa evainam</ab>
+<ab>paridadāti namo'gnaya ityagnaya eva namaskaroti </ab>
+
+
+
+<ab>13.2.7.[8]</ab>
+
+<ab>saṃśito raśminā ratha iti raśminaiva rathaṃ sampādayati tasmādrathaḥ paryuto</ab>
+<ab>darśanīyatamo bhavati</ab>
+
+
+
+<ab>13.2.7.[9]</ab>
+
+<ab>saṃśito raśminā haya iti  raśminaivāśvaṃ sampādayati tasmādaśvo raśminā pratihṛto</ab>
+<ab>bhūyiṣṭhaṃ rocate</ab>
+
+
+<ab>13.2.7.[10]</ab>
+
+<ab>saṃśito apsvapsujā iti  apsuyonirvā aśvaḥ svayaivainaṃ yonyā samardhayati brahmā</ab>
+<ab>somapurogava iti somapurogavamevainaṃ svargaṃ lokaṃ gamayati</ab>
+
+
+
+<ab>13.2.7.[11]</ab>
+
+<ab>svayaṃ vājiṃstanvaṃ kalpayasveti  svayaṃ rūpaṃ kuruṣva yādṛśamicasītyevainaṃ</ab>
+<ab>tadāha svayaṃ yajasveti svārājyamevāsmindadhāti svayaṃ juṣasveti svayaṃ lokaṃ</ab>
+<ab>rocayasva yāvantamicasītyevainaṃ tadāha mahimā te'nyena na saṃnaśa ityaśvameva</ab>
+<ab>mahimnā samardhayati</ab>
+
+
+
+<ab>13.2.7.[12]</ab>
+
+<ab>na vā u etanmriyase na riṣyasīti  praśvāsayatyevainaṃ taddevāṃ ideṣi pathibhiḥ</ab>
+<ab>sugebhiriti devayānānevainam patho darśayati yatrāsate sukṛto yatra te yayuriti</ab>
+<ab>sukṛdbhirevainaṃ salokaṃ karoti tatra tvā devaḥ savitā dadhātviti savitaivainaṃ svarge</ab>
+<ab>loke dadhāti prajāpataye tvā juṣṭam prokṣāmītyupāṃśvathopagṛhṇāti</ab>
+
+
+
+<ab>13.2.7.[13]</ab>
+
+<ab>agniḥ paśurāsīt  tenāyajanta sa etaṃ lokamajayadyasminnagniḥ sa te loko bhaviṣyati</ab>
+<ab>taṃ jeṣyasi pibaitā apa iti yāvānagnervijayo yāvāṃloko yāvadaiśvaryaṃ tāvāṃste</ab>
+<ab>vijayastāvāṃlokastāvadaiśvaryam bhaviṣyatītyevainaṃ tadāha</ab>
+
+
+
+<ab>13.2.7.[14]</ab>
+
+<ab>vāyuḥ paśurāsīt  tenāyajanta sa etaṃ lokamajayadyasminvāyuḥ sa te loko bhaviṣyati</ab>
+<ab>taṃ jeṣyasi pibaitā apa iti yāvānvāyorvijayo yāvāṃloko </ab>
+
+
+
+<ab>13.2.7.[15]</ab>
+
+<ab>sūryaḥ paśurāsīt  tenāyajanta sa etaṃ lokamajayadyasmintsūryaḥ sa te loko bhaviṣyati</ab>
+<ab>taṃ jeṣyasi pibaitā apa iti yāvāntsūryasya vijayo yāvāṃloko yāvadaiśvaryaṃ tāvāṃste</ab>
+<ab>vijayastāvāṃlokastāvadaiśvaryam bhaviṣyatītyevainaṃ tadāha tarpayitvāśvam punaḥ</ab>
+<ab>saṃskṛtya prokṣaṇīritarānpaśūnprokṣati tasyātaḥ</ab>
+
+
+
+<ab>13.2.8.[1]</ab>
+
+<ab>devā vā udañcaḥ  svargaṃ lokaṃ na prājānaṃstamaśvaḥ prājānādyadaśvenodañco yanti</ab>
+<ab>svargasya lokasya prajñātyai vāso'dhivāsaṃ hiraṇyamityaśvāyopastṛṇanti yathā</ab>
+<ab>nānyasmai paśave tasminnenamadhi saṃjñapayantyanyairevainaṃ</ab>
+<ab>tatpaśubhirvyākurvanti </ab>
+
+
+<ab>13.2.8.[2]</ab>
+
+<ab>ghnanti vā etatpaśum  yadenaṃ saṃjñapayanti prāṇāya svāhāpānāya svāhā vyānāya</ab>
+<ab>svāheti saṃjñapyamāna āhutīrjuhoti prāṇānevāsminnetaddadhāti tatho hāsyaitena</ab>
+<ab>jīvataiva paśuneṣṭaṃ bhavati</ab>
+
+
+
+<ab>13.2.8.[3]</ab>
+
+<ab>ambe ambike'mbālike  na mā nayati kaścaneti patnīrudānayatyahvataivainā etadatho</ab>
+<ab>medhyā evaināḥ karoti</ab>
+
+
+
+<ab>13.2.8.[4]</ab>
+
+<ab>gaṇānāṃ tvā gaṇapatiṃ havāmaha iti  patnyaḥ pariyantyapahnuvata evāsmā etadato</ab>
+<ab>nyevāsmai hnuvate'tho dhruvata evainaṃ triḥ pariyanti trayo vā ime lokā</ab>
+<ab>ebhirevainaṃ lokairdhuvate triḥ punaḥ pariyanti ṣaṭ sampadyante ṣaḍvā ṛtava</ab>
+<ab>ṛtubhirevainaṃ dhuvate</ab>
+
+
+
+<ab>13.2.8.[5]</ab>
+
+<ab>apa vā etebhyaḥ prāṇāḥ krāmanti  ye yajñe dhuvanaṃ tanvate nava kṛtvaḥ pariyanti</ab>
+<ab>nava vai prāṇāḥ prāṇānevātmandadhate naibhyaḥ prāṇā apakrāmantyāhamajāni</ab>
+<ab>garbhadhamā tvamajāsi garbhadhamiti prajā vai paśavo garbhaḥ prajāmeva</ab>
+<ab>paśūnātmandhatte tā ubhau caturaḥ padaḥ samprasārayāveti mithunasyāvaruddhyai</ab>
+<ab>svarge loke prorṇuvāthāmityeṣa vai svargo loko yatra paśuṃ saṃjñapayanti</ab>
+<ab>tasmādevamāha vṛṣā vājī retodhā reto dadhātviti mithunasyaivāvaruddhyai</ab>
+
+
+
+<ab>13.2.9.[1]</ab>
+
+<ab>apa vā etasmāt  śrī rāṣṭraṃ krāmati yo'śvamedhena yajate </ab>
+
+
+
+<ab>13.2.9.[2]</ab>
+
+<ab>ūrdhvāmenāmucrāpayeti  śrīrvai rāṣṭramaśvamedhaḥ śriyamevāsmai</ab>
+<ab>rāṣṭramūrdhvamucrayati </ab>
+
+
+
+<ab>13.2.9.[3]</ab>
+
+<ab>girau bhāraṃ haranniveti  śrīrvai rāṣṭrasya bhāraḥ śriyamevāsmai rāṣṭraṃ</ab>
+<ab>saṃnahyatyatho śriyamevāsminrāṣṭramadhinidadhāti</ab>
+
+
+<ab>13.2.9.[4]</ab>
+
+<ab>athāsyai madhyamedhatāmiti  śrīrvai rāṣṭrasya madhyaṃ śriyameva rāṣṭre</ab>
+<ab>madhyato'nnādyaṃ dadhāti </ab>
+
+
+
+<ab>13.2.9.[5]</ab>
+
+<ab>śīte vāte punanniveti  kṣemo vai rāṣṭrasya śītaṃ kṣemamevāsmai karoti </ab>
+
+
+
+<ab>13.2.9.[6]</ab>
+
+<ab>yakāsakau śakuntiketi  viḍvai śakuntikāhalagiti vañcatīti viśo vai rāṣṭrāya</ab>
+<ab>vañcantyāhanti gabhe paso nigalgalīti dhāraketi viḍvai gabho rāṣṭram paso</ab>
+<ab>rāṣṭrameva viśyāhanti tasmādrāṣṭro viśaṃ ghātukaḥ </ab>
+
+
+
+<ab>13.2.9.[7]</ab>
+
+<ab>mātā ca te pitā ca ta iti  iyaṃ vai mātāsau pitābhyāmevainaṃ svargaṃ lokaṃ</ab>
+<ab>gamayatyagraṃ vṛkṣasya rohata iti śrīrvai rāṣṭrasyāgraṃ śriyamevainaṃ</ab>
+<ab>rāṣṭrasyāgraṃ gamayati pratilāmīti te pitā gabhe muṣṭimataṃsayaditi viḍvai gabho</ab>
+<ab>rāṣṭram muṣṭī rāṣṭrameva viśyāhanti tasmādrāṣṭrī viṣaṃ ghātukaḥ</ab>
+
+
+
+<ab>13.2.9.[8]</ab>
+
+<ab>yaddhariṇo yavamattīti  viḍvai yavo rāṣṭraṃ hariṇo viśameva rāṣṭrāyādyāṃ karoti</ab>
+<ab>tasmādrāṣṭro viśamatti na puṣṭam paśu manyata iti tasmādrājā paśūnna puṣyati</ab>
+<ab>śūdrā yadaryajārā na poṣāya na dhanāyatīti tasmādvaiśīputraṃ nābhiṣiñcati</ab>
+
+
+
+<ab>13.2.9.[9]</ab>
+
+<ab>apa vā etebhyaḥ prāṇāḥ krāmanti  ye yajñe'pūtāṃ vācaṃ vadanti dadhikrāvṇo</ab>
+<ab>akāriṣamiti surabhimatīmṛcamantato'nvāhurvācameva punate naibhyaḥ prāṇā</ab>
+<ab>apakrāmanti </ab>
+
+
+
+<ab>13.2.10.[1]</ab>
+
+<ab>yadasipathānkalpayanti  setumeva taṃ saṃkramaṇaṃ yajamānaḥ kurute svargasya</ab>
+<ab>lokasya samaṣṭyai</ab>
+
+
+
+<ab>13.2.10.[2]</ab>
+<ab>sūcībhiḥ kalpayanti  viśo vai sūcyo rāṣṭramaśvamedho viśaṃ caivāsminrāṣṭraṃ ca</ab>
+<ab>samīcī dadhati hiraṇyamayyo bhavanti tasyoktam brāhmaṇam</ab>
+
+
+
+<ab>13.2.10.[3]</ab>
+
+<ab>trayyaḥ sūcyo bhavanti  lohamayyo rajatā hariṇyo diśo vai lohamayyo'vāntaradiśo</ab>
+<ab>rajatā ūrdhvā hariṇyastābhirevainaṃ kalpayanti tiraścībhiṣcordhvābhiśca bahurūpā</ab>
+<ab>bhavanti tasmādbahurūpā diśo nānārūpā bhavanti tasmānnānārūpā diśaḥ </ab>
+
+
+
+<ab>13.2.11.[1]</ab>
+
+<ab>prajāpatirakāmayata  mahānbhūyāntsyāmiti sa etāvaśvamedhe mahimānau</ab>
+<ab>grahāvapaśyattāvajuhottato vai sa mahānbhūyānabhavatsa yaḥ kāmayeta</ab>
+<ab>mahānbhūyāntsyāmiti sa etāvaśvamedhe mahimānau grahau juhuyānmahānhaiva</ab>
+<ab>bhūyānbhavati</ab>
+
+
+
+<ab>13.2.11.[2]</ab>
+
+<ab>vapāmabhito juhoti  yajamāno vā aśvamedho rājā mahimā rājyenaivainamubhayataḥ</ab>
+<ab>parigṛhṇāti purastātsvāhākṛtayo vā anye devā upariṣṭātsvāhākṛtayo'nye</ab>
+<ab>tānevaitatprīṇāti svāhā devebhyo devebhyaḥ svāheti rājñā vapām parijayati ye</ab>
+<ab>caivāsmiṃloke devā ya u cāmuṣmiṃstānevaitatprīṇāti ta enamubhaye devāḥ prītāḥ</ab>
+<ab>svargaṃ lokamabhivahanti</ab>
+
+
+
+<ab>13.3.1.[1]</ab>
+
+<ab>prajāpaterakṣyaśvayat  tatparāpatattato'śvaḥ</ab>
+<ab>samabhavadyadaśvayattadaśvasyāśvatvaṃ taddevā aśvamedhenaiva pratyadadhureṣa</ab>
+<ab>ha vai prajāpatiṃ sarvaṃ karoti yo'śvamedhena yajate sarva eva bhavati sarvasya vā</ab>
+<ab>eṣā prāyaścittiḥ sarvasya bheṣajaṃ sarvaṃ vā etena pāpmānaṃ devā atarannapi vā</ab>
+<ab>etena brahmahatyāmataraṃstarati sarvam pāpmānaṃ tarati brahmahatyāṃ</ab>
+<ab>yo'śvamedhena yajate </ab>
+
+
+
+<ab>13.3.1.[2]</ab>
+
+<ab>uttaraṃ vai tatprajāpaterakṣyaśvayat  tasmāduttarato'śvasyāvadyanti</ab>
+<ab>dakṣiṇato'nyeṣām paśūnām</ab>
+
+
+
+<ab>13.3.1.[3]</ab>
+
+<ab>vaitasaḥ kaṭo bhavati  apsuyonirvā aśvo'psujā vetasaḥ svayaivainaṃ yonyā</ab>
+<ab>samardhayati </ab>
+
+
+<ab>13.3.1.[4]</ab>
+
+<ab>catuṣṭoma stomo bhavati  saraḍvā aśvasya sakthyābṛhattaddevāścatuṣṭomenaiva</ab>
+<ab>stomena pratyadadhuryaccatuṣṭoma stomo bhavatyaśvasyaiva sarvatvāya</ab>
+<ab>sarvastomo'tirātra uttamamaharbhavati sarvaṃ vai sarvastomo'tirātraḥ</ab>
+<ab>sarvamaśvamedhaḥ sarvasyāptyai sarvasyāvaruddhyai</ab>
+
+
+
+<ab>13.3.2.[1]</ab>
+
+<ab>parameṇa vā eṣa stomena jitvā  catuṣṭomena kṛtenāyānāmuttare'hannekaviṃśe</ab>
+<ab>pratiṣṭhāyām pratitiṣṭhatyekaviṃśātpratiṣṭhāyā uttaramaharṛtūnanvārohatyṛtavo vai</ab>
+<ab>pṛṣṭhānyṛtavaḥ saṃvatsara ṛtuṣveva saṃvatsare pratitiṣṭhati </ab>
+
+
+
+<ab>13.3.2.[2]</ab>
+
+<ab>śakvaryaḥ pṛṣṭham bhavanti  anyadanyaccando'nye'nye vā atra paśava ālabhyanta</ab>
+<ab>uteva grāmyā utevāraṇyā yacakvaryaḥ pṛṣṭham bhavantyaśvasyaiva sarvatvāyānye</ab>
+<ab>paśava ālabhyante'nye'nye hi stomāḥ kriyante </ab>
+
+
+
+<ab>13.3.2.[3]</ab>
+
+<ab>tadāhuḥ  naite sarve paśavo yadajāvayaścāraṇyāścaite vai sarve paśavo yadgavyā iti</ab>
+<ab>gavyā uttame'hannālabhata ete vai sarve paśavo yadgavyāḥ sarvāneva paśūnālabhate</ab>
+<ab>vaiśvadevā bhavanti vaiśvadevo vā aśvo'śvasyaiva sarvatvāya bahurūpā bhavanti</ab>
+<ab>tasmādbahurūpāḥ paśavo nānārūpā bhavanti tasmānnānārūpāḥ paśavaḥ </ab>
+
+
+
+<ab>13.3.3.[1]</ab>
+
+<ab>yattisro'nuṣṭubho bhavanti  tasmādaśvastribhistiṣṭhaṃstiṣṭhati yaccatasro</ab>
+<ab>gāyatryastasmādaśvaḥ sarvaiḥ padbhiḥ pratidadhatpalāyate paramaṃ vā etaccando</ab>
+<ab>yadanuṣṭupparamo'śvaḥ paśūnām paramaścatuṣṭoma stomānām parameṇaivainam</ab>
+<ab>paramatāṃ gamayati </ab>
+
+
+
+<ab>13.3.3.[2]</ab>
+
+<ab>śakvaryaḥ pṛṣṭham bhavanti  anyadanyaccando'nye'nye hi stomāḥ kriyante</ab>
+<ab>yacakvaryaḥ pṛṣṭham bhavantyaśvasyaiva sarvatvāya </ab>
+
+
+
+<ab>13.3.3.[3]</ab>
+
+<ab>ekaviṃśam madhyamamaharbhavati  asau vā āditya ekaviṃśaḥ so 'śvamedhaḥ</ab>
+<ab>svenaivainaṃ stomena svāyāṃ devatāyām pratiṣṭhāpayati</ab>
+
+
+<ab>13.3.3.[4]</ab>
+
+<ab>vāmadevyam maitrāvaruṇasāma bhavati  prajāpatirvai vāmadevyam prājāpatyo'śvaḥ</ab>
+<ab>svayaivainaṃ devatayā samardhayati</ab>
+
+
+
+<ab>13.3.3.[5]</ab>
+
+<ab>pārthuraśmam brahmasāma bhavati  raśminā vā aśvo yata īśvaro vā aśvo'yato'dhṛto</ab>
+<ab>pratiṣṭhitaḥ parām parāvataṃ gantoryatpārthuraśmam brahmasāma</ab>
+<ab>bhavatyaśvasyaiva dhṛtyai </ab>
+
+
+
+<ab>13.3.3.[6]</ab>
+
+<ab>saṃkṛtyacāvākasāma bhavati  utsannayajña iva vā eṣa yadaśvamedhaḥ kiṃ vā hyetasya</ab>
+<ab>kriyate kiṃ vā na yatsaṃkṛtyacāvākasāma bhavatyaśvasyaiva sarvatvāya</ab>
+<ab>sarvastomo'tirātra uttamamaharbhavati sarvaṃ vai sarvastomo'tirātraḥ</ab>
+<ab>sarvamaśvamedhaḥ sarvasyāptyai sarvasyāvaruddhyai </ab>
+
+
+
+<ab>13.3.3.[7]</ab>
+
+<ab>ekaviṃśo'gnirbhavati  ekaviṃśa stoma ekaviṃśatiryūpā yathā vā ṛṣabhā vā vṛṣāṇo vā</ab>
+<ab>saṃsphurerannevamete stomāḥ samṛcante</ab>
+<ab>yadekaviṃśāstānyatsamarpayedārtimārcedyajamāno hanyetāsya yajñaḥ </ab>
+
+
+
+<ab>13.3.3.[8]</ab>
+
+<ab>dvādaśa evāgniḥ syāt  ekādaśa yūpā yaddvādaśo'gnirbhavati dvādaśa māsāḥ</ab>
+<ab>saṃvatsaraḥ saṃvatsarameva yajñamāpnoti yadekādaśa yūpā virāḍvā eṣā sammīyate</ab>
+<ab>yadekādaśinī tasyai ya ekādaśa stana evāsyai sa duha evaināṃ tena</ab>
+
+
+
+<ab>13.3.3.[9]</ab>
+
+<ab>tadāhuḥ  yaddvādaśo'gniḥ syādekādaśa yūpā yathā sthūriṇā yāyāttādṛktadityekaviṃśa</ab>
+<ab>evāgnirbhavatyekaviṃśa stoma ekaviṃśatiryūpāstadyathā praṣṭibhiryāyāttādṛktat</ab>
+
+
+
+<ab>13.3.3.[10]</ab>
+
+<ab>śiro vā etadyajñasya yadekaviṃśaḥ  yo vā aśvamedhe trīṇi śīrṣāṇi veda śiro ha</ab>
+<ab>rājñām bhavatyekaviṃśo'gnirbhavatyekaviṃśa stoma ekaviṃśatiryūpā etāni vā</ab>
+<ab>aśvamedhe trīṇi śīrṣāṇi tāni ya evaṃ veda śiro ha rājñām bhavati yo vā aśvamedhe</ab>
+<ab>tisraḥ kakudo veda kakuddha rājñām bhavatyekaviṃśo'gnirbhavatyekaviṃśa stoma</ab>
+<ab>ekaviṃśatiryūpā etā aśvamedhe tisraḥ kakudastā ya evaṃ veda kakuddha rājñām</ab>
+<ab>bhavati </ab>
+
+
+
+<ab>13.3.4.[1]</ab>
+
+<ab>sarvābhyo vai devatābhyo'śva ālabhyate  yatprājāpatyaṃ kuryādyā devatā apibhāgāstā</ab>
+<ab>bhāgadheyena vyardhayecādaṃ dadbhiravakāṃ dantamūlairityājyamavadānā kṛtvā</ab>
+<ab>pratyākhyāyaṃ devatābhya āhutīrjuhoti yā eva devatā apibhāgāstā bhāgadheyena</ab>
+<ab>samardhayatyaraṇye'nūcyānhutvā dyāvāpṛthivyāmuttamāmāhutiṃ juhoti</ab>
+<ab>dyāvāpṛthivyorvai sarvā devatāḥ pratiṣṭhitāstā evaitatprīṇāti devāsurāḥ saṃyattā āsan</ab>
+
+
+
+<ab>13.3.4.[2]</ab>
+
+<ab>te'bruvan  agnayaḥ sviṣṭakṛto'śvasya vayamuddhāramuddharāmahai</ab>
+<ab>tenāsurānabhibhaviṣyāma iti te lohitamudaharanta bhrātṛvyābhibhūtyai</ab>
+<ab>yatsviṣṭakṛdbhyo lohitaṃ juhoti bhrātṛvyābhibhūtyai bhavatyātmanā parāsya</ab>
+<ab>dviṣanbhrātṛvyo bhavati ya evaṃ veda</ab>
+
+
+
+<ab>13.3.4.[3]</ab>
+
+<ab>gomṛgakaṇṭhena prathamāmāhutiṃ juhoti  paśavo vai gomṛgā rudraḥ</ab>
+<ab>sviṣṭakṛtpaśūneva rudrādantardadhāti tasmādyatraiṣāśvamedha āhutirhūyate na tatra</ab>
+<ab>rudraḥ paśūnabhimanyate</ab>
+
+
+
+<ab>13.3.4.[4]</ab>
+
+<ab>aśvaśaphena dvitīyāmāhutiṃ juhoti  paśavo vā ekaśaphā rudraḥ sviṣṭakṛtpaśū&gt;</ab>
+
+
+
+<ab>13.3.4.[5]</ab>
+
+<ab>ayasmayena caruṇā tṛtīyāmāhutiṃ juhoti  āyasyo vai prajā rudraḥ sviṣṭakṛtprajā eva</ab>
+<ab>rudrādantardadhāti tasmādyatraiṣāśvamedha āhutirhūyate na tatra rudraḥ prajā</ab>
+<ab>abhimanyate </ab>
+
+
+
+<ab>13.3.5.[1]</ab>
+
+<ab>sarveṣu vai lokeṣu  mṛtyavo'nvāyattāstebhyo yadāhutīrna juhuyālloke-loka enam</ab>
+<ab>mṛtyurvindedyanmṛtyubhya āhutīrjuhoti loke-loka eva mṛtyumapajayati</ab>
+
+
+
+<ab>13.3.5.[2]</ab>
+
+<ab>tadāhuḥ  yadamuṣmai svāhāmuṣmai svāheti juhvatsaṃcakṣīta bahum</ab>
+<ab>mṛtyumamitraṃ kurvīta mṛtyava ātmānamapidadhyāditi mṛtyave svāhetyekasmā</ab>
+<ab>evaikāmāhutiṃ juhotyeko ha vā amuṣmiṃloke mṛtyuraśanāyaiva</ab>
+<ab>tamevāmuṣmiṃloke'pajayati </ab>
+
+
+
+<ab>13.3.5.[3]</ab>
+
+<ab>brahmahatyāyai svāheti dvitīyāmāhutiṃ juhoti  amṛtyurha vā anyo brahmahatyāyai</ab>
+<ab>mṛtyureṣa ha vai sākṣānmṛtyuryadbrahmahatyā sākṣādeva mṛtyumapajayati </ab>
+
+
+
+<ab>13.3.5.[4]</ab>
+
+<ab>etāṃ ha vai muṇḍibha audanyaḥ  brahmahatyāyai prāyaścittiṃ vidāṃ cakāra</ab>
+<ab>yadbrahmaihatyāyā āhutiṃ juhoti mṛtyumevāhutyā tarpayitvā paripāṇaṃ kṛtvā</ab>
+<ab>brahmaghne bheṣajaṃ karoti tasmādyasyaiṣāśvamedha āhutirhūyate'pi yo'syāparīṣu</ab>
+<ab>prajāyām brāhmaiṇaṃ hanti tasmai bheṣajaṃ karoti </ab>
+
+
+
+<ab>13.3.6.[1]</ab>
+
+<ab>aśvasya vā ālabdhasya  medha udakrāmattadaśvastomīyamabhavadyadaśvastomīyaṃ</ab>
+<ab>juhotyaśvameva medhasā samardhayati </ab>
+
+
+
+<ab>13.3.6.[2]</ab>
+
+<ab>ājyena juhoti  medho vā ājyam medho'śvastomīyam medhasaivāsmiṃstanmedho</ab>
+<ab>dadhātyājyena juhotyetadvai devānām priyaṃ dhāma yadājyam priyeṇaivaināndhāmnā</ab>
+<ab>samardhayati</ab>
+
+
+
+<ab>13.3.6.[3]</ab>
+
+<ab>aśvastomīyaṃ hutvā dvipadā juhoti  aśvo vā aśvastomīyam puruṣo dvipadā</ab>
+<ab>dvipādvai puruṣo dvipratiṣṭhastadenam pratiṣṭhayā samardhayati </ab>
+
+
+
+<ab>13.3.6.[4]</ab>
+
+<ab>tadāhuḥ  aśvastomīyam pūrvaṃ hotavyāṃ3 dvipadā3 iti paśavo vā aśvastomīyam</ab>
+<ab>puruṣo dvipadā yadaśvastomīyaṃ hutvā dvipadā juhoti tasmātpuruṣa</ab>
+<ab>upariṣṭātpaśūnadhitiṣṭhati</ab>
+
+
+
+<ab>13.3.6.[5]</ab>
+
+<ab>ṣoḍaśāśvastomīyā juhoti  ṣoḍaśakalā vai paśavaḥ sā paśūnām mātrā paśūnena</ab>
+<ab>mātrayā samardhayati yatkanīyasīrvā bhūyasīrvā juhuyātpaśūnmātrayā</ab>
+<ab>vyardhayetṣoḍaśa juhoti ṣoḍaśakalā vai paśavaḥ sā paśūnām mātrā paśūneva</ab>
+<ab>mātrayā samardhayati nānyāmuttamāmāhutiṃ juhoti yadanyāmuttamāmāhutiṃ</ab>
+<ab>juhuyātpratiṣṭhāyai cyaveta dvipadā uttamā juhoti pratiṣṭhā vai dvipadāḥ pratyeva</ab>
+<ab>tiṣṭhati jumbakāya svāhetyavabhṛtha uttamāmāhutiṃ juhoti varuṇo vai jumbakaḥ</ab>
+<ab>sākṣādeva varuṇamavayajate śuklasya khalaterviklidhasya piṅgākṣasya mūrdhani</ab>
+<ab>juhotyetadvai varuṇasya rūpaṃ rūpeṇaiva varuṇamavayajate </ab>
+
+
+
+<ab>13.3.6.[6]</ab>
+
+<ab>dvādaśa brahmaudanānutthāya nirvapati  dvādaśabhirveṣṭibhiryajate</ab>
+<ab>tadāhuryajñasya vā etadrūpaṃ yadiṣṭayo yadiṣṭibhiryajetopanāmuka enaṃ yajñaḥ</ab>
+<ab>syātpāpīyāṃstu syādyātayāmāni vā etadījānasya candāṃsi bhavanti tāni kimetāvadāśu</ab>
+<ab>prayuñjīta sarvā vai saṃsthite yajñe vāgāpyate sātrāptā yātayāmnī bhavati krūrīkṛteva</ab>
+<ab>hi bhavatyaruṣkṛtā vāgvai yajñastasmānna prayuñjīteti</ab>
+
+
+<ab>13.3.6.[7]</ab>
+
+<ab>dvādaśaiva brahmaudanānutthāya nirvapet  prajāpatirvā odanaḥ prajāpatiḥ</ab>
+<ab>saṃvatsaraḥ prajāpatiryajñaḥ saṃvatsarameva yajñamāpnotyupanāmuka enaṃ yajño</ab>
+<ab>bhavati na pāpīyānbhavati </ab>
+
+
+
+<ab>13.3.7.[1]</ab>
+
+<ab>eṣa vai prabhūrnāma yajñaḥ  yatraitena yajñena yajante sarvameva prabhūtam</ab>
+<ab>bhavati</ab>
+
+
+
+<ab>13.3.7.[2]</ab>
+
+<ab>eṣa vai vibhūrnāma yajñaḥ  yatraitena yajñena yajante sarvameva vibhūtam bhavati</ab>
+
+
+
+<ab>13.3.7.[3]</ab>
+
+<ab>eṣa vai vyaṣṭirnāma yajñaḥ  yatraitena yajñena yajante sarvameva vyaṣṭam bhavati</ab>
+
+
+
+<ab>13.3.7.[4]</ab>
+
+<ab>eṣa vai vidhṛtirnāma yajñaḥ  yatraitena yajante sarvameva vidhṛtam bhavati</ab>
+
+
+
+<ab>13.3.7.[5]</ab>
+<ab>eṣa vai vyāvṛttirnāma yajñaḥ  yatraitena yajñena yajante sarvameva vyāvṛttam</ab>
+<ab>bhavati</ab>
+
+
+
+<ab>13.3.7.[6]</ab>
+
+<ab>eṣa vā ūrjasvānnāma yajñaḥ  yatraitena yajñena yajante sarvamevorjasvadbhavati </ab>
+
+
+
+<ab>13.3.7.[7]</ab>
+
+<ab>eṣa vai payasvānnāma yajñaḥ  yatraitena yajñena yajante sarvameva payasvadbhavati</ab>
+
+
+
+<ab>13.3.7.[8]</ab>
+
+<ab>eṣa vai brahmavarcasī nāma yajñaḥ  yatraitena yajñena yajanta ā brāhmaṇo</ab>
+<ab>brahmavarcasī jāyate</ab>
+
+
+
+<ab>13.3.7.[9]</ab>
+
+<ab>eṣa vā ativyādhī nāma yajñaḥ  yatraitena yajñena yajanta ā rājanyo'tivyādhī jāyate </ab>
+
+
+
+<ab>13.3.7.[10]</ab>
+
+<ab>eṣa vai dīrgho nāma yajñaḥ  yatraitena yajñena yajanta ā dīrghāraṇyaṃ jāyate </ab>
+
+
+
+<ab>13.3.7.[11]</ab>
+
+<ab>eṣa vai kLptirnāma yajñaḥ  yatraitena yajñena yajante sarvameva kLptam bhavati </ab>
+
+
+
+<ab>13.3.7.[12]</ab>
+
+<ab>eṣa vai pratiṣṭhā nāma yajñaḥ  yatraitena yajñena yajante sarvameva pratiṣṭhitam</ab>
+<ab>bhavati </ab>
+
+
+
+<ab>13.3.8.[1]</ab>
+
+<ab>athātaḥ prāyaścittīnām  yadyaśvo vaḍavāṃ skandedvāyavyam</ab>
+<ab>payo'nunirvapedvāyurvai retasāṃ vikartā prāṇo vai vāyuḥ prāṇo hi retasāṃ vikartā</ab>
+<ab>retasaivāsmiṃstadreto dadhāti</ab>
+
+
+<ab>13.3.8.[2]</ab>
+
+<ab>atha yadi srāmo vindet  pauṣṇaṃ carumanunirvapetpūṣā vai paśūnāmīṣṭe sa</ab>
+<ab>yasyaiva paśavo yaḥ paśūnāmīṣṭe tamevaitatprīṇātyagado haiva bhavati </ab>
+
+
+
+<ab>13.3.8.[3]</ab>
+
+<ab>atha yadyakṣatāmayo vindet  vaiśvānaraṃ dvādaśakapālam bhūmikapālam</ab>
+<ab>puroḍāśamanunirvapediyaṃ vai vaiśvānara imāmevaitatprīṇātyagado haiva bhavati</ab>
+
+
+
+<ab>13.3.8.[4]</ab>
+
+<ab>atha yadyakṣyāmayo vindet  sauryaṃ carumanunirvapetsūryo vai prajānāṃ</ab>
+<ab>cakṣuryadā hyevaiṣa udetyathedaṃ sarvaṃ carati cakṣuṣaivāsmiṃstaccakṣurdadhāti</ab>
+<ab>sa yaccarurbhavati cakṣuṣā hyayamātmā carati </ab>
+
+
+
+<ab>13.3.8.[5]</ab>
+
+<ab>atha yadyudake mriyeta  vāruṇaṃ yavamayaṃ carumanunirvapedvaruṇo vā etaṃ</ab>
+<ab>gṛhṇāti yo'psu mriyate sā yaivainaṃ devatā gṛhṇāti tāmevaitatprīṇāti sāsmai</ab>
+<ab>prītānyamālambhāyānumanyate tayānumatamālabhate sa yadyavamayo bhavati</ab>
+<ab>varuṇyā hi yavāḥ</ab>
+
+
+
+<ab>13.3.8.[6]</ab>
+
+<ab>atha yadi naśyet  trihaviṣamiṣṭimanunirvapeddyāvāpṛthivyamekakapālam</ab>
+<ab>puroḍāśaṃ vāyavyam payaḥ sauryaṃ caruṃ yadvai kiṃ ca naśyatyantaraiva</ab>
+<ab>taddyāvāpṛthivī naśyati tadvāyurupavātyādityo'bhitapati naitābhyo devatābhya ṛte kiṃ</ab>
+<ab>cana naśyati saiṣā pṛthageva naṣṭavedanī sa yadyasyāpyanyannaśyedetayaiva</ab>
+<ab>yajetānu haivainadvindatyatha yadyamitrā aśvaṃ vinderanyadi vā mriyeta yadi</ab>
+<ab>vāpsvanyamānīya prokṣeyuḥ saiva tatra prāyaścittiḥ</ab>
+
+
+
+<ab>13.4.1.[1]</ab>
+
+<ab>prajāpatirakāmayata  sarvānkāmānāpnuyāṃ sarvā vyaṣṭīrvyaśnuvīyeti sa</ab>
+<ab>etamaśvamedhaṃ trirātraṃ yajñakratumapaśyattamāharattenāyajata teneṣṭvā</ab>
+<ab>sarvānkāmānāpnotsarvā vyaṣṭīrvyāśnuta sarvānha vai kāmānāpnoti sarvā</ab>
+<ab>vyaṣṭīrvyaśnute yo'śvamedhena yajate </ab>
+
+
+
+<ab>13.4.1.[2]</ab>
+
+<ab>tadāhuḥ  kasminnṛtāvabhyārambha iti grīṣme'bhyārabhetetyu haika āhurgrīṣmo vai</ab>
+<ab>kṣatriyasyartuḥ kṣatriyayajña u vā eṣa yadaśvamedha iti</ab>
+
+
+
+<ab>13.4.1.[3]</ab>
+
+<ab>tadvai vasanta evābhyārabheta  vasanto vai brahmaṇasyarturya u vai kaśca yajate</ab>
+<ab>brāhmaṇībhūyevaiva yajate tasmādvasanta evābhyārabheta</ab>
+
+
+
+<ab>13.4.1.[4]</ab>
+
+<ab>sā yāsau phālgunī paurṇamāsī bhavati  tasyai purastātṣaḍahe vā saptāhe vartvija</ab>
+<ab>upasamāyantyadhvaryuśca hotā ca brahmā codgātā caitānvā anvanya ṛtvijaḥ</ab>
+
+
+
+<ab>13.4.1.[5]</ab>
+
+<ab>tebhyo'dhvaryuścātuṣprāśyam brahmaudanaṃ nirvapati  tasyoktam brāhmaṇaṃ</ab>
+<ab>caturaḥ pātrāṃścaturo'ñjalīṃścaturaḥ prasṛtāndvādaśavidhaṃ dvādaśa māsāḥ</ab>
+<ab>saṃvatsaraḥ sarvaṃ saṃvatsaraḥ sarvamaśvamedhaḥ sarvasyāptyai sarvasyāvaruddhyai</ab>
+
+
+
+<ab>13.4.1.[6]</ab>
+
+<ab>tamete catvāra ṛtvijaḥ prāśnanti  teṣāmuktam brāhmaṇaṃ tebhyaścatvāri sahasrāṇi</ab>
+<ab>dadāti sarvaṃ vai sahasraṃ sarvamaśvamedhaḥ sarvasyāptyai sarvasyāvaruddhyai</ab>
+<ab>catvāri ca suvarṇāni śatamānāni hiraṇyāni tasyo evoktam</ab>
+
+
+
+<ab>13.4.1.[7]</ab>
+
+<ab>athāsmā adhvaryurniṣkam pratimuñcanvācayati  tejo'si śukramamṛtamiti tejo vai</ab>
+<ab>śukramamṛtaṃ hiraṇyaṃ teja evāsmiñcukramamṛtaṃ dadhātyāyuṣpā āyurme</ab>
+<ab>pāhītyāyurevāsmindadhātyathainamāha vācaṃ yaceti vāgvai yajño</ab>
+<ab>yajñasyaivābhyārambhāya </ab>
+
+
+
+<ab>13.4.1.[8]</ab>
+
+<ab>catasro jāyā upakLptā bhavanti  mahiṣī vāvātā parivṛktā pālāgalī sarvā</ab>
+<ab>niṣkinyo'laṅkṛtā mithunasyaiva sarvatvāya tābhiḥ sahāgnyagāram prapadyate pūrvayā</ab>
+<ab>dvārā yajamāno dakṣiṇayā patnyaḥ</ab>
+
+
+
+<ab>13.4.1.[9]</ab>
+
+<ab>sāyamāhutyāṃ hutāyām  jaghanena gārhapatyamudaṅvāvātayā saha saṃviśati</ab>
+<ab>tadevāpītarāḥ saṃviśanti so'ntarorū asaṃvartamānaḥ śete'nena tapasā svasti</ab>
+<ab>saṃvatsarasyodṛcaṃ samaśnavā iti </ab>
+
+
+
+<ab>13.4.1.[10]</ab>
+
+<ab>prātarāhutyāṃ hutāyāṃ  adhvaryuḥ pūrṇāhutiṃ juhoti sarvaṃ vai pūrṇaṃ</ab>
+<ab>sarvamaśvamedhaḥ sarvasyāptyai sarvasyāvaruddhyai tasyāṃ vareṇa vācaṃ visṛjate</ab>
+<ab>varaṃ dadāmi brahmaṇa iti sarvaṃ vai varaḥ sarvamaśvamedhaḥ sarvasyāptyai</ab>
+<ab>sarvasyāvaruddhyai </ab>
+
+
+
+<ab>13.4.1.[11]</ab>
+
+<ab>atha yo'sya niṣkaḥ pratimukto bhavati  tamadhvaryave dadātyadhvaryave</ab>
+<ab>dadadamṛtamāyurātmandhatte'mṛtaṃ hyāyurhiraṇyam </ab>
+
+
+
+<ab>13.4.1.[12]</ab>
+
+<ab>athāgneyīmiṣṭiṃ nirvapati  pathaśca kāmāya yajñamukhasya cācambaṭkārāyātho</ab>
+<ab>agnimukhā u vai sarvā devatāḥ sarve kāmā aśvamedhe mukhataḥ sarvāndevānprītvā</ab>
+<ab>sarvānkāmānāpnavānīti</ab>
+
+
+
+<ab>13.4.1.[13]</ab>
+
+<ab>tasyai pañcadaśa sāmidhenyo bhavanti  pañcadaśo vai vajro vīryaṃ vajro</ab>
+<ab>vajreṇaivaitadvīryeṇa yajamānaḥ purastātpāpmānamapahate vārtraghnāvājyabhāgau</ab>
+<ab>pāpmā vai vṛtraḥ pāpmano'pahatyā agnirmūrdhā divaḥ kakudbhuvo yajñasya</ab>
+<ab>rajasaśca netetyupāṃśu haviṣo yājyānuvākye mūrdhanvatyanyā bhavati</ab>
+<ab>sadvatyanyaiṣa vai mūrdhā ya eṣa tapatyetasyaivāvaruddhyā atha yatsadvatī</ab>
+<ab>sadevāvarunddhe  virājau saṃyājye sarvadevatyaṃ vā etaccando yadvirāṭ sarve kāmā</ab>
+<ab>aśvamedhe sarvāndevānprītvā sarvānkāmānāpnavānīti hiraṇyaṃ dakṣiṇā suvarṇaṃ</ab>
+<ab>śatamānaṃ tasyoktam brāhmaṇam </ab>
+
+
+
+<ab>13.4.1.[14]</ab>
+
+<ab>atha pauṣṇīṃ nirvapati  pūṣā vai pathīnāmadhipatiraśvāyaivaitatsvastyayanaṃ</ab>
+<ab>karotyatho iyaṃ vai pūṣemāmevāsmā etadgoptrīṃ karoti tasya hi nārtirasti na hvalā</ab>
+<ab>yamiyamadhvangopāyatīmāmevāsmā etadgoptrīṃ karoti</ab>
+
+
+
+<ab>13.4.1.[15]</ab>
+
+<ab>tasyai saptadaśa sāmidhenyo bhavanti  saptadaśo vai prajāpatiḥ</ab>
+<ab>prajāpatiraśvamedho'śvamedhasyaivāptyai vṛdhanvantāvājyabhāgau yajamānasyaiva</ab>
+<ab>vṛddhyai pūṣaṃstava vrate vayam pathaspathaḥ paripatiṃ vacasyetyupāṃśu haviṣo</ab>
+<ab>yājyānuvākye vratavatyanyā bhavati pathanvatyanyā vīryaṃ vai vrataṃ vīryasyāptyai</ab>
+<ab>vīryasyāvaruddhyā atha yatpathanvatyaśvāyaivaitatsvastyayanaṃ karotyanuṣṭubhau</ab>
+<ab>saṃyājye vāgvā anuṣṭubvāgvai prajāpatiḥ prajāpatiraśvamedho'śvamedhasyaivāptyai</ab>
+<ab>vāsaḥśataṃ dakṣiṇā rūpaṃ vā etatpuruṣasya yadvāsastasmādyameva kaṃ ca</ab>
+<ab>suvāsasamāhuḥ ko nvayamiti rūpasamṛddho hi bhavati rūpeṇaivainaṃ samardhayati</ab>
+<ab>śatam bhavati śatāyurvai puruṣaḥ śatendriya āyurevendriyaṃ vīryamātmandhatte </ab>
+
+
+
+<ab>13.4.2.[1]</ab>
+
+<ab>etasyāṃ tāyamānāyām  aśvaṃ niktvodānayanti yasmintsarvāṇi rūpāṇi bhavanti yo vā</ab>
+<ab>javasamṛddhaḥ sahasrārham pūrvyaṃ yo dakṣiṇāyāṃ dhuryapratidhuraḥ</ab>
+
+
+
+<ab>13.4.2.[2]</ab>
+
+<ab>tadyatsarvarūpo bhavati  sarvaṃ vai rūpaṃ sarvamaśvamedhaḥ sarvasyāptyai</ab>
+<ab>sarvasyāvaruddhyā atha yajjavasamṛddho vīryaṃ vai javo vīryasyāptyai</ab>
+<ab>vīryasyāvaruddhyā atha yatsahasrārhaḥ sarvaṃ vai sahasraṃ sarvamaśvamedhaḥ</ab>
+<ab>sarvasyāptyai sarvasyāvaruddhyā atha yatpūrvya eṣa vā aparimitaṃ</ab>
+<ab>vīryamabhivardhate yatpūrvyo'parimitasyaiva vīryasyāvaruddhyā atha yaddakṣiṇāyāṃ</ab>
+<ab>dhuryapartidhura eṣa vā eṣa ya eṣa tapati na vā etaṃ kaścana</ab>
+<ab>pratipratiretasyaivāvaruddhyai </ab>
+
+
+
+<ab>13.4.2.[3]</ab>
+
+<ab>tadu hovāca bhāllabeyo  dvirūpa evaiṣo'śvaḥ syātkṛṣṇasāraṃgaḥ prajāpatervā</ab>
+<ab>eṣo'kṣṇaḥ samabhavaddvirūpaṃ vā idaṃ cakṣuḥ śuklaṃ caiva kṛṣṇaṃ ca tadenaṃ</ab>
+<ab>svena rūpeṇa samardhayatīti </ab>
+
+
+
+<ab>13.4.2.[4]</ab>
+
+<ab>atha hovāca sātyayajñiḥ  trirūpa evaiṣo'śvaḥ syāttasya kṛṣṇaḥ pūrvārdhaḥ</ab>
+<ab>śuklo'parārdhaḥ kṛttikāñjiḥ purastāttadyatkṛṣṇaḥ pūrvārdho bhavati yadevedaṃ</ab>
+<ab>kṛṣṇamakṣṇastadasya tadatha yacuklo'parārdho yadevedaṃ śuklamakṣṇastadasya</ab>
+<ab>tadatha yatkṛttikāñjiḥ purastātsā kanīnakā sa eva rūpasamṛddho'to</ab>
+<ab>yatamo'syopakalpeta bahurūpo vā dvirūpo vā trirūpo vā kṛttikāñjistamālabheta javena</ab>
+<ab>tveva samṛddhaḥ syāt </ab>
+
+
+
+<ab>13.4.2.[5]</ab>
+
+<ab>tasyaite purastādrakṣitāra upakLptā bhavanti  rājaputrāḥ kavacinaḥ śataṃ rājanyā</ab>
+<ab>niṣaṅgiṇaḥ śataṃ sūtagrāmaṇyām putrā iṣuparṣiṇaḥ śataṃ kṣāttrasaṃgrahītṝṇām</ab>
+<ab>putrā daṇḍinaḥ śatamaśvaśataṃ niraṣṭaṃ niramaṇaṃ yasminnenamapisṛjya rakṣanti</ab>
+
+
+
+<ab>13.4.2.[6]</ab>
+<ab>atha sāvitrīmiṣṭiṃ nirvapati  savitre prasavitre dvādaśakapālam puroḍāśaṃ savitā vai</ab>
+<ab>prasavitā savitā ma imaṃ yajñam prasuvāditi </ab>
+
+
+
+<ab>13.4.2.[7]</ab>
+
+<ab>tasyai pañcadaśa sāmidhenyo bhavanti  vārtraghnāvājyabhāgau ya imā viśvā jātānyā</ab>
+<ab>devo yātu savitā suratna ityupāṃśu haviṣo yājyānuvākye virājau saṃyājye hiraṇyaṃ</ab>
+<ab>dakṣiṇā suvarṇaṃ śatamānaṃ tasyoktam brāhmaṇam</ab>
+
+
+
+<ab>13.4.2.[8]</ab>
+
+<ab>tasyai prayājeṣu tāyamāneṣu  brāhmaṇo vīṇāgāthī dakṣiṇata</ab>
+<ab>uttaramandrāmudāghnaṃstisraḥ svayaṃsambhṛtā gāthā gāyatītyayajatetyadadāditi</ab>
+<ab>tasyoktam brāhmaṇam</ab>
+
+
+
+<ab>13.4.2.[9]</ab>
+
+<ab>atha dvitīyāṃ nirvapati  savitra āsavitre dvādaśakapālam puroḍāśaṃ savitā vā āsavitā</ab>
+<ab>savitā ma imaṃ yajñamāsuvāditi </ab>
+
+
+
+<ab>13.4.2.[10]</ab>
+
+<ab>tasyai saptadaśa sāmidhenyo bhavanti  sadvantāvājyabhāgau sadevāvarunddhe viśvāni</ab>
+<ab>deva savitaḥ sa ghā no devaḥ savitā sahāvetyupāṃśu haviṣo yājyānuvākye</ab>
+<ab>anuṣṭubhau saṃyājye rajataṃ hiraṇyaṃ dakṣiṇā nānārūpatāyā atho</ab>
+<ab>utkramāyānapakramāya śatamānam bhavati śatāyurvai puruṣaḥ śatendriya</ab>
+<ab>āyurevendriyaṃ vīryamātmandhatte </ab>
+
+
+
+<ab>13.4.2.[11]</ab>
+
+<ab>tasyai prayājeṣu tāyamāneṣu  brāhmaṇo vīṇā&gt; </ab>
+
+
+
+<ab>13.4.2.[12]</ab>
+
+<ab>atha tṛtīyāṃ nirvapati  savitre satyaprasavāya dvādaśakapālam puroḍāśameṣa ha vai</ab>
+<ab>satyaḥ prasavo yaḥ savituḥ satyena me prasavenemaṃ yajñam prasuvāditi</ab>
+
+
+
+<ab>13.4.2.[13]</ab>
+
+<ab>tasyai saptadaśaiva sāmidhenyo bhavanti  rayimantāvājyabhāgau vīryaṃ vai</ab>
+<ab>rayivīryasyāptyai vīryasyāvaruddhyā ā viśvadevaṃ satpatiṃ na pramiye</ab>
+<ab>saviturdaivyasya tadityupāṃśu haviṣo yājyānuvākye nitye saṃyājye</ab>
+<ab>nedyajñapathādayānīti kLpta eva yajñe'ntataḥ pratitiṣṭhati triṣṭubhau bhavata indre</ab>
+<ab>vai vīryaṃ triṣṭubindriyasyaiva vīryasyāvaruddhyai hiraṇyaṃ dakṣiṇā suvarṇaṃ</ab>
+<ab>śatamānaṃ tasyoktam brāhmaṇam </ab>
+
+
+
+<ab>13.4.2.[14]</ab>
+
+<ab>tasyai prayājeṣu tāyamāneṣu  brāhmaṇo vīṇā&gt; </ab>
+
+
+
+<ab>13.4.2.[15]</ab>
+
+<ab>etasyāṃ saṃsthitāyām  upotthāyādhvaryuśca yajamānaścāśvasya dakṣiṇe karṇa ājapato</ab>
+<ab>vibhūrmātrā prabhūḥ pitreti tasyoktam brāhmaṇamathainamudañcam prāñcam</ab>
+<ab>prasṛjata eṣā hobhayeṣāṃ devamanuṣyāṇāṃ digyadudīcī prācī svāyāmevainaṃ</ab>
+<ab>taddiṣi dhatto na vai sva āyatane pratiṣṭhito riṣyatyariṣṭyai</ab>
+
+
+
+<ab>13.4.2.[16]</ab>
+
+<ab>sa āha devā āśāpālāḥ  etaṃ devebhyo'śvam medhāya prokṣitaṃ rakṣatetyuktā</ab>
+<ab>mānuṣā āśāpālā athaite daivā āpyāḥ sādhyā anvādhyā marutastameta ubhaye</ab>
+<ab>devamanuṣyāḥ saṃvidānā apratyāvartayantaḥ saṃvatsaraṃ rakṣanti tadyaṃ na</ab>
+<ab>pratyāvartayantyeṣa vā eṣa tapati ka u hyetamarhati pratyā !vayituṃ yadyenam</ab>
+<ab>pratyāvartayeyuḥ parāgevedaṃ sarvaṃ syāttasmādapratyāvartayanto rakṣanti </ab>
+
+
+
+<ab>13.4.2.[17]</ab>
+
+<ab>sa āhāśāpālāḥ  ye vā etasyodṛcaṃ gamiṣyanti rāṣṭraṃ te bhaviṣyanti rājāno</ab>
+<ab>bhaviṣyantyabhiṣecanīyā atha ya etasyodṛcaṃ na gamiṣyantyarāṣṭraṃ te</ab>
+<ab>bhaviṣyantyarājāno bhaviṣyanti rājanyā viśo'nabhiṣecanīyāstasmānmā pramadata</ab>
+<ab>snātvāccaivainamudakānnirundhīdhvaṃ vaḍavābhyaśca te</ab>
+<ab>yadyadbrāhmaṇajātamupanigaceta tattatpṛceta brāhmaṇāḥ kiyadyūyamaśvamedhasya</ab>
+<ab>vittheti te ye na vidyurjinīyāta tāntsarvaṃ vā aśvamedhaḥ sarvasyaiṣa na veda yo</ab>
+<ab>brāhmaṇaḥ sannaśvamedhasya na veda so'brāhmaṇo jyeya eva sa pānaṃ karavātha</ab>
+<ab>khādaṃ nivapāthātha yatkiṃ ca janapade kṛtānnaṃ sarvaṃ vastatsutaṃ teṣāṃ</ab>
+<ab>rathakārakula eva vo vasatistaddhyaśvasyāyatanamiti </ab>
+
+
+
+<ab>13.4.3.[1]</ab>
+
+<ab>pramucyāśvaṃ dakṣiṇena vediṃ  hiraṇmayaṃ kaśipūpastṛṇāti tasminhotopaviśati</ab>
+<ab>dakṣiṇena hotāraṃ hiraṇmaye kūrce yajamāno dakṣiṇato brahmā codgātā ca</ab>
+<ab>hiraṇmayyoḥ kaśipunoḥ purastātpratyaṅṅadhvaryurhiraṇmaye vā kūrce hiraṇmaye vā</ab>
+<ab>phalake </ab>
+
+
+
+<ab>13.4.3.[2]</ab>
+
+<ab>samupaviṣṭeṣvadhvaryuḥ sampreṣyati  hotarbhūtānyācakṣva bhūteṣvimaṃ</ab>
+<ab>yajamānamadhyūheti sampraiṣito hotādhvaryumāmantrayate</ab>
+<ab>pāriplavamākhyānamākhyāsyannadhvaryaviti havai hotarityadhvaryuḥ </ab>
+
+
+
+<ab>13.4.3.[3]</ab>
+
+<ab>manurvaivasvato rājetyāha  tasya manuṣyā viśasta ima āsata ityaśrotriyā</ab>
+<ab>gṛhamedhina upasametā bhavanti tānupadi=tyṛco vedaḥ so'yamityṛcāṃ sūktaṃ</ab>
+<ab>vyācakṣāṇa ivānudravedvīṇāgaṇagina upasametā bhavanti tānadhvaryuḥ sampreṣyati</ab>
+<ab>vīṇāgaṇagina ityāha purāṇairimaṃ yajamānaṃ rājabhiḥ sādhukṛdbhiḥ saṃgāyateti taṃ</ab>
+<ab>te</ab>
+<ab>tathā saṃgāyanti tadyadenamevaṃ saṃgāyanti purāṇairevainaṃ tadrājabhiḥ</ab>
+<ab>sādhukṛdbhiḥ salokaṃ kurvanti</ab>
+
+
+
+<ab>13.4.3.[4]</ab>
+
+<ab>sampraiṣyādhvaryuḥ prakramānjuhoti  anvāhāryapacane vāśvasya vā padam</ab>
+<ab>parilikhya yatarathāsya tatrāvṛdbhavati pūrvā tveva sthitiḥ</ab>
+
+
+
+<ab>13.4.3.[5]</ab>
+
+<ab>sāvitryā eveṣṭeḥ  purastādanudrutya sakṛdeva rūpāṇyāhavanīye juhotyatha sāyaṃ</ab>
+<ab>dhṛtiṣu hūyamānāsu rājanyo vīṇāgāthī dakṣiṇata uttaramandrāmudāghnaṃstisraḥ</ab>
+<ab>svayaṃsambhṛtā gāthā gāyatītyayudhyatetyamuṃ saṃgrāmamajayaditi tasyoktam</ab>
+<ab>brāhmaṇam </ab>
+
+
+
+<ab>13.4.3.[6]</ab>
+
+<ab>atha śvo bhūte dvitīye'han  evamevaitāsu sāvitrīṣviṣṭiṣu</ab>
+<ab>saṃsthitāsveṣaivāvṛdadhvaryaviti havai hotarityevādhvaryuryamo vaivasvato rājetyāha</ab>
+<ab>tasya pitaro viśasta ima āsata iti sthavirā upasametā bhavanti tānupadiśati yajūṃṣi</ab>
+<ab>vedaḥ so'yamiti yajuṣāmanuvākaṃ vyācakṣāṇa ivānudravedevamevādhvaryuḥ</ab>
+<ab>sampreṣyati na prakramānjuhoti </ab>
+
+
+<ab>13.4.3.[7]</ab>
+
+<ab>atha tṛtīye'han  evamevaitāsviṣṭiṣu saṃsthitāsveṣaivāvṛdadhvaryaviti havai</ab>
+<ab>hotarityevādhvaryurvaruṇa ādityo rājetyāha tasya gandharvā viśasta ima āsata iti</ab>
+<ab>yuvānaḥ śobhanā upasametā bhavanti tānupadiśatyatharvāṇo vedaḥ</ab>
+<ab>so'yamityatharvaṇāmekam parva vyācakṣāṇa ivānudravedevamevādhvaryuḥ</ab>
+<ab>sampreṣyati na prakramānjuhoti </ab>
+
+
+<ab>13.4.3.[8]</ab>
+
+<ab>atha caturthe'han  evamevaitāsviṣṭiṣu saṃsthitāsveṣaivāvṛdadhvaryaviti havai</ab>
+<ab>hotarityevādhvaryuḥ somo vaiṣṇavo rājetyāha tasyāpsaraso viśastā imā āsata iti</ab>
+<ab>yuvatayaḥ śobhanāḥ upasametā bhavanti tā upadiśatyaṅgiraso vedaḥ so</ab>
+<ab>yamityaṅgirasāmekam parva vyācakṣāṇa ivānudra&gt; </ab>
+
+
+
+<ab>13.4.3.[9]</ab>
+
+<ab>atha pañcame'han  evamevaitāsviṣṭiṣu saṃsthitāsveṣaivāvṛdadhvaryaviti havai</ab>
+<ab>hotarityevādhvaryurarbudaḥ kādraveyo rājetyāha tasya sarpā viśasta ima āsata iti</ab>
+<ab>sarpāśca sarvavidaścopasametā bhavanti tānupadiśati sarpavidyā vedaḥ so'yamiti</ab>
+<ab>sarpavidyāyā ekam parva vyācakṣāṇa ivānudra&gt;</ab>
+
+
+
+<ab>13.4.3.[10]</ab>
+
+<ab>atha ṣaṣṭhe'han  evamevaitāsviṣṭiṣu saṃsthitāsveṣaivāvṛdadhvaryaviti havai</ab>
+<ab>hotarityevādhvaryuḥ kubero vaiśravaṇo rājetyāha tasya rakṣāṃsi viśastānīmānyāsata</ab>
+<ab>iti selagāḥ pādakṛta upasametā bhavanti tānupadiśati devajanavidyā vedaḥ so'yamiti</ab>
+<ab>devajanavidyāyā ekam parva vyācakṣāṇa ivānudra&gt;</ab>
+
+
+
+<ab>13.4.3.[11]</ab>
+
+<ab>atha saptame'han  evamevaitāsviṣṭiṣu saṃsthitāsveṣaivāvṛdadhvaryaviti havai</ab>
+<ab>hotarityevādhvaryurasito dhānvo rājetyāha tasyāsurā viśasta ima āsata iti kusīdina</ab>
+<ab>upasametā bhavanti tānupadiśati māyā vedaḥ so'yamiti kāṃcinmāyāṃ</ab>
+<ab>kuryādevamevādhvaryuḥ sampreṣyati na prakramānjuhoti</ab>
+
+
+
+<ab>13.4.3.[12]</ab>
+
+<ab>athāṣṭame'han  evamevaitāsviṣṭiṣu saṃsthitāsveṣaivāvṛdadhvaryaviti havai</ab>
+<ab>hotarityevādhvaryurmatsyaḥ sāmmado rājetyāha tasyodakecarā viśasta ima āsata iti</ab>
+<ab>matsyāśca matsyahanaścopasametā bhavanti tānupadiśatītihāso vedaḥ so'yamiti</ab>
+<ab>kaṃciditihāsamācakṣītaivamevādhvaryuḥ sampreṣyati na prakramānjuhoti</ab>
+
+
+
+<ab>13.4.3.[13]</ab>
+
+<ab>atha navame'han  evamevaitāsviṣṭiṣu saṃsthitāsveṣaivāvṛdadhvaryaviti havai</ab>
+<ab>hotarityevādhvaryustārkṣyo vaipaśyato rājetyāha tasya vayāṃsi viśastānīmānyāsata iti</ab>
+<ab>vayāṃsi ca vāyovidyikāścopasametā bhavanti tānupadiśati purāṇaṃ vedaḥ so'yamiti</ab>
+<ab>kiṃcitpurāṇamācakṣītaivamevādhvaryuḥ sampreṣyati na prakramānjuhoti</ab>
+
+
+
+<ab>13.4.3.[14]</ab>
+<ab>atha daśame'han  evamevaitāsviṣṭiṣu saṃsthitāsveṣaivāvṛdadhvaryaviti havai</ab>
+<ab>hotarityevādhvaryurdharma indro rājetyāha tasya devā viśasta ima āsata iti śrotriyā</ab>
+<ab>apratigrāhakā upasametā bhavanti tānupadiśati sāmāni vedaḥ so'yamiti sāmnāṃ</ab>
+<ab>daśatam brūyādevamevādhvaryuḥ sampreṣyati na prakramānjuhotīti </ab>
+
+
+
+<ab>13.4.3.[15]</ab>
+
+<ab>etatpāriplavam  sarvāṇi rājyānyācaṣṭe sarvā viśaḥ sarvānvedāntsarvāndevāntsarvāṇi</ab>
+<ab>bhūtāni sarveṣāṃ ha vai sa eteṣāṃ rājyānāṃ sāyujyaṃ salokatāmaśnute sarvāsāṃ</ab>
+<ab>viśāmaiśvaryamādhipatyaṃ gacati sarvānvedānavarunddhe sarvāndevānprītvā sarveṣu</ab>
+<ab>bhūteṣvantataḥ pratitiṣṭhati yasyaivaṃvidetaddhotā pāriplavamākhyānamācaṣṭe yo</ab>
+<ab>vaitadevaṃ vedaitadeva samānamākhyānam punaḥ punaḥ saṃvatsaram pariplavate</ab>
+<ab>tadyatpunaḥ punaḥ pariplavate tasmātpāriplavaṃ ṣaṭtriṃśataṃ daśāhānācaṣṭe</ab>
+<ab>ṣaṭtriṃśadakṣarā bṛhatī bārhatāḥ paśavo bṛhatyaivāsmai paśūnavarunddhe</ab>
+
+
+
+<ab>13.4.4.[1]</ab>
+
+<ab>saṃvatsare paryavete dīkṣā  prājāpatyamālabhyotsīdantīṣṭayaḥ purohitasyāgniṣu</ab>
+<ab>yajetetyu haika āhuḥ kimu dīkṣito yajeta dvādaśa dīkṣā dvādaśopasadastisraḥ</ab>
+<ab>sutyāstattriṇavamabhisampadyate vajro vai triṇavaḥ kṣatramaśvaḥ kṣatraṃ rājanyo</ab>
+<ab>vajreṇa khalu vai kṣatraṃ spṛtaṃ tadvajreṇaiva kṣatraṃ spṛṇoti</ab>
+
+
+
+<ab>13.4.4.[2]</ab>
+
+<ab>dīkṣaṇīyāyāṃ saṃsthitāyām  sāyaṃ vāci visṛṣṭāyāṃ vīṇāgaṇagina upasametā bhavanti</ab>
+<ab>tānadhvaryuḥ sampreṣyati vīṇāgaṇagina ityāha devairimaṃ yajamānaṃ saṃgāyateti taṃ</ab>
+<ab>te tathā saṃgāyanti </ab>
+
+
+
+<ab>13.4.4.[3]</ab>
+
+<ab>aharaharvāci visṛṣṭāyām  agnīṣomīyāṇāmantataḥ saṃsthāyām parihṛtāsu</ab>
+<ab>vasatīvarīṣu tadyadenaṃ devaiḥ saṃgāyanti devairevainaṃ tatsalokaṃ kurvanti </ab>
+
+
+
+<ab>13.4.4.[4]</ab>
+
+<ab>prajāpatinā sutyāsu  evamevāharahaḥ parihṛtāsveva</ab>
+<ab>vasatīvarīṣūdavasānīyāyāmantataḥ saṃsthitāyāṃ tadyadenam prajāpatinā saṃgāyanti</ab>
+<ab>prajāpatinaivainam tadantataḥ salokaṃ kurvanti</ab>
+
+
+
+<ab>13.4.4.[5]</ab>
+
+<ab>ekaviṃśatiryūpāḥ  sarva ekaviṃśatyaratnayo rājjudālo'gniṣṭho bhavati</ab>
+<ab>paitudāravāvabhitaḥ ṣaḍbailvāstraya itthāttraya itthātṣaṭ khādirāstraya evetthāttraya</ab>
+<ab>itthātṣaṭ pālāśāstraya evetthāttraya itthāt </ab>
+
+
+
+<ab>13.4.4.[6]</ab>
+
+<ab>tadyadeta evaṃ yūpā bhavanti  prajāpateḥ prāṇeṣūtkrānteṣu śarīraṃ</ab>
+<ab>śvayitumadhriyata tasya yaḥ śleṣmāsītsa sārdhaṃ samavadrutya madhyato nasta</ab>
+<ab>udabhinatsa eṣa vanaspatirabhavadrajjudālastasmātsa śleṣmaṇāḥ śleṣmaṇo hi</ab>
+<ab>samabhavattenaivainaṃ tadrūpeṇa samardhayati tadyatso'gniṣṭho bhavati madhyaṃ</ab>
+<ab>vā etadyūpānāṃ yadagniṣṭho madhyametatprāṇānāṃ yannāsike sva evainaṃ tadāyatane</ab>
+<ab>dadhāti </ab>
+
+
+
+<ab>13.4.4.[7]</ab>
+
+<ab>atha yadāpomayaṃ teja āsīt  yo gandhaḥ sa sārdhaṃ samavadrutya cakṣuṣṭa</ab>
+<ab>udabhinatsa eṣa vanaspatirabhavatpotudārustasmātsa surabhirgandhāddhi</ab>
+<ab>samabhavattasmādu jvalanastejaso hi samabhavattenaivainaṃ tadrūpeṇa samardhayati</ab>
+<ab>tadyattāvabhito'gniṣṭham bhavatastasmādime abhito nāsikāṃ cakṣuṣī sva evainau</ab>
+<ab>tadāyatane dadhāti </ab>
+
+
+
+<ab>13.4.4.[8]</ab>
+
+<ab>atha yatkuntāpamāsīt  yo majjā sa sārdhaṃ samavadrutya śrotrata udabhinatsa eṣa</ab>
+<ab>vanaspatirabhavadbilvastasmāttasyāntarataḥ sarvameva phalamādyam bhavati</ab>
+<ab>tasmādu hāridra iva bhavati hāridra iva hi majjā tenaivainaṃ tadrūpeṇa</ab>
+<ab>samardhayatyantare paitudāruvau bhavato bāhye bailvā antare hi cakṣuṣī bāhye</ab>
+<ab>śrotre sva evaināṃstadāyatane dadhāti</ab>
+
+
+
+<ab>13.4.4.[9]</ab>
+
+<ab>asthibhya evāsya khadiraḥ samabhavat  tasmātsa dāruṇo bahusāro dāruṇamiva hyasthi</ab>
+<ab>tenaivainaṃ tadrūpeṇa samardhayatyantare bailvā bhavanti bāhye khādirā antare hi</ab>
+<ab>majjāno bāhyānyasthīni sva evaināṃstadāyatane dadhāti </ab>
+
+
+
+<ab>13.4.4.[10]</ab>
+
+<ab>māṃsebhya evāsya palāśaḥ samabhavat  tasmātsa bahuraso lohitaraso lohitamiva hi</ab>
+<ab>māṃsaṃ tenaivainaṃ tadrūpeṇa samardhayatyantare khādirā bhavanti bāhye pālāśa</ab>
+<ab>antarāṇi hyasthīni bāhyāni māṃsāni sva evaināṃstadāyatane dadhāti </ab>
+
+
+
+<ab>13.4.4.[11]</ab>
+
+<ab>atha yadekaviṃśatirbhavanti  ekaviṃśatyaratnaya ekaviṃśo vā eṣa tapati dvādaśa</ab>
+<ab>māsāḥ pañcartavastraya ime lokā asāvāditya ekaviṃśaḥ so'śvamedha eṣa</ab>
+<ab>prajāpatirevametam prajāpatiṃ yajñaṃ kṛtsnaṃ saṃskṛtya</ab>
+<ab>tasminnekaviṃśatimagnīṣomīyānpaśūnālabhate teṣāṃ samānaṃ</ab>
+<ab>karmetyetatpūrvedyuḥ karma</ab>
+
+
+
+<ab>13.5.1.[1]</ab>
+
+<ab>atha prātargotamasya  caturuttara stomo bhavati tasya catasṛṣu</ab>
+<ab>bahiṣpavamānamaṣṭāsvaṣṭāsvājyāni dvādaśasu mādhyandinaḥ pavamānaḥ ṣoḍaśasu</ab>
+<ab>pṛṣṭhāni viṃśatyāmārbhavaḥ pavamānaścaturviṃśatyāmagniṣṭomasāma </ab>
+
+
+
+<ab>13.5.1.[2]</ab>
+
+<ab>tasya haike  agniṣṭomasāma catuḥsāma kurvanti nāgniṣṭomo nokthya iti</ab>
+<ab>vadantastadyadi tathā kuryuḥ sārdhaṃ stotriyaṃ śastvā sārdhamanurūpaṃ</ab>
+<ab>śaṃsedrathantaram pṛṣṭhaṃ rāthantaraṃ śastramagniṣṭomo yajñastenemaṃ</ab>
+<ab>lokamṛdhnoti </ab>
+
+
+
+<ab>13.5.1.[3]</ab>
+
+<ab>ekaviṃśatiḥ savanīyāḥ paśavaḥ  sarva āgneyāsteṣāṃ samānaṃ karmetyu haika āhurdve</ab>
+<ab>tvevaite ekādaśinyāvālabheta ya evaikādaśineṣu kāmastasya kāmasyāptyai</ab>
+
+
+
+<ab>13.5.1.[4]</ab>
+
+<ab>saṃsthite'gniṣṭome  parihṛtāsu vasatīvarīṣvadhvaryurannahomānjuhoti</ab>
+<ab>teṣāmuktam brāhmaṇaṃ prāṇāya svāhāpānāya svāheti dvādaśabhiranuvākairdvādaśa</ab>
+<ab>māsāḥ saṃvatsaraḥ sarvaṃ saṃvatsaraḥ sarvamaśvamedhaḥ sarvasyāptyai</ab>
+<ab>sarvasyāvaruddhyai </ab>
+
+
+
+<ab>13.5.1.[5]</ab>
+
+<ab>ekaviṃśam madhyamamaharbhavati  asau vā āditya ekaviṃśaḥ so'śvamedhaḥ</ab>
+<ab>svenaivainaṃ stomena svāyāṃ devatāyām pratiṣṭhāpayati tasmādekaviṃśam </ab>
+
+
+
+<ab>13.5.1.[6]</ab>
+
+<ab>yadvevaikaviṃśam  ekaviṃśo vai puruṣo daśa hastyā aṅgulayo daśa pādyā</ab>
+<ab>ātmaikaviṃśastadanenaikaviṃśenātmanaitasminnekaviṃśe pratiṣṭhāyām pratitiṣṭhati</ab>
+<ab>tasmādekaviṃśam </ab>
+
+
+
+<ab>13.5.1.[7]</ab>
+
+<ab>yadvevaikaviṃśam  ekaviṃśo vai stomānām pratiṣṭhā bahu khalu vā</ab>
+<ab>etadetasminnahanyuccāvacamiva karma kriyate tadyadetadetasminnahanyuccāvacam</ab>
+<ab>bahu karma kriyate tadetasminnekaviṃśe pratiṣṭhāyām pratiṣṭhitaṃ kriyātā iti</ab>
+<ab>tasmādvevaitadekaviṃśamahaḥ </ab>
+
+
+
+<ab>13.5.1.[8]</ab>
+
+<ab>tasya prātaḥsavanam  agniṃ tam manye yo vasuriti hotā pāṅktamājyaṃ</ab>
+<ab>śastvaikāhikamupasaṃśaṃsati bārhataṃ ca praugam mādhucandasaṃ ca tricaśa ubhe</ab>
+<ab>saṃśaṃsati yaśca bārhate prauge kāmo ya u ca mādhucandase tayorubhayoḥ</ab>
+<ab>kāmayorāptyai kLptam prātaḥsavanam</ab>
+
+
+
+<ab>13.5.1.[9]</ab>
+
+<ab>athāto mādhyandinaṃ savanaṃ  aticandāḥ pratipanmarutvatīyasya trikadrukeṣu</ab>
+<ab>mahiṣo yavāśiramityatiṣṭhā vā eṣā candasāṃ yadaticandā atiṣṭhā aśvamedho</ab>
+<ab>yajñānāmaśvamedhasyaivāptyai saiṣaiva triḥ śastā tricaḥ sampadyate teno taṃ</ab>
+<ab>kāmamāpnoti yastrica idaṃ vaso sutamandha ityanucara eṣa eva nitya ekāhātāna itthā</ab>
+<ab>hi soma inmade'vitāsi sunvato vṛktabarhiṣa iti paṅktīśca ṣaṭpadāśca śastvaikāhike</ab>
+<ab>nividaṃ dadhātīti marutvatīyam </ab>
+
+
+
+<ab>13.5.1.[10]</ab>
+
+<ab>athāto niṣkevalyam  mahānāmnyaḥ pṛṣṭham bhavanti sānurūpāḥ sapragāthāḥ śaṃsati</ab>
+<ab>sarve vai kāmā mahānāmnīṣu sarve kāmā aśvamedhe sarveṣāṃ kāmānāmāptyāindro</ab>
+<ab>madāya vāvṛdhe predam brahma vṛtratūryeṣvāvithe ti paṅktīśca ṣa+\padāśca</ab>
+<ab>śastvaikāhike nividaṃ dadhāti kLptam mādhyandinaṃ savanam</ab>
+
+
+
+<ab>13.5.1.[11]</ab>
+
+<ab>athātastṛtīyasavanam  aticandā eva pratipadvaiśvadevasyābhityaṃ devaṃ</ab>
+<ab>savitāramoṇyoriti tasyā etadeva brāhmaṇaṃ yatpūrvasyā abhitvā deva</ab>
+<ab>savitarityanucaro'bhivānbhibhūtyai rūpamudu ṣya devaḥ savitā damūnā iti sāvitraṃ</ab>
+<ab>śastvaikāhike nividaṃ dadhāti mahī dyāvāpṛthivīiha jyeṣthe iti caturṛcaṃ</ab>
+<ab>dyāvāpṛthivīyaṃ śastvaikāhike nividaṃ dadhātyṛbhurvibhvā vāja indro no</ab>
+<ab>acetyārbhavaṃ śastvaikāhike nividaṃ dadhāti ko nu vām mitrāvaruṇāvṛtāyanniti</ab>
+<ab>vaiśvadevaṃ śastvaikāhike nividaṃ dadhātīti vaiśvadevam </ab>
+
+
+
+<ab>13.5.1.[12]</ab>
+
+<ab>athāta āgnimārutam  mūrdhānaṃ divo aratim pṛthivyā iti vaiśvānarīyaṃ śastvaikāhike</ab>
+<ab>nividaṃ dadhātyā rudrāsa indravantaḥ sajoṣasa iti mārutaṃ śastvaikāhike nividaṃ</ab>
+<ab>dadhātīmamūṣu vo atithimuṣarbudhamiti navarcaṃ jātavedasīyaṃ śastvaikāhike</ab>
+<ab>nividaṃ dadhāti tadyadaikāhikāni nividdhānāni bhavanti pratiṣṭhā vai jyotiṣtomaḥ</ab>
+<ab>pratiṣṭhāyā apracyutyai </ab>
+
+
+
+<ab>13.5.1.[13]</ab>
+
+<ab>tasyaite paśavo bhavanti  aśvastūparo gomṛga iti pañcadaśa paryaṅgyāsteṣāmuktam</ab>
+<ab>brāhmaṇamathaita āraṇyā vasantāya kapiñjalānālabhate grīṣmāya</ab>
+<ab>kalaviṅkānvarṣābhyastittirīniti teṣāmvevoktam </ab>
+
+
+
+<ab>13.5.1.[14]</ab>
+
+<ab>athaitānekaviṃśataye  cāturmāsyadevatābhya ekviṃśatimekaviṃśatim paśūnālabhata</ab>
+<ab>etāvanto vai sarve devā yāvatyaścāturmāsyadevatāḥ sarve kāmā aśvamedhe</ab>
+<ab>sarvāndevānprītvā sarvānkāmānāpnavānīti na tathā kuryāt </ab>
+
+
+
+<ab>13.5.1.[15]</ab>
+
+<ab>saptadaśaiva paśūnmadhyame yūpa ālabhet  prajāpatiḥ saptadaśaḥ sarvaṃ saptadaśaḥ</ab>
+<ab>sarvamaśvamedhaḥ sarvasyāptai sarvasyāvarudhyai ṣoḍaśa ṣoḍaśetareṣu</ab>
+<ab>ṣoḍaśkalam vā idaṃ sarvaṃ sarvamaśvamedhaḥ sarvasyāptai sarvasyāvarudhyai</ab>
+<ab>trayodaśa trayodaśāraṇyānākāśeṣvālabhate trayodaśa māsāḥ samvatsaraḥ sarvaṃ</ab>
+<ab>samvatsaraḥ sarvamaśvamedhaḥ sarvasyāptai sarvasyāvarudhyai</ab>
+
+
+
+<ab>13.5.1.[16]</ab>
+
+<ab>atha purā bahiṣpavamānāt  aśvaṃ niktvodānayanti tena pāvamānāya sarpanti</ab>
+<ab>tasyoktam brāhmaṇaṃ stute bahiṣpavamāne'śvamāstāvamākramayanti sa yadyava vā</ab>
+<ab>jighredvi vā vartet samṛddho me yajña iti ha vidyāttamupākṛtyādhvaryurāha</ab>
+<ab>hotarabhiṣṭuhīti tamekādaśabhirhotābhiṣṭauti </ab>
+
+
+
+<ab>13.5.1.[17]</ab>
+
+<ab>yadakrandaḥ prathamaṃ jāyamāna iti  triḥ prathamayā triruttamayā tāḥ pañcadaśa</ab>
+<ab>sampadyante pañcadaśo vai vajro vīryam vajro vajreṇaivaitadvīryeṇa yajamānaḥ</ab>
+<ab>purastātpāpmām vajro vajreṇaivaitadvīryeṇa yajamānaḥ purastātpāpmānamapahate</ab>
+<ab>tadvai yajamānāyaiva vajraḥ pradīyate yo'sya stṛtyastaṃ startava upa prāgācasanam</ab>
+<ab>vājyarvopa prāgātparamaṃyatsadhasthamiti</ab>
+
+
+
+<ab>13.5.1.[18]</ab>
+
+<ab>ete uddhṛtya  mā no mitro varuṇo aryamāyurityetatsūktamadhrigāvāvapati</ab>
+<ab>catustriṃśadvājino devabandhorityu haika etām vaṅkrīṇām purastāddadhati</ab>
+<ab>nedanāyatane praṇavaṃ dadhāmetyatho nedekavacanena bahuvacanam vyavāyāmeti</ab>
+<ab>na tathā kuryātsārdhameṣa sūktamāvapedupa prāgācasanam vājyarvopa</ab>
+<ab>prāgātparamaṃyatsadhasthamiti </ab>
+
+
+
+<ab>13.5.2.[1]</ab>
+
+<ab>eteuktvā  yadadhrigoḥ pariśiṣṭam bhavati tadāha vāso'dhivāsaṃ</ab>
+<ab>hiraṇyamityaśvāyopastṛṇanti tasminnenamadhi sañjñapayanti sañjñapteṣu paśuṣu</ab>
+<ab>patnyaḥ pānnejanairudāyanti catasraśca jāyāḥ kumārī pañcamī catvāri ca</ab>
+<ab>śatānyanucarīṇām </ab>
+
+
+
+<ab>13.5.2.[2]</ab>
+
+<ab>niṣth\iteṣu pānnejaneṣu  mahiṣīmaśvāyopanipādayantyathaināvadhivāsena</ab>
+<ab>samprorṇuvanti svargeloke prorṇuvathāmityeṣa vai svargo loko yatra paśuṃ</ab>
+<ab>sañjñapayanti nirāyatyāśvasya śiśnam mahiṣyupasthe nidhatte vṛṣā vājī retodhā reto</ab>
+<ab>dadhātviti mithunasyaiva sarvatvāya </ab>
+
+
+
+<ab>13.5.2.[3]</ab>
+
+<ab>tayoḥ śayānayoḥ aśvaṃ yajamāno'bhimethatyutsakthyā ava gudaṃ dhehīti taṃ na</ab>
+<ab>kaścana pratyabhimethati nedyajamānam pratipratiḥ kaścidasaditi </ab>
+
+
+
+<ab>13.5.2.[4]</ab>
+
+<ab>athādhvaryuḥ kumārīmabhimethati  kumāri haye-haye kumāri yakāsakau śakuntiketi</ab>
+<ab>taṃ kumārī pratyabhimethatyadhvaryo haye-haye'dhvaryo yako'sakau śakuntaka iti </ab>
+
+
+
+<ab>13.5.2.[5]</ab>
+
+<ab>atha brahmā mahiṣīmabhimethati  mahiṣi haye-haye mahiṣi mātā ca te pitā ca</ab>
+<ab>te'gram vṛkṣasya rohata iti tasyai śataṃ rājaputryo'nucaryo bhavanti tā brahmāṇam</ab>
+<ab>pratyabhimethanti brahmanhaye-haye brahmanmātā ca te pitā ca te'gre vṛkṣasya</ab>
+<ab>krīḍata iti </ab>
+
+
+
+<ab>13.5.2.[6]</ab>
+
+<ab>athodgātā vāvātāmabhimethati  vāvāte haye-haye vāvāta ūrdhvāmenāmucrāpayeti</ab>
+<ab>t!syai śataṃ rājanyā anucaryo bhavanti tā udgātāram</ab>
+<ab>pratyabhimethantyudgātarhaye-haya udgātarūdhvarmenamucrayatāditi</ab>
+
+
+
+<ab>13.5.2.[7]</ab>
+<ab>atha hotā parivṛktāmabhimethati  parivṛkte haye-haye parivṛkte yadasyā aṃhubhedyā</ab>
+<ab>iti tasyai śataṃ sūtagrāmaṇyāṃ duhitaro'nucaryo bhavanti tā hotāram</ab>
+<ab>pratyabhimethanti hotarhaye-haye hotaryaddevāso lalāmagumiti </ab>
+
+
+
+<ab>13.5.2.[8]</ab>
+
+<ab>atha kṣattā pālāgalīmabhimethati  pālāgali haye-haye pālāgali yaddhariṇo yavamatti</ab>
+<ab>na puṣṭam paśu manyata iti tasyai śataṃ kṣātrasaṅgrahītṝṇāṃ duhitaro'nucaryo</ab>
+<ab>bhavanti tāḥ kṣattāram pratyabhimethanti kṣattarhaye-haye kṣattaryaddhariṇo</ab>
+<ab>yavamatti na puṣṭam bahu manyata iti </ab>
+
+
+
+<ab>13.5.2.[9]</ab>
+
+<ab>sarvāptirvāeṣā vācaḥ  yadabhimethikāḥ sarve kāmā aśvamedhe sarvayā vācā</ab>
+<ab>sarvānkāmānāpnavāmetyutthāpayanti mahiṣīṃ tatastā yathetam</ab>
+<ab>pratip!rāyantyathetare surabhimatīmṛcamantato'nvāhurdadhikrāvṇoakāriṣamiti </ab>
+
+
+
+<ab>13.5.2.[10]</ab>
+
+<ab>apa vā etebhya āyurdevatāḥ krāmanti  ye yajñepūtām vā cam vadanti</ab>
+<ab>vācamevaitatpunate devayajyāyai devatānāmanapakramāya yā ca gomṛge vapā bhavati</ab>
+<ab>yā cājetūpare te aśve pratyavadhāyāharanti nāśvasya vapāstīti vadanto na tathā</ab>
+<ab>kuryādaśvasyaiva pratyakṣam meda āharetprajñātā itarāḥ</ab>
+
+
+
+<ab>13.5.2.[11]</ab>
+
+<ab>śṛtāsu vapāsu svāhākṛtibhiścaritvā pratyañcaḥ pratiparetya sadasi brahmodyam</ab>
+<ab>vadanti pūrvayā dvārā prapadya yathādhiṣṇyam vyupaviśanti </ab>
+
+
+
+<ab>13.5.2.[12]</ab>
+
+<ab>sa hotādhvaryum pṛcati  kaḥ svidekākī caratīti tam pratyāha sūrya ekākī caratīti</ab>
+
+
+
+<ab>13.5.2.[13]</ab>
+
+<ab>athādhvaryurhotāram pṛcati  kiṃ svitsūryasamaṃ jyotiriti tam pratyāha brahma</ab>
+<ab>sūryasamaṃ jyotiriti</ab>
+
+
+
+<ab>13.5.2.[14]</ab>
+
+<ab>atha brahmodgātāram pṛcati  pṛcāmi tvā citaye devasakheti tam pratyāhāpi teṣu</ab>
+<ab>triṣu padeṣvasmīti </ab>
+
+
+
+<ab>13.5.2.[15]</ab>
+
+<ab>athodgātā brahmāṇam pṛcati  keṣvantaḥ puruṣa āviveśeti tam pratyāha pañcasvantaḥ</ab>
+<ab>puruṣa āviveśeti </ab>
+
+
+
+<ab>13.5.2.[16]</ab>
+
+<ab>etasyāmuktāyāmutthāya  s!daso'dhi prāñco yajamānamabhyāyantyagreṇa havirdhāne</ab>
+<ab>āsīnametya yathāyatanam paryupaviśanti </ab>
+
+
+
+<ab>13.5.2.[17]</ab>
+
+<ab>sa hotādhvaryum pṛcati  kā svidāsītpūrvacittiriti tam pratyāha dyaurāsītpūrvacittiriti</ab>
+
+
+
+<ab>13.5.2.[18]</ab>
+
+<ab>athādhvaryurhotāram pṛcati  ka īmare piśaṅgileti tam pratyāhājāre piśañgileti</ab>
+
+
+
+<ab>13.5.2.[19]</ab>
+
+<ab>atha brahmodgātāram pṛcati  katyasya viṣṭhāḥ katyakṣarāṇīti tam pratyāha ṣaḍasya</ab>
+<ab>viṣth\āḥ śatamakṣarāṇīti </ab>
+
+
+
+<ab>13.5.2.[20]</ab>
+
+<ab>athodgātā brahmāṇam pṛcati  ko asya veda bhuvanasya nābhimiti tam pratyāha</ab>
+<ab>vedāhamasya bhuvanasya nābhimiti</ab>
+
+
+
+<ab>13.5.2.[21]</ab>
+
+<ab>athādhvaryuṃ yajamānaḥ pṛcati  pṛcāmi tvā paramantam pṛthivyā iti tam</ab>
+<ab>pratyāheyam vediḥ paro antaḥ pṛthivyā iti </ab>
+
+
+
+<ab>13.5.2.[22]</ab>
+
+<ab>sarvāptirvā eṣā vācaḥ  yadbrahmodyaṃ sarve kāmā aśvamedhe sarvayā vācā</ab>
+<ab>sarvānkāmānāpnavāmeti </ab>
+
+
+<ab>13.5.2.[23]</ab>
+
+<ab>udite brahmodye  prapadyādhvaryurhiraṇmayene pātreṇa prājāpatyam mahimānaṃ</ab>
+<ab>grahaṃ gṛhṇāti tasya purorugghiraṇyagarbhaḥ samavartatāgra ityathāsya puro'nuvākyā</ab>
+<ab>subhūḥ svayambhūḥ prathama iti hotā yakṣatprajāpatimiti praiṣaḥ prajāpate na</ab>
+<ab>tvadetānyanya iti hotā yajati vaṣaṭkṛte juhoti yaste'hantsamvatsare mahimā</ab>
+<ab>sambabhūveti nānuvaṣaṭkaroti sarvahutaṃ hi juhoti 3050101athāto vapānāṃ homaḥ </ab>
+<ab>nānaiva careyurā vaiśvadevasya vapāyai vaiśvadevasya vapāyāṃ hutāyāṃ</ab>
+<ab>tadanvitarājuhuyuriti ha smāha satyakāmo jābālo viśve vai sarve</ab>
+<ab>devāstadenānyathādevatam prīṇātīti </ab>
+
+
+
+<ab>13.5.3.[1]</ab>
+
+<ab>aindrāgnasya vadāyāṃ hutāyām  tadanvitarā juhuyuriti ha smāhatuḥ saumāpau</ab>
+<ab>mānutantavyāvindrāgnī vai sarve devāstadevainānyathādevatam prīṇātīti </ab>
+
+
+
+<ab>13.5.3.[2]</ab>
+
+<ab>kāyasya vapāyāṃ hutāyām  tadanvitarā juhuyuriti ha smāha inānyathādevatam</ab>
+<ab>prīṇātīti śailāliḥ prajāpatirvai kaḥ prajāpatimu vā anu sarve</ab>
+<ab>devāstadevainānyathādevatam prīṇātīti</ab>
+
+
+
+<ab>13.5.3.[3]</ab>
+
+<ab>ekaviṃśatiṃ cāturmāsyadevatā anuhutya  ekviṃśatidhā kṛtvā pracareyuriti ha smāha</ab>
+<ab>bhāllabeya etāvanto vai sarve devāyāvatyaścāturmāsyadevatāstadevainānyathādevatam</ab>
+<ab>prīṇātīti </ab>
+
+
+
+<ab>13.5.3.[4]</ab>
+
+<ab>nānaiva careyuḥ  itīndrotaḥ śaunakaḥ kimuta tvareraṃstadevainānyathādevatam</ab>
+<ab>prīṇātītyetadaha teṣām vaco'nyā tvevāta sthitiḥ </ab>
+
+
+
+<ab>13.5.3.[5]</ab>
+
+<ab>atha hovāca yājñavalkyaḥ  sakṛdeva prājāpatyābhiḥ pracareyuḥ</ab>
+<ab>sakṛddevadevatyābhistadevainānyathādevatam prīṇātyañjasā yajñasya saṃsthāmupaiti</ab>
+<ab>na hvalatīti </ab>
+
+
+
+<ab>13.5.3.[6]</ab>
+
+<ab>hutāsu vapāsu  prapadyādhvaryū rajatena pātreṇa prājāpatyam mahimānamuttaraṃ</ab>
+<ab>grahaṃ gṛhṇāti tasya purorugyaḥ prāṇato nimiṣato mahitveti viparyaste yājyānuvākye</ab>
+<ab>ayātayāmatāyā eṣa eva praiṣo vaṣaṭkṛte juhoti yaste rātrau samvatsare mahimā</ab>
+<ab>sambabhūveti nānuvaṣaṭkaroti tasyoktam brāhmaṇam </ab>
+
+
+
+<ab>13.5.3.[7]</ab>
+
+<ab>nānyeṣām paśūnām tedanyā avadyanti avadyantyaśvasya dakṣiṇato'nyeṣām</ab>
+<ab>paśūnāmavadyantyuttarato'śvasya plakṣaśākhāsvanyeṣām paśūnāmavadyanti</ab>
+<ab>vetasaśākhāsvaśvasya </ab>
+
+
+
+<ab>13.5.3.[8]</ab>
+
+<ab>tadu hovāca sātyayajñiḥ  itarathaiva kuryuḥ patha eva nāpodityamiti pūrvā tveva</ab>
+<ab>sthitirukthyo yajñastenāntarikṣalokamṛdhnoti sarvastomo'tirātra</ab>
+<ab>uttamamaharbhavati sarvam vai sarvastomo'tirātraḥ sarvamaśvamedhaḥ sarvasyāptai</ab>
+<ab>sarvasyāvaruddhyai </ab>
+
+
+
+<ab>13.5.3.[9]</ab>
+
+<ab>tasya trivṛdbahiṣpavamānam  pañcadaśānyājyāni saptadaśo mādhyandinaḥ pavamāna</ab>
+<ab>ekaviṃśāni pṛṣth\āni triṇavastṛtīyaḥ</ab>
+<ab>pavamānastrayastriṃśamagniṣṭomasāmaikaviṃśānyukthānyekaviṃśaḥ ṣoḍaśī</ab>
+<ab>pañcadaśī rātristrivṛtsandhiryaddvitīyasyāhnaḥ pṛṣth\yasya ṣaḍahasya</ab>
+<ab>tacastramatirātro yajñastenāmuṃ lokamṛdhnoti</ab>
+
+
+
+<ab>13.5.3.[10]</ab>
+
+<ab>ekaviṃśatiḥ savanīyāḥ paśavaḥ  sarva āgneyāsteṣāṃ samānaṃkarmetyu haika</ab>
+<ab>āhuścaturviṃśatim tvevaitāngavyānālabhet dvādaśabhyo devatābhyo dvādaśa māsāḥ</ab>
+<ab>samvatsaraḥ sarvaṃ samvatsaraḥ sarvamaśvamedhaḥ sarvasyāptai sarvasyāvaruddhyai</ab>
+
+
+
+<ab>13.5.4.[1]</ab>
+
+<ab>etena hendroto daivāpaḥ śaunakaḥ  janamejayam pārikṣitaṃ yājayām cakāra</ab>
+<ab>teneṣṭvā sarvām pāpakṛtyāṃ sarvām brahmahatyāmapajaghāna sarvāṃ ha vai</ab>
+<ab>pāpakṛtyāṃ sarvām brahmahatyāmapahanti yo'śvamedhena yajate </ab>
+
+
+
+<ab>13.5.4.[2]</ab>
+
+<ab>tadetadgāthayābhigītam  āsandīvati dhānyādaṃ rukmiṇaṃ haritasrajam</ab>
+<ab>abadhnādaśvaṃ sāraṅgaṃ devebhyo janamejaya iti </ab>
+
+
+<ab>13.5.4.[3]</ab>
+
+<ab>ete eva pūrve ahanī  jyotiratirātrastena bhīmasenamete eva pūrve ahanī</ab>
+<ab>gauratirātrastenograsenamete eva pūrve ahanī āyuratirātrastena śrutasenamityete</ab>
+<ab>pārikṣitīyāstadetadgāthayābhigītam pārikṣitā yajamānā aśvamedhaiḥ paro'varam</ab>
+<ab>ajahuḥ karma pāpakam puṇyāḥ puṇyena karmaṇeti </ab>
+
+
+
+<ab>13.5.4.[4]</ab>
+
+<ab>ete eva pūrve ahanī  abhijidatirātrastena ha para āṭṇāra īje kausalyo rājā</ab>
+<ab>tadetadgāthayābhigītamaṭṇārasya paraḥ putro'śvam medhyamabandhayat</ab>
+<ab>hairaṇyanābhaḥ kausalyo diśaḥ pūrṇā amaṃhateti </ab>
+
+
+
+<ab>13.5.4.[5]</ab>
+
+<ab>ete eva pūrve ahanī  viśvajidatirātrastena ha purukutso daurgaheṇeja aikṣvāko rājā</ab>
+<ab>tasmādetadṛṣiṇābhyanūktamasmākamatra pitarasta āsantsapta ṛṣayo daurgahe</ab>
+<ab>badhyamāna iti</ab>
+
+
+
+<ab>13.5.4.[6]</ab>
+
+<ab>ete eva pūrve ahanī  mahāvratamatirātrastena ha marutta āvikṣita īja āyogavo rājā</ab>
+<ab>tasya ha tato marutaḥ pariveṣṭāro'gniḥ kṣattā viśve devāḥ sabhāsado</ab>
+<ab>babhūvustadetadgāthayābhigītam marutaḥ pariveṣṭāro maruttasyāvasangṛhe</ab>
+<ab>āvikṣitasyāgniḥ kṣattā viśve devāḥ sabhāsada iti maruto ha vai tasya</ab>
+<ab>pariveṣṭāro'gniḥ kṣattā viśve devāḥ sabhāsado bhavanti yo'śvamedhena yajate</ab>
+
+
+
+<ab>13.5.4.[7]</ab>
+
+<ab>ete eva pūrve ahanī  aptoryāmo'tirātrastena haitena kraivyaīje pāñcālo rājā krivaya iti</ab>
+<ab>ha vai purā pañcālānācakṣate tadetadgāthayābhigītam aśvam medhyamālabhata</ab>
+<ab>krivīṇāmatipūruṣaḥ pāñcālaḥ parivakrāyāṃ sahasraśatadakṣiṇamiti</ab>
+
+
+
+<ab>13.5.4.[8]</ab>
+
+<ab>atha dvitīyayā  sahasramāsannayutā śatā ca pañcaviṃśatiḥ dikto-diktaḥ pañcālānām</ab>
+<ab>brāhmaṇā yā vibhejira iti </ab>
+
+
+
+<ab>13.5.4.[9]</ab>
+
+<ab>trivṛdagniṣṭomaḥ  pañcadaśa ukthyaḥ saptadaśaṃ tṛtīyamahaḥ sokthakamekaviṃśaḥ</ab>
+<ab>ṣoḍaśī pañc=daśī rātristrivṛtsandhirityeṣo'nuṣṭupsampannastena haitena dhvasā</ab>
+<ab>dvaitavanaīje mātsyo rājā yatraitaddvaitavanaṃ sarastadetadgāthayābhigītaṃ</ab>
+<ab>caturdaśa dvaitavano rājā saṅgrāmajiddhayān indrāya</ab>
+<ab>vṛtraghne'badhnāttasmāddvaitavanaṃ sara iti </ab>
+
+
+
+<ab>13.5.4.[10]</ab>
+
+<ab>caturviṃśāḥ pavamānāḥ  trivṛdabhyāvartaṃ catuścatvāriṃśāḥ pavamānā</ab>
+<ab>ekaviṃśamabhyāvartamaṣṭācatvāriṃśāḥ</ab>
+<ab>pavamānāstrayastriṃśamabhyāvartamāgniṣṭomasāmāddyātriṃśānyukthānyekaviṃśaḥ</ab>
+<ab>ṣoḍaśī pañcadaśī rātristrivṛtsandhiriti </ab>
+
+
+
+<ab>13.5.4.[11]</ab>
+
+<ab>etadviṣṇoḥ krāntam  tena haitena bharato dauḥṣantirīje teneṣṭvemām vyaṣṭim</ab>
+<ab>vyānaśe yeyam bharatānāṃ tadetadgāthayābhigītamaṣṭāsaptatim bharato</ab>
+<ab>dauṣantiryamunāmanu gaṅgāyām vṛtraghne'badhnātpañcapañcāśataṃ hayāniti </ab>
+
+
+
+<ab>13.5.4.[12]</ab>
+
+<ab>atha dvitīyayā  trayastriṃśaṃ śataṃ rājāśvānbaddhvāya medhyān</ab>
+<ab>saudyumniratyaṣṭhādanyānamāyānmāyavattara iti</ab>
+
+
+
+<ab>13.5.4.[13]</ab>
+
+<ab>atha tṛtīyayā  śakuntalā nāḍapityapsarā bharatam dadhe</ab>
+<ab>paraḥsahasrānindrāyāśvānmedhānya āharadvijitya pṛthivīṃ sarvāmiti </ab>
+
+
+
+<ab>13.5.4.[14]</ab>
+
+<ab>atha caturthyā  mahadadya bharatasya na pūrve nāpare janāḥ  divam martya-iva</ab>
+<ab>bāhubhyāṃ nodāpuḥ pañca mānavā iti</ab>
+
+
+
+<ab>13.5.4.[15]</ab>
+
+<ab>ekaviṃśastomena  ṛṣabho yājñatura īje śviknānāṃ rājā tadetadgāthayābhigītaṃ</ab>
+<ab>yājñature yajamāne brahmāṇa ṛṣabhe janā aśvamedhe dhanam labdhvā vibhajante</ab>
+<ab>sma dakṣiṇā iti</ab>
+
+
+
+<ab>13.5.4.[16]</ab>
+
+<ab>trayastriṃśastomena  śoṇaḥ sātrāsāha īje pāñcālo rājā tadetadgāthayābhigītaṃ</ab>
+<ab>sātrāsahe</ab>
+<ab>yajamāne'śvamedhena taurvaśāḥ udīrate trayastriṃśāḥ ṣaṭ sahasrāṇi varmiṇāmiti </ab>
+
+
+
+<ab>13.5.4.[17]</ab>
+
+<ab>atha dvitīyayā  ṣaṭṣaṭ ṣaḍgā sahasrāṇi yajñe kokapitustava udīrate trayastriṃśāḥ</ab>
+<ab>ṣaṭ sahasrāṇi varmiṇāmiti </ab>
+
+
+
+<ab>13.5.4.[18]</ab>
+
+<ab>atha tṛtīyayā  sātrāsahe yajamāne pāñcāle rājñi susraji amādyadindraḥ</ab>
+<ab>somenātṛpyanbrāhmaṇā dhanairiti</ab>
+
+
+
+<ab>13.5.4.[19]</ab>
+
+<ab>govinatena śatānīkaḥ  sātrājita īje kāśyasyāśvamādāya tato</ab>
+<ab>haitardavākkāśayo'gnīnnādadhata āttasomapīthāḥ sma iti vadantaḥ </ab>
+
+
+
+<ab>13.5.4.[20]</ab>
+
+<ab>tasya vidhā caturviṃśāḥ pavamānāḥ  trivṛdabhyāvartam catuścatvāriṃśāḥ pavamānā</ab>
+<ab>ekviṃśānyājyāni triṇavānyukthānyekaviṃśāni pṛṣṭhāni ṣaṭtriṃśāḥ</ab>
+<ab>pavamānāstrayastriṃśamabhyāvartamāgniṣṭomasāmādekaviṃśānyukthānyekaviṃśaḥ</ab>
+<ab>ṣoḍaśī pañcadaśī rātristrivṛtsandhiḥ </ab>
+
+
+
+<ab>13.5.4.[21]</ab>
+
+<ab>tadetadgāthayābhigītam  śatānīkaḥ samantāsu medhyaṃ sātrājito hayam ādatta</ab>
+<ab>yajñaṃ kāśīnām bharataḥ satvatāmiveti</ab>
+
+
+
+<ab>13.5.4.[22]</ab>
+
+<ab>atha dvitīyayā  śvetaṃ samantāsu vaśaṃ carantaṃ śatānīko dhrṛtarāṣṭrasya medhyam</ab>
+<ab>ādāya sahvā daśamāsyamaśvaṃ śatānīko govinatena heja iti</ab>
+
+
+
+<ab>13.5.4.[23]</ab>
+
+<ab>atha caturthyā  mahadadya bharatānāṃ na pūrve nāpare janāḥ divam martya-iva</ab>
+<ab>pakṣābhyāṃ nodāpuḥ saptamā navā iti </ab>
+
+
+<ab>13.5.4.[24]</ab>
+
+<ab>athāto dakṣiṇānām  madhyam prati rāṣṭrasya yadanyadbhūmeśca puruṣebhyaśca</ab>
+<ab>brāhmaṇasya ca vittātprācī digghoturdakṣiṇā brahmaṇaḥ</ab>
+<ab>pratīcyadhvaryorudīcyudgātustadeva hotṛkā anvābhaktāḥ</ab>
+
+
+
+<ab>13.5.4.[25]</ab>
+
+<ab>udayanīyāyāṃ samsthitāyām  ekaviṃśatim vaśā anūbandhyā ālabhate</ab>
+<ab>maitrāvaruṇīrvaiśvadevīrbārhaspatyā etāsāṃ devatānāmāptyai tadyadbārhaspatyāntyā</ab>
+<ab>bhavanti brahma vai bṛhaspatistadu brahmaṇyevāntataḥ pratitiṣṭhati</ab>
+
+
+
+<ab>13.5.4.[26]</ab>
+
+<ab>atha yadekaviṃśatirbhavanti  ekaviṃśo vā eṣa ya eṣa tapati dvādaśa māsāḥ</ab>
+<ab>pañcartavastraya ime lokā asāvāditya  ekaviṃśa etāmabhisampadam </ab>
+
+
+
+<ab>13.5.4.[27]</ab>
+
+<ab>udavasānīyāyāṃ saṃsthitāyām  catasraśca jāyāḥ kumārīm pañcamīṃ catvāri ca</ab>
+<ab>śatānyanucarīṇāṃ yathāsamuditam dakṣiṇām dadati </ab>
+
+
+
+<ab>13.5.4.[28]</ab>
+
+<ab>athottaraṃ samvatsaramṛtupaśubhiryajate  ṣaḍbhirāgneyairvasante</ab>
+<ab>ṣaḍbhiraindrairgrīṣme ṣaḍbhiḥ pārjanyairvā mārutairvā varṣāsu</ab>
+<ab>ṣaḍbhirmaitrāvaruṇaiḥ śaradi ṣaḍbhiraindrāvaiṣṇavairhemante</ab>
+<ab>ṣaḍbhiraindrābārhaspatyaiḥ śiśire ṣaḍṛtavaḥ samvatsaraḥ ṛtuṣveva samvatsare</ab>
+<ab>pratitiṣṭhati ṣaṭtriṃśadete paśavo bhavanti ṣaṭtriṃśadakṣarā bṛhatī bṛhatyāmadhi</ab>
+<ab>svargo lokaḥ pratiṣṭhitastadvantato bṛhatyaiva candasā svarge loke pratitiṣṭhati</ab>
+
+
+
+<ab>13.6.1.[1]</ab>
+
+<ab>puruṣo ha nārāyaṇo'kāmayata  atitiṣṭheyaṃ sarvāṇi bhūtānyahamevedaṃ sarvaṃ</ab>
+<ab>syāmiti sa etam puruṣamedham pañcarātram</ab>
+<ab>yajñakratumapaśyattamāharattenāyajata teneṣṭvātyatiṣṭhatsarvāṇi bhūtānīdaṃ</ab>
+<ab>sarvamabhavadatitiṣṭhati sarvāṇi bhūtānīdaṃ sarvam bhavati ya evam</ab>
+<ab>vidvānpuruṣamedhena yajate yo vaitadevam veda </ab>
+
+
+
+<ab>13.6.1.[2]</ab>
+
+<ab>tasya trayoviṃśatirdīkṣāḥ  dvādaśopasadaḥ pañca sutyāḥ sa eṣa catvāriṃśadrātraḥ</ab>
+<ab>sadīkṣopasatkaścatvāriṃśadakṣarā virāṭtadvirājamabhisampadyate tato virāḍajāyata</ab>
+<ab>virājo adhi pūruṣa ityeṣā vai sā virāḍetasyā evaitadvirājo yajñam puruṣaṃ janayati</ab>
+
+
+
+<ab>13.6.1.[3]</ab>
+
+<ab>tā vā etāḥ  catasro daśato bhavanti tadyadetāścatasro daśato bhavantyeṣāṃ caiva</ab>
+<ab>lokānāmāptye diśāṃ cemameva lokam prathamayā daśatāpnuvannantarikṣaṃ</ab>
+<ab>dvitīyayā divaṃ tṛtīyayā diśaścaturthyā tathaivaitadyajamāna imameva lokam</ab>
+<ab>prathamayā daśatāpnotyantarikṣaṃ dvitīyayā divaṃ tṛtīyayā diśaścaturthyaitāvadvā</ab>
+<ab>idaṃ sarvaṃ yāvādime ca lokā diśaśca sarvam puruṣamedhaḥ sarvasyāptyai</ab>
+<ab>s!rvasyāvaruddhyai </ab>
+
+
+
+<ab>13.6.1.[4]</ab>
+
+<ab>ekādaśāgniṣomīyāḥ paśava upavasathe  teṣāṃ samānaṃ karmaikādaśa yūpā</ab>
+<ab>ekādaśākṣarā triṣṭubvajrastriṣṭubvīryaṃ triṣṭubvajreṇaivaitadvīryeṇa yajamānaḥ</ab>
+<ab>purastātpāpmānamapahate </ab>
+
+
+
+<ab>13.6.1.[5]</ab>
+
+<ab>ekādaśināḥ sutyāsu paśavo bhavanti  ekādaśākṣarā triṣṭubvajrastriṣṭubvīryaṃ</ab>
+<ab>triṣṭubvajreṇaivaitadvīryeṇa yajamānaḥ purastātpāpmānamapahate</ab>
+
+
+
+<ab>13.6.1.[6]</ab>
+
+<ab>yadvevaikādaśinā bhavanti  ekādaśinī vā idaṃ sarvam prajāpatirhyekādaśinī sarvaṃ</ab>
+<ab>hi prajāpatiḥ sarvam puruṣamedhaḥ sarvasyāptyai sarvasyāvaruddhyai </ab>
+
+
+
+<ab>13.6.1.[7]</ab>
+
+<ab>sa vā eṣa puruṣamedhaḥ pañcarātro yajñakraturbhavati  pāṅkto yajñaḥ pāṅktaḥ</ab>
+<ab>paśuḥ pañcartavaḥ samvatsaro yatkiṃ ca pañcavidhamadhidevatamadhyātmaṃ</ab>
+<ab>tadenena sarvamāpnoti </ab>
+
+
+
+<ab>13.6.1.[8]</ab>
+
+<ab>tasyāgniṣṭomaḥ prathamamaharbhavati  athokthyo'thātirātro'thokthyo'thāgniṣṭomaḥ</ab>
+<ab>sa vā eṣa ubhayatojyotirubhayataukthyaḥ</ab>
+
+
+
+<ab>13.6.1.[9]</ab>
+
+<ab>yavamadhyaḥ pañcarātro bhavati  ime vai lokāḥ puruṣamedha ubhayatojyotiṣo vā</ab>
+<ab>ime lokā agnineta ādityenāmutastasmādubhayatojyotirannamukthya</ab>
+<ab>ātmātirātrastadyadetā ukthyāvatirātramabhito bhavatastasmādayamātmānnena</ab>
+<ab>parivṛḍho'tha yadeṣa varṣiṣṭo'tirātro'hnāṃ sa madhye tasmādyavamadhyo yute ha</ab>
+<ab>vai dviṣantam bhrātrṛvyamayamevāsti nāsya dviṣanbhrātṛvya ityāhurya evam veda </ab>
+
+
+
+<ab>13.6.1.[10]</ab>
+
+<ab>tasyāsyameva lokaḥ prathamamahaḥ  ayamasya loko vasanta</ab>
+<ab>ṛturyadūrdhvamasmāllokādarvācīnamantarikṣāttaddvitīyamahastadvasyāgrīṣma</ab>
+<ab>ṛturantarikṣamevāsya madhyamamaharantarikṣamasya varṣāśaradāvṛtū</ab>
+<ab>yadūrdhvamntarikṣādarvācīnaṃ divastaccaturthamahastadvasya hemanta</ab>
+<ab>ṛturdyaurevāsya pañcamamahardyaurasya śiśira ṛturityadhidevatam </ab>
+
+
+
+<ab>13.6.1.[11]</ab>
+
+<ab>athādhyātmam  pratiṣthaivāsya prathamamahaḥ pratiṣṭho asya vasanta</ab>
+<ab>ṛturyadūrdhvam pratiṣṭhāyā avācīnam maddhyāttaddvitīyamahastadvasya grīṣma</ab>
+<ab>ṛturmadhyamevāsya madhyamamaharmadhyamasya varṣāśaradāvṛtū yadūrdhvam</ab>
+<ab>madhyādavācīnam śīrṣṇastaccaturthamahastadvasya hemanta ṛtuḥ śira evāsya</ab>
+<ab>pañcamamahaḥ śiro'sya śiśira ṛturevamime ca lokā samvatsaraścātmā ca</ab>
+<ab>puruṣamedhamabhisampadyante sarvam vā ime lokāḥ sarvaṃ samvatsaraḥ</ab>
+<ab>sarvamātmā sarvam puruṣamedhaḥ sarvasyāptyai sarvasyāvaruddhyai</ab>
+
+
+
+<ab>13.6.2.[1]</ab>
+
+<ab>atha yasmātpuruṣamedho nāma  ime vai lokāḥ pūrayameva puruṣo yo'yam pavate</ab>
+<ab>so'syām puri śete tasmātpuruṣastasya yadeṣu lokeṣvannaṃ tadasyānnam</ab>
+<ab>medhastadyadasyaitadannam medhastasmātpuruṣamedho'tho</ab>
+<ab>yadasminmedhyānpuruṣānālabhate tasmādveva puruṣamedhaḥ</ab>
+
+
+
+<ab>13.6.2.[2]</ab>
+
+<ab>tānvai madhyame'hannālabhate  antarikṣam vai madhyamamaharantarikṣamu vai</ab>
+<ab>sarveṣām bhūtānāmāyatanamatho annam vā ete paśava udaram</ab>
+<ab>madhyamamaharudare tadannaṃ dadhāti </ab>
+
+
+
+<ab>13.6.2.[3]</ab>
+
+<ab>tānvai daśa-daśālabhate  daśākṣarā virāḍvirāḍu kṛtsnamannaṃ</ab>
+<ab>kṛtsnasyaivānnādyasyāvaruddhyai </ab>
+
+
+
+<ab>13.6.2.[4]</ab>
+<ab>ekādaśa daśata ālabhate  ekādaśākṣarā triṣṭubvajrastriṣṭubvīryaṃ</ab>
+<ab>triṣṭubvajreṇaivaitadvīryeṇa yajamāno madhyataḥ pāpmānamapahate</ab>
+
+
+
+<ab>13.6.2.[5]</ab>
+
+<ab>aṣṭācatvāriṃśatam madhyame yūpa ālabhate  aṣṭācatvāriṃśadakṣarā jagatī jāgatāḥ</ab>
+<ab>paśavo jagatyaivāsmai paśūnavarunddhe</ab>
+
+
+
+<ab>13.6.2.[6]</ab>
+
+<ab>ekādaśaikādaśetareṣu  ekādaśākṣarā triṣṭubvajrastriṣṭubvīryaṃ</ab>
+<ab>triṣṭubvajreṇaivaitadvīryeṇa yajamāno'bhitaḥ pāpmānamapahate </ab>
+
+
+
+<ab>13.6.2.[7]</ab>
+
+<ab>aṣṭā uttamānālabhate  aṣṭākṣarā gāyatrī brahma gāyatrī tadbrahmaivaitadasya</ab>
+<ab>sarvasyottamaṃ karoti tasmādbrahmāsya sarvasyottamamityāhuḥ</ab>
+
+
+
+<ab>13.6.2.[8]</ab>
+
+<ab>te vai prājāpatyā bhavanti  brahma vai prajāpatirbrāhmo hi</ab>
+<ab>prajāpatistasmātprājāpatyā bhavanti </ab>
+
+
+
+<ab>13.6.2.[9]</ab>
+
+<ab>sa vai paśūnupākariṣyan  etāstisraḥ sāvitrīrāhutīrjuhoti deva</ab>
+<ab>savitastatsaviturvareṇyam viśvāni deva savitariti savitāram prīṇāti so'smai prīta</ab>
+<ab>etānpuruṣānprasauti tena prasūtānālabhate </ab>
+
+
+
+<ab>13.6.2.[10]</ab>
+
+<ab>brahmaṇe brāhmaṇamālabhate  brahma vai brāhmaṇo brahmeva tadbrahmaṇā</ab>
+<ab>samardhayati kṣatrāya rājanyaṃ kṣatram vai rājanyaḥ kṣatrameva tatkṣatreṇa</ab>
+<ab>samardhayati marudbhyo vaiśyamm viśo vai maruto viśameva tadviśā samardhayati</ab>
+<ab>tapase śūdram tapo vai śūdrastapa eva tattapasā samardhayatyevametā devatā</ab>
+<ab>yathārūpam paśubhiḥ samardhayati tā enaṃ samṛddhāḥ samardhayanti sarvaiḥ kāmaiḥ </ab>
+
+
+
+<ab>13.6.2.[11]</ab>
+
+<ab>ājyena juhoti  tejo vā ājyam tejasaivāsmiṃstattejo dadhātyājyena juhotyetadvai</ab>
+<ab>devānām priyaṃ dhāma yadājyam priyeṇaivaināndhāmnā samardhayati ta enaṃ</ab>
+<ab>samṛddhāḥ samardhayanti sarvaiḥ kāmaiḥ </ab>
+
+
+
+<ab>13.6.2.[12]</ab>
+
+<ab>niyuktānpuruṣān  brahmā dakṣiṇataḥ puruṣeṇa nārāyaṇenābhiṣṭauti sahasraśīrṣā</ab>
+<ab>puruṣaḥ sahasrākṣaḥ sahasrapādityetena ṣoḍaśarcena ṣoḍaśakalam vā idaṃ sarvaṃ</ab>
+<ab>sarvam puruṣamedhaḥ sarvasyāptyai sarvasyāvaruddhyā</ab>
+<ab>itthamasītthamasītyupastautyevainametanmahayatyevātho yathaiṣa</ab>
+<ab>tathainametadāha tatparyagnikṛtāḥ paśavo babhūvurasañjñaptāḥ</ab>
+
+
+
+<ab>13.6.2.[13]</ab>
+
+<ab>atha hainam vāgabhyuvāda  puruṣa mā santiṣṭhipo yadi saṃsthāpayiṣyasi puruṣa</ab>
+<ab>eva puruṣamatsyatīti tānparyagnikṛtānevodasṛjattaddevatyā āhutīrajuhottābhistā</ab>
+<ab>devatā aprīṇāttā enam prītā aprīṇantsarvaiḥ kāmaiḥ</ab>
+
+
+
+<ab>13.6.2.[14]</ab>
+
+<ab>ājyena juhoti  tejo vā ājyaṃ tejasaivāsmiṃstattejo dadhāti </ab>
+
+
+
+<ab>13.6.2.[15]</ab>
+
+<ab>ekādaśinaiḥ saṃsthāpayati  ekādaśākṣarā triṣṭubvajrastriṣṭubvīryaṃ</ab>
+<ab>triṣṭubvajreṇaivaitadvīryeṇa yajamāno madhyataḥ pāpmānamapahate</ab>
+
+
+
+<ab>13.6.2.[16]</ab>
+
+<ab>udayanīyāyāṃ saṃsthitāyām  ekādaśa vaśā anūbandhyā ālabhate</ab>
+<ab>maitrāvaruṇīrvaiśvadevīrbārhaspatyā etāsāṃ dev atānāmāptyai tadyadbārhaspatyā</ab>
+<ab>antyā bhavanti brahma vai bṛhaspatistadu brahmaṇyevāntataḥ pratitiṣṭhati</ab>
+
+
+
+<ab>13.6.2.[17]</ab>
+
+<ab>atha vadekādaśa bhavanti  ekādaśākṣarā triṣṭubvajrastriṣṭubvīryaṃ</ab>
+<ab>triṣṭubvajreṇaivaitadvīryeṇa yajamāno madhyataḥ pāpmānamapahate</ab>
+<ab>traidhātavyudavasānīyāsāveva bandhuḥ </ab>
+
+
+
+<ab>13.6.2.[18]</ab>
+
+<ab>athāto dakṣiṇānām  madhyam prati rāṣṭrasya yadanyadbhūmeśca brāhmaṇasya ca</ab>
+<ab>vittātsatpuruṣam prācī digghortudakṣiṇā brahmaṇaḥ</ab>
+<ab>pratīcyadhvaryorudīcyudgātustadeva hotṛkā anvābhaktāḥ </ab>
+
+
+
+<ab>13.6.2.[19]</ab>
+
+<ab>atha yadi brāhmaṇo yajet  sarvavedasaṃ dadyātsarvam vai brāhmaṇaḥ sarvaṃ</ab>
+<ab>sarvavedasaṃ sarvam puruṣamedhaḥ sarvasyāptyai sarvasyāvaruddhyai </ab>
+
+
+
+<ab>13.6.2.[20]</ab>
+
+<ab>athātmannagnī samārohya </ab>
+<ab>uttaranārāyaṇenādityamudasthāyānapekṣamāṇo'raṇyamabhipreyāttadeva</ab>
+<ab>manuṣyebhyastiro bhavati yadyu grāme vivatsedaraṇyoragnī</ab>
+<ab>samārohyottaranārāyaṇenaivādityamupasthāya gṛheṣu pratyavasyedatha</ab>
+<ab>tānyajñakratūnāhareta yānabhyāpnuyātsa vā eṣa na sarvasmā anuvaktavyaḥ sarvaṃ hi</ab>
+<ab>puruṣamedho netsarvasmā'iva sarvam bravāṇīti yo nveva jñātastasmai brūyādatha</ab>
+<ab>yo'nūcāno'tha yo'sya priyaḥ syānnaittveva sarvasmā iva</ab>
+
+
+
+<ab>13.7.1.[1]</ab>
+
+<ab>brahma vai svayambhu tapo'tapyata  tadaikṣata na vai tapasyānantyamasti hantāham</ab>
+<ab>bhūteṣvātmānaṃ juhavāni bhūtāni cāttmanīti tatsarveṣu bhūteṣvātmānaṃ hutvā</ab>
+<ab>bhūtāni cātmani sarveṣām bhūtānāṃ śraiṣṭhyaṃ svārājyamādhipatyam</ab>
+<ab>paryaittathaivaitadyajamānaḥ sarvamedhe sarvānmedhānhutvā sarvāṇi bhūtāni</ab>
+<ab>śraiṣṭhyaṃ svārājyamādhipatyam paryeti </ab>
+
+
+
+<ab>13.7.1.[2]</ab>
+
+<ab>sa vā eṣa sarvamedho daśarātro yajñakraturbhavati  daśākṣarā virāḍvirāḍu</ab>
+<ab>kṛtsnamannaṃ kṛtsnasyaivānnādyasyāvaruddhyai tasminnagnim parārdhyaṃ cinoti</ab>
+<ab>paramo vā eṣa yajñakratūnāṃ yatsarvamedhaḥ parameṇaivainam paramatāṃ gamayati</ab>
+
+
+
+<ab>13.7.1.[3]</ab>
+
+<ab>tasyāgniṣṭudagniṣṭomaḥ prathamamaharbhavati  agnirvā</ab>
+<ab>agniṣṭudagniṣṭomo'gnimukhā u vai sarve devāḥ sarveṣāṃ devānāmāptyai tasyāgneyā</ab>
+<ab>grahā bhavantyagniyyaḥ purorucaḥ sarvamāgneyamasaditi</ab>
+
+
+
+<ab>13.7.1.[4]</ab>
+
+<ab>indrastudukthyo dvitīyamaharbhavati  indro vai sarve devāḥ sarveṣāṃ</ab>
+<ab>devānāmāptyai tasyaindrā grahā bhavantyaindryaḥ purorucaḥ sarvamaindramasaditi </ab>
+
+
+<ab>13.7.1.[5]</ab>
+
+<ab>sūryastudukthyastṛtīyamaharbhavati  sūryo vai sarve devāḥ sarveṣām devānāmāptyai</ab>
+<ab>sauryā grahā bhavanti sauryyaḥ purorucaḥ sarvaṃ sauryamasaditi</ab>
+
+
+
+<ab>13.7.1.[6]</ab>
+
+<ab>vaiśvadevaścaturthamaharbhavati  viśve vai sarve devāḥ sarveṣāṃ devānāmāptyai</ab>
+<ab>vaiśvadevā grahā bhavanti vaiśvadevyaḥ parorucaḥ sarvam vaiśvadevamasaditi</ab>
+
+
+
+<ab>13.7.1.[7]</ab>
+
+<ab>āśvamedhikam madhyamam pañcamamaharbhavati  tasminnaśvam</ab>
+<ab>medhyamālabhate'śvamedhasyaivāptyai</ab>
+
+
+
+<ab>13.7.1.[8]</ab>
+
+<ab>pauruṣamedhikam madhyamaṃ ṣaṣṭhamaharbhavati </ab>
+<ab>tasminmedhyānpuruṣānālabhate puruṣamedhasyaivāptyai </ab>
+
+
+
+<ab>13.7.1.[9]</ab>
+
+<ab>aptoryāmaḥ saptamamaharbhavati  sarveṣām yajñakratūnāmāptyai</ab>
+<ab>tasmintsarvānmedhyānālabhate yacca prāṇi yaccāprāṇam vapā vapāvataṃ juhoti tvaca</ab>
+<ab>utkartamavapākānāṃ samvraścamoṣadhivanaspatīnām prakiranti śuṣkāṇāṃ</ab>
+<ab>cārdrāṇām cānnamannaṃ juhotyannasyānnasyāptyai sarvam juhoti sarvasmai juhoti</ab>
+<ab>sarvasyāptyaj sarvasyāvaruddhyai prātaḥsavane hutāsu vapāsvevameva tṛtīyasavane</ab>
+<ab>huteṣu haviḥṣu</ab>
+
+
+
+<ab>13.7.1.[10]</ab>
+
+<ab>triṇavamaṣṭamamaharbhavati  vajro vai triṇavo vajreṇa khalu vai kṣatraṃ spṛtaṃ</ab>
+<ab>tadvajreṇaiva kṣatraṃ spṛṇoti </ab>
+
+
+
+<ab>13.7.1.[11]</ab>
+
+<ab>trayastriṃśaṃ navamamaharbhavati pratiṣṭhā vai travastriṃśaḥ pratiṣṭhityai</ab>
+
+
+<ab>13.7.1.[12]</ab>
+
+<ab>viśvajitsarvapṛṣṭho'tirātro daśamamaharbhavati  sarvam vai</ab>
+<ab>viśvajitsarvapṛṣṭho'tirātraḥ sarvaṃ sarvamedhaḥ sarvasyāptyai sarvasyāvaruddhyai </ab>
+
+
+
+<ab>13.7.1.[13]</ab>
+
+<ab>athāto dakṣiṇānām  madhyam prati rāṣṭrasya yadanyadbrāhmaṇasya vittātsabhūmi</ab>
+<ab>sapuruṣam prācī digghoturdakṣiṇā brahmaṇaḥ pratīcyadhvaryorudīcyudgātustadeva</ab>
+<ab>hotṛkā anvābhaktāḥ </ab>
+
+
+
+<ab>13.7.1.[14]</ab>
+
+<ab>tena haitena viśvakarmā bhauvana īje  teneṣṭvātyatiṣṭhatsarvāṇi bhūtānīdaṃ</ab>
+<ab>sarvamabhavadatitiṣṭhati sarvāṇi bhūtānīdaṃ sarvam bhavati ya evam</ab>
+<ab>vidvāntsarvamedhena yajate yo vaitadevam veda</ab>
+
+
+
+<ab>13.7.1.[15]</ab>
+
+<ab>taṃ ha kaśyapo yājayāṃ cakāra  tadapi bhūmiḥ ślokaṃ jagau na mā martyaḥ kaścana</ab>
+<ab>dātumarhati viśvakarmanbhauvana manda āsitha upamañghyati syā salilasya madhye</ab>
+<ab>mṛṣaiṣa te saṅgaraḥ kaśyapāyeti </ab>
+
+
+
+<ab>13.8.1.[1]</ab>
+
+<ab>athāsmai kalyāṇaṃ kurvanti  athāsmai śmaśānam kurvanti  gṛhānvā prajñānam vā yo</ab>
+<ab>vai kaśca mriyate sa śavastasmā etadannaṃ karoti tasmācavānnam śavānnam ha vai</ab>
+<ab>tacmaśānamityācakṣate parokṣaṃ śmaśā u haiva nāma pitṝṇāmattāraste</ab>
+<ab>hāmuṣmiṃloke'kṛtaśmaśānasya sādhukṛtyāmupadambhayanti tebhya etadannaṃ</ab>
+<ab>karoti tasmācmaśānnaṃ śmaśānnam ha vai tacmaśānamityācakṣate paro'kṣam</ab>
+
+
+
+<ab>13.8.1.[2]</ab>
+
+<ab>tadvai na kṣipraṃ kuryāt  nennavamaghaṃ karavāṇīti cira eva kuryādaghameva</ab>
+<ab>tattiraḥ karoti yatra samānānu cana smareyuraśrutimeva tadaghaṃ gamayati</ab>
+<ab>yadyanusmareyuḥ</ab>
+
+
+
+<ab>13.8.1.[3]</ab>
+
+<ab>ayuṅgeṣu samvatsareṣu kuryāt  ayuṅgaṃ hi pitṝṇāmekanakṣatra ekanakṣatraṃ hi</ab>
+<ab>pitṝṇāmamāvāsyāyāmamāvāsyā vā ekanakṣatrameko hi yadvetāṃ rātriṃ sarvāṇi</ab>
+<ab>bhūtāni samvasanti teno taṃ kāmamāpnoti yaḥ sarveṣu nakṣatreṣu</ab>
+
+
+
+<ab>13.8.1.[4]</ab>
+<ab>śaradi kuryāt  svadhā vai śaratsvadho vai pitṝṇāmannaṃ tadenamanne svadhāyāṃ</ab>
+<ab>dadhāti māghe vā mā no'gham bhūditi nidāghe vā ni no'ghaṃ dhīyātā iti </ab>
+
+
+
+<ab>13.8.1.[5]</ab>
+
+<ab>catuḥsrakti  devāścāsurāścobhaye prājāpatyā dikṣvaspardhanta te</ab>
+<ab>devāasurāntsapatnānbhrātṛvyāndigbhyo'nudanta te'dikkāḥ parābhavaṃstasmādyā</ab>
+<ab>daivyaḥ prajāścatuḥsraktīni tāḥ śmaśānāni kurvate'tha yā āsuryaḥ prācyāstvadye</ab>
+<ab>tvatparimaṇḍalāni te'nudanta hyenāndigbhya ubhe diśāvantareṇa vidadhāti prācīṃ ca</ab>
+<ab>dakṣiṇāṃ caitasyāṃ ha diśi pitṛlokasya dvāraṃ dvāraivainam pitṛlokam prapādayati</ab>
+<ab>sraktibhirdikṣu pratitiṣṭhatītareṇātmanāvantaradikṣu tadenaṃ sarvāsu dikṣu</ab>
+<ab>pratiṣṭhāpayati </ab>
+
+
+
+<ab>13.8.1.[6]</ab>
+
+<ab>athāto bhūmijoṣaṇasya  udīcīnapravaṇe karotyudīcī vai manuṣyāṇām diktadenam</ab>
+<ab>manuṣyaloka ābhajatyetaddha vai pitaro manuṣyaloka ābhaktā bhavanti yadeṣām</ab>
+<ab>prajā bhavati prajā hāssya śreyasī bhavati</ab>
+
+
+
+<ab>13.8.1.[7]</ab>
+
+<ab>dakṣiṇāpravaṇe kuryādityāhuḥ  dakṣiṇāpravaṇo vai pitṛlokastadenam pitṛloka</ab>
+<ab>ābhajatīti na tathā kuryādāmīvaddha nāma tacmaśānakaraṇaṃ kṣipre</ab>
+<ab>haiṣāmaparo'nupraiti </ab>
+
+
+
+<ab>13.8.1.[8]</ab>
+
+<ab>dakṣiṇāpravaṇasya pratyarṣe kuryādityu haika āhuḥ  tatpratyucritamagham bhavatīti</ab>
+<ab>no eva t!thā kuryādyadvā udīcīnapravaṇe karoti tadeva pratyucritamagham bhavati</ab>
+
+
+
+<ab>13.8.1.[9]</ab>
+
+<ab>yasyaiva samasya sataḥ  dakṣiṇatah purastādāpa etya saṃsthāyāpraghnatya etāṃ</ab>
+<ab>diśamabhiniṣpadyākṣayyā apo'pipadyeraṃstatkuryādannam</ab>
+<ab>vā'āpo'nnādyamevāsmā'etatpurastātpratyagdadhātyamṛtamu vā āpa eṣo ha jīvānām</ab>
+<ab>digantareṇa saptarṣīṇāṃ codayanamādityasyacāstamayanamamṛtameva tajjīveṣu</ab>
+<ab>dadhāti taddhaitatpratimīvannāma śmaśānakaraṇam jīvebhyo hitaṃ yadvāva</ab>
+<ab>jīvebhyo hitam tatpitṛbhyaḥ</ab>
+
+
+
+<ab>13.8.1.[10]</ab>
+
+<ab>kamvati kuryāt  kam me'sadityatho śamvati śam me'saditi nādhipathaṃ</ab>
+<ab>kuryānnākāśe nedāviraghaṃ karavāṇīti </ab>
+
+
+<ab>13.8.1.[11]</ab>
+
+<ab>guhā sadavatāpi syāt  tadyadguhā bhavatyaghameva tadguhā karotyatha</ab>
+<ab>yadavatāpyasau vā ādityaḥ pāpmano'pahantā sa evāsmātpāpmānamapahantyatho</ab>
+<ab>ādityajyotiṣamevainaṃ karoti </ab>
+
+
+
+<ab>13.8.1.[12]</ab>
+
+<ab>na tasminkuryāt  yasyetthādanūkāśaḥ syādyācamānaṃ ha nāma tatkṣipre</ab>
+<ab>haiṣāmaparo'nupraiti</ab>
+
+
+
+<ab>13.8.1.[13]</ab>
+
+<ab>citram paścātsyāt  prajā vai citraṃ citraṃ hāsya prajā bhavati yadi citram na syādāpaḥ</ab>
+<ab>paścādvottarato vā syurāpohyeva citr!ṃ haivāsya prajā bhavati </ab>
+
+
+
+<ab>13.8.1.[14]</ab>
+
+<ab>ūṣare karoti  reto vā ūṣāḥ prajananaṃ tadenam prajanana ābhajatyetaddha vai</ab>
+<ab>pitaraḥ prajanana ābhaktā bhavanti yadeṣām prajā bhavati prajā hāsya śreyasī</ab>
+<ab>bhavati </ab>
+
+
+
+<ab>13.8.1.[15]</ab>
+
+<ab>samūle  samūlaṃ hi pitṝṇām vīriṇamiśrametaddhāsyāḥ pitryamanatiriktamatho</ab>
+<ab>aghameva tadbaddhṛ karoti</ab>
+
+
+
+<ab>13.8.1.[16]</ab>
+
+<ab>na bhūmipāśamabhividadhyāt  na śaraṃ nāśmagandhāṃ nādhyāṇḍāṃ na pṛśniparṇī</ab>
+<ab>nāśvatthasyāntikaṃ kuryānna vibhītakasya na tilvakasya na sphūrjakasya na</ab>
+<ab>haridrorna nyagrodhasya ye cānye pāpanāmāno maṅgalopepsayā nāmnāmeva</ab>
+<ab>parihārāya </ab>
+
+
+
+<ab>13.8.1.[17]</ab>
+
+<ab>athāta āvṛdeva  agnividhayāgnicitaḥ śmaśānaṃ karoti yadvai yajamāno'gniṃ</ab>
+<ab>cinute'muṣmai tallokāya yajñenātmānaṃ saṃskuruta etadu ha yajñiyaṃ</ab>
+<ab>karmāsaṃsthitamā śmaśānakaraṇāttadyadagnividhayāgnicitaḥ śmaśānaṃ</ab>
+<ab>karotyagnicityāmeva tatsaṃsthāpayati </ab>
+
+
+<ab>13.8.1.[18]</ab>
+
+<ab>tadvai na mahatjuryāt  nenmahadagham karavāṇīti</ab>
+<ab>yāvānapakṣapuco'gnistāvatjuryādityu haika āhuḥ samāno hyasyaiṣa ātmā</ab>
+<ab>yathaivāgnestatheti</ab>
+
+
+
+<ab>13.8.1.[19]</ab>
+
+<ab>puruṣamātraṃ tveva kuryāt  tathāparasmā avakāśaṃ na karoti paścādvarīyaḥ prajā</ab>
+<ab>vai paścātprajāmeva tadvarīyasīṃ kuruta uttarato varṣīyaḥ prajā vā uttarā prajāmeva</ab>
+<ab>tadvarṣīyasīṃ kurute tadvidhāyāpasalavisṛṣṭābhi spandyābhiḥ paryātanotyapasalavi</ab>
+<ab>pitryaṃ hi karma </ab>
+
+
+
+<ab>13.8.1.[20]</ab>
+
+<ab>athoddhantavā āha  sa yāvatyeva nivapsyantsyāttāvaduddhanyātpuruṣamātraṃ</ab>
+<ab>tvevoddhanyāttathāparasmā avakāśaṃ na karotyatho oṣadhiloko vai pitavra</ab>
+<ab>oṣadhīnāṃ ha mūlānyupasarpantyatho nedasyā antarhito'saditi</ab>
+
+
+
+<ab>13.8.2.[1]</ab>
+
+<ab>antardhāvo haike nivapanti  devāścāsurāścobhaye prājāpatyā asmiṃloke'spardhanta te</ab>
+<ab>devā asurāntsapatnānbhrātṛvyānasmāllokādanudanta tasmādyā daivyaḥ prajā</ab>
+<ab>anantarhitāni tāḥ śmaśānāni kurvate'tha yā āsuryaḥ prācyāstvadye tvadantarhitāni te</ab>
+<ab>camvāṃ tvadyasmiṃstvat</ab>
+
+
+
+<ab>13.8.2.[2]</ab>
+
+<ab>athainatpariśridbhiḥ pariśravati  yā evāmūḥ pariśritastā etā yajuṣā tāḥ pariśrayati</ab>
+<ab>tūṣṇīmimā daivaṃ tatpitryam ca vyākarotyaparimitābhiraparimito hyasau lokaḥ</ab>
+
+
+
+<ab>13.8.2.[3]</ab>
+
+<ab>athainatpalāśaśākhayā vyudūhati  yadevādo vyudūhanaṃ tadetadapeto yantu</ab>
+<ab>paṇayo'sumnā devapīyava iti</ab>
+<ab>paṇīnevaitadasumnāndevapīyūnasurarakṣasānyasmāllokādapahantyasya lokaḥ</ab>
+<ab>sutāvata iti sutavānhi ya ījānodyubhirahobhiraktubhirvyaktamiti</ab>
+<ab>tadenamṛtubhiścāhorātraiśca salokaṃ karoti </ab>
+
+
+
+<ab>13.8.2.[4]</ab>
+
+<ab>yamo dadātvavasānamasmā iti  yamo ha vā asyāmavasānasyeṣṭe tamevāsmā</ab>
+<ab>asyāmavasānaṃ yācati tāṃ dakṣiṇodasyatyudagitarāṃ daivaṃ caiva tatpitryaṃ ca</ab>
+<ab>vyākaroti</ab>
+
+
+
+<ab>13.8.2.[5]</ab>
+
+<ab>atha dakṣiṇataḥ sīram yunakti  uttarata ityu haika āhuḥ sa yathā kāmayeta tathā</ab>
+<ab>kuryādyuṅkteti sampreṣyābhimantrayate savitā te śarīrebhyaḥ pṛthivyāṃ</ab>
+<ab>lokamicatviti savitaivāsyaitacarīrebhyaḥ pṛthivyāṃ lokamicati tasmai yujyantāmusriyā</ab>
+<ab>ityetasmā u hi karmaṇa usriyā yujyante </ab>
+
+
+
+<ab>13.8.2.[6]</ab>
+
+<ab>ṣaṅgavam bhavati  ṣaḍṛtavaḥ samvatsara ṛtuṣvevainametatsamvatvare</ab>
+<ab>pratiṣṭhāyām pratiṣṭhāpayati tadapasalavi paryāhṛtyottarataḥ pratīcīm prathamāṃ</ab>
+<ab>sītām kṛṣati vāyuḥ punātviti jaghanārdhena dakṣiṇāgnerbhrājaseti dakṣiṇārdhena</ab>
+<ab>prācīṃ sūryasya varcasetyagreṇodīcīm </ab>
+
+
+
+<ab>13.8.2.[7]</ab>
+
+<ab>catasraḥ sītā yajuṣā kṛṣati  tadyaccatasṛṣu dikṣvannaṃ</ab>
+<ab>tasminnevainametatpratiṣṭhāpayati tadvai yajuṣāddhā vai tadyadyajuraddho</ab>
+<ab>tadyadimā diśaḥ</ab>
+
+
+
+<ab>13.8.2.[8]</ab>
+
+<ab>athātmānam vikṛṣati  tadyadeva samvatsare'nnaṃ</ab>
+<ab>tasminnevainametatpratiṣṭhāpayati tūṣṇīmaparimitābhiraparimitohyasau lokaḥ </ab>
+
+
+
+<ab>13.8.2.[9]</ab>
+
+<ab>athainadvimuñcati  kṛtvā tatkarma yasmai karmaṇa enadyuṅkte vimucyantāmusriyā</ab>
+<ab>ityetasmā u hi karmaṇa usriyā yujyante taddakṣiṇodasyatyudagitaraddaivaṃ caiva</ab>
+<ab>tatpitryam ca vyākaroti </ab>
+
+
+
+<ab>13.8.3.[1]</ab>
+
+<ab>atha sarvauṣadham vapati  yadevādaḥ sarvauṣadhaṃ</ab>
+<ab>tadetadbahvībhistadvapatyekayedaṃ daivaṃ caiva tatpitryaṃ ca vyākarotyaśvatthe vo</ab>
+<ab>niṣadanam parṇe vo vasatiṣkṛteti jyogjīvātumevaibhya etadāśāste tatho</ab>
+<ab>haiṣāmekaiko'paro jarasānupraiti </ab>
+
+
+
+<ab>13.8.3.[2]</ab>
+
+<ab>athainannivapati  iyam vai pṛthivī pratiṣṭhāsyāmevainametatpratiṣṭhāyām</ab>
+<ab>pratiṣṭhāpayati purādityasyodayāttira-iva vai pitarastira-iva rātristira eva tatkaroti</ab>
+<ab>yathā kurvato'bhyudiyāttadenamubhayorahorātrayoḥ pratiṣṭhāpayati</ab>
+
+
+
+<ab>13.8.3.[3]</ab>
+
+<ab>savitā te śarīrāṇi  māturupastha āvapatviti savitaivāsyaitacarīrāṇyasyai pṛthivyai</ab>
+<ab>māturupastha āvapati tasyai pṛthivi śambhaveti yathaivāsmā iyaṃ śaṃ</ab>
+<ab>syādevametadāha prajāpatau tvā devatāyāmupodake loke nidadhāmyasāviti nāma</ab>
+<ab>gṛhṇātyayam vai loka upodakastadenam prajāpatau devatāyāmupodake loke nidadhāti </ab>
+
+
+
+<ab>13.8.3.[4]</ab>
+
+<ab>atha kañcidāha  etām diśamanavānantsṛtvā kumbham prakṣīyāṇaprekṣamāṇa ehīti</ab>
+<ab>tatra japati param mṛtyo anu parehi panthāṃ yaste anya itaro devayānāt cakṣuṣmate</ab>
+<ab>śṛṇvate te bravīmi mā naḥ prajāṃ rīriṣo mota vīrāniti jyogjīvātumevaibhya</ab>
+<ab>etadāśāste tatho haiṣāmekaiko'paro jarasānupraiti</ab>
+
+
+
+<ab>13.8.3.[5]</ab>
+
+<ab>athainaṃ yathāṅgaṃ kalpayati  śam vātaḥ śam hi te ghṛṇiḥ śam te bhavantviṣṭakāḥ</ab>
+<ab>śam te bhavantvagnayaḥ pārthivāso mā tvābhiśūśucan kalpantāṃ te diśastubhyamāpaḥ</ab>
+<ab>śivatamāstubhyam bhavantu sindhavaḥ antarikṣaṃ śivam tubhyaṃ kalpantāṃ te diśaḥ</ab>
+<ab>sarvā ityetadevāsmai sarvaṃ kalpayatyetadasmai śivaṃ karoti </ab>
+
+
+
+<ab>13.8.3.[6]</ab>
+
+<ab>atha trayodaśa pādamātrya iṣṭakā alakṣaṇāḥ kṛtā bhavanti  yā evāmūragnāviṣṭakāstā</ab>
+<ab>etā yajuṣā tā upadadhāti tūṣṇīmimā daivaṃ caiva tatpitryaṃ ca vyākaroti</ab>
+
+
+
+<ab>13.8.3.[7]</ab>
+
+<ab>trayodaśa bhavanti  trayodaśa māsāḥ samvatsara ṛtuṣvevainametatsamvatsare</ab>
+<ab>pratiṣṭhāyām pratiṣṭhāpayati </ab>
+
+
+
+<ab>13.8.3.[8]</ab>
+
+<ab>pādamātryo bhavanti  pratiṣṭhā vai pādaḥ pratiṣṭhāmevāsmai karotyalakṣaṇā</ab>
+<ab>bhavanti tira-iva vai pitarastira-iva tadyadalakṣaṇaṃ tira eva tattiraḥ karoti </ab>
+
+
+<ab>13.8.3.[9]</ab>
+
+<ab>tāsāmekām madhye prācīmupadadhāti  sa ātmā tisraḥ</ab>
+<ab>purastānmūrdhasa+hitāstacirastisro dakṣiṇataḥ sa dakṣiṇaḥ pakṣastisra uttarataḥ sa</ab>
+<ab>uttaraḥ pakṣastisraḥ paścāttatpucaṃ so'syaiṣa pakṣapucavānātmā yathaivāgnestathā</ab>
+
+
+
+<ab>13.8.3.[10]</ab>
+
+<ab>atha pradarātpurīṣamāhartavā āha  etaddhāsyāḥ pitryamanatiriktamatho aghameva</ab>
+<ab>tadbaddhṛ karotyasminnu haike'vāntaradeśe karṣūṃ khātvā tato'bhyāhāraṃ kurvanti</ab>
+<ab>parikṛṣantyu haike dakṣiṇataḥ paścāduttaratastato'bhyāhāraṃ kurvanti sa yathā</ab>
+<ab>kāmayeta tathā kuryāt</ab>
+
+
+
+<ab>13.8.3.[11]</ab>
+
+<ab>tadvai na mahatkuryāt  nenmahadagham karavāṇīti yāvānudbāhuḥ</ab>
+<ab>puruṣastāvatkṣatriyasya kuryānmukhadaghnam brāhmaṇasyopasthadaghnaṃ striyā</ab>
+<ab>ūrudaghnam vaiśyasyāṣṭhīvaddaghnaṃ śūdrasyaivamvīryā hyeta iti</ab>
+
+
+
+<ab>13.8.3.[12]</ab>
+
+<ab>adhojānu tveva kuryāt  tathāparasmā avakāśaṃ na karoti tasya kriyamāṇasya</ab>
+<ab>tejanīmuttarato dhārayanti prajā ha sā prajāmeva taduttarato dhārayanti tāṃ na</ab>
+<ab>nyasyeddhṛtvā vaināmūḍhvā vā gṛheṣūcrayetprajāmeva tadgṛheṣūcrayati </ab>
+
+
+
+<ab>13.8.3.[13]</ab>
+
+<ab>kṛtvā yavānvapati  agham me yavayānityavakābhiḥ pracādayati kam me'saditi</ab>
+<ab>darbhaiḥ pracādayatyarūkṣatāyai</ab>
+
+
+
+<ab>13.8.4.[1]</ab>
+
+<ab>athainacaṅkubhiḥ pariṇihanti  pālāśam purastādbrahma vai palāśo</ab>
+<ab>brahmapurogavamevainaṃ svargaṃ lokaṃ gamayati śamīmayamuttarataḥ śam</ab>
+<ab>me'saditi vāraṇam paścādagham me vārayātā iti vṛtraśaṅkuṃ</ab>
+<ab>dakṣiṇato'ghasyaivānatyayāya </ab>
+
+
+
+<ab>13.8.4.[2]</ab>
+
+<ab>atha dakṣiṇataḥ parivakre khananti  te kṣīreṇa codakena ca pūrayanti te</ab>
+<ab>hainamamuṣmiṃlokeṛkṣite kulye upadhāvataḥ saptottarastā udakena pūrayanti na ha</ab>
+<ab>vai sapta sravantīraghamatyetumarhatyaghasyaivānatyayāya </ab>
+
+
+<ab>13.8.4.[3]</ab>
+
+<ab>aśmanastrīṃstrīnprakiranti  tā abhyuttarantyaśmanvatī rīyate</ab>
+<ab>saṃrabhadhvamuttiṣṭhata pratarata sakhāyaḥ atrā jahīmo'śivā ye</ab>
+<ab>asañcivānvayamuttaremābhi vājāniti yathaiva yajustathā bandhuḥ </ab>
+
+
+
+<ab>13.8.4.[4]</ab>
+
+<ab>apāmārgairapamṛjate  aghameva tadapamṛjate'pāghamapa kilviṣamapa kṛtyāmapo</ab>
+<ab>rapaḥ apāmārga tvamasmadapa duḥṣvapnyaṃ suveti yathaiva yajustathā bandhuḥ</ab>
+
+
+
+<ab>13.8.4.[5]</ab>
+
+<ab>yatrodakam bhavati tatsnānti  sumitriyā na āpa oṣadhayaḥ santvityañjalināpa upācati</ab>
+<ab>vajro vā āpo vajreṇaivaitanmitradheyaṃ kurute durmitriyāstasmai santu</ab>
+<ab>yo'smāndveṣṭi yaṃ caparāsiñcettenaiva tam parābhāvayati</ab>
+
+
+
+<ab>13.8.4.[6]</ab>
+
+<ab>sa y!di sthāvarā āpo bhavanti  sthāpayantyeṣām pāpmānamatha yadi vahanti</ab>
+<ab>vahantyevaiṣām pādmānaṃ snātvāhatāni vāsāṃsi paridhāyānaḍuhaḥ</ab>
+<ab>pucamanvārabhyāyantyāsneyo vā anaḍvānagnimukhā eva</ab>
+<ab>tatpitṛlokājjīvalokamabhyāyantyatho agnirvai patho'tivoḍā sa enānativahati </ab>
+
+
+
+<ab>13.8.4.[7]</ab>
+
+<ab>udvayaṃ tamasasparīti  etāmṛcaṃ japanto yanti tattamasaḥ pitṛlokādādityaṃ</ab>
+<ab>jyotirabhyāyanti tebhya āgatebhya āñjanābhyañjane prayacantyeṣa ha</ab>
+<ab>mānuṣo'laṅkārastenaiva tam mṛtyumantardadhate</ab>
+
+
+
+<ab>13.8.4.[8]</ab>
+
+<ab>atha gṛheṣvagniṃ samādhāya  vāraṇānparidhīnparidhāya vāraṇena sruveṇāgnaya</ab>
+<ab>āyuṣmata āhutiṃ juhotyagnirvā ā āyuṣmānāyuṣa īṣṭe tamevaibhya āyuryācatyagna</ab>
+<ab>āyūṃṣi pavasa iti puro'nuvākyābhājanam</ab>
+
+
+
+<ab>13.8.4.[9]</ab>
+
+<ab>atha juhoti  āyuṣmānagne haviṣā vṛdhāno ghṛtapratīko ghṛtayoniredhi gṛtam pītvā</ab>
+<ab>madhu cāru gavyam piteva putramabhirakṣatādimāntsvāheti</ab>
+<ab>yathaivainānabhirakṣedyathābhigopāyedevametadāha</ab>
+
+
+<ab>13.8.4.[10]</ab>
+
+<ab>tasya purāṇo'naḍvāndakṣiṇā  purāṇā yavāḥ purāṇyāsandī sopabarhaṇaiṣā nvādiṣṭā</ab>
+<ab>dakṣiṇā kāmaṃ yathāśraddham bhūyasīrdadyāditi nvagnicitaḥ </ab>
+
+
+
+<ab>13.8.4.[11]</ab>
+
+<ab>athānagnicitaḥ  etadeva bhūmijoṣaṇametatsamānam karma yadanyadagnikarmaṇaḥ</ab>
+<ab>kurvādāhitāgneḥ śarkarā ityu haika āhuryā evāmūragnyādheyaśarkarāstā etā iti na</ab>
+<ab>kuryādityeka īśvaro haitā anagnicitaṃ santaptoriti sa yathā kāmayeta tathā kuryāt </ab>
+
+
+
+<ab>13.8.4.[12]</ab>
+
+<ab>maryādāyā eva loṣṭamāhṛtya  antareṇa nidadhātīmaṃ jīvebhyaḥ paridhiṃ dadhāmi</ab>
+<ab>maiṣāṃ nu gādaparo arthametam śataṃ jīvantu śaradaḥ purūcīrantarmṛtyuṃ</ab>
+<ab>dadhatām parvateneti jīvebhyaścaivaitām pitṛbhyaśca maryādāṃ karotyasambhedāya</ab>
+<ab>tasmādu haitajjīvāśca pitaraśca na sandṛśyante</ab>
+
+
+
+
+
+
+
+
+</div>
+
+</body>
+</text>
+</TEI>

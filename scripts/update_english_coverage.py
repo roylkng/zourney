@@ -28,10 +28,21 @@ def main():
             acquired[work_id].append(source["id"])
 
     def status(work_id):
+        qualifications = []
+        for source in sources:
+            if work_id not in source.get("work_ids", []):
+                continue
+            coverage = source.get("coverage", {})
+            specific = coverage.get("work_coverage", {}).get(work_id, {})
+            if work_id in coverage.get("partial_work_ids", []) or specific.get("known_gaps"):
+                qualifications.append({"source_id": source["id"], "extent": specific.get("extent"),
+                                       "known_gaps": specific.get("known_gaps", [])})
         return {"work_id": work_id, "title": works[work_id].get("title_iast", works[work_id]["title"]),
                 "sanskrit_primary_captured": bool(index[work_id]["source_ids"]),
                 "english_edition_files_captured": bool(acquired[work_id]),
                 "english_source_ids": acquired[work_id], "english_reader_records": by_work[work_id],
+                "english_capture_status": "not_acquired" if not acquired[work_id] else "captured_with_known_gaps" if qualifications else "captured_extent_not_certified",
+                "known_english_gaps": qualifications, "complete_english_work_verified": False,
                 "proofreading_complete": False, "verse_alignment_complete": False,
                 "project_study_increment_from_import": 0}
 
@@ -44,9 +55,10 @@ def main():
               "english_source_editions_or_components": len(sources),
               "muktika_members_with_english_files": sum(row["english_edition_files_captured"] for row in upanishads),
               "muktika_members_without_english_files": sum(not row["english_edition_files_captured"] for row in upanishads),
+              "muktika_members_with_known_english_gaps": sum(bool(row["known_english_gaps"]) for row in upanishads),
               "principal_upanishads_with_english_files": sum(row["english_edition_files_captured"] for row in principals),
               "samhita_targets_with_english_files": sum(row["english_edition_files_captured"] for row in samhitas)}
-    report = {"schema_version": 1, "as_of": "2026-12-13", "counts": counts,
+    report = {"schema_version": 1, "as_of": read("data/collection-config.json")["as_of"], "counts": counts,
               "counting_rule": "English source-file presence, page or hymn views, proofreading, Sanskrit alignment and project study are distinct. A captured edition can contain omissions, Latin passages and OCR defects.",
               "samhitas": samhitas, "principal_upanishads": principals, "upanishads_108": upanishads,
               "sources": [{"source_id": source["id"], "label": source["label"], "url": source["url"],
@@ -57,7 +69,7 @@ def main():
     (ROOT / "data/english-coverage.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     lines = ["# Sanskrit and English acquisition coverage", "", "Generated from the acquired source register and actual English reader records.", "",
              f"The reader has **{counts['translation_records']:,} English source records** across **{counts['works_with_english_reader_records']} work identities**. The records are OCR pages and edition-level sections, not a combined verse total.", "",
-             f"English edition files are captured for **{counts['muktika_members_with_english_files']} of the 108 named Upaniṣads**. **{counts['muktika_members_without_english_files']} remain without a captured English edition**. All {len(principals)} members of the principal selection have an English source capture. These are acquisition figures, not declarations of translation accuracy or completed study.", "",
+             f"Some published English source text is captured for **{counts['muktika_members_with_english_files']} of the 108 named Upaniṣads**. **{counts['muktika_members_without_english_files']} remain without a captured English edition**. At least **{counts['muktika_members_with_known_english_gaps']} captured identities have specifically recorded missing portions**. All {len(principals)} members of the principal selection have an English source capture. These are source-presence figures. Complete English works, translation accuracy and completed study are not certified.", "",
              "## Saṃhitā witness targets", "",
              "| Target | Sanskrit primary wording | English edition files | English reader records |",
              "|---|---:|---:|---:|"]
@@ -66,7 +78,13 @@ def main():
     lines += ["", "English files do not fill a missing Sanskrit witness. In particular, Griffith identifies a Rāṇāyanīya basis for his Sāmaveda translation. This is not automatically paired with the captured Kauthuma Sanskrit.", "",
               "## Named Upaniṣads", "", "| Muktikā number | Work | English edition files | English reader pages or sections |", "|---:|---|---|---:|"]
     for row in upanishads:
-        lines.append(f"| {row['muktika_no']} | {row['title']} | {'Captured, OCR unproofread' if row['english_edition_files_captured'] else 'Not acquired'} | {row['english_reader_records']} |")
+        label = "Captured, known missing portions" if row["known_english_gaps"] else "Captured, extent not certified" if row["english_edition_files_captured"] else "Not acquired"
+        lines.append(f"| {row['muktika_no']} | {row['title']} | {label} | {row['english_reader_records']} |")
+    lines += ["", "## Specifically recorded English gaps", ""]
+    for row in upanishads:
+        for qualification in row["known_english_gaps"]:
+            for gap in qualification["known_gaps"]:
+                lines.append(f"- **{row['title']}** ({qualification['source_id']}): {gap['description']}")
     lines += ["", "## Captured editions", ""]
     for source in report["sources"]:
         lines.append(f"### {source['label']}")

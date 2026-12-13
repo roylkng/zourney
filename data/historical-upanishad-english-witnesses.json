@@ -1,0 +1,1961 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-12-14",
+  "transformation": "djvu-word-line-projection-v1",
+  "coordinate_system": "unicode_codepoints_in_djvu_word_line_projection_v1",
+  "note": "Work identity coverage is source presence. No whole-work completion, normalized Sanskrit acquisition, verse alignment, project reading or expert review is asserted.",
+  "witnesses": [
+    {
+      "source_id": "ia-sastri-deepika-1911-1912",
+      "archive_id": "SiddhantaDeepikaVolume12",
+      "source_url": "https://archive.org/details/SiddhantaDeepikaVolume12",
+      "xml_path": "corpus/vendor/internet-archive/SiddhantaDeepikaVolume12/SiddhantaDeepikaVolume12_djvu.xml",
+      "xml_sha256": "fd00fe37c3e42afddec7a9435ac0d65545dc2e8d5539f864e8af4610fba0b1e3",
+      "expected_pages": 557,
+      "edition_title": "The Light of Truth or Siddhanta Dipika and Agamic Review, volume XII (July 1911–June 1912)",
+      "publication_year": 1912,
+      "translator": "R. A. Sastry, also signed R. A. S.",
+      "translator_short": "R. A. Sastry",
+      "source_warnings": [
+        "Uncorrected historical OCR. Diacritics, numerals, spelling and non-Latin scripts can be corrupt. Exact acquired XML and text dumps are retained.",
+        "These are source-page excerpts, not Sanskrit verse alignments or newly written translations. Related material remains in exact dumps. Per-section notes identify layers retained within an excerpt or separated by explicit boundaries.",
+        "An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation."
+      ],
+      "date_evidence": {
+        "object_index": 2,
+        "anchor": "VOLUME XII."
+      },
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/SiddhantaDeepikaVolume12/SiddhantaDeepikaVolume12_djvu.txt",
+          "url": "https://archive.org/download/SiddhantaDeepikaVolume12/SiddhantaDeepikaVolume12_djvu.txt",
+          "sha256": "14c61c92d13d9eca6826bd00e51fa74a602da5acef46ca3c852807d327fd927d",
+          "bytes": 1094209,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "ea16d9ddeb276f1e23c347e749e51a8caaa8baed"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/SiddhantaDeepikaVolume12/SiddhantaDeepikaVolume12_djvu.xml",
+          "url": "https://archive.org/download/SiddhantaDeepikaVolume12/SiddhantaDeepikaVolume12_djvu.xml",
+          "sha256": "fd00fe37c3e42afddec7a9435ac0d65545dc2e8d5539f864e8af4610fba0b1e3",
+          "bytes": 10409021,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "9ad538b36a91e081505df295d4802b8d80c2017c"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/SiddhantaDeepikaVolume12/SiddhantaDeepikaVolume12_scandata.xml",
+          "url": "https://archive.org/download/SiddhantaDeepikaVolume12/SiddhantaDeepikaVolume12_scandata.xml",
+          "sha256": "177572f97806f7492e3ddc0b60da6c5c7f83b3158c64853e7463ebaee4d9873d",
+          "bytes": 167227,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "66819a3e73d0ee3dc638f8d2613bda5a3c5fa857"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/SiddhantaDeepikaVolume12/metadata.json",
+          "url": "https://archive.org/metadata/SiddhantaDeepikaVolume12",
+          "sha256": "860d05d2977c7d96b0c8c4cd8e184db2cafa3f2020087cf0d33f1f012c37f4fe",
+          "bytes": 4649,
+          "role": "source_metadata"
+        }
+      ],
+      "sections": [
+        {
+          "work_id": "kalagnirudra-upanishad",
+          "title": "Kālāgnirudra Upaniṣad",
+          "opening_text": "kalAc.nirudkopamshat.",
+          "closing_text": "Thus ends the Upanishat.",
+          "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+          "source_warnings": [],
+          "source_notes": [],
+          "observed_source_layers": [
+            "published_translation",
+            "translator_explanations_and_footnotes",
+            "running_headers_and_signature"
+          ],
+          "printed_page_basis": "inferred_from_checked_consecutive_article_page_range",
+          "known_gaps": [],
+          "page_spans": [
+            {
+              "object_index": 11,
+              "start": 0,
+              "end": 2147,
+              "printed_page": 5,
+              "page_text_sha256": "53bc14a0cb4b6783dc9924b3275fe702e1123ca830ebdcc7e3e15418b9d6f250",
+              "text_sha256": "53bc14a0cb4b6783dc9924b3275fe702e1123ca830ebdcc7e3e15418b9d6f250"
+            },
+            {
+              "object_index": 12,
+              "start": 0,
+              "end": 1675,
+              "printed_page": 6,
+              "page_text_sha256": "b3d0a736b1eb847f549a0798528b90fc90c09c39d39bdf211e17c2b801ba5994",
+              "text_sha256": "b3d0a736b1eb847f549a0798528b90fc90c09c39d39bdf211e17c2b801ba5994"
+            }
+          ]
+        },
+        {
+          "work_id": "atharvasikha-upanishad",
+          "title": "Atharvaśikhā Upaniṣad",
+          "opening_text": "ATHARVA SIKHOPANISHT*",
+          "closing_text": "Thus ends the Upanishat.",
+          "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+          "source_warnings": [],
+          "source_notes": [],
+          "observed_source_layers": [
+            "published_translation",
+            "translator_explanations_and_footnotes",
+            "running_headers_and_signature"
+          ],
+          "printed_page_basis": "inferred_from_checked_consecutive_article_page_range",
+          "known_gaps": [],
+          "page_spans": [
+            {
+              "object_index": 61,
+              "start": 0,
+              "end": 1765,
+              "printed_page": 55,
+              "page_text_sha256": "02d34bde239d9e5bcaee013380e3a486f107c22a73a5d9ad480b6145e09e570a",
+              "text_sha256": "02d34bde239d9e5bcaee013380e3a486f107c22a73a5d9ad480b6145e09e570a"
+            },
+            {
+              "object_index": 62,
+              "start": 0,
+              "end": 1555,
+              "printed_page": 56,
+              "page_text_sha256": "817efbc0cbb00e8d0699dd5b5215c1665cbd373648391e931381dba9befd7221",
+              "text_sha256": "817efbc0cbb00e8d0699dd5b5215c1665cbd373648391e931381dba9befd7221"
+            },
+            {
+              "object_index": 63,
+              "start": 0,
+              "end": 1736,
+              "printed_page": 57,
+              "page_text_sha256": "afe387d53dc15c9383fe757f1823a4964394688b89e3754d197af4175da083cf",
+              "text_sha256": "afe387d53dc15c9383fe757f1823a4964394688b89e3754d197af4175da083cf"
+            }
+          ]
+        },
+        {
+          "work_id": "atharvasiras-upanishad",
+          "title": "Atharvaśiras Upaniṣad",
+          "opening_text": "ATHARVASIRA UPAMSHAT.",
+          "closing_text": "79. Om ! Truth. Thus ends the Upanishat.",
+          "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+          "source_warnings": [],
+          "source_notes": [
+            "The translator discusses a Telugu-edition basis and alternative divisions associated with Nārāyaṇa and Śaṅkarānanda. These textual differences are not harmonized."
+          ],
+          "observed_source_layers": [
+            "published_translation",
+            "translator_explanations_and_footnotes",
+            "running_headers_and_signature"
+          ],
+          "printed_page_basis": "inferred_from_checked_consecutive_article_page_range",
+          "known_gaps": [],
+          "page_spans": [
+            {
+              "object_index": 106,
+              "start": 0,
+              "end": 1859,
+              "printed_page": 100,
+              "page_text_sha256": "9acf56bf52b53a0256bccf00c9d58216c36f58fe2835d179c8e517cd5fda8b65",
+              "text_sha256": "9acf56bf52b53a0256bccf00c9d58216c36f58fe2835d179c8e517cd5fda8b65"
+            },
+            {
+              "object_index": 107,
+              "start": 0,
+              "end": 1696,
+              "printed_page": 101,
+              "page_text_sha256": "037a847d0f783ad0d3145fddf47ba02bade2d2f7ed9cab3479e0880db0fffe5d",
+              "text_sha256": "037a847d0f783ad0d3145fddf47ba02bade2d2f7ed9cab3479e0880db0fffe5d"
+            },
+            {
+              "object_index": 108,
+              "start": 0,
+              "end": 2320,
+              "printed_page": 102,
+              "page_text_sha256": "e68eca5b59950077f84f08cc1fa9a85e63fb6eaf56b386e52d22526f84e6f93a",
+              "text_sha256": "e68eca5b59950077f84f08cc1fa9a85e63fb6eaf56b386e52d22526f84e6f93a"
+            },
+            {
+              "object_index": 109,
+              "start": 0,
+              "end": 2287,
+              "printed_page": 103,
+              "page_text_sha256": "ddb0d55a5ac188e96348804a6ad8f2fd9e8a06d3aa972f25e1be3162b26a0f4b",
+              "text_sha256": "ddb0d55a5ac188e96348804a6ad8f2fd9e8a06d3aa972f25e1be3162b26a0f4b"
+            },
+            {
+              "object_index": 110,
+              "start": 0,
+              "end": 2328,
+              "printed_page": 104,
+              "page_text_sha256": "eead6a386de81fdc794fd905773ac2f41ff1d801ab108412c8b5788e01ed608e",
+              "text_sha256": "eead6a386de81fdc794fd905773ac2f41ff1d801ab108412c8b5788e01ed608e"
+            },
+            {
+              "object_index": 111,
+              "start": 0,
+              "end": 1179,
+              "printed_page": 105,
+              "page_text_sha256": "b6b09fd439c3265880e7f97bd8aa6d86b3efd2e1879f475b8387a45bc9f693b0",
+              "text_sha256": "7f0281cfa9ee016baf2cf89a9459f712b0425363996a520a63ade7cab13be4bd"
+            }
+          ]
+        },
+        {
+          "work_id": "jabala-upanishad",
+          "title": "Jābāla Upaniṣad",
+          "opening_text": "JAB ALA UPANJSHAT",
+          "extent": "Sections I–VI are present. The final source page includes the translator's discussion of four classes of jīvanmukta.",
+          "source_warnings": [],
+          "source_notes": [
+            "Jābāla, opening with Bṛhaspati and Yājñavalkya, is kept distinct from Jābāli, opening with Pippalāda and Jābāli."
+          ],
+          "observed_source_layers": [
+            "published_translation",
+            "translator_explanations_and_footnotes",
+            "running_headers_and_signature"
+          ],
+          "printed_page_basis": "inferred_from_checked_consecutive_article_page_range",
+          "known_gaps": [],
+          "page_spans": [
+            {
+              "object_index": 157,
+              "start": 0,
+              "end": 1502,
+              "printed_page": 151,
+              "page_text_sha256": "c3abc12d5b66a3f9216ab8e7a46ea4cf5ba9ceaed14f31975e2b8f39dba338c5",
+              "text_sha256": "c3abc12d5b66a3f9216ab8e7a46ea4cf5ba9ceaed14f31975e2b8f39dba338c5"
+            },
+            {
+              "object_index": 158,
+              "start": 0,
+              "end": 1902,
+              "printed_page": 152,
+              "page_text_sha256": "f5c52ec3912bca8c69fa157f92cab942d1c475a7ce5e3a32697902806fae5f59",
+              "text_sha256": "f5c52ec3912bca8c69fa157f92cab942d1c475a7ce5e3a32697902806fae5f59"
+            },
+            {
+              "object_index": 159,
+              "start": 0,
+              "end": 1893,
+              "printed_page": 153,
+              "page_text_sha256": "e523da3af4bb0582cc2028229511e38c58d9a6cf646a770f509dfd78c2a9345e",
+              "text_sha256": "e523da3af4bb0582cc2028229511e38c58d9a6cf646a770f509dfd78c2a9345e"
+            },
+            {
+              "object_index": 160,
+              "start": 0,
+              "end": 1997,
+              "printed_page": 154,
+              "page_text_sha256": "d464bc4a8b4c51a41b21436660c753c0a85da5b654a4d1d2267c31763594f195",
+              "text_sha256": "d464bc4a8b4c51a41b21436660c753c0a85da5b654a4d1d2267c31763594f195"
+            }
+          ]
+        },
+        {
+          "work_id": "jabali-upanishad",
+          "title": "Jābāli Upaniṣad",
+          "opening_text": "JABALI UPANISHAT*",
+          "closing_text": "thu Upanishat.",
+          "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+          "source_warnings": [],
+          "source_notes": [
+            "The preceding unrelated article on the first shared page is excluded by exact character offset."
+          ],
+          "observed_source_layers": [
+            "published_translation",
+            "translator_explanations_and_footnotes",
+            "running_headers_and_signature"
+          ],
+          "printed_page_basis": "inferred_from_checked_consecutive_article_page_range",
+          "known_gaps": [],
+          "page_spans": [
+            {
+              "object_index": 205,
+              "start": 1213,
+              "end": 1589,
+              "printed_page": 199,
+              "page_text_sha256": "9b98f00ab81c8e8e2c80a36f77d004a5796526596a490617280ca87e3c16b64f",
+              "text_sha256": "74ad83a023eb702bacfae0ac922b3f38d2eaa0da94b2cc65f24736701dfe6c8e"
+            },
+            {
+              "object_index": 206,
+              "start": 0,
+              "end": 1614,
+              "printed_page": 200,
+              "page_text_sha256": "5ed27b77b0424caa8f011384482fcc2d92851d5e961dc20b46daa9512edb6fb0",
+              "text_sha256": "5ed27b77b0424caa8f011384482fcc2d92851d5e961dc20b46daa9512edb6fb0"
+            },
+            {
+              "object_index": 207,
+              "start": 0,
+              "end": 1560,
+              "printed_page": 201,
+              "page_text_sha256": "ca23c5f84e9e57d1e238910ceea29f8a3146434a31578034ac3aae57474c0058",
+              "text_sha256": "ca23c5f84e9e57d1e238910ceea29f8a3146434a31578034ac3aae57474c0058"
+            }
+          ]
+        },
+        {
+          "work_id": "bhasmajabala-upanishad",
+          "title": "Bhasmajābāla Upaniṣad",
+          "opening_text": "BHASMAJABALA UPANISHAT.*",
+          "closing_text": "Thus says the Upanishat.",
+          "extent": "Sections I and II are present through the terminal formula. The unrelated acrostic beginning on the last shared page is excluded.",
+          "source_warnings": [],
+          "source_notes": [],
+          "observed_source_layers": [
+            "published_translation",
+            "translator_explanations_and_footnotes",
+            "running_headers_and_signature"
+          ],
+          "printed_page_basis": "inferred_from_checked_consecutive_article_page_range",
+          "known_gaps": [],
+          "page_spans": [
+            {
+              "object_index": 260,
+              "start": 0,
+              "end": 1760,
+              "printed_page": 252,
+              "page_text_sha256": "4cc7df4ed35766029009710840e46dd2bc7a799c78c4fad1a765c418b62993a8",
+              "text_sha256": "4cc7df4ed35766029009710840e46dd2bc7a799c78c4fad1a765c418b62993a8"
+            },
+            {
+              "object_index": 261,
+              "start": 0,
+              "end": 2151,
+              "printed_page": 253,
+              "page_text_sha256": "a88514f553261d2bff15cfb7a9c3bf9a7e5a8a8ac6cfaf6cf5191d2e1c9eb1e1",
+              "text_sha256": "a88514f553261d2bff15cfb7a9c3bf9a7e5a8a8ac6cfaf6cf5191d2e1c9eb1e1"
+            },
+            {
+              "object_index": 262,
+              "start": 0,
+              "end": 2067,
+              "printed_page": 254,
+              "page_text_sha256": "498f5fd4bc7f0b6771e7817ee3aed3fc4392edc278df8e7962421587eb51b403",
+              "text_sha256": "498f5fd4bc7f0b6771e7817ee3aed3fc4392edc278df8e7962421587eb51b403"
+            },
+            {
+              "object_index": 263,
+              "start": 0,
+              "end": 1714,
+              "printed_page": 255,
+              "page_text_sha256": "445147f35c8ec9f5b84afb6bb849cb75f8a8dddfd586f119a38b5cd5a5b7cdf4",
+              "text_sha256": "445147f35c8ec9f5b84afb6bb849cb75f8a8dddfd586f119a38b5cd5a5b7cdf4"
+            },
+            {
+              "object_index": 264,
+              "start": 0,
+              "end": 2065,
+              "printed_page": 256,
+              "page_text_sha256": "1acd5c7443dcff1f40d2b23e1c40e811ec01bbabfb1dbc1fa19ae1e4049b0b5b",
+              "text_sha256": "1acd5c7443dcff1f40d2b23e1c40e811ec01bbabfb1dbc1fa19ae1e4049b0b5b"
+            },
+            {
+              "object_index": 265,
+              "start": 0,
+              "end": 2045,
+              "printed_page": 257,
+              "page_text_sha256": "535c1b2d4e1a62776a6eee3b0a7fb513335b193a706091a2ceec961a9812a4b6",
+              "text_sha256": "535c1b2d4e1a62776a6eee3b0a7fb513335b193a706091a2ceec961a9812a4b6"
+            },
+            {
+              "object_index": 266,
+              "start": 0,
+              "end": 1984,
+              "printed_page": 258,
+              "page_text_sha256": "fab17df7a8b5fd5e56d227de8db4fbf0f54ab732934695b8809104de5b3104b5",
+              "text_sha256": "fab17df7a8b5fd5e56d227de8db4fbf0f54ab732934695b8809104de5b3104b5"
+            },
+            {
+              "object_index": 267,
+              "start": 0,
+              "end": 1992,
+              "printed_page": 259,
+              "page_text_sha256": "bcb3fad6ae82385284cf0f1281aa41eace4c55bd5015681c5b9aeb6959c58868",
+              "text_sha256": "bcb3fad6ae82385284cf0f1281aa41eace4c55bd5015681c5b9aeb6959c58868"
+            },
+            {
+              "object_index": 268,
+              "start": 0,
+              "end": 2011,
+              "printed_page": 260,
+              "page_text_sha256": "b987563bb890c94d0148ae5aeab589a83a8fadb797a195377f32a5f60119f4ff",
+              "text_sha256": "b987563bb890c94d0148ae5aeab589a83a8fadb797a195377f32a5f60119f4ff"
+            },
+            {
+              "object_index": 269,
+              "start": 0,
+              "end": 1852,
+              "printed_page": 261,
+              "page_text_sha256": "2e0d51e10c6d31055bbcfd319635b6acfb80961d286bf5636d91cb75e8326229",
+              "text_sha256": "2e0d51e10c6d31055bbcfd319635b6acfb80961d286bf5636d91cb75e8326229"
+            },
+            {
+              "object_index": 270,
+              "start": 0,
+              "end": 2081,
+              "printed_page": 262,
+              "page_text_sha256": "b53b4a13b532fff78e0ddc800e34322c275aaace118614b8090bd0eaa67568c2",
+              "text_sha256": "b53b4a13b532fff78e0ddc800e34322c275aaace118614b8090bd0eaa67568c2"
+            },
+            {
+              "object_index": 271,
+              "start": 0,
+              "end": 341,
+              "printed_page": 263,
+              "page_text_sha256": "2b56c21f584748405f9e556c75b3a2ea9bf7093b4039eab19719651448ff309b",
+              "text_sha256": "d01a9fd093f6cfaebc64e6d73f1d84193d5d52cb64c6c2d71315cbef31206417"
+            }
+          ]
+        },
+        {
+          "work_id": "rudraksajabala-upanishad",
+          "title": "Rudrākṣajābāla Upaniṣad",
+          "opening_text": "RUDRAKSHAJABALA UPANISHAT No. 88.",
+          "closing_text": "the Upanishat.",
+          "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+          "source_warnings": [],
+          "source_notes": [],
+          "observed_source_layers": [
+            "published_translation",
+            "translator_explanations_and_footnotes",
+            "running_headers_and_signature"
+          ],
+          "printed_page_basis": "inferred_from_checked_consecutive_article_page_range",
+          "known_gaps": [],
+          "page_spans": [
+            {
+              "object_index": 333,
+              "start": 248,
+              "end": 1277,
+              "printed_page": 323,
+              "page_text_sha256": "ba58d2934459a91ac155cf56fe6d89ba489f29cf0e40d89b8e8a30e774128433",
+              "text_sha256": "3637153aaa8ac652f47a804dfedcf20cc08d1a9c3d61704a59ded7bb6e039f2e"
+            },
+            {
+              "object_index": 334,
+              "start": 0,
+              "end": 1951,
+              "printed_page": 324,
+              "page_text_sha256": "6480a8018a7244ddde3c8462a93008591154098aadc8221c8933a98054144b5a",
+              "text_sha256": "6480a8018a7244ddde3c8462a93008591154098aadc8221c8933a98054144b5a"
+            },
+            {
+              "object_index": 335,
+              "start": 0,
+              "end": 1826,
+              "printed_page": 325,
+              "page_text_sha256": "9f09c2782ccb7166220d99d682192df07791545cfd4c2f12732ecaa23a240588",
+              "text_sha256": "9f09c2782ccb7166220d99d682192df07791545cfd4c2f12732ecaa23a240588"
+            },
+            {
+              "object_index": 336,
+              "start": 0,
+              "end": 1875,
+              "printed_page": 326,
+              "page_text_sha256": "05ae79242e2feae91636434fd4a7dafce82b7f9f447d15a18ee5683ed6dfe5bc",
+              "text_sha256": "05ae79242e2feae91636434fd4a7dafce82b7f9f447d15a18ee5683ed6dfe5bc"
+            },
+            {
+              "object_index": 337,
+              "start": 0,
+              "end": 1837,
+              "printed_page": 327,
+              "page_text_sha256": "d6f1302f2d7ac4e775ab5cf158bf82b63ca70755e310a2738efa8e71e45a9e9f",
+              "text_sha256": "d6f1302f2d7ac4e775ab5cf158bf82b63ca70755e310a2738efa8e71e45a9e9f"
+            },
+            {
+              "object_index": 338,
+              "start": 0,
+              "end": 1693,
+              "printed_page": 328,
+              "page_text_sha256": "6696fa6e6d1c44c920f01b452cf5b2c295949fe72de347308a3c6a59dc8ef85e",
+              "text_sha256": "6696fa6e6d1c44c920f01b452cf5b2c295949fe72de347308a3c6a59dc8ef85e"
+            }
+          ]
+        },
+        {
+          "work_id": "vasudeva-upanishad",
+          "title": "Vāsudeva Upaniṣad",
+          "opening_text": "VASUDEVA UPANISttAT",
+          "closing_text": "Thus ends the upanishat.",
+          "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+          "source_warnings": [],
+          "source_notes": [],
+          "observed_source_layers": [
+            "published_translation",
+            "translator_explanations_and_footnotes",
+            "running_headers_and_signature"
+          ],
+          "printed_page_basis": "inferred_from_checked_consecutive_article_page_range",
+          "known_gaps": [],
+          "page_spans": [
+            {
+              "object_index": 366,
+              "start": 4,
+              "end": 1709,
+              "printed_page": 356,
+              "page_text_sha256": "9229da6eb022c939312301f5a55fa186ad1a4990f9c4bb09b51f51506ba56189",
+              "text_sha256": "951c38b34a2ada627c9bf0a305283f4b453a9a8b1392896cd208af5f93822dbb"
+            },
+            {
+              "object_index": 367,
+              "start": 0,
+              "end": 2017,
+              "printed_page": 357,
+              "page_text_sha256": "5b8b445443dcf12f0f300a4b42cafc58dc9980a5622e0c6b86862f43260b2ebb",
+              "text_sha256": "5b8b445443dcf12f0f300a4b42cafc58dc9980a5622e0c6b86862f43260b2ebb"
+            },
+            {
+              "object_index": 368,
+              "start": 0,
+              "end": 1923,
+              "printed_page": 358,
+              "page_text_sha256": "8de42ddd1189486d138ba6248f4d8aedc091bf6cb81e881041c2bce97bcafc40",
+              "text_sha256": "8de42ddd1189486d138ba6248f4d8aedc091bf6cb81e881041c2bce97bcafc40"
+            },
+            {
+              "object_index": 369,
+              "start": 0,
+              "end": 1229,
+              "printed_page": 359,
+              "page_text_sha256": "fc1811c85097f834844c9674ae06d0a0bca0ca97e0d160662a9c18756ef736bb",
+              "text_sha256": "fc1811c85097f834844c9674ae06d0a0bca0ca97e0d160662a9c18756ef736bb"
+            }
+          ]
+        },
+        {
+          "work_id": "rudrahrdaya-upanishad",
+          "title": "Rudrahṛdaya Upaniṣad",
+          "opening_text": "RUDRA-HRIDAYOPANISHAT.",
+          "closing_text": "1 hui the Upauishat end!?.",
+          "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+          "source_warnings": [],
+          "source_notes": [],
+          "observed_source_layers": [
+            "published_translation",
+            "translator_explanations_and_footnotes",
+            "running_headers_and_signature"
+          ],
+          "printed_page_basis": "inferred_from_checked_consecutive_article_page_range",
+          "known_gaps": [],
+          "page_spans": [
+            {
+              "object_index": 473,
+              "start": 0,
+              "end": 1696,
+              "printed_page": 463,
+              "page_text_sha256": "bebca569e19b3eab9e0f086507810acfd398e388ef086897dc311ace15fdde2c",
+              "text_sha256": "bebca569e19b3eab9e0f086507810acfd398e388ef086897dc311ace15fdde2c"
+            },
+            {
+              "object_index": 474,
+              "start": 0,
+              "end": 1962,
+              "printed_page": 464,
+              "page_text_sha256": "75c9465ff27be4f1b6bd8c284e2d2122cedbd8cd023b3d1e8f978a3878eacfc8",
+              "text_sha256": "75c9465ff27be4f1b6bd8c284e2d2122cedbd8cd023b3d1e8f978a3878eacfc8"
+            },
+            {
+              "object_index": 475,
+              "start": 0,
+              "end": 1869,
+              "printed_page": 465,
+              "page_text_sha256": "eb44c7fa5efa2356638cc764cc7b0c5d694aeaeef1c19bdf290dcf5c339db0ba",
+              "text_sha256": "eb44c7fa5efa2356638cc764cc7b0c5d694aeaeef1c19bdf290dcf5c339db0ba"
+            },
+            {
+              "object_index": 476,
+              "start": 0,
+              "end": 1799,
+              "printed_page": 466,
+              "page_text_sha256": "f848afbe339c600e9e96a27849ad4a0ed67c1a9655c9f6b48a6d97f876b706c3",
+              "text_sha256": "f848afbe339c600e9e96a27849ad4a0ed67c1a9655c9f6b48a6d97f876b706c3"
+            }
+          ]
+        },
+        {
+          "work_id": "brhajjabala-upanishad",
+          "title": "Bṛhajjābāla Upaniṣad",
+          "opening_text": "BR1HAT JABALOPANISHAT.",
+          "extent": "First installment, printed pages 515–519 only. Brahmanas I–II and the beginning of III are present. Printed pages 520–521 are absent from this captured source sequence. The July 1912 continuation in volume XIII begins at Brahmana IV.",
+          "source_warnings": [
+            "INCOMPLETE SOURCE: printed pages 520–521 are missing between OCR OBJECTs 529 and 530. The text breaks mid-sentence. Do not represent the combined volume XII–XIII excerpts as a complete Bṛhajjābāla translation."
+          ],
+          "source_notes": [
+            "Volume XIII, printed page 32, explicitly identifies the preceding installment as volume XII, June 1912, printed pages 515–521. The alternate IAPSOP volume XII text has the same discontinuity."
+          ],
+          "observed_source_layers": [
+            "published_translation",
+            "translator_explanations_and_footnotes",
+            "running_headers_and_signature"
+          ],
+          "printed_page_basis": "inferred_from_checked_consecutive_article_page_range",
+          "known_gaps": [
+            {
+              "kind": "missing_source_pages",
+              "description": "Printed pages 520–521 of volume XII are absent. The volume XIII continuation starts at Brahmana IV and does not supply them.",
+              "printed_pages": [
+                520,
+                521
+              ]
+            }
+          ],
+          "page_spans": [
+            {
+              "object_index": 525,
+              "start": 0,
+              "end": 1605,
+              "printed_page": 515,
+              "page_text_sha256": "b68aaf0eb1597485dd85db0f9eb9ea495e01d231f14de8bc74e7b0d6d93d3f5d",
+              "text_sha256": "b68aaf0eb1597485dd85db0f9eb9ea495e01d231f14de8bc74e7b0d6d93d3f5d"
+            },
+            {
+              "object_index": 526,
+              "start": 0,
+              "end": 1816,
+              "printed_page": 516,
+              "page_text_sha256": "b8038c46c6b7cf5d711557aba37ff7240c69bce606bdd73a55f65d7f35d05796",
+              "text_sha256": "b8038c46c6b7cf5d711557aba37ff7240c69bce606bdd73a55f65d7f35d05796"
+            },
+            {
+              "object_index": 527,
+              "start": 0,
+              "end": 2084,
+              "printed_page": 517,
+              "page_text_sha256": "e20c6d2f3979afe72399291383fea6971c32edb10ea96f071ecfb04d27c527fa",
+              "text_sha256": "e20c6d2f3979afe72399291383fea6971c32edb10ea96f071ecfb04d27c527fa"
+            },
+            {
+              "object_index": 528,
+              "start": 0,
+              "end": 1794,
+              "printed_page": 518,
+              "page_text_sha256": "b5a4873eed09eeefd6d101e4fd0854b159ba8097621006faedfcb86c3b0ef153",
+              "text_sha256": "b5a4873eed09eeefd6d101e4fd0854b159ba8097621006faedfcb86c3b0ef153"
+            },
+            {
+              "object_index": 529,
+              "start": 0,
+              "end": 2105,
+              "printed_page": 519,
+              "page_text_sha256": "f139772e22f448843f47b1d93ebe17a29cf5c2f71694308430d12e7d015dd41a",
+              "text_sha256": "f139772e22f448843f47b1d93ebe17a29cf5c2f71694308430d12e7d015dd41a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "ia-sastri-deepika-1912-1913",
+      "archive_id": "SiddhantaDeepikaVolume13",
+      "source_url": "https://archive.org/details/SiddhantaDeepikaVolume13",
+      "xml_path": "corpus/vendor/internet-archive/SiddhantaDeepikaVolume13/SiddhantaDeepikaVolume13_djvu.xml",
+      "xml_sha256": "bff609a0ecab40f1c86ba4033c12966d5781428006343ce4cb1054dbf259afe3",
+      "expected_pages": 599,
+      "edition_title": "The Light of Truth or Siddhanta Dipika and Agamic Review, volume XIII (selected July–September 1912 installments)",
+      "publication_year": 1912,
+      "translator": "R. A. Sastry, also signed R. A. S.",
+      "translator_short": "R. A. Sastry",
+      "source_warnings": [
+        "Uncorrected historical OCR. Diacritics, numerals, spelling and non-Latin scripts can be corrupt. Exact acquired XML and text dumps are retained.",
+        "These are source-page excerpts, not Sanskrit verse alignments or newly written translations. Related material remains in exact dumps. Per-section notes identify layers retained within an excerpt or separated by explicit boundaries.",
+        "An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation."
+      ],
+      "date_evidence": {
+        "object_index": 1,
+        "anchor": "1912"
+      },
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/SiddhantaDeepikaVolume13/SiddhantaDeepikaVolume13_djvu.txt",
+          "url": "https://archive.org/download/SiddhantaDeepikaVolume13/SiddhantaDeepikaVolume13_djvu.txt",
+          "sha256": "1951ce223bc3e09f8d09413c3fc332e4b0c21479c2af197808a0d2e9ccf3743d",
+          "bytes": 1123825,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "190470bdc5edb83d9c558abdf66e803750a8e857"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/SiddhantaDeepikaVolume13/SiddhantaDeepikaVolume13_djvu.xml",
+          "url": "https://archive.org/download/SiddhantaDeepikaVolume13/SiddhantaDeepikaVolume13_djvu.xml",
+          "sha256": "bff609a0ecab40f1c86ba4033c12966d5781428006343ce4cb1054dbf259afe3",
+          "bytes": 10471407,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "77d2a99e846b5bf119ae8124e486baaf74c9235c"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/SiddhantaDeepikaVolume13/SiddhantaDeepikaVolume13_scandata.xml",
+          "url": "https://archive.org/download/SiddhantaDeepikaVolume13/SiddhantaDeepikaVolume13_scandata.xml",
+          "sha256": "f449e91be3ae3c4bc4cbf0bfc52fbfd0b6a067aa30267b06559534a7179b6a9a",
+          "bytes": 179827,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "92ffe26ccef9a61ef7391f77ca78ecb3b9be47a9"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/SiddhantaDeepikaVolume13/metadata.json",
+          "url": "https://archive.org/metadata/SiddhantaDeepikaVolume13",
+          "sha256": "52e731db5e3231ee19f9c12f9d3ad303e69150464a283ccb6bc91463aac0d56b",
+          "bytes": 4854,
+          "role": "source_metadata"
+        }
+      ],
+      "sections": [
+        {
+          "work_id": "brhajjabala-upanishad",
+          "title": "Bṛhajjābāla Upaniṣad",
+          "opening_text": "BRIHAT JABALOPANISHAT*",
+          "closing_text": "Thus ends the LJpanishat.",
+          "extent": "July 1912 continuation, Brahmanas IV–VIII, printed pages 32–43. The preceding installment belongs to volume XII, pages 515–521, whose pages 520–521 are absent from the captured witness.",
+          "source_warnings": [
+            "PARTIAL COMBINED WITNESS: this continuation does not replace the missing printed pages 520–521 in volume XII."
+          ],
+          "source_notes": [
+            "The source footnote on printed page 32 gives the first installment's exact range. The unrelated piece Some Sparks on the last page is excluded."
+          ],
+          "observed_source_layers": [
+            "published_translation",
+            "translator_explanations_and_footnotes",
+            "running_headers_and_signature"
+          ],
+          "printed_page_basis": "inferred_from_checked_consecutive_article_page_range",
+          "known_gaps": [
+            {
+              "kind": "missing_source_pages",
+              "description": "Printed pages 520–521 of volume XII are absent. The volume XIII continuation starts at Brahmana IV and does not supply them.",
+              "printed_pages": [
+                520,
+                521
+              ]
+            }
+          ],
+          "page_spans": [
+            {
+              "object_index": 32,
+              "start": 0,
+              "end": 1623,
+              "printed_page": 32,
+              "page_text_sha256": "7c04c8ce40dbe4c3e81bc758793f054c51b178ac945104ab3427cb13056d8ad2",
+              "text_sha256": "7c04c8ce40dbe4c3e81bc758793f054c51b178ac945104ab3427cb13056d8ad2"
+            },
+            {
+              "object_index": 33,
+              "start": 0,
+              "end": 2016,
+              "printed_page": 33,
+              "page_text_sha256": "27621227f534f1876b113e33d4260128a4294c4a1b35fe12d385e1e396f49460",
+              "text_sha256": "27621227f534f1876b113e33d4260128a4294c4a1b35fe12d385e1e396f49460"
+            },
+            {
+              "object_index": 34,
+              "start": 0,
+              "end": 2023,
+              "printed_page": 34,
+              "page_text_sha256": "ff8a908975bb59d3d380f5ec8c914e12d85817ef6d441e5ef2b030a1aa2ae161",
+              "text_sha256": "ff8a908975bb59d3d380f5ec8c914e12d85817ef6d441e5ef2b030a1aa2ae161"
+            },
+            {
+              "object_index": 35,
+              "start": 0,
+              "end": 1957,
+              "printed_page": 35,
+              "page_text_sha256": "ab0fcf8c008401460b853c394d05f7068815411cd3768fa408d8ff9517435785",
+              "text_sha256": "ab0fcf8c008401460b853c394d05f7068815411cd3768fa408d8ff9517435785"
+            },
+            {
+              "object_index": 36,
+              "start": 0,
+              "end": 2154,
+              "printed_page": 36,
+              "page_text_sha256": "d718a88c78bbf9a5bfb3437a49aa654e8e3ff39f692086be302e8f2c243ff76c",
+              "text_sha256": "d718a88c78bbf9a5bfb3437a49aa654e8e3ff39f692086be302e8f2c243ff76c"
+            },
+            {
+              "object_index": 37,
+              "start": 0,
+              "end": 1926,
+              "printed_page": 37,
+              "page_text_sha256": "59c3571ac03e5a386dbacf112e9ae4b46867f7db1221852ff7d212f2eecf609e",
+              "text_sha256": "59c3571ac03e5a386dbacf112e9ae4b46867f7db1221852ff7d212f2eecf609e"
+            },
+            {
+              "object_index": 38,
+              "start": 0,
+              "end": 1990,
+              "printed_page": 38,
+              "page_text_sha256": "f81190a4ca3a8ef9b3693f9c1b80f61f2d1c825647bdf8edbd2b5e554af80b5d",
+              "text_sha256": "f81190a4ca3a8ef9b3693f9c1b80f61f2d1c825647bdf8edbd2b5e554af80b5d"
+            },
+            {
+              "object_index": 39,
+              "start": 0,
+              "end": 1936,
+              "printed_page": 39,
+              "page_text_sha256": "bf780f3d336247dd97d3882bb003a633d192a62a194514b82bf40072c442f4fd",
+              "text_sha256": "bf780f3d336247dd97d3882bb003a633d192a62a194514b82bf40072c442f4fd"
+            },
+            {
+              "object_index": 40,
+              "start": 0,
+              "end": 1925,
+              "printed_page": 40,
+              "page_text_sha256": "54267fc79987c6d0afaefc3b17b5f1490a129996aba3f17e6b88887b84c2116e",
+              "text_sha256": "54267fc79987c6d0afaefc3b17b5f1490a129996aba3f17e6b88887b84c2116e"
+            },
+            {
+              "object_index": 41,
+              "start": 0,
+              "end": 1972,
+              "printed_page": 41,
+              "page_text_sha256": "6cc8bb680da395f8348084959cdcf40c355ed88b6e220a2a7d7c8e0d5973558c",
+              "text_sha256": "6cc8bb680da395f8348084959cdcf40c355ed88b6e220a2a7d7c8e0d5973558c"
+            },
+            {
+              "object_index": 42,
+              "start": 0,
+              "end": 1907,
+              "printed_page": 42,
+              "page_text_sha256": "78644367479a0ff2fea5c000d53d70605b61e776cb80d7664c4b344884049701",
+              "text_sha256": "78644367479a0ff2fea5c000d53d70605b61e776cb80d7664c4b344884049701"
+            },
+            {
+              "object_index": 43,
+              "start": 0,
+              "end": 1257,
+              "printed_page": 43,
+              "page_text_sha256": "fefdcc70a0583ad3d87573e5c75eb85fd830ace4e3bf7bc7f4903abd25f356e8",
+              "text_sha256": "522459265a67d74a670de3825ac30957e95b657205f4444237e5a5a1188f8023"
+            }
+          ]
+        },
+        {
+          "work_id": "sarabha-upanishad",
+          "title": "Śarabha Upaniṣad",
+          "opening_text": "SARABHA UPANISHAT.",
+          "closing_text": "Thus ends the Upanishat.",
+          "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+          "source_warnings": [],
+          "source_notes": [],
+          "observed_source_layers": [
+            "published_translation",
+            "translator_explanations_and_footnotes",
+            "running_headers_and_signature"
+          ],
+          "printed_page_basis": "inferred_from_checked_consecutive_article_page_range",
+          "known_gaps": [],
+          "page_spans": [
+            {
+              "object_index": 69,
+              "start": 0,
+              "end": 1751,
+              "printed_page": 67,
+              "page_text_sha256": "d7ebed431186a126f2122181d457e76220309e44ecfd5516bc4413ecf671ff18",
+              "text_sha256": "d7ebed431186a126f2122181d457e76220309e44ecfd5516bc4413ecf671ff18"
+            },
+            {
+              "object_index": 70,
+              "start": 0,
+              "end": 1916,
+              "printed_page": 68,
+              "page_text_sha256": "38041e796fd00724cceebfc0ade59b2c11dec2302574ba6d9f3c32e2b1ef7189",
+              "text_sha256": "38041e796fd00724cceebfc0ade59b2c11dec2302574ba6d9f3c32e2b1ef7189"
+            },
+            {
+              "object_index": 71,
+              "start": 0,
+              "end": 1901,
+              "printed_page": 69,
+              "page_text_sha256": "2c86b8378b898c8d989981258f6b65d428bd19d8ee6d00a0a23b70071acec32c",
+              "text_sha256": "2c86b8378b898c8d989981258f6b65d428bd19d8ee6d00a0a23b70071acec32c"
+            },
+            {
+              "object_index": 72,
+              "start": 0,
+              "end": 1926,
+              "printed_page": 70,
+              "page_text_sha256": "84e15b21a0fa79d51cf3e9c8386bcb831065f698e15b52e940690e79c99c6825",
+              "text_sha256": "84e15b21a0fa79d51cf3e9c8386bcb831065f698e15b52e940690e79c99c6825"
+            }
+          ]
+        },
+        {
+          "work_id": "pancabrahma-upanishad",
+          "title": "Pañcabrahma Upaniṣad",
+          "opening_text": "PANCHABRAHMA UPANISHAT.",
+          "closing_text": "Thus ends the up.imshat.",
+          "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+          "source_warnings": [],
+          "source_notes": [],
+          "observed_source_layers": [
+            "published_translation",
+            "translator_explanations_and_footnotes",
+            "running_headers_and_signature"
+          ],
+          "printed_page_basis": "inferred_from_checked_consecutive_article_page_range",
+          "known_gaps": [],
+          "page_spans": [
+            {
+              "object_index": 103,
+              "start": 271,
+              "end": 1289,
+              "printed_page": 101,
+              "page_text_sha256": "e46c2d658a67bd78c2f458baec4c5e23aaece555f44a9fcf88294e37b9a6577a",
+              "text_sha256": "bb8745beb805830fb417c2a32a8e367af76997fe55917da0c014bb6a0b795844"
+            },
+            {
+              "object_index": 104,
+              "start": 0,
+              "end": 2038,
+              "printed_page": 102,
+              "page_text_sha256": "75a15bebc0882cbfedf3d9c9695ba2672b600f7a73441061e48e93e33bbb27c9",
+              "text_sha256": "75a15bebc0882cbfedf3d9c9695ba2672b600f7a73441061e48e93e33bbb27c9"
+            },
+            {
+              "object_index": 105,
+              "start": 0,
+              "end": 1819,
+              "printed_page": 103,
+              "page_text_sha256": "7dd1c74e9da5a7c4ebe78e00a04797952bb8c9dbb8322651473a02271ca03673",
+              "text_sha256": "7dd1c74e9da5a7c4ebe78e00a04797952bb8c9dbb8322651473a02271ca03673"
+            },
+            {
+              "object_index": 106,
+              "start": 0,
+              "end": 1176,
+              "printed_page": 104,
+              "page_text_sha256": "b02ee784aa6a2a112283f651e749423fc943cf667ef9cb81fa1de64f356dd3b4",
+              "text_sha256": "b02ee784aa6a2a112283f651e749423fc943cf667ef9cb81fa1de64f356dd3b4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "ia-mahadeva-daksinamurti-1920",
+      "archive_id": "in.ernet.dli.2015.92950",
+      "source_url": "https://archive.org/details/in.ernet.dli.2015.92950",
+      "xml_path": "corpus/vendor/internet-archive/in.ernet.dli.2015.92950/2015.92950.The-Vedanta-Doctrine-Of-Sri-Sankaracharya_djvu.xml",
+      "xml_sha256": "81f9bebbe96babeb88445a80696b8e63d5ca41d540bd5411d65aa344efb66190",
+      "expected_pages": 314,
+      "edition_title": "The Vedanta Doctrine of Sri Sankaracharya, second edition, Dakshinamurti-Upanishad appendix",
+      "publication_year": 1920,
+      "translator": "A. Mahadeva Sastri",
+      "translator_short": "A. Mahadeva Sastri",
+      "source_warnings": [
+        "Uncorrected historical OCR. Diacritics, numerals, spelling and non-Latin scripts can be corrupt. Exact acquired XML and text dumps are retained.",
+        "These are source-page excerpts, not Sanskrit verse alignments or newly written translations. Related material remains in exact dumps. Per-section notes identify layers retained within an excerpt or separated by explicit boundaries.",
+        "An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation."
+      ],
+      "date_evidence": {
+        "object_index": 5,
+        "anchor": "1920"
+      },
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/in.ernet.dli.2015.92950/2015.92950.The-Vedanta-Doctrine-Of-Sri-Sankaracharya_djvu.txt",
+          "url": "https://archive.org/download/in.ernet.dli.2015.92950/2015.92950.The-Vedanta-Doctrine-Of-Sri-Sankaracharya_djvu.txt",
+          "sha256": "e1888ed4551955954a72e182faa1f7cb0df8c10098c84232bc5db489641d3f00",
+          "bytes": 290773,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "991367273c7d11439fbd9e1d22876ad768362640"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/in.ernet.dli.2015.92950/2015.92950.The-Vedanta-Doctrine-Of-Sri-Sankaracharya_djvu.xml",
+          "url": "https://archive.org/download/in.ernet.dli.2015.92950/2015.92950.The-Vedanta-Doctrine-Of-Sri-Sankaracharya_djvu.xml",
+          "sha256": "81f9bebbe96babeb88445a80696b8e63d5ca41d540bd5411d65aa344efb66190",
+          "bytes": 2963626,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "32a7cec8fa039868157b1b60beea101f89cd5416"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/in.ernet.dli.2015.92950/2015.92950.The-Vedanta-Doctrine-Of-Sri-Sankaracharya_scandata.xml",
+          "url": "https://archive.org/download/in.ernet.dli.2015.92950/2015.92950.The-Vedanta-Doctrine-Of-Sri-Sankaracharya_scandata.xml",
+          "sha256": "114026745a2db7ed45febf9375207f35af16b23dbaec9961d29e21955074cdce",
+          "bytes": 94326,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "41835c254a07eb53cac011e64b43e83ddca91711"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/in.ernet.dli.2015.92950/metadata.json",
+          "url": "https://archive.org/metadata/in.ernet.dli.2015.92950",
+          "sha256": "115946072b154d94d6c78f14d0f3875be62b0f27c2f1dcd43cbe95413f860866",
+          "bytes": 6469,
+          "role": "source_metadata"
+        }
+      ],
+      "sections": [
+        {
+          "work_id": "daksinamurti-upanishad",
+          "title": "Dakṣiṇāmūrti Upaniṣad",
+          "opening_text": "DAKSHIN A’MU’RTI-UPANIS HAD.",
+          "closing_text": "Such is the Upanishad.",
+          "extent": "The 1920 second-edition appendix, printed pages 211–222, including Sanskrit and the published English translation. The translator deliberately omits five mantras from English.",
+          "source_warnings": [
+            "TRANSLATOR OMISSION: printed page 217 explicitly withholds five mantras of 24, 9, 18, 12 and 32 syllables. This edition is not a complete English rendering of all the Sanskrit wording."
+          ],
+          "source_notes": [
+            "The title page names A. Mahadeva Sastri and the 1920 Madras publisher V. Ramaswamy Sastrulu & Sons. The second-edition preface says the Sanskrit and translation were revised.",
+            "Printed page 217 explains the omitted mantras in an editorial bracket and footnote. The reason is recorded as the translator's position, not a project restriction.",
+            "Printed pages 214–216 contain Sanskrit wording with running headers and no English body rendering. They remain in the exact dump and inventory but are excluded from English translation-content counts."
+          ],
+          "observed_source_layers": [
+            "published_English_translation",
+            "Sanskrit_source_quotation_with_corrupt_OCR",
+            "translator_explanations_and_footnotes",
+            "running_headers"
+          ],
+          "printed_page_basis": "inferred_from_checked_consecutive_article_page_range",
+          "known_gaps": [
+            {
+              "kind": "translator_omission",
+              "description": "The 1920 translation deliberately withholds five mantras, explicitly described on printed page 217.",
+              "omitted_mantra_syllable_counts": [
+                24,
+                9,
+                18,
+                12,
+                32
+              ]
+            }
+          ],
+          "excluded_non_english_page_spans": [
+            {
+              "object_index": 296,
+              "start": 0,
+              "end": 224,
+              "printed_page": 214,
+              "page_text_sha256": "fa4d048343d8ee802c15029ad19dc5ce453058009101c64d9e7abf82111e516f",
+              "text_sha256": "fa4d048343d8ee802c15029ad19dc5ce453058009101c64d9e7abf82111e516f"
+            },
+            {
+              "object_index": 297,
+              "start": 0,
+              "end": 288,
+              "printed_page": 215,
+              "page_text_sha256": "0fa3fb711141c5042494b7f19f5be6409226a105efc95309d164742bbbbd1073",
+              "text_sha256": "0fa3fb711141c5042494b7f19f5be6409226a105efc95309d164742bbbbd1073"
+            },
+            {
+              "object_index": 298,
+              "start": 0,
+              "end": 221,
+              "printed_page": 216,
+              "page_text_sha256": "f157cbdebd925f14d493a86fa88e8251e560b468a72999df7e3e3e66ee965c7f",
+              "text_sha256": "f157cbdebd925f14d493a86fa88e8251e560b468a72999df7e3e3e66ee965c7f"
+            }
+          ],
+          "page_spans": [
+            {
+              "object_index": 293,
+              "start": 0,
+              "end": 538,
+              "printed_page": 211,
+              "page_text_sha256": "446724a139971979331dcf073ff82e116068a3bb714075163cdcd183062253a0",
+              "text_sha256": "446724a139971979331dcf073ff82e116068a3bb714075163cdcd183062253a0"
+            },
+            {
+              "object_index": 294,
+              "start": 0,
+              "end": 759,
+              "printed_page": 212,
+              "page_text_sha256": "8b8ee552d01fab42be476a12cd69cb0a79b5e1e0ac91139c80c4e5dbfd348b7f",
+              "text_sha256": "8b8ee552d01fab42be476a12cd69cb0a79b5e1e0ac91139c80c4e5dbfd348b7f"
+            },
+            {
+              "object_index": 295,
+              "start": 0,
+              "end": 941,
+              "printed_page": 213,
+              "page_text_sha256": "0f8e05a26c622c724f8b4790b06ccd110efad8d22a42b8a657adc501b5c21aa4",
+              "text_sha256": "0f8e05a26c622c724f8b4790b06ccd110efad8d22a42b8a657adc501b5c21aa4"
+            },
+            {
+              "object_index": 299,
+              "start": 0,
+              "end": 1110,
+              "printed_page": 217,
+              "page_text_sha256": "c4df5cb1eb506e8bd508c9d8218f6dc4db6e1cffe58200397c4ef1aa74ada5aa",
+              "text_sha256": "c4df5cb1eb506e8bd508c9d8218f6dc4db6e1cffe58200397c4ef1aa74ada5aa"
+            },
+            {
+              "object_index": 300,
+              "start": 0,
+              "end": 890,
+              "printed_page": 218,
+              "page_text_sha256": "de826768ddaa6067094355ad04e6d9e8550a9474a389782d7bb0ca2d2419c781",
+              "text_sha256": "de826768ddaa6067094355ad04e6d9e8550a9474a389782d7bb0ca2d2419c781"
+            },
+            {
+              "object_index": 301,
+              "start": 0,
+              "end": 993,
+              "printed_page": 219,
+              "page_text_sha256": "ab34965ed262e1b097c2a243920b606cf8a9cd7d6eabcf684e27d247ccef2546",
+              "text_sha256": "ab34965ed262e1b097c2a243920b606cf8a9cd7d6eabcf684e27d247ccef2546"
+            },
+            {
+              "object_index": 302,
+              "start": 0,
+              "end": 398,
+              "printed_page": 220,
+              "page_text_sha256": "65364f88937be21ef5641b9a9e4eddcee61236fe71fcadf953ea2e4887884afe",
+              "text_sha256": "65364f88937be21ef5641b9a9e4eddcee61236fe71fcadf953ea2e4887884afe"
+            },
+            {
+              "object_index": 303,
+              "start": 0,
+              "end": 1008,
+              "printed_page": 221,
+              "page_text_sha256": "10291b77b2714849ebc50f88b728a84133ff5c0d371675d388478bcd8e7791fe",
+              "text_sha256": "10291b77b2714849ebc50f88b728a84133ff5c0d371675d388478bcd8e7791fe"
+            },
+            {
+              "object_index": 304,
+              "start": 0,
+              "end": 1275,
+              "printed_page": 222,
+              "page_text_sha256": "87de6f9877f699bcde200616792b1f22e95be7ac71a67abb3ec89f0d7ddf9563",
+              "text_sha256": "87de6f9877f699bcde200616792b1f22e95be7ac71a67abb3ec89f0d7ddf9563"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "ia-kumbakonam-yogacudamani-1891",
+      "archive_id": "IAPSOP-theosophist_v12_n10_july_1891",
+      "source_url": "https://archive.org/details/IAPSOP-theosophist_v12_n10_july_1891",
+      "xml_path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v12_n10_july_1891/IAPSOP-theosophist_v12_n10_july_1891_djvu.xml",
+      "xml_sha256": "89db0d0a9f81f9542b7b4a6fa8d66eab308745e59fbd772ef0cf11c1f7ee8639",
+      "expected_pages": 66,
+      "edition_title": "The Theosophist, volume XII, no. 10, July 1891",
+      "publication_year": 1891,
+      "translator": "Two members of Kumbakonam T. S., as credited by the publication",
+      "translator_short": "Two members of Kumbakonam T. S.",
+      "source_warnings": [
+        "Uncorrected historical OCR. Diacritics, numerals, spelling and non-Latin scripts can be corrupt. Exact acquired XML and text dumps are retained.",
+        "These are source-page excerpts, not Sanskrit verse alignments or newly written translations. Related material remains in exact dumps. Per-section notes identify layers retained within an excerpt or separated by explicit boundaries.",
+        "An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation."
+      ],
+      "date_evidence": {
+        "object_index": 0,
+        "anchor": "1891"
+      },
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v12_n10_july_1891/IAPSOP-theosophist_v12_n10_july_1891_djvu.txt",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v12_n10_july_1891/IAPSOP-theosophist_v12_n10_july_1891_djvu.txt",
+          "sha256": "bd3b542c85b917f357d8f2fa792b4122ef6dde0ba4fa232e7c9a270a74b38ca5",
+          "bytes": 220721,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "ed0ff718459d8b74939a6b7fc4b0397083b89f0e"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v12_n10_july_1891/IAPSOP-theosophist_v12_n10_july_1891_djvu.xml",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v12_n10_july_1891/IAPSOP-theosophist_v12_n10_july_1891_djvu.xml",
+          "sha256": "89db0d0a9f81f9542b7b4a6fa8d66eab308745e59fbd772ef0cf11c1f7ee8639",
+          "bytes": 2890886,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "c5086dc15bb7ef96d393e99e10d87b0e6daabc05"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v12_n10_july_1891/IAPSOP-theosophist_v12_n10_july_1891_scandata.xml",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v12_n10_july_1891/IAPSOP-theosophist_v12_n10_july_1891_scandata.xml",
+          "sha256": "5b1aeb0c6de084b917e0661aec2f5d701ccff7bdaaf62fe934317be25e6aa0e9",
+          "bytes": 23599,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "6300a8f99b418ab3316cc114ad542617c22a3187"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v12_n10_july_1891/metadata.json",
+          "url": "https://archive.org/metadata/IAPSOP-theosophist_v12_n10_july_1891",
+          "sha256": "e31c9f39ad0bcfe3e32db61dc927c86d6de78d57a05f24d916ebfe9260dd790c",
+          "bytes": 19450,
+          "role": "source_metadata"
+        }
+      ],
+      "sections": [
+        {
+          "work_id": "yogacudamani-upanishad",
+          "title": "Yogacūḍāmaṇi Upaniṣad",
+          "opening_text": "YOGA-CHUDAMANI UPANISHAD OF SAMA VEDA.",
+          "closing_text": "Tuus 1s tHE Upanishad.",
+          "extent": "July 1891 article, printed pages 613–618, from title and byline through terminal formula.",
+          "source_warnings": [],
+          "source_notes": [
+            "The printed byline is “Translated by two Members of Kumbakonam T. S.”. The source does not name both individuals, so no personal attribution is invented.",
+            "OCR misreads some running page numerals. Printed labels are inferred from the checked consecutive article range, not copied uncritically from those OCR tokens.",
+            "Historical physiological and scientific explanations in translator notes remain claims of this source."
+          ],
+          "observed_source_layers": [
+            "published_translation",
+            "translator_explanations_and_footnotes",
+            "running_headers_and_signature"
+          ],
+          "printed_page_basis": "inferred_from_checked_consecutive_article_page_range",
+          "known_gaps": [],
+          "page_spans": [
+            {
+              "object_index": 40,
+              "start": 756,
+              "end": 3449,
+              "printed_page": 613,
+              "page_text_sha256": "6ab5713c29f6c7b149a0e4b6df4074a60d54d960d0377c4a52427efd1cc895a2",
+              "text_sha256": "4ba9ff035eb471f82cf7bc9f81f18489d7bf81753919bf57fa87774ff2eabf84"
+            },
+            {
+              "object_index": 41,
+              "start": 0,
+              "end": 3756,
+              "printed_page": 614,
+              "page_text_sha256": "64c240465f619c3ca5f9e461274716ed764ff8230e80a76e5988e714606345f9",
+              "text_sha256": "64c240465f619c3ca5f9e461274716ed764ff8230e80a76e5988e714606345f9"
+            },
+            {
+              "object_index": 42,
+              "start": 0,
+              "end": 3737,
+              "printed_page": 615,
+              "page_text_sha256": "cfdfd671d12402729d7654efe14c5fe6a536a68ac2abf316769624f59c211c58",
+              "text_sha256": "cfdfd671d12402729d7654efe14c5fe6a536a68ac2abf316769624f59c211c58"
+            },
+            {
+              "object_index": 43,
+              "start": 0,
+              "end": 3692,
+              "printed_page": 616,
+              "page_text_sha256": "c28ea2a4f825894eb7f561d637ea202755a0a1283903e8a08c8a981977d626ed",
+              "text_sha256": "c28ea2a4f825894eb7f561d637ea202755a0a1283903e8a08c8a981977d626ed"
+            },
+            {
+              "object_index": 44,
+              "start": 0,
+              "end": 3798,
+              "printed_page": 617,
+              "page_text_sha256": "6e1297866088f1f2c81b42eb4522a19e70ef5759d62f10e1398d9ac0eb1b6872",
+              "text_sha256": "6e1297866088f1f2c81b42eb4522a19e70ef5759d62f10e1398d9ac0eb1b6872"
+            },
+            {
+              "object_index": 45,
+              "start": 0,
+              "end": 3116,
+              "printed_page": 618,
+              "page_text_sha256": "02df37310e7190221271e0b8c82fc748cbc845a529f2e8f1b13fc677a172e707",
+              "text_sha256": "ef539324b2437abcd7b57f91e58078a660cfbf1f22c094a1ee34d1dc4f2e2c48"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "ia-sastri-gopalatapani-1899-jan",
+      "archive_id": "IAPSOP-theosophist_v20_n04_january_1899",
+      "source_url": "https://archive.org/details/IAPSOP-theosophist_v20_n04_january_1899",
+      "xml_path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v20_n04_january_1899/IAPSOP-theosophist_v20_n04_january_1899_djvu.xml",
+      "xml_sha256": "5c7d42e3aa1a193000ececb8ac21f218f585d7b6b511bf122538f635c1013cec",
+      "expected_pages": 64,
+      "edition_title": "The Theosophist, volume XX, no. 4, January 1899",
+      "publication_year": 1899,
+      "translator": "R. Ananthakrishna Sastri (also printed Sastry)",
+      "translator_short": "R. Ananthakrishna Sastri",
+      "source_warnings": [
+        "Uncorrected historical OCR. Diacritics, numerals, spelling and non-Latin scripts can be corrupt. Exact acquired XML and text dumps are retained.",
+        "These are source-page excerpts, not Sanskrit verse alignments or newly written translations. Related material remains in exact dumps. Per-section notes identify layers retained within an excerpt or separated by explicit boundaries.",
+        "An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation."
+      ],
+      "date_evidence": {
+        "object_index": 0,
+        "anchor": "1899"
+      },
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v20_n04_january_1899/IAPSOP-theosophist_v20_n04_january_1899_djvu.txt",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v20_n04_january_1899/IAPSOP-theosophist_v20_n04_january_1899_djvu.txt",
+          "sha256": "d6aa0f3ebb7eef8e3e2ca3cf1b1803f94631a1ea117db7b33cc0e7dc7328250e",
+          "bytes": 202126,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "a2afb9e606b3711b6b6bcfc8bd8b419ee82ffbaa"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v20_n04_january_1899/IAPSOP-theosophist_v20_n04_january_1899_djvu.xml",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v20_n04_january_1899/IAPSOP-theosophist_v20_n04_january_1899_djvu.xml",
+          "sha256": "5c7d42e3aa1a193000ececb8ac21f218f585d7b6b511bf122538f635c1013cec",
+          "bytes": 2596967,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "d077e2b3bf58cf2dab7c7d621390f93190b6f147"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v20_n04_january_1899/IAPSOP-theosophist_v20_n04_january_1899_scandata.xml",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v20_n04_january_1899/IAPSOP-theosophist_v20_n04_january_1899_scandata.xml",
+          "sha256": "85c19c4683ebe6fdf02e61834c2ffaf0ca4069cfd88da6c66081ad7a7092c451",
+          "bytes": 22927,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "e63ae2cd49d8bf00f00a6e08d7db55d8c6e0f130"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v20_n04_january_1899/metadata.json",
+          "url": "https://archive.org/metadata/IAPSOP-theosophist_v20_n04_january_1899",
+          "sha256": "7d774da1a8664d36b77acfb8b624c0aeb1bedc947cb062de1e6c68f2d082a534",
+          "bytes": 19056,
+          "role": "source_metadata"
+        }
+      ],
+      "sections": [
+        {
+          "work_id": "gopalatapani-upanishad",
+          "title": "Gopālatāpanī Upaniṣad",
+          "opening_text": "GOPALA TAPANI UPANISHAD.",
+          "closing_text": "(To be concluded.)",
+          "extent": "Pūrva Gopālatāpanī, first installment, January 1899, printed pages 212–219. Continued in February 1899, pages 289–298.",
+          "source_warnings": [
+            "PARTIAL WORK: these January and February 1899 installments end explicitly at the Pūrva Gopālatāpanī. They do not contain the Uttara text."
+          ],
+          "source_notes": [
+            "Commentary attributed by the source to Na., Vi. and Ap. is interleaved with the rendering. These labelled remarks are commentator material, not additional Upanishad verses.",
+            "Both installments preserve Part I in their headings. The February terminal formula explicitly names the Pūrva text. No Uttara acquisition is inferred.",
+            "The explicitly separated Na./Vi./Ap. commentary and editorial material remain in the exact vendor dump and character audit. Reader text contains the numbered translation blocks only. Source number 14 occurs twice and is preserved as two occurrences.",
+            "The explicitly separated Na./Vi./Ap. commentary and editorial material remain in the exact vendor dump and character audit. Reader text contains the numbered translation blocks only. Source number 14 occurs twice and is preserved as two occurrences."
+          ],
+          "observed_source_layers": [
+            "published_translation",
+            "source_heading_on_opening_block"
+          ],
+          "printed_page_basis": "inferred_from_checked_consecutive_article_page_range",
+          "known_gaps": [
+            {
+              "kind": "unacquired_work_part",
+              "description": "The January and February 1899 installments contain Pūrva only. Uttara is not included.",
+              "missing_part": "Uttara"
+            }
+          ],
+          "article_page_spans": [
+            {
+              "object_index": 19,
+              "start": 3,
+              "end": 2295,
+              "printed_page": 212,
+              "page_text_sha256": "79871eadc32222b5a7cd49690b8f11513d7c1696a8abb2ed13876a426c7119fd",
+              "text_sha256": "0c9d8ca9b7b9f89ebf0403dd0c1fbaa6ad6c7bc729bc3051cf397100ae6f6bbd"
+            },
+            {
+              "object_index": 20,
+              "start": 0,
+              "end": 3034,
+              "printed_page": 213,
+              "page_text_sha256": "e01356cefa4f7e39aa02c3a562c4650cc375fa7a03f049df0b975aa01900830b",
+              "text_sha256": "e01356cefa4f7e39aa02c3a562c4650cc375fa7a03f049df0b975aa01900830b"
+            },
+            {
+              "object_index": 21,
+              "start": 0,
+              "end": 2629,
+              "printed_page": 214,
+              "page_text_sha256": "513ee5791fcfec561e88fb8f07761ec93000717047058f339fc32d69b4a76a73",
+              "text_sha256": "513ee5791fcfec561e88fb8f07761ec93000717047058f339fc32d69b4a76a73"
+            },
+            {
+              "object_index": 22,
+              "start": 0,
+              "end": 2656,
+              "printed_page": 215,
+              "page_text_sha256": "4c27b0a2c3af89e3141517695807607557d5266e8db13d578bb3962191357920",
+              "text_sha256": "4c27b0a2c3af89e3141517695807607557d5266e8db13d578bb3962191357920"
+            },
+            {
+              "object_index": 23,
+              "start": 0,
+              "end": 2370,
+              "printed_page": 216,
+              "page_text_sha256": "b707aed9393fd014b81ddf659f738737e33873f91c27037cb033a1017a14b4a7",
+              "text_sha256": "b707aed9393fd014b81ddf659f738737e33873f91c27037cb033a1017a14b4a7"
+            },
+            {
+              "object_index": 24,
+              "start": 0,
+              "end": 2876,
+              "printed_page": 217,
+              "page_text_sha256": "86e13be4c7a6c6fbce0ad79bb39fb9d384e56ffed77796ab786b649f9a7e0869",
+              "text_sha256": "86e13be4c7a6c6fbce0ad79bb39fb9d384e56ffed77796ab786b649f9a7e0869"
+            },
+            {
+              "object_index": 25,
+              "start": 0,
+              "end": 2521,
+              "printed_page": 218,
+              "page_text_sha256": "549d12a95396c6669401c3f96ed8205a91cdf407dcb0051ba329d8b023a7a1a7",
+              "text_sha256": "549d12a95396c6669401c3f96ed8205a91cdf407dcb0051ba329d8b023a7a1a7"
+            },
+            {
+              "object_index": 26,
+              "start": 0,
+              "end": 1086,
+              "printed_page": 219,
+              "page_text_sha256": "ca5bd614293f872b3d95fec7a0bc147aa3c9479fefc3b658035db2bb5ad953aa",
+              "text_sha256": "23323d8fe6d9763d0ed3ca9b3c1d6f53123be44f19a3908b6706d19404a0b41e"
+            }
+          ],
+          "page_spans": [
+            {
+              "object_index": 19,
+              "start": 3,
+              "end": 192,
+              "printed_page": 212,
+              "page_text_sha256": "79871eadc32222b5a7cd49690b8f11513d7c1696a8abb2ed13876a426c7119fd",
+              "text_sha256": "0397fcd8c94dae582a913c3903b77beb8db4fbad76490fb6e837f95a050d3e0c",
+              "published_source_label": "1"
+            },
+            {
+              "object_index": 19,
+              "start": 2094,
+              "end": 2295,
+              "printed_page": 212,
+              "page_text_sha256": "79871eadc32222b5a7cd49690b8f11513d7c1696a8abb2ed13876a426c7119fd",
+              "text_sha256": "198f948869728b4bdb4007a183deba0f26dd12545ffa53abf8183ce849e46630",
+              "published_source_label": "2"
+            },
+            {
+              "object_index": 21,
+              "start": 1161,
+              "end": 1363,
+              "printed_page": 214,
+              "page_text_sha256": "513ee5791fcfec561e88fb8f07761ec93000717047058f339fc32d69b4a76a73",
+              "text_sha256": "472a0f39ff71645ffc1e270c9a7745d7f291ba3a5b14f5ff9e118cb0d55f1774",
+              "published_source_label": "3"
+            },
+            {
+              "object_index": 21,
+              "start": 1577,
+              "end": 1663,
+              "printed_page": 214,
+              "page_text_sha256": "513ee5791fcfec561e88fb8f07761ec93000717047058f339fc32d69b4a76a73",
+              "text_sha256": "69b35bf028e72bf2f54e2499919dbf7a1f5fca1d37cc2d556b5143a42e8eacaf",
+              "published_source_label": "4"
+            },
+            {
+              "object_index": 21,
+              "start": 2075,
+              "end": 2106,
+              "printed_page": 214,
+              "page_text_sha256": "513ee5791fcfec561e88fb8f07761ec93000717047058f339fc32d69b4a76a73",
+              "text_sha256": "dab275a81e6826f23f6e0498c47e1d2e1b79789bbed2473acb68599895cd1426",
+              "published_source_label": "5"
+            },
+            {
+              "object_index": 22,
+              "start": 35,
+              "end": 101,
+              "printed_page": 215,
+              "page_text_sha256": "4c27b0a2c3af89e3141517695807607557d5266e8db13d578bb3962191357920",
+              "text_sha256": "d0c4b68136aec79f87f7b60e17605f87ce76efaf5eb20f1e163e9629769bd9e4",
+              "published_source_label": "6"
+            },
+            {
+              "object_index": 22,
+              "start": 1383,
+              "end": 1431,
+              "printed_page": 215,
+              "page_text_sha256": "4c27b0a2c3af89e3141517695807607557d5266e8db13d578bb3962191357920",
+              "text_sha256": "0b0007645d60182036859f7ed4c9e03e57de47e52bba7afbdfa86637de7706a0",
+              "published_source_label": "7"
+            },
+            {
+              "object_index": 22,
+              "start": 2436,
+              "end": 2559,
+              "printed_page": 215,
+              "page_text_sha256": "4c27b0a2c3af89e3141517695807607557d5266e8db13d578bb3962191357920",
+              "text_sha256": "0a6447015c9123026b274d3ae3dccb85249e0fc2728dcd3ee9452f6efd23e178",
+              "published_source_label": "8"
+            },
+            {
+              "object_index": 23,
+              "start": 30,
+              "end": 250,
+              "printed_page": 216,
+              "page_text_sha256": "b707aed9393fd014b81ddf659f738737e33873f91c27037cb033a1017a14b4a7",
+              "text_sha256": "16c8b4ff0341b501235ca14f68b1211821db4d1de4dae1302d5a2e3c6c1e70cf",
+              "published_source_label": "9"
+            },
+            {
+              "object_index": 23,
+              "start": 921,
+              "end": 1008,
+              "printed_page": 216,
+              "page_text_sha256": "b707aed9393fd014b81ddf659f738737e33873f91c27037cb033a1017a14b4a7",
+              "text_sha256": "dc99763a1474f31834795ca0c0d2b2809fd1d26cbc0e4d72438ce7abaeaaf4b4",
+              "published_source_label": "10"
+            },
+            {
+              "object_index": 23,
+              "start": 1403,
+              "end": 1497,
+              "printed_page": 216,
+              "page_text_sha256": "b707aed9393fd014b81ddf659f738737e33873f91c27037cb033a1017a14b4a7",
+              "text_sha256": "dcd011ada71fba3adc90db9761eaf619d5079ffa8f6c3963bba15cc3f8a0ec7f",
+              "published_source_label": "11"
+            },
+            {
+              "object_index": 23,
+              "start": 1695,
+              "end": 1833,
+              "printed_page": 216,
+              "page_text_sha256": "b707aed9393fd014b81ddf659f738737e33873f91c27037cb033a1017a14b4a7",
+              "text_sha256": "51cc58ca103ca51ac0a7e9f44167d4876d029385d8e672e2c49a50d178a85ca4",
+              "published_source_label": "12"
+            },
+            {
+              "object_index": 23,
+              "start": 1906,
+              "end": 2066,
+              "printed_page": 216,
+              "page_text_sha256": "b707aed9393fd014b81ddf659f738737e33873f91c27037cb033a1017a14b4a7",
+              "text_sha256": "def361b0196c926949d7c8de148577c132d5055ffebbd8713db4029561f94e45",
+              "published_source_label": "13"
+            },
+            {
+              "object_index": 24,
+              "start": 674,
+              "end": 1275,
+              "printed_page": 217,
+              "page_text_sha256": "86e13be4c7a6c6fbce0ad79bb39fb9d384e56ffed77796ab786b649f9a7e0869",
+              "text_sha256": "30b05eb9106cbc32a861e99891fbfcb16ac3f4f9123667763c0a821db7d65e46",
+              "published_source_label": "14, first printed occurrence"
+            },
+            {
+              "object_index": 25,
+              "start": 1674,
+              "end": 2161,
+              "printed_page": 218,
+              "page_text_sha256": "549d12a95396c6669401c3f96ed8205a91cdf407dcb0051ba329d8b023a7a1a7",
+              "text_sha256": "965cba7476a7a673a79b636c28d14b3fc3384b2cca75ac5a86a3bbb12ab7eb6b",
+              "published_source_label": "14, second printed occurrence"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "ia-sastri-gopalatapani-1899-feb",
+      "archive_id": "IAPSOP-theosophist_v20_n05_february_1899",
+      "source_url": "https://archive.org/details/IAPSOP-theosophist_v20_n05_february_1899",
+      "xml_path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v20_n05_february_1899/IAPSOP-theosophist_v20_n05_february_1899_djvu.xml",
+      "xml_sha256": "378cd6a5d485018bc8744f8e0248cfe77390dc77b959e26bb34e27d448cfe93e",
+      "expected_pages": 64,
+      "edition_title": "The Theosophist, volume XX, no. 5, February 1899",
+      "publication_year": 1899,
+      "translator": "R. Ananthakrishna Sastri (also printed Sastry)",
+      "translator_short": "R. Ananthakrishna Sastri",
+      "source_warnings": [
+        "Uncorrected historical OCR. Diacritics, numerals, spelling and non-Latin scripts can be corrupt. Exact acquired XML and text dumps are retained.",
+        "These are source-page excerpts, not Sanskrit verse alignments or newly written translations. Related material remains in exact dumps. Per-section notes identify layers retained within an excerpt or separated by explicit boundaries.",
+        "An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation."
+      ],
+      "date_evidence": {
+        "object_index": 0,
+        "anchor": "1899"
+      },
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v20_n05_february_1899/IAPSOP-theosophist_v20_n05_february_1899_djvu.txt",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v20_n05_february_1899/IAPSOP-theosophist_v20_n05_february_1899_djvu.txt",
+          "sha256": "2a9369f802e9dc08e1c66aa73b5a20aab3bbeca24112b78c102acfe24d5df137",
+          "bytes": 197158,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "355953d1edab6a8f8224766c4d44041a4d8774cb"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v20_n05_february_1899/IAPSOP-theosophist_v20_n05_february_1899_djvu.xml",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v20_n05_february_1899/IAPSOP-theosophist_v20_n05_february_1899_djvu.xml",
+          "sha256": "378cd6a5d485018bc8744f8e0248cfe77390dc77b959e26bb34e27d448cfe93e",
+          "bytes": 2528765,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "dde1c2f3b124e51bd2b0c9457e391203f12694fb"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v20_n05_february_1899/IAPSOP-theosophist_v20_n05_february_1899_scandata.xml",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v20_n05_february_1899/IAPSOP-theosophist_v20_n05_february_1899_scandata.xml",
+          "sha256": "bd049b885a16e992b1d257f9c94170f7e8581cbbece1daab8f43bb387442084e",
+          "bytes": 22928,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "f0519b13a8a847f5b60934c98273ea0eb7ab4a5d"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v20_n05_february_1899/metadata.json",
+          "url": "https://archive.org/metadata/IAPSOP-theosophist_v20_n05_february_1899",
+          "sha256": "40f0433147e3f4aac5a743cd5e5cfcca69996083784392b4a2cedaf3f6482a2a",
+          "bytes": 19317,
+          "role": "source_metadata"
+        }
+      ],
+      "sections": [
+        {
+          "work_id": "gopalatapani-upanishad",
+          "title": "Gopālatāpanī Upaniṣad",
+          "opening_text": "GOPALA TAPANI UPANISHAD,",
+          "closing_text": "Env or THE Purva Goraka Tarant UPANISHAD.",
+          "extent": "Pūrva Gopālatāpanī, final installment, February 1899, printed pages 289–298. Its terminal formula closes Pūrva only.",
+          "source_warnings": [
+            "PARTIAL WORK: these January and February 1899 installments end explicitly at the Pūrva Gopālatāpanī. They do not contain the Uttara text."
+          ],
+          "source_notes": [
+            "Commentary attributed by the source to Na., Vi. and Ap. is interleaved with the rendering. These labelled remarks are commentator material, not additional Upanishad verses.",
+            "Both installments preserve Part I in their headings. The February terminal formula explicitly names the Pūrva text. No Uttara acquisition is inferred.",
+            "The explicitly separated Na./Vi./Ap. commentary and editorial material remain in the exact vendor dump and character audit. Reader text contains the numbered translation blocks only. Source number 14 occurs twice and is preserved as two occurrences.",
+            "The explicitly separated Na./Vi./Ap. commentary and editorial material remain in the exact vendor dump and character audit. Reader text contains the numbered translation blocks only. Source number 14 occurs twice and is preserved as two occurrences."
+          ],
+          "observed_source_layers": [
+            "published_translation",
+            "source_heading_on_opening_block"
+          ],
+          "printed_page_basis": "inferred_from_checked_consecutive_article_page_range",
+          "known_gaps": [
+            {
+              "kind": "unacquired_work_part",
+              "description": "The January and February 1899 installments contain Pūrva only. Uttara is not included.",
+              "missing_part": "Uttara"
+            }
+          ],
+          "article_page_spans": [
+            {
+              "object_index": 32,
+              "start": 1144,
+              "end": 2407,
+              "printed_page": 289,
+              "page_text_sha256": "038267305a1af2f609bdaade4a46d2865fa04d3243a72774ab1dc5d2522bd7d6",
+              "text_sha256": "0d32f8805a0a8c0cd5cfdc8b971aab276393b1f92de8f6afa36bc0eeba808b3a"
+            },
+            {
+              "object_index": 33,
+              "start": 0,
+              "end": 2403,
+              "printed_page": 290,
+              "page_text_sha256": "213634366618ed14e5070ab9447d3a9482765ec66c2d81569ec96a87db6cb8f7",
+              "text_sha256": "213634366618ed14e5070ab9447d3a9482765ec66c2d81569ec96a87db6cb8f7"
+            },
+            {
+              "object_index": 34,
+              "start": 0,
+              "end": 2714,
+              "printed_page": 291,
+              "page_text_sha256": "d1fdb1688663c71e42b2dbc4b495ac153429a5c890c0cd00ae924ae68a1bde2e",
+              "text_sha256": "d1fdb1688663c71e42b2dbc4b495ac153429a5c890c0cd00ae924ae68a1bde2e"
+            },
+            {
+              "object_index": 35,
+              "start": 0,
+              "end": 1480,
+              "printed_page": 292,
+              "page_text_sha256": "67b9d7450d0d8f74a8c2b2fab524ceb5e9804f1549e623cc0bfc47df1d7d1eb0",
+              "text_sha256": "67b9d7450d0d8f74a8c2b2fab524ceb5e9804f1549e623cc0bfc47df1d7d1eb0"
+            },
+            {
+              "object_index": 36,
+              "start": 0,
+              "end": 2548,
+              "printed_page": 293,
+              "page_text_sha256": "d52db06c10e1ff9e09fa614ca90e75e9e4bc2d633096df01281eca46fa8f38f9",
+              "text_sha256": "d52db06c10e1ff9e09fa614ca90e75e9e4bc2d633096df01281eca46fa8f38f9"
+            },
+            {
+              "object_index": 37,
+              "start": 0,
+              "end": 2526,
+              "printed_page": 294,
+              "page_text_sha256": "faa979c8720ca5e7283411d578e2c4b74b5d309b968fc138976cb0235804bb93",
+              "text_sha256": "faa979c8720ca5e7283411d578e2c4b74b5d309b968fc138976cb0235804bb93"
+            },
+            {
+              "object_index": 38,
+              "start": 0,
+              "end": 2781,
+              "printed_page": 295,
+              "page_text_sha256": "4b3398969783ace221134c2240bb933034210004ede78bb5ae05f20b6ce23e07",
+              "text_sha256": "4b3398969783ace221134c2240bb933034210004ede78bb5ae05f20b6ce23e07"
+            },
+            {
+              "object_index": 39,
+              "start": 0,
+              "end": 2583,
+              "printed_page": 296,
+              "page_text_sha256": "3b306a54bbd759588b3ae7dbce5050a634f51ae31e19f4e5f26a6668d3f5e8bf",
+              "text_sha256": "3b306a54bbd759588b3ae7dbce5050a634f51ae31e19f4e5f26a6668d3f5e8bf"
+            },
+            {
+              "object_index": 40,
+              "start": 0,
+              "end": 2571,
+              "printed_page": 297,
+              "page_text_sha256": "2d9a443d4c46e48823e18f25da73c188ca70f7bc12c020febd1885e6f5235e07",
+              "text_sha256": "2d9a443d4c46e48823e18f25da73c188ca70f7bc12c020febd1885e6f5235e07"
+            },
+            {
+              "object_index": 41,
+              "start": 0,
+              "end": 1836,
+              "printed_page": 298,
+              "page_text_sha256": "86a60448cc19cdb38746d63338445db5237a0a0b4463ed72cfd57b8808e93414",
+              "text_sha256": "86a60448cc19cdb38746d63338445db5237a0a0b4463ed72cfd57b8808e93414"
+            }
+          ],
+          "page_spans": [
+            {
+              "object_index": 32,
+              "start": 1144,
+              "end": 1437,
+              "printed_page": 289,
+              "page_text_sha256": "038267305a1af2f609bdaade4a46d2865fa04d3243a72774ab1dc5d2522bd7d6",
+              "text_sha256": "0c5ce64ebc6d7a3e3fc311471c27ebde8cb0497c837caab60f0803dc382f5d92",
+              "published_source_label": "15"
+            },
+            {
+              "object_index": 32,
+              "start": 2118,
+              "end": 2292,
+              "printed_page": 289,
+              "page_text_sha256": "038267305a1af2f609bdaade4a46d2865fa04d3243a72774ab1dc5d2522bd7d6",
+              "text_sha256": "50b851cb9fdcfc622a0699f75d246c4ba88fb1cc6da204f4641f4edd8103dfb8",
+              "published_source_label": "16"
+            },
+            {
+              "object_index": 33,
+              "start": 31,
+              "end": 176,
+              "printed_page": 290,
+              "page_text_sha256": "213634366618ed14e5070ab9447d3a9482765ec66c2d81569ec96a87db6cb8f7",
+              "text_sha256": "3eebb618669e42223a9fdfabd3b5871d1aa9dc4c372d252e493e7e395bef47ec",
+              "published_source_label": "17"
+            },
+            {
+              "object_index": 33,
+              "start": 1147,
+              "end": 1229,
+              "printed_page": 290,
+              "page_text_sha256": "213634366618ed14e5070ab9447d3a9482765ec66c2d81569ec96a87db6cb8f7",
+              "text_sha256": "92928f95f1e4cc4fea0e9d4bc0fef49eba6c1cc194c615540e8cbd6d7b881c6a",
+              "published_source_label": "18"
+            },
+            {
+              "object_index": 33,
+              "start": 1583,
+              "end": 1767,
+              "printed_page": 290,
+              "page_text_sha256": "213634366618ed14e5070ab9447d3a9482765ec66c2d81569ec96a87db6cb8f7",
+              "text_sha256": "ad79ffb1a32562900707d825f6c8514b55484c653dbe74cc6068e709b83b2c11",
+              "published_source_label": "19"
+            },
+            {
+              "object_index": 33,
+              "start": 2153,
+              "end": 2262,
+              "printed_page": 290,
+              "page_text_sha256": "213634366618ed14e5070ab9447d3a9482765ec66c2d81569ec96a87db6cb8f7",
+              "text_sha256": "a3dcaa5bd56cc16910ebb5f0acb63c96e785c96bd42156a757d8128e156b5f2a",
+              "published_source_label": "20"
+            },
+            {
+              "object_index": 34,
+              "start": 35,
+              "end": 716,
+              "printed_page": 291,
+              "page_text_sha256": "d1fdb1688663c71e42b2dbc4b495ac153429a5c890c0cd00ae924ae68a1bde2e",
+              "text_sha256": "7953779853abd5bdb66180767d71815642a666b0a68ece07620e215075377765",
+              "published_source_label": "21"
+            },
+            {
+              "object_index": 36,
+              "start": 1717,
+              "end": 1930,
+              "printed_page": 293,
+              "page_text_sha256": "d52db06c10e1ff9e09fa614ca90e75e9e4bc2d633096df01281eca46fa8f38f9",
+              "text_sha256": "c9eff5acec8324c744c13feecc01d7287fdd2b54bb0a81f7adb4a56582057818",
+              "published_source_label": "22"
+            },
+            {
+              "object_index": 37,
+              "start": 31,
+              "end": 255,
+              "printed_page": 294,
+              "page_text_sha256": "faa979c8720ca5e7283411d578e2c4b74b5d309b968fc138976cb0235804bb93",
+              "text_sha256": "d29d16e1001cac883244b5f8eb294eeb3d522e39979e7e743b3c8f91d2c83923",
+              "published_source_label": "23"
+            },
+            {
+              "object_index": 37,
+              "start": 685,
+              "end": 836,
+              "printed_page": 294,
+              "page_text_sha256": "faa979c8720ca5e7283411d578e2c4b74b5d309b968fc138976cb0235804bb93",
+              "text_sha256": "7d8ab28323e919aaf23a0cd51816648ebc5f6d5dc24d71b3b1738c981df01b55",
+              "published_source_label": "24"
+            },
+            {
+              "object_index": 37,
+              "start": 1222,
+              "end": 1417,
+              "printed_page": 294,
+              "page_text_sha256": "faa979c8720ca5e7283411d578e2c4b74b5d309b968fc138976cb0235804bb93",
+              "text_sha256": "27324fa67b9a37e02ff3d94199cfc45fe5a5a83fe3610e565b8cf64b5b0a5516",
+              "published_source_label": "25"
+            },
+            {
+              "object_index": 37,
+              "start": 1620,
+              "end": 1821,
+              "printed_page": 294,
+              "page_text_sha256": "faa979c8720ca5e7283411d578e2c4b74b5d309b968fc138976cb0235804bb93",
+              "text_sha256": "7178317e22c7ac02ecf4b5eca7d18c3e8accf48fb8ae7a3459870018eee2dd25",
+              "published_source_label": "26"
+            },
+            {
+              "object_index": 37,
+              "start": 2404,
+              "end": 2526,
+              "printed_page": 294,
+              "page_text_sha256": "faa979c8720ca5e7283411d578e2c4b74b5d309b968fc138976cb0235804bb93",
+              "text_sha256": "dadad1c763c66b5d61a13be77d4ccca055a89ee9e43fee483788b88bdb798964",
+              "published_source_label": "27, beginning"
+            },
+            {
+              "object_index": 38,
+              "start": 36,
+              "end": 135,
+              "printed_page": 295,
+              "page_text_sha256": "4b3398969783ace221134c2240bb933034210004ede78bb5ae05f20b6ce23e07",
+              "text_sha256": "d6a4d55ea157f2b0677b61d8569f01462097c16ed2f75602f61bedc6b21cb79b",
+              "published_source_label": "27, continuation"
+            },
+            {
+              "object_index": 38,
+              "start": 1302,
+              "end": 1516,
+              "printed_page": 295,
+              "page_text_sha256": "4b3398969783ace221134c2240bb933034210004ede78bb5ae05f20b6ce23e07",
+              "text_sha256": "854dd3fc9e716a267027686a6d349e740d09580a9507cb6d8238095c270042d6",
+              "published_source_label": "28"
+            },
+            {
+              "object_index": 38,
+              "start": 1922,
+              "end": 2286,
+              "printed_page": 295,
+              "page_text_sha256": "4b3398969783ace221134c2240bb933034210004ede78bb5ae05f20b6ce23e07",
+              "text_sha256": "273d270bb0bdce3c1ef161785b46d256969bdee81dd29726d3dddd95f5afea29",
+              "published_source_label": "29"
+            },
+            {
+              "object_index": 38,
+              "start": 2542,
+              "end": 2781,
+              "printed_page": 295,
+              "page_text_sha256": "4b3398969783ace221134c2240bb933034210004ede78bb5ae05f20b6ce23e07",
+              "text_sha256": "f53157737020b977383d4fdbf24f360e14dfafc72961549049f1f70dc58e8508",
+              "published_source_label": "30, beginning"
+            },
+            {
+              "object_index": 39,
+              "start": 33,
+              "end": 152,
+              "printed_page": 296,
+              "page_text_sha256": "3b306a54bbd759588b3ae7dbce5050a634f51ae31e19f4e5f26a6668d3f5e8bf",
+              "text_sha256": "1259bfe30d406e20069c06335e0ec8db7f2d67a746e70d35f0bf94ea528824df",
+              "published_source_label": "30, continuation"
+            },
+            {
+              "object_index": 39,
+              "start": 815,
+              "end": 990,
+              "printed_page": 296,
+              "page_text_sha256": "3b306a54bbd759588b3ae7dbce5050a634f51ae31e19f4e5f26a6668d3f5e8bf",
+              "text_sha256": "47609b95e8d7d6c473c8aaec434ede7f80fc0fe7990290e1684a3d595df35411",
+              "published_source_label": "31"
+            },
+            {
+              "object_index": 39,
+              "start": 1261,
+              "end": 1419,
+              "printed_page": 296,
+              "page_text_sha256": "3b306a54bbd759588b3ae7dbce5050a634f51ae31e19f4e5f26a6668d3f5e8bf",
+              "text_sha256": "b19bd622e359762a708332e47b31dd1ad838d9e879f7cb708eb366b9ed3a443f",
+              "published_source_label": "32"
+            },
+            {
+              "object_index": 39,
+              "start": 1497,
+              "end": 1794,
+              "printed_page": 296,
+              "page_text_sha256": "3b306a54bbd759588b3ae7dbce5050a634f51ae31e19f4e5f26a6668d3f5e8bf",
+              "text_sha256": "be64712f27d5dc018bda8e54312e2c9754942a3d134176e613ed262bf2c9b419",
+              "published_source_label": "33"
+            },
+            {
+              "object_index": 39,
+              "start": 1996,
+              "end": 2271,
+              "printed_page": 296,
+              "page_text_sha256": "3b306a54bbd759588b3ae7dbce5050a634f51ae31e19f4e5f26a6668d3f5e8bf",
+              "text_sha256": "d238910b8feff6eb0cc8bc9d29915da02aecb00ad48b317688308253ed94933b",
+              "published_source_label": "34"
+            },
+            {
+              "object_index": 39,
+              "start": 2413,
+              "end": 2583,
+              "printed_page": 296,
+              "page_text_sha256": "3b306a54bbd759588b3ae7dbce5050a634f51ae31e19f4e5f26a6668d3f5e8bf",
+              "text_sha256": "15877a8ce1e65343bd4ef33cbcfc566b251d5ba96b8689a08e39fb5dc27406bf",
+              "published_source_label": "35"
+            },
+            {
+              "object_index": 40,
+              "start": 1000,
+              "end": 1213,
+              "printed_page": 297,
+              "page_text_sha256": "2d9a443d4c46e48823e18f25da73c188ca70f7bc12c020febd1885e6f5235e07",
+              "text_sha256": "0928d94d01eee023ed661682cbc6c54e2c033afe7d66eee95f8f4fa7adfe0159",
+              "published_source_label": "36"
+            },
+            {
+              "object_index": 40,
+              "start": 1315,
+              "end": 2569,
+              "printed_page": 297,
+              "page_text_sha256": "2d9a443d4c46e48823e18f25da73c188ca70f7bc12c020febd1885e6f5235e07",
+              "text_sha256": "ced165d494b8c22e23c29ce50a7933bdaf0bd36561e26d11e90652207930974c",
+              "published_source_label": "37, beginning"
+            },
+            {
+              "object_index": 41,
+              "start": 31,
+              "end": 719,
+              "printed_page": 298,
+              "page_text_sha256": "86a60448cc19cdb38746d63338445db5237a0a0b4463ed72cfd57b8808e93414",
+              "text_sha256": "47334ad0126eb7e2b85fd4bf234f215d12b22af281c4e7ce4e5d38ae99cba9bd",
+              "published_source_label": "37, continuation"
+            },
+            {
+              "object_index": 41,
+              "start": 972,
+              "end": 1169,
+              "printed_page": 298,
+              "page_text_sha256": "86a60448cc19cdb38746d63338445db5237a0a0b4463ed72cfd57b8808e93414",
+              "text_sha256": "5f2a237f4093eb1fb77496e2c419abaaddb84595e3a26a174fb6362a33e2273b",
+              "published_source_label": "38"
+            },
+            {
+              "object_index": 41,
+              "start": 1296,
+              "end": 1417,
+              "printed_page": 298,
+              "page_text_sha256": "86a60448cc19cdb38746d63338445db5237a0a0b4463ed72cfd57b8808e93414",
+              "text_sha256": "4e8a47e5c7c12a68ca22cc11d6128958c926330c476428cbb7aa158b32101b06",
+              "published_source_label": "39"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

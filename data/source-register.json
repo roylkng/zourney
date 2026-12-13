@@ -10501,6 +10501,2459 @@
         "Index and appendix text should remain accessible from the raw dump even if this witness is not promoted to the reader."
       ],
       "reader_priority": 10
+    },
+    {
+      "id": "textgrid-satapatha-madhyandina-01",
+      "label": "Śatapatha-Brāhmaṇa, Mādhyaṃdina, 1 · TextGrid/GRETIL Sanskrit",
+      "url": "https://textgridrep.org/browse/49khv.0",
+      "source_version": "textgrid:49khv.0",
+      "source_edition_date": "2025-05-07",
+      "retrieval_kind": "versioned_institutional_tei",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://textgridrep.org/browse/49khv.0",
+          "local_path": "corpus/vendor/textgrid/satapatha/satapatha-01-49khv.0.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "The captured source-specific TEI explicitly declares CC BY-NC-SA 4.0. All credits and the legacy header are preserved."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-01-49khv.0.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49khv.0/data",
+          "bytes": 247376,
+          "sha256": "43479bb9832256098bc13ecacb2b8d3fa8a615e0b576ce0974b37c1a7c5585d2",
+          "role": "primary_source"
+        },
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-01-49khv.0-metadata.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49khv.0/metadata",
+          "bytes": 1709,
+          "sha256": "2cf578111f0ffbd6286da443cecf4b5ff19bffcf106b96351a33f84e2394b2f6",
+          "role": "repository_metadata"
+        }
+      ],
+      "retrieved_at": "2026-12-13T19:40:04.126861+00:00",
+      "status": "imported",
+      "work_ids": [
+        "shatapatha-brahmana-madhyandina"
+      ],
+      "attribution": "H. S. Ananthanarayana and W. P. Lehman, data entry. GRETIL conversion and curation by Reinhold Grünendahl, Maximilian Mehner, José Calvo Tello and David Herting. Exact original credits are retained in each TEI header.",
+      "edition_status": "institutional_transcription_print_edition_unspecified",
+      "source_rights_statements": [
+        "Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License."
+      ],
+      "notes": [
+        "The exact selected digital book is captured. The underlying printed edition is not identified in this header and has not been collated.",
+        "The legacy header says bracketed numbering was added mechanically. Original word boundaries are sometimes unspaced.",
+        "The upstream header reports silent correction and IAST normalization. This is not a diplomatic manuscript transcription.",
+        "Source labels and malformed numbering remain unchanged. Book 12 is absent from this source series.",
+        "The source refsDecl retains an unrelated Bhairavastava template. Actual body labels and the title establish the source identity."
+      ],
+      "coverage": {
+        "state": "source_spans_verified",
+        "counts_as_acquired_primary": true,
+        "captured_book": 1,
+        "missing_series_books": [
+          12
+        ],
+        "source_capture": "complete_bytes_of_versioned_digital_book",
+        "completeness": "selected_book_source_extent_only",
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "normalized_source_records": 835,
+        "source_record_unit": "edition_specific_labelled_source_unit"
+      }
+    },
+    {
+      "id": "textgrid-satapatha-madhyandina-02",
+      "label": "Śatapatha-Brāhmaṇa, Mādhyaṃdina, 2 · TextGrid/GRETIL Sanskrit",
+      "url": "https://textgridrep.org/browse/49kmn.0",
+      "source_version": "textgrid:49kmn.0",
+      "source_edition_date": "2025-05-07",
+      "retrieval_kind": "versioned_institutional_tei",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://textgridrep.org/browse/49kmn.0",
+          "local_path": "corpus/vendor/textgrid/satapatha/satapatha-02-49kmn.0.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "The captured source-specific TEI explicitly declares CC BY-NC-SA 4.0. All credits and the legacy header are preserved."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-02-49kmn.0.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49kmn.0/data",
+          "bytes": 174174,
+          "sha256": "c1edd64e29584842e1f4ca5ec6d5133ce316fad8418bc5ab07e2a104c0fdf46a",
+          "role": "primary_source"
+        },
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-02-49kmn.0-metadata.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49kmn.0/metadata",
+          "bytes": 1709,
+          "sha256": "c70b49f285331c23e0fe1f46f441b0a7431cb4dc22fc001d9c66cc7b18fc2c5d",
+          "role": "repository_metadata"
+        }
+      ],
+      "retrieved_at": "2026-12-13T19:40:04.136336+00:00",
+      "status": "imported",
+      "work_ids": [
+        "shatapatha-brahmana-madhyandina"
+      ],
+      "attribution": "H. S. Ananthanarayana and W. P. Lehman, data entry. GRETIL conversion and curation by Reinhold Grünendahl, Maximilian Mehner, José Calvo Tello and David Herting. Exact original credits are retained in each TEI header.",
+      "edition_status": "institutional_transcription_print_edition_unspecified",
+      "source_rights_statements": [
+        "Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License."
+      ],
+      "notes": [
+        "The exact selected digital book is captured. The underlying printed edition is not identified in this header and has not been collated.",
+        "The legacy header says bracketed numbering was added mechanically. Original word boundaries are sometimes unspaced.",
+        "The upstream header reports silent correction and IAST normalization. This is not a diplomatic manuscript transcription.",
+        "Source labels and malformed numbering remain unchanged. Book 12 is absent from this source series.",
+        "The source refsDecl retains an unrelated Bhairavastava template. Actual body labels and the title establish the source identity."
+      ],
+      "coverage": {
+        "state": "source_spans_verified",
+        "counts_as_acquired_primary": true,
+        "captured_book": 2,
+        "missing_series_books": [
+          12
+        ],
+        "source_capture": "complete_bytes_of_versioned_digital_book",
+        "completeness": "selected_book_source_extent_only",
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "normalized_source_records": 548,
+        "source_record_unit": "edition_specific_labelled_source_unit"
+      }
+    },
+    {
+      "id": "textgrid-satapatha-madhyandina-03",
+      "label": "Śatapatha-Brāhmaṇa, Mādhyaṃdina, 3 · TextGrid/GRETIL Sanskrit",
+      "url": "https://textgridrep.org/browse/49khz.0",
+      "source_version": "textgrid:49khz.0",
+      "source_edition_date": "2025-05-07",
+      "retrieval_kind": "versioned_institutional_tei",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://textgridrep.org/browse/49khz.0",
+          "local_path": "corpus/vendor/textgrid/satapatha/satapatha-03-49khz.0.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "The captured source-specific TEI explicitly declares CC BY-NC-SA 4.0. All credits and the legacy header are preserved."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-03-49khz.0.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49khz.0/data",
+          "bytes": 256910,
+          "sha256": "cfc52c9e47af58689652ad8b64cba4ca8e008df529f85974eca131e361fcccb9",
+          "role": "primary_source"
+        },
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-03-49khz.0-metadata.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49khz.0/metadata",
+          "bytes": 1709,
+          "sha256": "1ca3924666d1f2de2f7ecf08a0f46e61338f213de069ad2cd7e6c4605d577d89",
+          "role": "repository_metadata"
+        }
+      ],
+      "retrieved_at": "2026-12-13T19:40:04.146790+00:00",
+      "status": "imported",
+      "work_ids": [
+        "shatapatha-brahmana-madhyandina"
+      ],
+      "attribution": "H. S. Ananthanarayana and W. P. Lehman, data entry. GRETIL conversion and curation by Reinhold Grünendahl, Maximilian Mehner, José Calvo Tello and David Herting. Exact original credits are retained in each TEI header.",
+      "edition_status": "institutional_transcription_print_edition_unspecified",
+      "source_rights_statements": [
+        "Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License."
+      ],
+      "notes": [
+        "The exact selected digital book is captured. The underlying printed edition is not identified in this header and has not been collated.",
+        "The legacy header says bracketed numbering was added mechanically. Original word boundaries are sometimes unspaced.",
+        "The upstream header reports silent correction and IAST normalization. This is not a diplomatic manuscript transcription.",
+        "Source labels and malformed numbering remain unchanged. Book 12 is absent from this source series.",
+        "The source refsDecl retains an unrelated Bhairavastava template. Actual body labels and the title establish the source identity."
+      ],
+      "coverage": {
+        "state": "source_spans_verified",
+        "counts_as_acquired_primary": true,
+        "captured_book": 3,
+        "missing_series_books": [
+          12
+        ],
+        "source_capture": "complete_bytes_of_versioned_digital_book",
+        "completeness": "selected_book_source_extent_only",
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "normalized_source_records": 859,
+        "source_record_unit": "edition_specific_labelled_source_unit"
+      }
+    },
+    {
+      "id": "textgrid-satapatha-madhyandina-04",
+      "label": "Śatapatha-Brāhmaṇa, Mādhyaṃdina, 4 · TextGrid/GRETIL Sanskrit",
+      "url": "https://textgridrep.org/browse/49kj2.0",
+      "source_version": "textgrid:49kj2.0",
+      "source_edition_date": "2025-05-07",
+      "retrieval_kind": "versioned_institutional_tei",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://textgridrep.org/browse/49kj2.0",
+          "local_path": "corpus/vendor/textgrid/satapatha/satapatha-04-49kj2.0.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "The captured source-specific TEI explicitly declares CC BY-NC-SA 4.0. All credits and the legacy header are preserved."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-04-49kj2.0.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49kj2.0/data",
+          "bytes": 202878,
+          "sha256": "70935d4848c2580469ff05f9b3bbed01b72211c182f843a2518938f9252e0d64",
+          "role": "primary_source"
+        },
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-04-49kj2.0-metadata.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49kj2.0/metadata",
+          "bytes": 1709,
+          "sha256": "b41da7ab4cb2a4cfc5e08d0ef42b2b31085098e9974ce26d513b674e7253d28d",
+          "role": "repository_metadata"
+        }
+      ],
+      "retrieved_at": "2026-12-13T19:40:04.152306+00:00",
+      "status": "imported",
+      "work_ids": [
+        "shatapatha-brahmana-madhyandina"
+      ],
+      "attribution": "H. S. Ananthanarayana and W. P. Lehman, data entry. GRETIL conversion and curation by Reinhold Grünendahl, Maximilian Mehner, José Calvo Tello and David Herting. Exact original credits are retained in each TEI header.",
+      "edition_status": "institutional_transcription_print_edition_unspecified",
+      "source_rights_statements": [
+        "Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License."
+      ],
+      "notes": [
+        "The exact selected digital book is captured. The underlying printed edition is not identified in this header and has not been collated.",
+        "The legacy header says bracketed numbering was added mechanically. Original word boundaries are sometimes unspaced.",
+        "The upstream header reports silent correction and IAST normalization. This is not a diplomatic manuscript transcription.",
+        "Source labels and malformed numbering remain unchanged. Book 12 is absent from this source series.",
+        "The source refsDecl retains an unrelated Bhairavastava template. Actual body labels and the title establish the source identity."
+      ],
+      "coverage": {
+        "state": "source_spans_verified",
+        "counts_as_acquired_primary": true,
+        "captured_book": 4,
+        "missing_series_books": [
+          12
+        ],
+        "source_capture": "complete_bytes_of_versioned_digital_book",
+        "completeness": "selected_book_source_extent_only",
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "normalized_source_records": 649,
+        "source_record_unit": "edition_specific_labelled_source_unit"
+      }
+    },
+    {
+      "id": "textgrid-satapatha-madhyandina-05",
+      "label": "Śatapatha-Brāhmaṇa, Mādhyaṃdina, 5 · TextGrid/GRETIL Sanskrit",
+      "url": "https://textgridrep.org/browse/49kh7.0",
+      "source_version": "textgrid:49kh7.0",
+      "source_edition_date": "2025-05-07",
+      "retrieval_kind": "versioned_institutional_tei",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://textgridrep.org/browse/49kh7.0",
+          "local_path": "corpus/vendor/textgrid/satapatha/satapatha-05-49kh7.0.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "The captured source-specific TEI explicitly declares CC BY-NC-SA 4.0. All credits and the legacy header are preserved."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-05-49kh7.0.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49kh7.0/data",
+          "bytes": 154229,
+          "sha256": "7cf874c5fb5dd9eea46c2d06fcaae73f9170080cb4921a7daeec253fa8ebb804",
+          "role": "primary_source"
+        },
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-05-49kh7.0-metadata.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49kh7.0/metadata",
+          "bytes": 1709,
+          "sha256": "ee8b61e62d947afd87925fea71f2ec8be2681cc58a4d55f3021f98d75e8349fd",
+          "role": "repository_metadata"
+        }
+      ],
+      "retrieved_at": "2026-12-13T19:40:04.155943+00:00",
+      "status": "imported",
+      "work_ids": [
+        "shatapatha-brahmana-madhyandina"
+      ],
+      "attribution": "H. S. Ananthanarayana and W. P. Lehman, data entry. GRETIL conversion and curation by Reinhold Grünendahl, Maximilian Mehner, José Calvo Tello and David Herting. Exact original credits are retained in each TEI header.",
+      "edition_status": "institutional_transcription_print_edition_unspecified",
+      "source_rights_statements": [
+        "Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License."
+      ],
+      "notes": [
+        "The exact selected digital book is captured. The underlying printed edition is not identified in this header and has not been collated.",
+        "The legacy header says bracketed numbering was added mechanically. Original word boundaries are sometimes unspaced.",
+        "The upstream header reports silent correction and IAST normalization. This is not a diplomatic manuscript transcription.",
+        "Source labels and malformed numbering remain unchanged. Book 12 is absent from this source series.",
+        "The source refsDecl retains an unrelated Bhairavastava template. Actual body labels and the title establish the source identity."
+      ],
+      "coverage": {
+        "state": "source_spans_verified",
+        "counts_as_acquired_primary": true,
+        "captured_book": 5,
+        "missing_series_books": [
+          12
+        ],
+        "source_capture": "complete_bytes_of_versioned_digital_book",
+        "completeness": "selected_book_source_extent_only",
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "normalized_source_records": 470,
+        "source_record_unit": "edition_specific_labelled_source_unit"
+      }
+    },
+    {
+      "id": "textgrid-satapatha-madhyandina-06",
+      "label": "Śatapatha-Brāhmaṇa, Mādhyaṃdina, 6 · TextGrid/GRETIL Sanskrit",
+      "url": "https://textgridrep.org/browse/49kmr.0",
+      "source_version": "textgrid:49kmr.0",
+      "source_edition_date": "2025-05-07",
+      "retrieval_kind": "versioned_institutional_tei",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://textgridrep.org/browse/49kmr.0",
+          "local_path": "corpus/vendor/textgrid/satapatha/satapatha-06-49kmr.0.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "The captured source-specific TEI explicitly declares CC BY-NC-SA 4.0. All credits and the legacy header are preserved."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-06-49kmr.0.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49kmr.0/data",
+          "bytes": 179457,
+          "sha256": "2b2ed9528567faa2045de8d824416448aae3182a4d827492eb53305d28091d04",
+          "role": "primary_source"
+        },
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-06-49kmr.0-metadata.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49kmr.0/metadata",
+          "bytes": 1709,
+          "sha256": "502e6d1330c62dbacabff4a3936b1c904e36e2e74627c231fd2a0628a22c9149",
+          "role": "repository_metadata"
+        }
+      ],
+      "retrieved_at": "2026-12-13T19:40:04.160498+00:00",
+      "status": "imported",
+      "work_ids": [
+        "shatapatha-brahmana-madhyandina"
+      ],
+      "attribution": "H. S. Ananthanarayana and W. P. Lehman, data entry. GRETIL conversion and curation by Reinhold Grünendahl, Maximilian Mehner, José Calvo Tello and David Herting. Exact original credits are retained in each TEI header.",
+      "edition_status": "institutional_transcription_print_edition_unspecified",
+      "source_rights_statements": [
+        "Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License."
+      ],
+      "notes": [
+        "The exact selected digital book is captured. The underlying printed edition is not identified in this header and has not been collated.",
+        "The legacy header says bracketed numbering was added mechanically. Original word boundaries are sometimes unspaced.",
+        "The upstream header reports silent correction and IAST normalization. This is not a diplomatic manuscript transcription.",
+        "Source labels and malformed numbering remain unchanged. Book 12 is absent from this source series.",
+        "The source refsDecl retains an unrelated Bhairavastava template. Actual body labels and the title establish the source identity."
+      ],
+      "coverage": {
+        "state": "source_spans_verified",
+        "counts_as_acquired_primary": true,
+        "captured_book": 6,
+        "missing_series_books": [
+          12
+        ],
+        "source_capture": "complete_bytes_of_versioned_digital_book",
+        "completeness": "selected_book_source_extent_only",
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "normalized_source_records": 529,
+        "source_record_unit": "edition_specific_labelled_source_unit"
+      }
+    },
+    {
+      "id": "textgrid-satapatha-madhyandina-07",
+      "label": "Śatapatha-Brāhmaṇa, Mādhyaṃdina, 7 · TextGrid/GRETIL Sanskrit",
+      "url": "https://textgridrep.org/browse/49khb.0",
+      "source_version": "textgrid:49khb.0",
+      "source_edition_date": "2025-05-07",
+      "retrieval_kind": "versioned_institutional_tei",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://textgridrep.org/browse/49khb.0",
+          "local_path": "corpus/vendor/textgrid/satapatha/satapatha-07-49khb.0.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "The captured source-specific TEI explicitly declares CC BY-NC-SA 4.0. All credits and the legacy header are preserved."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-07-49khb.0.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49khb.0/data",
+          "bytes": 141886,
+          "sha256": "08347057860db1d28bced01b8225be5ebf1b61ff84838c8bbae573f629c9273d",
+          "role": "primary_source"
+        },
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-07-49khb.0-metadata.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49khb.0/metadata",
+          "bytes": 1709,
+          "sha256": "a4cf4d94aac25390c07b8634fa87bd5e4a419b85a2e9635bca4a2986fed521cb",
+          "role": "repository_metadata"
+        }
+      ],
+      "retrieved_at": "2026-12-13T19:40:04.164097+00:00",
+      "status": "imported",
+      "work_ids": [
+        "shatapatha-brahmana-madhyandina"
+      ],
+      "attribution": "H. S. Ananthanarayana and W. P. Lehman, data entry. GRETIL conversion and curation by Reinhold Grünendahl, Maximilian Mehner, José Calvo Tello and David Herting. Exact original credits are retained in each TEI header.",
+      "edition_status": "institutional_transcription_print_edition_unspecified",
+      "source_rights_statements": [
+        "Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License."
+      ],
+      "notes": [
+        "The exact selected digital book is captured. The underlying printed edition is not identified in this header and has not been collated.",
+        "The legacy header says bracketed numbering was added mechanically. Original word boundaries are sometimes unspaced.",
+        "The upstream header reports silent correction and IAST normalization. This is not a diplomatic manuscript transcription.",
+        "Source labels and malformed numbering remain unchanged. Book 12 is absent from this source series.",
+        "The source refsDecl retains an unrelated Bhairavastava template. Actual body labels and the title establish the source identity."
+      ],
+      "coverage": {
+        "state": "source_spans_verified",
+        "counts_as_acquired_primary": true,
+        "captured_book": 7,
+        "missing_series_books": [
+          12
+        ],
+        "source_capture": "complete_bytes_of_versioned_digital_book",
+        "completeness": "selected_book_source_extent_only",
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "normalized_source_records": 398,
+        "source_record_unit": "edition_specific_labelled_source_unit"
+      }
+    },
+    {
+      "id": "textgrid-satapatha-madhyandina-08",
+      "label": "Śatapatha-Brāhmaṇa, Mādhyaṃdina, 8 · TextGrid/GRETIL Sanskrit",
+      "url": "https://textgridrep.org/browse/49khf.0",
+      "source_version": "textgrid:49khf.0",
+      "source_edition_date": "2025-05-07",
+      "retrieval_kind": "versioned_institutional_tei",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://textgridrep.org/browse/49khf.0",
+          "local_path": "corpus/vendor/textgrid/satapatha/satapatha-08-49khf.0.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "The captured source-specific TEI explicitly declares CC BY-NC-SA 4.0. All credits and the legacy header are preserved."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-08-49khf.0.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49khf.0/data",
+          "bytes": 159958,
+          "sha256": "76567c4e7d1e25bc7c4666afad620f26b62d7e84bcea0f35dc2f3c47c3c66135",
+          "role": "primary_source"
+        },
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-08-49khf.0-metadata.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49khf.0/metadata",
+          "bytes": 1709,
+          "sha256": "e6ac0abe441f11538d440633954a2549905f3ca508dd8e3d3d9fda9dfc2303b7",
+          "role": "repository_metadata"
+        }
+      ],
+      "retrieved_at": "2026-12-13T19:40:04.168645+00:00",
+      "status": "imported",
+      "work_ids": [
+        "shatapatha-brahmana-madhyandina"
+      ],
+      "attribution": "H. S. Ananthanarayana and W. P. Lehman, data entry. GRETIL conversion and curation by Reinhold Grünendahl, Maximilian Mehner, José Calvo Tello and David Herting. Exact original credits are retained in each TEI header.",
+      "edition_status": "institutional_transcription_print_edition_unspecified",
+      "source_rights_statements": [
+        "Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License."
+      ],
+      "notes": [
+        "The exact selected digital book is captured. The underlying printed edition is not identified in this header and has not been collated.",
+        "The legacy header says bracketed numbering was added mechanically. Original word boundaries are sometimes unspaced.",
+        "The upstream header reports silent correction and IAST normalization. This is not a diplomatic manuscript transcription.",
+        "Source labels and malformed numbering remain unchanged. Book 12 is absent from this source series.",
+        "The source refsDecl retains an unrelated Bhairavastava template. Actual body labels and the title establish the source identity."
+      ],
+      "coverage": {
+        "state": "source_spans_verified",
+        "counts_as_acquired_primary": true,
+        "captured_book": 8,
+        "missing_series_books": [
+          12
+        ],
+        "source_capture": "complete_bytes_of_versioned_digital_book",
+        "completeness": "selected_book_source_extent_only",
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "normalized_source_records": 437,
+        "source_record_unit": "edition_specific_labelled_source_unit"
+      }
+    },
+    {
+      "id": "textgrid-satapatha-madhyandina-09",
+      "label": "Śatapatha-Brāhmaṇa, Mādhyaṃdina, 9 · TextGrid/GRETIL Sanskrit",
+      "url": "https://textgridrep.org/browse/49khj.0",
+      "source_version": "textgrid:49khj.0",
+      "source_edition_date": "2025-05-07",
+      "retrieval_kind": "versioned_institutional_tei",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://textgridrep.org/browse/49khj.0",
+          "local_path": "corpus/vendor/textgrid/satapatha/satapatha-09-49khj.0.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "The captured source-specific TEI explicitly declares CC BY-NC-SA 4.0. All credits and the legacy header are preserved."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-09-49khj.0.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49khj.0/data",
+          "bytes": 136149,
+          "sha256": "312ba462b1c36e14e2b30601669942ca81deed5e197ef732df0c7fc3c6170b91",
+          "role": "primary_source"
+        },
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-09-49khj.0-metadata.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49khj.0/metadata",
+          "bytes": 1709,
+          "sha256": "3942092b97f143c62fb04587262aea28f14b602020d9159aa52ab56cc002b3ee",
+          "role": "repository_metadata"
+        }
+      ],
+      "retrieved_at": "2026-12-13T19:40:04.172204+00:00",
+      "status": "imported",
+      "work_ids": [
+        "shatapatha-brahmana-madhyandina"
+      ],
+      "attribution": "H. S. Ananthanarayana and W. P. Lehman, data entry. GRETIL conversion and curation by Reinhold Grünendahl, Maximilian Mehner, José Calvo Tello and David Herting. Exact original credits are retained in each TEI header.",
+      "edition_status": "institutional_transcription_print_edition_unspecified",
+      "source_rights_statements": [
+        "Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License."
+      ],
+      "notes": [
+        "The exact selected digital book is captured. The underlying printed edition is not identified in this header and has not been collated.",
+        "The legacy header says bracketed numbering was added mechanically. Original word boundaries are sometimes unspaced.",
+        "The upstream header reports silent correction and IAST normalization. This is not a diplomatic manuscript transcription.",
+        "Source labels and malformed numbering remain unchanged. Book 12 is absent from this source series.",
+        "The source refsDecl retains an unrelated Bhairavastava template. Actual body labels and the title establish the source identity."
+      ],
+      "coverage": {
+        "state": "source_spans_verified",
+        "counts_as_acquired_primary": true,
+        "captured_book": 9,
+        "missing_series_books": [
+          12
+        ],
+        "source_capture": "complete_bytes_of_versioned_digital_book",
+        "completeness": "selected_book_source_extent_only",
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "normalized_source_records": 402,
+        "source_record_unit": "edition_specific_labelled_source_unit"
+      }
+    },
+    {
+      "id": "textgrid-satapatha-madhyandina-10",
+      "label": "Śatapatha-Brāhmaṇa, Mādhyaṃdina, 10 · TextGrid/GRETIL Sanskrit",
+      "url": "https://textgridrep.org/browse/49kmb.0",
+      "source_version": "textgrid:49kmb.0",
+      "source_edition_date": "2025-05-07",
+      "retrieval_kind": "versioned_institutional_tei",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://textgridrep.org/browse/49kmb.0",
+          "local_path": "corpus/vendor/textgrid/satapatha/satapatha-10-49kmb.0.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "The captured source-specific TEI explicitly declares CC BY-NC-SA 4.0. All credits and the legacy header are preserved."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-10-49kmb.0.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49kmb.0/data",
+          "bytes": 131025,
+          "sha256": "0628ed514453799472ff113110cd00fa4dc5255124afdf8e4d7fb421f2e44da0",
+          "role": "primary_source"
+        },
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-10-49kmb.0-metadata.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49kmb.0/metadata",
+          "bytes": 1710,
+          "sha256": "4e6294bfbf4a728207a568f80f6a33683165de9033bb5e2c26f06550bcfc2be7",
+          "role": "repository_metadata"
+        }
+      ],
+      "retrieved_at": "2026-12-13T19:40:04.175750+00:00",
+      "status": "imported",
+      "work_ids": [
+        "shatapatha-brahmana-madhyandina"
+      ],
+      "attribution": "H. S. Ananthanarayana and W. P. Lehman, data entry. GRETIL conversion and curation by Reinhold Grünendahl, Maximilian Mehner, José Calvo Tello and David Herting. Exact original credits are retained in each TEI header.",
+      "edition_status": "institutional_transcription_print_edition_unspecified",
+      "source_rights_statements": [
+        "Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License."
+      ],
+      "notes": [
+        "The exact selected digital book is captured. The underlying printed edition is not identified in this header and has not been collated.",
+        "The legacy header says bracketed numbering was added mechanically. Original word boundaries are sometimes unspaced.",
+        "The upstream header reports silent correction and IAST normalization. This is not a diplomatic manuscript transcription.",
+        "Source labels and malformed numbering remain unchanged. Book 12 is absent from this source series.",
+        "The source refsDecl retains an unrelated Bhairavastava template. Actual body labels and the title establish the source identity."
+      ],
+      "coverage": {
+        "state": "source_spans_verified",
+        "counts_as_acquired_primary": true,
+        "captured_book": 10,
+        "missing_series_books": [
+          12
+        ],
+        "source_capture": "complete_bytes_of_versioned_digital_book",
+        "completeness": "selected_book_source_extent_only",
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "normalized_source_records": 369,
+        "source_record_unit": "edition_specific_labelled_source_unit"
+      }
+    },
+    {
+      "id": "textgrid-satapatha-madhyandina-11",
+      "label": "Śatapatha-Brāhmaṇa, Mādhyaṃdina, 11 · TextGrid/GRETIL Sanskrit",
+      "url": "https://textgridrep.org/browse/49khn.0",
+      "source_version": "textgrid:49khn.0",
+      "source_edition_date": "2025-05-07",
+      "retrieval_kind": "versioned_institutional_tei",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://textgridrep.org/browse/49khn.0",
+          "local_path": "corpus/vendor/textgrid/satapatha/satapatha-11-49khn.0.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "The captured source-specific TEI explicitly declares CC BY-NC-SA 4.0. All credits and the legacy header are preserved."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-11-49khn.0.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49khn.0/data",
+          "bytes": 140367,
+          "sha256": "d3c8847da902999e1596964f02daa0899ac1c53fafb3a25d9c87a0af2015d979",
+          "role": "primary_source"
+        },
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-11-49khn.0-metadata.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49khn.0/metadata",
+          "bytes": 1710,
+          "sha256": "f0e13c930ae7c04cf54c2426e25b93ef5f0177cbae06076a7c09d88a05fface4",
+          "role": "repository_metadata"
+        }
+      ],
+      "retrieved_at": "2026-12-13T19:40:04.179333+00:00",
+      "status": "imported",
+      "work_ids": [
+        "shatapatha-brahmana-madhyandina"
+      ],
+      "attribution": "H. S. Ananthanarayana and W. P. Lehman, data entry. GRETIL conversion and curation by Reinhold Grünendahl, Maximilian Mehner, José Calvo Tello and David Herting. Exact original credits are retained in each TEI header.",
+      "edition_status": "institutional_transcription_print_edition_unspecified",
+      "source_rights_statements": [
+        "Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License."
+      ],
+      "notes": [
+        "The exact selected digital book is captured. The underlying printed edition is not identified in this header and has not been collated.",
+        "The legacy header says bracketed numbering was added mechanically. Original word boundaries are sometimes unspaced.",
+        "The upstream header reports silent correction and IAST normalization. This is not a diplomatic manuscript transcription.",
+        "Source labels and malformed numbering remain unchanged. Book 12 is absent from this source series.",
+        "The source refsDecl retains an unrelated Bhairavastava template. Actual body labels and the title establish the source identity."
+      ],
+      "coverage": {
+        "state": "source_spans_verified",
+        "counts_as_acquired_primary": true,
+        "captured_book": 11,
+        "missing_series_books": [
+          12
+        ],
+        "source_capture": "complete_bytes_of_versioned_digital_book",
+        "completeness": "selected_book_source_extent_only",
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "normalized_source_records": 437,
+        "source_record_unit": "edition_specific_labelled_source_unit"
+      }
+    },
+    {
+      "id": "textgrid-satapatha-madhyandina-13",
+      "label": "Śatapatha-Brāhmaṇa, Mādhyaṃdina, 13 · TextGrid/GRETIL Sanskrit",
+      "url": "https://textgridrep.org/browse/49khr.0",
+      "source_version": "textgrid:49khr.0",
+      "source_edition_date": "2025-05-07",
+      "retrieval_kind": "versioned_institutional_tei",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://textgridrep.org/browse/49khr.0",
+          "local_path": "corpus/vendor/textgrid/satapatha/satapatha-13-49khr.0.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "The captured source-specific TEI explicitly declares CC BY-NC-SA 4.0. All credits and the legacy header are preserved."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-13-49khr.0.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49khr.0/data",
+          "bytes": 136529,
+          "sha256": "f8f854ea6548e0c3dbe86821f1054cdd786306345c705c454dda836e5ad25e72",
+          "role": "primary_source"
+        },
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-13-49khr.0-metadata.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49khr.0/metadata",
+          "bytes": 1710,
+          "sha256": "148dbed2da23c5d436c2c86e3bff12c64b8e6b72909e284e85f40b86a1450c64",
+          "role": "repository_metadata"
+        }
+      ],
+      "retrieved_at": "2026-12-13T19:40:04.182658+00:00",
+      "status": "imported",
+      "work_ids": [
+        "shatapatha-brahmana-madhyandina"
+      ],
+      "attribution": "H. S. Ananthanarayana and W. P. Lehman, data entry. GRETIL conversion and curation by Reinhold Grünendahl, Maximilian Mehner, José Calvo Tello and David Herting. Exact original credits are retained in each TEI header.",
+      "edition_status": "institutional_transcription_print_edition_unspecified",
+      "source_rights_statements": [
+        "Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License."
+      ],
+      "notes": [
+        "The exact selected digital book is captured. The underlying printed edition is not identified in this header and has not been collated.",
+        "The legacy header says bracketed numbering was added mechanically. Original word boundaries are sometimes unspaced.",
+        "The upstream header reports silent correction and IAST normalization. This is not a diplomatic manuscript transcription.",
+        "Source labels and malformed numbering remain unchanged. Book 12 is absent from this source series.",
+        "The source refsDecl retains an unrelated Bhairavastava template. Actual body labels and the title establish the source identity."
+      ],
+      "coverage": {
+        "state": "source_spans_verified",
+        "counts_as_acquired_primary": true,
+        "captured_book": 13,
+        "missing_series_books": [
+          12
+        ],
+        "source_capture": "complete_bytes_of_versioned_digital_book",
+        "completeness": "selected_book_source_extent_only",
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "normalized_source_records": 430,
+        "source_record_unit": "edition_specific_labelled_source_unit"
+      }
+    },
+    {
+      "id": "textgrid-satapatha-madhyandina-14",
+      "label": "Śatapatha-Brāhmaṇa, Mādhyaṃdina, 14 · TextGrid/GRETIL Sanskrit",
+      "url": "https://textgridrep.org/browse/49kj5.0",
+      "source_version": "textgrid:49kj5.0",
+      "source_edition_date": "2025-05-07",
+      "retrieval_kind": "versioned_institutional_tei",
+      "license": "CC-BY-NC-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "derived_text_license": "CC-BY-NC-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://textgridrep.org/browse/49kj5.0",
+          "local_path": "corpus/vendor/textgrid/satapatha/satapatha-14-49kj5.0.xml",
+          "selector": "teiHeader/fileDesc/publicationStmt/availability/licence",
+          "statement": "The captured source-specific TEI explicitly declares CC BY-NC-SA 4.0. All credits and the legacy header are preserved."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-14-49kj5.0.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49kj5.0/data",
+          "bytes": 241519,
+          "sha256": "94614808641ba9c8a9096478fb60884529b3514e1587119f0c9ff370cee44a9c",
+          "role": "primary_source"
+        },
+        {
+          "path": "corpus/vendor/textgrid/satapatha/satapatha-14-49kj5.0-metadata.xml",
+          "url": "https://textgridlab.org/1.0/tgcrud-public/rest/textgrid%3A49kj5.0/metadata",
+          "bytes": 1710,
+          "sha256": "49e982836b4ab7d642ad4e1aed865202adb5af4465dba889b3249fdaab5c8db8",
+          "role": "repository_metadata"
+        }
+      ],
+      "retrieved_at": "2026-12-13T19:40:04.188184+00:00",
+      "status": "imported",
+      "work_ids": [
+        "shatapatha-brahmana-madhyandina"
+      ],
+      "attribution": "H. S. Ananthanarayana and W. P. Lehman, data entry. GRETIL conversion and curation by Reinhold Grünendahl, Maximilian Mehner, José Calvo Tello and David Herting. Exact original credits are retained in each TEI header.",
+      "edition_status": "institutional_transcription_print_edition_unspecified",
+      "source_rights_statements": [
+        "Distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License."
+      ],
+      "notes": [
+        "The exact selected digital book is captured. The underlying printed edition is not identified in this header and has not been collated.",
+        "The legacy header says bracketed numbering was added mechanically. Original word boundaries are sometimes unspaced.",
+        "The upstream header reports silent correction and IAST normalization. This is not a diplomatic manuscript transcription.",
+        "Source labels and malformed numbering remain unchanged. Book 12 is absent from this source series.",
+        "The source refsDecl retains an unrelated Bhairavastava template. Actual body labels and the title establish the source identity.",
+        "The upstream revision description records deletion of defective material. This capture preserves the current version, not that removed material or a pre-edit state."
+      ],
+      "coverage": {
+        "state": "source_spans_verified",
+        "counts_as_acquired_primary": true,
+        "captured_book": 14,
+        "missing_series_books": [
+          12
+        ],
+        "source_capture": "complete_bytes_of_versioned_digital_book",
+        "completeness": "selected_book_source_extent_only",
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "normalized_source_records": 831,
+        "source_record_unit": "edition_specific_labelled_source_unit"
+      }
+    },
+    {
+      "id": "ia-wilson-rigveda-1854-v2",
+      "label": "Wilson, Rigveda, second Aṣṭaka, RV 1.122–3.6 (1854), original-edition OCR",
+      "url": "https://archive.org/details/rigvedasanhitc02wils",
+      "license": "Public-domain historical edition in the United States (1854 publication)",
+      "license_url": "https://www.copyright.gov/circs/circ15a.pdf",
+      "derived_text_license": "Public-domain historical translation and mechanical OCR. No new exclusive text licence asserted.",
+      "rights_evidence": [
+        {
+          "url": "https://archive.org/details/rigvedasanhitc02wils/page/n5/mode/1up",
+          "local_path": "corpus/vendor/internet-archive/rigvedasanhitc02wils/scan-evidence/leaf0005.jpg",
+          "selector": "Printed title page, scan leaf 5",
+          "statement": "The original title names H. H. Wilson and the publisher Wm. H. Allen and Co., London, 1854. No modern edition material has been substituted."
+        },
+        {
+          "url": "https://archive.org/metadata/rigvedasanhitc02wils",
+          "local_path": "corpus/vendor/internet-archive/rigvedasanhitc02wils/metadata.json",
+          "selector": "metadata.possible-copyright-status, metadata.copyright-region, metadata.copyright-evidence",
+          "statement": "Archive metadata declares NOT_IN_COPYRIGHT, US and records an 1854 stated date. The actual captured title confirms 1854."
+        },
+        {
+          "url": "https://www.copyright.gov/circs/circ15a.pdf",
+          "statement": "U.S. Copyright Office duration guidance. This 1854 historical edition is past the U.S. copyright term. This is a jurisdiction-scoped assessment."
+        }
+      ],
+      "local_files": [
+        {
+          "url": "https://archive.org/metadata/rigvedasanhitc02wils",
+          "path": "corpus/vendor/internet-archive/rigvedasanhitc02wils/metadata.json",
+          "bytes": 75763,
+          "sha256": "35347bee904ffb5eb5126cdbb83d6c88efd513e03f77f0b0c1db648487e1076c"
+        },
+        {
+          "url": "https://archive.org/download/rigvedasanhitc02wils/rigvedasanhitc02wils_djvu.txt",
+          "path": "corpus/vendor/internet-archive/rigvedasanhitc02wils/rigvedasanhitc02wils_djvu.txt",
+          "bytes": 675953,
+          "sha256": "8fe77c20b27f03fa4ca09a14ab3516d83ddc65bbba27b58a03b9a23b53b9fb1a",
+          "upstream_sha1": "a437a9eab86674e98b47c087e1fb8c2bed39bec8",
+          "upstream_md5": "1845958271a17f8523cc7c02c53b581f"
+        },
+        {
+          "url": "https://archive.org/download/rigvedasanhitc02wils/rigvedasanhitc02wils_djvu.xml",
+          "path": "corpus/vendor/internet-archive/rigvedasanhitc02wils/rigvedasanhitc02wils_djvu.xml",
+          "bytes": 7844516,
+          "sha256": "2f5129efb6fd43d4431278b528cd4d52f481f7e2d8f0e471f18218e9ab4665c1",
+          "upstream_sha1": "27a332e2cb46029df2b54eb82c8fb042682b445f",
+          "upstream_md5": "c57426a5d3406f7c3b2603976dac4651"
+        },
+        {
+          "url": "https://archive.org/download/rigvedasanhitc02wils/rigvedasanhitc02wils_meta.xml",
+          "path": "corpus/vendor/internet-archive/rigvedasanhitc02wils/rigvedasanhitc02wils_meta.xml",
+          "bytes": 3051,
+          "sha256": "635a4168d330a9208cfb38e93870b4376463bb844dd2c2c1ca100b4ea38c3e8a",
+          "upstream_sha1": "b2c1afd4102efba9748df7029929d6449f8c49a3",
+          "upstream_md5": "dc63fc94cfb5f94fa1a4367ecc354035"
+        },
+        {
+          "url": "https://archive.org/download/rigvedasanhitc02wils/rigvedasanhitc02wils_page_numbers.json",
+          "path": "corpus/vendor/internet-archive/rigvedasanhitc02wils/rigvedasanhitc02wils_page_numbers.json",
+          "bytes": 65412,
+          "sha256": "69526e27548a3a9de931cc9e59864362cd225bc789cd5d056cd261d0362f8567",
+          "upstream_sha1": "0ec7a49fa15359aa2cbd1bde68817764b2af9279",
+          "upstream_md5": "d057c04d90ba84efd4b3295337de8115"
+        },
+        {
+          "url": "https://archive.org/download/rigvedasanhitc02wils/rigvedasanhitc02wils_scandata.xml",
+          "path": "corpus/vendor/internet-archive/rigvedasanhitc02wils/rigvedasanhitc02wils_scandata.xml",
+          "bytes": 202812,
+          "sha256": "572a2e5975cd2c86f21195f544bb90c3492088bda2936b7b567e0b7a8254730b",
+          "upstream_sha1": "ca15652de3298a064fca6726a13b70d1b569ff51",
+          "upstream_md5": "8b6426f20c1d283f936d93752df32307"
+        },
+        {
+          "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=/17/items/rigvedasanhitc02wils/rigvedasanhitc02wils_jp2.zip&file=rigvedasanhitc02wils_jp2/rigvedasanhitc02wils_0005.jp2&id=rigvedasanhitc02wils&scale=3&rotate=0",
+          "path": "corpus/vendor/internet-archive/rigvedasanhitc02wils/scan-evidence/leaf0005.jpg",
+          "bytes": 133257,
+          "sha256": "fb3da4b4f2683f4e026aee315214733091fab6dbb9c37fdaa921b3342d1ab6c0",
+          "source_leaf": 5
+        },
+        {
+          "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=/17/items/rigvedasanhitc02wils/rigvedasanhitc02wils_jp2.zip&file=rigvedasanhitc02wils_jp2/rigvedasanhitc02wils_0055.jp2&id=rigvedasanhitc02wils&scale=3&rotate=0",
+          "path": "corpus/vendor/internet-archive/rigvedasanhitc02wils/scan-evidence/leaf0055.jpg",
+          "bytes": 205356,
+          "sha256": "4887767045f81a9f447c101de44d354aa597b2cffc9f85e961188c24297ee445",
+          "source_leaf": 55
+        },
+        {
+          "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=/17/items/rigvedasanhitc02wils/rigvedasanhitc02wils_jp2.zip&file=rigvedasanhitc02wils_jp2/rigvedasanhitc02wils_0056.jp2&id=rigvedasanhitc02wils&scale=3&rotate=0",
+          "path": "corpus/vendor/internet-archive/rigvedasanhitc02wils/scan-evidence/leaf0056.jpg",
+          "bytes": 206809,
+          "sha256": "912e10d9e2abee3274b5a944a4cbda0376fac3eb93482d9d89609ca50698ac9d",
+          "source_leaf": 56
+        },
+        {
+          "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=/17/items/rigvedasanhitc02wils/rigvedasanhitc02wils_jp2.zip&file=rigvedasanhitc02wils_jp2/rigvedasanhitc02wils_0057.jp2&id=rigvedasanhitc02wils&scale=3&rotate=0",
+          "path": "corpus/vendor/internet-archive/rigvedasanhitc02wils/scan-evidence/leaf0057.jpg",
+          "bytes": 205787,
+          "sha256": "54f2cac1009951ee4cc6cc9ba85442bb8005630dc8ad8dd32762187baf640240",
+          "source_leaf": 57
+        },
+        {
+          "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=/17/items/rigvedasanhitc02wils/rigvedasanhitc02wils_jp2.zip&file=rigvedasanhitc02wils_jp2/rigvedasanhitc02wils_0213.jp2&id=rigvedasanhitc02wils&scale=3&rotate=0",
+          "path": "corpus/vendor/internet-archive/rigvedasanhitc02wils/scan-evidence/leaf0213.jpg",
+          "bytes": 156687,
+          "sha256": "fffef640df1716d36ff3c3540e80b974937d83b8a7af86233cae3f4310014935",
+          "source_leaf": 213
+        },
+        {
+          "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=/17/items/rigvedasanhitc02wils/rigvedasanhitc02wils_jp2.zip&file=rigvedasanhitc02wils_jp2/rigvedasanhitc02wils_0374.jp2&id=rigvedasanhitc02wils&scale=3&rotate=0",
+          "path": "corpus/vendor/internet-archive/rigvedasanhitc02wils/scan-evidence/leaf0374.jpg",
+          "bytes": 174242,
+          "sha256": "c5bd0edb940eca540e0890684aa7def3bf31ebf846df3decf51037652989342f",
+          "source_leaf": 374
+        },
+        {
+          "url": "https://ia903202.us.archive.org/BookReader/BookReaderImages.php?zip=/17/items/rigvedasanhitc02wils/rigvedasanhitc02wils_jp2.zip&file=rigvedasanhitc02wils_jp2/rigvedasanhitc02wils_0212.jp2&id=rigvedasanhitc02wils&scale=3&rotate=0",
+          "path": "corpus/vendor/internet-archive/rigvedasanhitc02wils/scan-evidence/leaf0212.jpg",
+          "bytes": 198331,
+          "sha256": "6dea7844fe780b701741ca4ab632180ad0d2eb046ebcef12cf2753e6675acae8",
+          "source_leaf": 212
+        }
+      ],
+      "status": "imported",
+      "text_type": "translation",
+      "language": "en",
+      "translator": "H. H. Wilson",
+      "publication_year": 1854,
+      "retrieved_at": "2026-12-14",
+      "work_ids": [
+        "rigveda-samhita-sakala"
+      ],
+      "attribution": "H. H. Wilson, Rig-Veda Sanhitá: A Collection of Ancient Hindu Hymns, Constituting the Second Ashtaka, or Book, of the Rig-Veda. London: Wm. H. Allen and Co., 1854. Princeton Theological Seminary Library copy, digitized by Internet Archive, item rigvedasanhitc02wils.",
+      "coverage": {
+        "state": "selected_ocr_files_captured_translation_body_ranges_checked",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 1,
+        "translation_ocr_pages": 336,
+        "source_ocr_pages": 384,
+        "body_ocr_objects": 336,
+        "empty_body_objects": 0,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "completeness": "second_ashtaka_extent_checked_not_whole_rigveda",
+        "material_omissions": []
+      },
+      "notes": [
+        "Uncorrected historical OCR. Page words, footnotes, spelling and Sanskrit transliteration remain as acquired.",
+        "This page preserves Wilson’s translation and commentary together. Neither is the Sanskrit primary wording.",
+        "The volume covers the second Aṣṭaka, corresponding to RV 1.122–3.6. This is not a complete Rigveda translation.",
+        "Main text has 336 nonempty OCR pages. Extent and metadata agreement do not certify every scan word or every Sanskrit-English equivalence.",
+        "Wilson interprets the text through Sāyaṇa. His explanatory additions and inherited readings remain his translation choices, not project conclusions.",
+        "The captured title image at leaf 5 reads H. H. Wilson, second Ashtaka, Wm. H. Allen and Co., London, 1854. Series-level Archive metadata gives 1854–1888 and Trübner, which is not the publisher/date of this volume.",
+        "OBJECT 34 starts printed page 1 at hymn CXXII (RV 1.122). OBJECT 369 ends printed page 336 at RV 3.6.11 with END OF THE SECOND ASHTAKA. The following objects are indexes and library matter.",
+        "All 335 supplied numeric scan page labels for the translation-body objects match the declared 1–336 sequence. Printed page 1 is inferred from its opening position and the following labelled page 2.",
+        "The scan metadata lists 394 leaves, of which ten are excluded from access derivatives: six marked Delete (0, 42, 43, 52, 53, 389) and four colour/white calibration cards (390–393). The remaining 384 leaves exactly match the OCR OBJECT usemaps. Interior omitted leaves 42, 43, 52 and 53 do not imply four missing printed pages. No text was fabricated for excluded leaves.",
+        "Printed pages 17–19 and 174–175 were visually compared with captured page images. RV 1.126.6–7 is English on page 18, and all six verses of RV 1.179 are English on pages 174–175. Eight selected scan transcriptions are kept in a separate evidence ledger, without changing the raw OCR or completed-study counts.",
+        "All 384 OCR OBJECTs are accounted for. The 34 front-matter objects include title, introduction and errata. The 14 trailing objects include hymn/name indexes and library matter."
+      ],
+      "reader_priority": 30
+    },
+    {
+      "id": "ia-benfey-samaveda-ranayaniya-1848",
+      "label": "Theodor Benfey, Die Hymnen des Sāma-Veda (1848), Rāṇāyanīya Sanskrit scan and uncorrected OCR",
+      "url": "https://archive.org/details/diehymnendessma00benfgoog",
+      "license": "Public-domain historical edition in the United States (1848 publication)",
+      "license_url": "https://www.copyright.gov/circs/circ15a.pdf",
+      "derived_text_license": "Public-domain historical edition and mechanical OCR. No new exclusive text license is asserted.",
+      "rights_evidence": [
+        {
+          "url": "https://archive.org/details/diehymnendessma00benfgoog",
+          "local_path": "corpus/vendor/internet-archive/diehymnendessma00benfgoog/source.pdf",
+          "selector": "PDF page index 7",
+          "statement": "The actual printed publication date 1848 and historical bibliographic identity were visually inspected. No modern rewritten edition is included."
+        },
+        {
+          "url": "https://www.copyright.gov/circs/circ15a.pdf",
+          "statement": "U.S. Copyright Office duration guidance. This published historical edition is past the U.S. copyright term. The assessment is jurisdiction-scoped and does not assert a worldwide license."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/diehymnendessma00benfgoog/metadata.json",
+          "role": "exact_archive_metadata",
+          "bytes": 127960,
+          "sha256": "42e42cf7154307f43bd9d1a1cda62469d759984e9e1a41a2b70f6e4502ad8c9a",
+          "url": "https://archive.org/metadata/diehymnendessma00benfgoog"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/diehymnendessma00benfgoog/source.pdf",
+          "role": "exact_scan_pdf",
+          "bytes": 24736069,
+          "sha256": "a066a3b4832704c988955f4ee0643a6ed1e3d14ebeb103dc6a860db01dde4101",
+          "url": "https://archive.org/download/diehymnendessma00benfgoog/diehymnendessma00benfgoog.pdf",
+          "upstream_filename": "diehymnendessma00benfgoog.pdf",
+          "upstream_md5": "c524ba7a5abb5629695debcae1027194",
+          "upstream_sha1": "a02240eba5c945123c9d72c324a9ef573e87b7ff"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/diehymnendessma00benfgoog/source_djvu.xml",
+          "role": "exact_djvu_ocr_xml",
+          "bytes": 34614337,
+          "sha256": "0ea43e54026090cc0262ab9fc8e1bbc3ce5a868d30db6d388d528cfb09f1950e",
+          "url": "https://archive.org/download/diehymnendessma00benfgoog/diehymnendessma00benfgoog_djvu.xml",
+          "upstream_filename": "diehymnendessma00benfgoog_djvu.xml",
+          "upstream_md5": "24d9e9570f7c3faf0d4222b06f425d1c",
+          "upstream_sha1": "16302038f3bc80d77d17966fc2d776155f562c46"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/diehymnendessma00benfgoog/source_page_numbers.json",
+          "role": "exact_archive_page_number_predictions",
+          "bytes": 120056,
+          "sha256": "18135ab2972407e3c439f997644ae14e18d322cdafb39ac3b1f011e85a8a4278",
+          "url": "https://archive.org/download/diehymnendessma00benfgoog/diehymnendessma00benfgoog_page_numbers.json",
+          "upstream_filename": "diehymnendessma00benfgoog_page_numbers.json",
+          "upstream_md5": "ffd67d095f907000d3a57298eebb8c0a",
+          "upstream_sha1": "8670eaad8c9983a9533cd4ce6c5d5a83026adaca"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/diehymnendessma00benfgoog/source_scandata.xml",
+          "role": "exact_scan_layout_metadata",
+          "bytes": 201582,
+          "sha256": "c1ab22ff1295b9aeb935fba1cf5feb61ba624f45cc5d3946bd90fc8c7b311e70",
+          "url": "https://archive.org/download/diehymnendessma00benfgoog/diehymnendessma00benfgoog_scandata.xml",
+          "upstream_filename": "diehymnendessma00benfgoog_scandata.xml",
+          "upstream_md5": "bdde226ec0695b029439008b04b1c8cb",
+          "upstream_sha1": "ed653882920833ceaf8b0dc3c367330819ba4199"
+        }
+      ],
+      "status": "imported",
+      "text_type": "primary_sanskrit_scan",
+      "language": "sa",
+      "publication_year": 1848,
+      "retrieved_at": "2026-12-14",
+      "work_ids": [
+        "samaveda-samhita-ranayaniya"
+      ],
+      "attribution": "Theodor Benfey, Die Hymnen des Sâma-Veda, herausgegeben, übersetzt und mit Glossar versehen. Leipzig: F. A. Brockhaus, 1848. Harvard University copy digitized by Google, hosted by Internet Archive, item diehymnendessma00benfgoog. Original scan marks and notices are retained.",
+      "coverage": {
+        "state": "historical_scan_and_ocr_files_captured_inspected_body_selected",
+        "counts_as_acquired_primary": true,
+        "normalized_source_records": 0,
+        "source_ocr_pages": 665,
+        "body_ocr_objects": 164,
+        "separate_source_views": 164,
+        "source_capture": "exact_scan_pdf_djvu_xml_scandata_page_predictions_and_archive_metadata",
+        "completeness": "selected_sanskrit_body_captured_with_known_duplicate_scan_pages_full_collation_pending",
+        "source_record_unit": "whole_source_view_not_canonical_passage",
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "material_omissions_or_anomalies": [
+          {
+            "kind": "duplicate_scan_page",
+            "objects": [
+              124,
+              126
+            ],
+            "printed_page": 54,
+            "description": "Printed Sanskrit page 54 appears twice at scan OBJECTs 124 and 126. Both are retained. They are two scan objects, not two distinct primary passages."
+          },
+          {
+            "kind": "duplicate_scan_page",
+            "objects": [
+              125,
+              127
+            ],
+            "printed_page": 55,
+            "description": "Printed Sanskrit page 55 appears twice at scan OBJECTs 125 and 127. Both are retained. They are two scan objects, not two distinct primary passages."
+          }
+        ],
+        "empty_body_object_indices": [],
+        "nonempty_body_ocr_objects": 164
+      },
+      "edition_status": "historical_accented_sanskrit_edition_scan_ocr_unverified_known_duplicates",
+      "bibliographic_evidence": [
+        {
+          "url": "https://archive.org/details/diehymnendessma00benfgoog/page/n7/mode/1up",
+          "selector": "PDF page index 7",
+          "statement": "Printed bibliographic title and 1848 date visually inspected."
+        },
+        {
+          "url": "https://archive.org/details/hymnsofsmaveda00grifiala/page/n7/mode/1up",
+          "local_path": "corpus/vendor/internet-archive/hymnsofsmaveda00grifiala/hymnsofsmaveda00grifiala_djvu.xml",
+          "selector": "DjVu OBJECT 7, printed preface iv",
+          "statement": "Griffith explicitly associates Benfey’s 1848 edition with the Rāṇāyanīya text and states that he follows Benfey."
+        }
+      ],
+      "notes": [
+        "The selected Sanskrit body is OBJECTs 71–234 inclusive. These 164 scan objects include two identified repeated pages. They do not represent 164 disjoint canonical units.",
+        "Rāṇāyanīya identification is supported by Griffith’s 1907 preface, printed page iv, OBJECT 7, which places Benfey’s 1848 text in the same Rāṇāyanīya line as Stevenson. This does not replace a modern recension-level collation.",
+        "The full 665-page volume is preserved. German translation, introduction, glossary and apparatus outside the selected Sanskrit range do not count as English translation.",
+        "The selected edition body is the Purvārcika and Uttarārcika verse text. Its acquisition does not establish possession of all Rāṇāyanīya songbooks or the complete oral performance tradition."
+      ],
+      "reader_priority": 30
+    },
+    {
+      "id": "ia-kanva-samhita-agadi-1915",
+      "label": "Śukla Yajurveda Kāṇva Saṃhitā, Subrahmaṇya Śāstrī and collaborators, Agadi 1915, incomplete scan and uncorrected OCR",
+      "url": "https://archive.org/details/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-",
+      "license": "Public-domain historical edition in the United States (1915 publication); archive uploader additionally marks the item CC0 1.0",
+      "license_url": "https://www.copyright.gov/circs/circ15a.pdf",
+      "derived_text_license": "Public-domain historical edition and mechanical OCR. No new exclusive text license is asserted.",
+      "rights_evidence": [
+        {
+          "url": "https://archive.org/details/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-",
+          "local_path": "corpus/vendor/internet-archive/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-/source_text.pdf",
+          "selector": "PDF page index 385",
+          "statement": "The actual printed publication date 1915 and historical bibliographic identity were visually inspected. No modern rewritten edition is included."
+        },
+        {
+          "url": "https://www.copyright.gov/circs/circ15a.pdf",
+          "statement": "U.S. Copyright Office duration guidance. This published historical edition is past the U.S. copyright term. The assessment is jurisdiction-scoped and does not assert a worldwide license."
+        },
+        {
+          "url": "https://archive.org/metadata/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-",
+          "local_path": "corpus/vendor/internet-archive/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-/metadata.json",
+          "selector": "metadata.licenseurl",
+          "statement": "Archive metadata explicitly specifies https://creativecommons.org/publicdomain/zero/1.0/. The historical-edition assessment does not depend solely on the uploader license."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-/metadata.json",
+          "role": "exact_archive_metadata",
+          "bytes": 10901,
+          "sha256": "779ded048818f93d6fd6aee527a8cbae406bce3bc6182361667188e2528d39eb",
+          "url": "https://archive.org/metadata/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-/source_djvu.xml",
+          "role": "exact_djvu_ocr_xml",
+          "bytes": 3860692,
+          "sha256": "fcdb2c65dd3405ea25dc9bb6e25a5afe94c4cd090efe2a2e0109935852cc1dd4",
+          "url": "https://archive.org/download/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-/Shukla%20Yajurveda%20Kanva%20Samhita%20Edited%20By%20Subrahmanya%20Shastri%20Sanskrit%20Veda%20Pothi%20Illustrated%20Anandavan%20Agadi%201915%20-%20Shri%20Sheshachal%20Mudranalaya_djvu.xml",
+          "upstream_filename": "Shukla Yajurveda Kanva Samhita Edited By Subrahmanya Shastri Sanskrit Veda Pothi Illustrated Anandavan Agadi 1915 - Shri Sheshachal Mudranalaya_djvu.xml",
+          "upstream_md5": "54816aa735f23c2cc7f4dde789cf00c9",
+          "upstream_sha1": "f7a5671671adbbb24e3a5682f07d2463148429f5"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-/source_page_numbers.json",
+          "role": "exact_archive_page_number_predictions",
+          "bytes": 66577,
+          "sha256": "8083815ccd42702adba9cde1ced9201c61dc6f451648a25d6bdf12cacf5029ff",
+          "url": "https://archive.org/download/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-/Shukla%20Yajurveda%20Kanva%20Samhita%20Edited%20By%20Subrahmanya%20Shastri%20Sanskrit%20Veda%20Pothi%20Illustrated%20Anandavan%20Agadi%201915%20-%20Shri%20Sheshachal%20Mudranalaya_page_numbers.json",
+          "upstream_filename": "Shukla Yajurveda Kanva Samhita Edited By Subrahmanya Shastri Sanskrit Veda Pothi Illustrated Anandavan Agadi 1915 - Shri Sheshachal Mudranalaya_page_numbers.json",
+          "upstream_md5": "b3283d367d3eaa46312551873ab02475",
+          "upstream_sha1": "3039934287700c0caccebaf9c65049286f03feae"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-/source_scandata.xml",
+          "role": "exact_scan_layout_metadata",
+          "bytes": 125735,
+          "sha256": "b4ec341a672f48c0e922445e5cdb95c59784ebdc959bbdde295e297a5f96b6a8",
+          "url": "https://archive.org/download/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-/Shukla%20Yajurveda%20Kanva%20Samhita%20Edited%20By%20Subrahmanya%20Shastri%20Sanskrit%20Veda%20Pothi%20Illustrated%20Anandavan%20Agadi%201915%20-%20Shri%20Sheshachal%20Mudranalaya_scandata.xml",
+          "upstream_filename": "Shukla Yajurveda Kanva Samhita Edited By Subrahmanya Shastri Sanskrit Veda Pothi Illustrated Anandavan Agadi 1915 - Shri Sheshachal Mudranalaya_scandata.xml",
+          "upstream_md5": "08a2b0b20c9d35ecad58c0318ea8e006",
+          "upstream_sha1": "fe2cd0e90c8ba786458bdc2792fb1ec8be99956c"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-/source_text.pdf",
+          "role": "exact_scan_pdf",
+          "bytes": 17550634,
+          "sha256": "b898fb1d731a8ba75c24c48c5293419597997971505962edf04c0915746bf223",
+          "url": "https://archive.org/download/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-/Shukla%20Yajurveda%20Kanva%20Samhita%20Edited%20By%20Subrahmanya%20Shastri%20Sanskrit%20Veda%20Pothi%20Illustrated%20Anandavan%20Agadi%201915%20-%20Shri%20Sheshachal%20Mudranalaya_text.pdf",
+          "upstream_filename": "Shukla Yajurveda Kanva Samhita Edited By Subrahmanya Shastri Sanskrit Veda Pothi Illustrated Anandavan Agadi 1915 - Shri Sheshachal Mudranalaya_text.pdf",
+          "upstream_md5": "1e90cb1af289c1ff81a97c42d3bf07f6",
+          "upstream_sha1": "0849d571333092bf791317b07d7ff2870ad008a2"
+        }
+      ],
+      "status": "imported",
+      "text_type": "primary_sanskrit_scan",
+      "language": "sa",
+      "publication_year": 1915,
+      "retrieved_at": "2026-12-14",
+      "work_ids": [
+        "vajasaneyi-samhita-kanva"
+      ],
+      "attribution": "Śukla Yajurveda Kāṇva Saṃhitā, corrected by Subrahmaṇya Śāstrī and named collaborators. Anandavan, Agadi: Śrī Śeṣācala Mudraṇālaya, 1915. Scan supplied through the eGangotri/Kirtikant Sharma collection and hosted by Internet Archive. Editorial and publisher attribution is retained from the scanned colophon.",
+      "coverage": {
+        "state": "historical_scan_and_ocr_files_captured_inspected_body_selected",
+        "counts_as_acquired_primary": true,
+        "normalized_source_records": 0,
+        "source_ocr_pages": 391,
+        "body_ocr_objects": 373,
+        "separate_source_views": 369,
+        "source_capture": "exact_scan_pdf_djvu_xml_scandata_page_predictions_and_archive_metadata",
+        "completeness": "incomplete_scan_known_textual_jump_between_chapters_39_and_40",
+        "source_record_unit": "whole_source_view_not_canonical_passage",
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "material_omissions_or_anomalies": [
+          {
+            "kind": "scan_textual_gap",
+            "objects": [
+              383,
+              384
+            ],
+            "description": "The scan jumps from the opening of chapter 39, through its first three numbered sections at OBJECT 383, to the tail of chapter 40 verse 14 at OBJECT 384. The intervening primary wording is absent in this scan sequence. The exact number of lost leaves has not been established.",
+            "affected_extent": "Remainder of chapter 39 after its opening three numbered sections, chapter 40 verses 1–13, and the beginning of verse 14.",
+            "coverage_consequence": "This witness supplies substantial Kāṇva source presence but does not close complete-text acquisition."
+          }
+        ],
+        "empty_body_object_indices": [
+          98,
+          220,
+          222,
+          223
+        ],
+        "nonempty_body_ocr_objects": 369,
+        "visually_checked_blank_body_objects": [
+          98,
+          220,
+          222,
+          223
+        ]
+      },
+      "edition_status": "historical_sanskrit_edition_incomplete_scan_ocr_unverified",
+      "bibliographic_evidence": [
+        {
+          "url": "https://archive.org/details/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-/page/n384/mode/1up",
+          "selector": "PDF page index 384",
+          "statement": "Terminal text explicitly identifies Śukla Yajurveda Kāṇva Saṃhitā and chapter 40."
+        },
+        {
+          "url": "https://archive.org/details/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-/page/n385/mode/1up",
+          "selector": "PDF page index 385",
+          "statement": "Printed publisher colophon supplies collaborators, press and 1915 publication date."
+        }
+      ],
+      "notes": [
+        "Selected Sanskrit body: OBJECTs 12–384 inclusive, 373 scan objects. Exact original OCR and PDF are preserved, including defective sequencing.",
+        "The preserved PDF is the Internet Archive _text.pdf derivative, downloaded without alteration. The larger original PDF was not acquired. Its role and exact upstream filename are recorded.",
+        "The title and ending identify Kāṇva. Presence of a terminal colophon does not establish that all intermediate pages survive.",
+        "The uploader’s CC0 marker supplements the jurisdiction-scoped historical-edition assessment. It is not used to claim ownership of the ancient text or global clearance of unrelated modern editions.",
+        "Four selected body scan objects, 98, 220, 222 and 223, have no OCR WORDs. Their images were inspected and are blank. They remain in the preserved PDF and the complete object audit but create no reader rows. The body produces 369 nonempty OCR-page views."
+      ],
+      "reader_priority": 30
+    },
+    {
+      "id": "ia-caland-jaiminiya-abbreviated-1907",
+      "label": "Willem Caland, Die Jaiminīya-Saṃhitā (1907), abbreviated edition and concordance, reference only",
+      "url": "https://archive.org/details/diejaiminyasahit00calauoft",
+      "license": "Public-domain historical edition in the United States (1907 publication)",
+      "license_url": "https://www.copyright.gov/circs/circ15a.pdf",
+      "derived_text_license": "Public-domain historical edition and mechanical OCR. No new exclusive text license is asserted.",
+      "rights_evidence": [
+        {
+          "url": "https://archive.org/details/diejaiminyasahit00calauoft",
+          "local_path": "corpus/vendor/internet-archive/diejaiminyasahit00calauoft/source.pdf",
+          "selector": "PDF page index 6",
+          "statement": "The actual printed publication date 1907 and historical bibliographic identity were visually inspected. No modern rewritten edition is included."
+        },
+        {
+          "url": "https://www.copyright.gov/circs/circ15a.pdf",
+          "statement": "U.S. Copyright Office duration guidance. This published historical edition is past the U.S. copyright term. The assessment is jurisdiction-scoped and does not assert a worldwide license."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/diejaiminyasahit00calauoft/metadata.json",
+          "role": "exact_archive_metadata",
+          "bytes": 32817,
+          "sha256": "79699a3018e0b7153f2d70280540bbb6bc92bfc1f5ea2f6a881e38e5448a685c",
+          "url": "https://archive.org/metadata/diejaiminyasahit00calauoft"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/diejaiminyasahit00calauoft/source.pdf",
+          "role": "exact_scan_pdf",
+          "bytes": 6643752,
+          "sha256": "0d4348c515a732799a4ab0f9fec9598ee7fbdac689bb32857a466c1297b16ba2",
+          "url": "https://archive.org/download/diejaiminyasahit00calauoft/diejaiminyasahit00calauoft.pdf",
+          "upstream_filename": "diejaiminyasahit00calauoft.pdf",
+          "upstream_md5": "c30d83d9fef8c54aa414d354a1bc6954",
+          "upstream_sha1": "6917122c7fc77eea178251dc410ec8abd6538f65"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/diejaiminyasahit00calauoft/source_djvu.xml",
+          "role": "exact_djvu_ocr_xml",
+          "bytes": 3214144,
+          "sha256": "279f06318e320fbb72ea464f973a013dac85d6345f4acb298725d2337919266e",
+          "url": "https://archive.org/download/diejaiminyasahit00calauoft/diejaiminyasahit00calauoft_djvu.xml",
+          "upstream_filename": "diejaiminyasahit00calauoft_djvu.xml",
+          "upstream_md5": "e50d7130ef95caf4cd09753979a2ebf8",
+          "upstream_sha1": "ca1581757e800d795546fe50dd907b58be72bcd5"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/diejaiminyasahit00calauoft/source_page_numbers.json",
+          "role": "exact_archive_page_number_predictions",
+          "bytes": 23711,
+          "sha256": "6e2419cd9355516e999c296850369d906cfb40dace3d25f66560e2a93a7bdf0b",
+          "url": "https://archive.org/download/diejaiminyasahit00calauoft/diejaiminyasahit00calauoft_page_numbers.json",
+          "upstream_filename": "diejaiminyasahit00calauoft_page_numbers.json",
+          "upstream_md5": "bb137fb55192b9e82a90539626880a53",
+          "upstream_sha1": "203fc97c99e32179611cd15e8141e97db3c086b8"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/diejaiminyasahit00calauoft/source_scandata.xml",
+          "role": "exact_scan_layout_metadata",
+          "bytes": 75758,
+          "sha256": "fc752ecc8f28039912b585322c9cdc3d814c6b18b1cc79bae510b13c40861134",
+          "url": "https://archive.org/download/diejaiminyasahit00calauoft/diejaiminyasahit00calauoft_scandata.xml",
+          "upstream_filename": "diejaiminyasahit00calauoft_scandata.xml",
+          "upstream_md5": "d4781af0ec5f72df7dd5940d85efa009",
+          "upstream_sha1": "6ce665dfe0e7f7d28e5b64169d496816ed4dd1a0"
+        }
+      ],
+      "status": "acquired_reference_only",
+      "text_type": "abbreviated_edition_reference",
+      "language": "sa",
+      "publication_year": 1907,
+      "retrieved_at": "2026-12-14",
+      "work_ids": [
+        "samaveda-samhita-jaiminiya"
+      ],
+      "attribution": "Willem Caland, Die Jaiminīya-Saṃhitā, mit einer Einleitung über die Sāmavedaliteratur. Breslau: M. & H. Marcus, 1907. University of Toronto copy digitized and hosted by Internet Archive, item diejaiminyasahit00calauoft.",
+      "coverage": {
+        "state": "reference_only_abbreviated_edition_captured",
+        "counts_as_acquired_primary": false,
+        "normalized_source_records": 0,
+        "source_ocr_pages": 140,
+        "body_ocr_objects": 0,
+        "separate_source_views": 0,
+        "source_capture": "exact_scan_pdf_djvu_xml_scandata_page_predictions_and_archive_metadata",
+        "completeness": "complete_selected_scan_files_of_an_abbreviated_edition_not_a_full_samhita_text",
+        "source_record_unit": "reference_scan_not_full_primary_text",
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "material_omissions_or_anomalies": [
+          {
+            "kind": "edition_abbreviation",
+            "objects": [
+              43,
+              44
+            ],
+            "description": "Caland explains on printed page 36 that most verses are represented by their opening and closing words with Kauthuma numbers between them. Selected new or divergent verses are printed in full. This is not a complete continuous Jaiminīya Saṃhitā text.",
+            "coverage_consequence": "Retain as a reference witness. Do not mark the full Jaiminīya Saṃhitā acquired or generate normalized primary passages from its concordance."
+          },
+          {
+            "kind": "ocr_language_failure",
+            "objects": [],
+            "description": "Many Roman-script and German lines were incorrectly recognized as Devanagari by the archived OCR. Raw OCR is retained for provenance, not promoted as usable full Sanskrit text."
+          }
+        ],
+        "empty_body_object_indices": [],
+        "nonempty_body_ocr_objects": 0
+      },
+      "edition_status": "abbreviated_historical_edition_with_selected_full_verses_not_full_continuous_text",
+      "bibliographic_evidence": [
+        {
+          "url": "https://archive.org/details/diejaiminyasahit00calauoft/page/n7/mode/1up",
+          "selector": "PDF page index 6",
+          "statement": "Printed title and publication date inspected."
+        },
+        {
+          "url": "https://archive.org/details/diejaiminyasahit00calauoft/page/n44/mode/1up",
+          "selector": "PDF page index 43, printed page 36",
+          "statement": "Caland states the abbreviation and selective full-printing method."
+        }
+      ],
+      "notes": [
+        "Caland explains on printed page 36 that most verses are represented by their opening and closing words with Kauthuma numbers between them. Selected new or divergent verses are printed in full. This is not a complete continuous Jaiminīya Saṃhitā text.",
+        "Many Roman-script and German lines were incorrectly recognized as Devanagari by the archived OCR. Raw OCR is retained for provenance, not promoted as usable full Sanskrit text.",
+        "The complete acquired source files remain available as reference material. No normalized primary text or reader source view is generated from this abbreviated edition."
+      ],
+      "reader_priority": 30
+    },
+    {
+      "id": "ia-sastri-deepika-1911-1912",
+      "label": "The Light of Truth or Siddhanta Dipika and Agamic Review, volume XII (July 1911–June 1912) · R. A. Sastry",
+      "url": "https://archive.org/details/SiddhantaDeepikaVolume12",
+      "license": "Public-domain historical publication (United States, publication-term assessment)",
+      "license_url": "https://www.copyright.gov/circs/circ15a.pdf",
+      "derived_text_license": "Public-domain historical translation and mechanical OCR, no new exclusive text licence asserted",
+      "rights_evidence": [
+        {
+          "url": "https://archive.org/details/SiddhantaDeepikaVolume12",
+          "local_path": "corpus/vendor/internet-archive/SiddhantaDeepikaVolume12/SiddhantaDeepikaVolume12_djvu.xml",
+          "selector": "OCR OBJECT[2] (zero-based), publication masthead or title page",
+          "statement": "The preserved edition identifies publication in 1912. The selected historical publication predates 1931. Attribution and original commentary remain attached to the source."
+        },
+        {
+          "url": "https://www.copyright.gov/circs/circ15a.pdf",
+          "selector": "Works Already Under Statutory Protection before 1978, maximum 95-year term",
+          "statement": "Project assessment: the published 1912 text is public domain in the United States after expiry of the historical publication term. Mechanical scan/OCR capture is not treated as a new exclusive textual licence. This assessment does not assert worldwide clearance or a blanket Internet Archive licence."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/SiddhantaDeepikaVolume12/SiddhantaDeepikaVolume12_djvu.txt",
+          "url": "https://archive.org/download/SiddhantaDeepikaVolume12/SiddhantaDeepikaVolume12_djvu.txt",
+          "sha256": "14c61c92d13d9eca6826bd00e51fa74a602da5acef46ca3c852807d327fd927d",
+          "bytes": 1094209,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "ea16d9ddeb276f1e23c347e749e51a8caaa8baed"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/SiddhantaDeepikaVolume12/SiddhantaDeepikaVolume12_djvu.xml",
+          "url": "https://archive.org/download/SiddhantaDeepikaVolume12/SiddhantaDeepikaVolume12_djvu.xml",
+          "sha256": "fd00fe37c3e42afddec7a9435ac0d65545dc2e8d5539f864e8af4610fba0b1e3",
+          "bytes": 10409021,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "9ad538b36a91e081505df295d4802b8d80c2017c"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/SiddhantaDeepikaVolume12/SiddhantaDeepikaVolume12_scandata.xml",
+          "url": "https://archive.org/download/SiddhantaDeepikaVolume12/SiddhantaDeepikaVolume12_scandata.xml",
+          "sha256": "177572f97806f7492e3ddc0b60da6c5c7f83b3158c64853e7463ebaee4d9873d",
+          "bytes": 167227,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "66819a3e73d0ee3dc638f8d2613bda5a3c5fa857"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/SiddhantaDeepikaVolume12/metadata.json",
+          "url": "https://archive.org/metadata/SiddhantaDeepikaVolume12",
+          "sha256": "860d05d2977c7d96b0c8c4cd8e184db2cafa3f2020087cf0d33f1f012c37f4fe",
+          "bytes": 4649,
+          "role": "source_metadata"
+        }
+      ],
+      "status": "imported",
+      "text_type": "translation",
+      "language": "en",
+      "translator": "R. A. Sastry, also signed R. A. S.",
+      "publication_year": 1912,
+      "retrieved_at": "2026-12-14",
+      "work_ids": [
+        "kalagnirudra-upanishad",
+        "atharvasikha-upanishad",
+        "atharvasiras-upanishad",
+        "jabala-upanishad",
+        "jabali-upanishad",
+        "bhasmajabala-upanishad",
+        "rudraksajabala-upanishad",
+        "vasudeva-upanishad",
+        "rudrahrdaya-upanishad",
+        "brhajjabala-upanishad"
+      ],
+      "attribution": "R. A. Sastry, also signed R. A. S.. The Light of Truth or Siddhanta Dipika and Agamic Review, volume XII (July 1911–June 1912). Preserved OCR and scan inventory supplied by Internet Archive.",
+      "coverage": {
+        "state": "selected_historical_translation_spans_captured_extent_qualified",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 10,
+        "translation_excerpt_count": 49,
+        "translation_page_count": 49,
+        "non_english_only_pages_excluded": 0,
+        "source_ocr_pages": 557,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "complete_work_claim": false,
+        "completeness": "source_capture_and_boundaries_verified_known_omissions_retained_scan_word_collation_pending",
+        "partial_work_ids": [
+          "brhajjabala-upanishad"
+        ],
+        "work_coverage": {
+          "kalagnirudra-upanishad": {
+            "state": "selected_published_extent_captured_unproofread",
+            "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+            "known_gaps": [],
+            "counts_as_complete_translation": false
+          },
+          "atharvasikha-upanishad": {
+            "state": "selected_published_extent_captured_unproofread",
+            "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+            "known_gaps": [],
+            "counts_as_complete_translation": false
+          },
+          "atharvasiras-upanishad": {
+            "state": "selected_published_extent_captured_unproofread",
+            "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+            "known_gaps": [],
+            "counts_as_complete_translation": false
+          },
+          "jabala-upanishad": {
+            "state": "selected_published_extent_captured_unproofread",
+            "extent": "Sections I–VI are present. The final source page includes the translator's discussion of four classes of jīvanmukta.",
+            "known_gaps": [],
+            "counts_as_complete_translation": false
+          },
+          "jabali-upanishad": {
+            "state": "selected_published_extent_captured_unproofread",
+            "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+            "known_gaps": [],
+            "counts_as_complete_translation": false
+          },
+          "bhasmajabala-upanishad": {
+            "state": "selected_published_extent_captured_unproofread",
+            "extent": "Sections I and II are present through the terminal formula. The unrelated acrostic beginning on the last shared page is excluded.",
+            "known_gaps": [],
+            "counts_as_complete_translation": false
+          },
+          "rudraksajabala-upanishad": {
+            "state": "selected_published_extent_captured_unproofread",
+            "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+            "known_gaps": [],
+            "counts_as_complete_translation": false
+          },
+          "vasudeva-upanishad": {
+            "state": "selected_published_extent_captured_unproofread",
+            "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+            "known_gaps": [],
+            "counts_as_complete_translation": false
+          },
+          "rudrahrdaya-upanishad": {
+            "state": "selected_published_extent_captured_unproofread",
+            "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+            "known_gaps": [],
+            "counts_as_complete_translation": false
+          },
+          "brhajjabala-upanishad": {
+            "state": "partial_known_omissions",
+            "extent": "First installment, printed pages 515–519 only. Brahmanas I–II and the beginning of III are present. Printed pages 520–521 are absent from this captured source sequence. The July 1912 continuation in volume XIII begins at Brahmana IV.",
+            "known_gaps": [
+              {
+                "kind": "missing_source_pages",
+                "description": "Printed pages 520–521 of volume XII are absent. The volume XIII continuation starts at Brahmana IV and does not supply them.",
+                "printed_pages": [
+                  520,
+                  521
+                ]
+              }
+            ],
+            "counts_as_complete_translation": false
+          }
+        }
+      },
+      "notes": [
+        "Uncorrected historical OCR. Diacritics, numerals, spelling and non-Latin scripts can be corrupt. Exact acquired XML and text dumps are retained.",
+        "These are source-page excerpts, not Sanskrit verse alignments or newly written translations. Related material remains in exact dumps. Per-section notes identify layers retained within an excerpt or separated by explicit boundaries.",
+        "An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation.",
+        "Only the specified Upanishad article spans are reader translation records. All other pages remain preserved and inventoried as unselected source material.",
+        "INCOMPLETE SOURCE: printed pages 520–521 are missing between OCR OBJECTs 529 and 530. The text breaks mid-sentence. Do not represent the combined volume XII–XIII excerpts as a complete Bṛhajjābāla translation."
+      ],
+      "reader_priority": 30
+    },
+    {
+      "id": "ia-sastri-deepika-1912-1913",
+      "label": "The Light of Truth or Siddhanta Dipika and Agamic Review, volume XIII (selected July–September 1912 installments) · R. A. Sastry",
+      "url": "https://archive.org/details/SiddhantaDeepikaVolume13",
+      "license": "Public-domain historical publication (United States, publication-term assessment)",
+      "license_url": "https://www.copyright.gov/circs/circ15a.pdf",
+      "derived_text_license": "Public-domain historical translation and mechanical OCR, no new exclusive text licence asserted",
+      "rights_evidence": [
+        {
+          "url": "https://archive.org/details/SiddhantaDeepikaVolume13",
+          "local_path": "corpus/vendor/internet-archive/SiddhantaDeepikaVolume13/SiddhantaDeepikaVolume13_djvu.xml",
+          "selector": "OCR OBJECT[1] (zero-based), publication masthead or title page",
+          "statement": "The preserved edition identifies publication in 1912. The selected historical publication predates 1931. Attribution and original commentary remain attached to the source."
+        },
+        {
+          "url": "https://www.copyright.gov/circs/circ15a.pdf",
+          "selector": "Works Already Under Statutory Protection before 1978, maximum 95-year term",
+          "statement": "Project assessment: the published 1912 text is public domain in the United States after expiry of the historical publication term. Mechanical scan/OCR capture is not treated as a new exclusive textual licence. This assessment does not assert worldwide clearance or a blanket Internet Archive licence."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/SiddhantaDeepikaVolume13/SiddhantaDeepikaVolume13_djvu.txt",
+          "url": "https://archive.org/download/SiddhantaDeepikaVolume13/SiddhantaDeepikaVolume13_djvu.txt",
+          "sha256": "1951ce223bc3e09f8d09413c3fc332e4b0c21479c2af197808a0d2e9ccf3743d",
+          "bytes": 1123825,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "190470bdc5edb83d9c558abdf66e803750a8e857"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/SiddhantaDeepikaVolume13/SiddhantaDeepikaVolume13_djvu.xml",
+          "url": "https://archive.org/download/SiddhantaDeepikaVolume13/SiddhantaDeepikaVolume13_djvu.xml",
+          "sha256": "bff609a0ecab40f1c86ba4033c12966d5781428006343ce4cb1054dbf259afe3",
+          "bytes": 10471407,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "77d2a99e846b5bf119ae8124e486baaf74c9235c"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/SiddhantaDeepikaVolume13/SiddhantaDeepikaVolume13_scandata.xml",
+          "url": "https://archive.org/download/SiddhantaDeepikaVolume13/SiddhantaDeepikaVolume13_scandata.xml",
+          "sha256": "f449e91be3ae3c4bc4cbf0bfc52fbfd0b6a067aa30267b06559534a7179b6a9a",
+          "bytes": 179827,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "92ffe26ccef9a61ef7391f77ca78ecb3b9be47a9"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/SiddhantaDeepikaVolume13/metadata.json",
+          "url": "https://archive.org/metadata/SiddhantaDeepikaVolume13",
+          "sha256": "52e731db5e3231ee19f9c12f9d3ad303e69150464a283ccb6bc91463aac0d56b",
+          "bytes": 4854,
+          "role": "source_metadata"
+        }
+      ],
+      "status": "imported",
+      "text_type": "translation",
+      "language": "en",
+      "translator": "R. A. Sastry, also signed R. A. S.",
+      "publication_year": 1912,
+      "retrieved_at": "2026-12-14",
+      "work_ids": [
+        "brhajjabala-upanishad",
+        "sarabha-upanishad",
+        "pancabrahma-upanishad"
+      ],
+      "attribution": "R. A. Sastry, also signed R. A. S.. The Light of Truth or Siddhanta Dipika and Agamic Review, volume XIII (selected July–September 1912 installments). Preserved OCR and scan inventory supplied by Internet Archive.",
+      "coverage": {
+        "state": "selected_historical_translation_spans_captured_extent_qualified",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 3,
+        "translation_excerpt_count": 20,
+        "translation_page_count": 20,
+        "non_english_only_pages_excluded": 0,
+        "source_ocr_pages": 599,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "complete_work_claim": false,
+        "completeness": "source_capture_and_boundaries_verified_known_omissions_retained_scan_word_collation_pending",
+        "partial_work_ids": [
+          "brhajjabala-upanishad"
+        ],
+        "work_coverage": {
+          "brhajjabala-upanishad": {
+            "state": "partial_known_omissions",
+            "extent": "July 1912 continuation, Brahmanas IV–VIII, printed pages 32–43. The preceding installment belongs to volume XII, pages 515–521, whose pages 520–521 are absent from the captured witness.",
+            "known_gaps": [
+              {
+                "kind": "missing_source_pages",
+                "description": "Printed pages 520–521 of volume XII are absent. The volume XIII continuation starts at Brahmana IV and does not supply them.",
+                "printed_pages": [
+                  520,
+                  521
+                ]
+              }
+            ],
+            "counts_as_complete_translation": false
+          },
+          "sarabha-upanishad": {
+            "state": "selected_published_extent_captured_unproofread",
+            "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+            "known_gaps": [],
+            "counts_as_complete_translation": false
+          },
+          "pancabrahma-upanishad": {
+            "state": "selected_published_extent_captured_unproofread",
+            "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+            "known_gaps": [],
+            "counts_as_complete_translation": false
+          }
+        }
+      },
+      "notes": [
+        "Uncorrected historical OCR. Diacritics, numerals, spelling and non-Latin scripts can be corrupt. Exact acquired XML and text dumps are retained.",
+        "These are source-page excerpts, not Sanskrit verse alignments or newly written translations. Related material remains in exact dumps. Per-section notes identify layers retained within an excerpt or separated by explicit boundaries.",
+        "An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation.",
+        "Only the specified Upanishad article spans are reader translation records. All other pages remain preserved and inventoried as unselected source material.",
+        "PARTIAL COMBINED WITNESS: this continuation does not replace the missing printed pages 520–521 in volume XII."
+      ],
+      "reader_priority": 31
+    },
+    {
+      "id": "ia-mahadeva-daksinamurti-1920",
+      "label": "The Vedanta Doctrine of Sri Sankaracharya, second edition, Dakshinamurti-Upanishad appendix · A. Mahadeva Sastri",
+      "url": "https://archive.org/details/in.ernet.dli.2015.92950",
+      "license": "Public-domain historical publication (United States, publication-term assessment)",
+      "license_url": "https://www.copyright.gov/circs/circ15a.pdf",
+      "derived_text_license": "Public-domain historical translation and mechanical OCR, no new exclusive text licence asserted",
+      "rights_evidence": [
+        {
+          "url": "https://archive.org/details/in.ernet.dli.2015.92950",
+          "local_path": "corpus/vendor/internet-archive/in.ernet.dli.2015.92950/2015.92950.The-Vedanta-Doctrine-Of-Sri-Sankaracharya_djvu.xml",
+          "selector": "OCR OBJECT[5] (zero-based), publication masthead or title page",
+          "statement": "The preserved edition identifies publication in 1920. The selected historical publication predates 1931. Attribution and original commentary remain attached to the source."
+        },
+        {
+          "url": "https://www.copyright.gov/circs/circ15a.pdf",
+          "selector": "Works Already Under Statutory Protection before 1978, maximum 95-year term",
+          "statement": "Project assessment: the published 1920 text is public domain in the United States after expiry of the historical publication term. Mechanical scan/OCR capture is not treated as a new exclusive textual licence. This assessment does not assert worldwide clearance or a blanket Internet Archive licence."
+        },
+        {
+          "url": "https://archive.org/metadata/in.ernet.dli.2015.92950",
+          "local_path": "corpus/vendor/internet-archive/in.ernet.dli.2015.92950/metadata.json",
+          "selector": "metadata.description, dc.rights",
+          "statement": "Digital Library of India source description explicitly says dc.rights: In Public Domain."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/in.ernet.dli.2015.92950/2015.92950.The-Vedanta-Doctrine-Of-Sri-Sankaracharya_djvu.txt",
+          "url": "https://archive.org/download/in.ernet.dli.2015.92950/2015.92950.The-Vedanta-Doctrine-Of-Sri-Sankaracharya_djvu.txt",
+          "sha256": "e1888ed4551955954a72e182faa1f7cb0df8c10098c84232bc5db489641d3f00",
+          "bytes": 290773,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "991367273c7d11439fbd9e1d22876ad768362640"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/in.ernet.dli.2015.92950/2015.92950.The-Vedanta-Doctrine-Of-Sri-Sankaracharya_djvu.xml",
+          "url": "https://archive.org/download/in.ernet.dli.2015.92950/2015.92950.The-Vedanta-Doctrine-Of-Sri-Sankaracharya_djvu.xml",
+          "sha256": "81f9bebbe96babeb88445a80696b8e63d5ca41d540bd5411d65aa344efb66190",
+          "bytes": 2963626,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "32a7cec8fa039868157b1b60beea101f89cd5416"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/in.ernet.dli.2015.92950/2015.92950.The-Vedanta-Doctrine-Of-Sri-Sankaracharya_scandata.xml",
+          "url": "https://archive.org/download/in.ernet.dli.2015.92950/2015.92950.The-Vedanta-Doctrine-Of-Sri-Sankaracharya_scandata.xml",
+          "sha256": "114026745a2db7ed45febf9375207f35af16b23dbaec9961d29e21955074cdce",
+          "bytes": 94326,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "41835c254a07eb53cac011e64b43e83ddca91711"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/in.ernet.dli.2015.92950/metadata.json",
+          "url": "https://archive.org/metadata/in.ernet.dli.2015.92950",
+          "sha256": "115946072b154d94d6c78f14d0f3875be62b0f27c2f1dcd43cbe95413f860866",
+          "bytes": 6469,
+          "role": "source_metadata"
+        }
+      ],
+      "status": "imported",
+      "text_type": "translation",
+      "language": "en",
+      "translator": "A. Mahadeva Sastri",
+      "publication_year": 1920,
+      "retrieved_at": "2026-12-14",
+      "work_ids": [
+        "daksinamurti-upanishad"
+      ],
+      "attribution": "A. Mahadeva Sastri. The Vedanta Doctrine of Sri Sankaracharya, second edition, Dakshinamurti-Upanishad appendix. Preserved OCR and scan inventory supplied by Internet Archive.",
+      "coverage": {
+        "state": "selected_historical_translation_spans_captured_extent_qualified",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 1,
+        "translation_excerpt_count": 9,
+        "translation_page_count": 9,
+        "non_english_only_pages_excluded": 3,
+        "source_ocr_pages": 314,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "complete_work_claim": false,
+        "completeness": "source_capture_and_boundaries_verified_known_omissions_retained_scan_word_collation_pending",
+        "partial_work_ids": [
+          "daksinamurti-upanishad"
+        ],
+        "work_coverage": {
+          "daksinamurti-upanishad": {
+            "state": "partial_known_omissions",
+            "extent": "The 1920 second-edition appendix, printed pages 211–222, including Sanskrit and the published English translation. The translator deliberately omits five mantras from English.",
+            "known_gaps": [
+              {
+                "kind": "translator_omission",
+                "description": "The 1920 translation deliberately withholds five mantras, explicitly described on printed page 217.",
+                "omitted_mantra_syllable_counts": [
+                  24,
+                  9,
+                  18,
+                  12,
+                  32
+                ]
+              }
+            ],
+            "counts_as_complete_translation": false
+          }
+        }
+      },
+      "notes": [
+        "Uncorrected historical OCR. Diacritics, numerals, spelling and non-Latin scripts can be corrupt. Exact acquired XML and text dumps are retained.",
+        "These are source-page excerpts, not Sanskrit verse alignments or newly written translations. Related material remains in exact dumps. Per-section notes identify layers retained within an excerpt or separated by explicit boundaries.",
+        "An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation.",
+        "Only the specified Upanishad article spans are reader translation records. All other pages remain preserved and inventoried as unselected source material.",
+        "TRANSLATOR OMISSION: printed page 217 explicitly withholds five mantras of 24, 9, 18, 12 and 32 syllables. This edition is not a complete English rendering of all the Sanskrit wording."
+      ],
+      "reader_priority": 32
+    },
+    {
+      "id": "ia-kumbakonam-yogacudamani-1891",
+      "label": "The Theosophist, volume XII, no. 10, July 1891 · Two members of Kumbakonam T. S.",
+      "url": "https://archive.org/details/IAPSOP-theosophist_v12_n10_july_1891",
+      "license": "Public-domain historical publication (United States, publication-term assessment)",
+      "license_url": "https://www.copyright.gov/circs/circ15a.pdf",
+      "derived_text_license": "Public-domain historical translation and mechanical OCR, no new exclusive text licence asserted",
+      "rights_evidence": [
+        {
+          "url": "https://archive.org/details/IAPSOP-theosophist_v12_n10_july_1891",
+          "local_path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v12_n10_july_1891/IAPSOP-theosophist_v12_n10_july_1891_djvu.xml",
+          "selector": "OCR OBJECT[0] (zero-based), publication masthead or title page",
+          "statement": "The preserved edition identifies publication in 1891. The selected historical publication predates 1931. Attribution and original commentary remain attached to the source."
+        },
+        {
+          "url": "https://www.copyright.gov/circs/circ15a.pdf",
+          "selector": "Works Already Under Statutory Protection before 1978, maximum 95-year term",
+          "statement": "Project assessment: the published 1891 text is public domain in the United States after expiry of the historical publication term. Mechanical scan/OCR capture is not treated as a new exclusive textual licence. This assessment does not assert worldwide clearance or a blanket Internet Archive licence."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v12_n10_july_1891/IAPSOP-theosophist_v12_n10_july_1891_djvu.txt",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v12_n10_july_1891/IAPSOP-theosophist_v12_n10_july_1891_djvu.txt",
+          "sha256": "bd3b542c85b917f357d8f2fa792b4122ef6dde0ba4fa232e7c9a270a74b38ca5",
+          "bytes": 220721,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "ed0ff718459d8b74939a6b7fc4b0397083b89f0e"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v12_n10_july_1891/IAPSOP-theosophist_v12_n10_july_1891_djvu.xml",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v12_n10_july_1891/IAPSOP-theosophist_v12_n10_july_1891_djvu.xml",
+          "sha256": "89db0d0a9f81f9542b7b4a6fa8d66eab308745e59fbd772ef0cf11c1f7ee8639",
+          "bytes": 2890886,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "c5086dc15bb7ef96d393e99e10d87b0e6daabc05"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v12_n10_july_1891/IAPSOP-theosophist_v12_n10_july_1891_scandata.xml",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v12_n10_july_1891/IAPSOP-theosophist_v12_n10_july_1891_scandata.xml",
+          "sha256": "5b1aeb0c6de084b917e0661aec2f5d701ccff7bdaaf62fe934317be25e6aa0e9",
+          "bytes": 23599,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "6300a8f99b418ab3316cc114ad542617c22a3187"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v12_n10_july_1891/metadata.json",
+          "url": "https://archive.org/metadata/IAPSOP-theosophist_v12_n10_july_1891",
+          "sha256": "e31c9f39ad0bcfe3e32db61dc927c86d6de78d57a05f24d916ebfe9260dd790c",
+          "bytes": 19450,
+          "role": "source_metadata"
+        }
+      ],
+      "status": "imported",
+      "text_type": "translation",
+      "language": "en",
+      "translator": "Two members of Kumbakonam T. S., as credited by the publication",
+      "publication_year": 1891,
+      "retrieved_at": "2026-12-14",
+      "work_ids": [
+        "yogacudamani-upanishad"
+      ],
+      "attribution": "Two members of Kumbakonam T. S., as credited by the publication. The Theosophist, volume XII, no. 10, July 1891. Preserved OCR and scan inventory supplied by Internet Archive from the IAPSOP periodical collection.",
+      "coverage": {
+        "state": "selected_historical_translation_spans_captured_extent_qualified",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 1,
+        "translation_excerpt_count": 6,
+        "translation_page_count": 6,
+        "non_english_only_pages_excluded": 0,
+        "source_ocr_pages": 66,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "complete_work_claim": false,
+        "completeness": "source_capture_and_boundaries_verified_known_omissions_retained_scan_word_collation_pending",
+        "partial_work_ids": [],
+        "work_coverage": {
+          "yogacudamani-upanishad": {
+            "state": "selected_published_extent_captured_unproofread",
+            "extent": "July 1891 article, printed pages 613–618, from title and byline through terminal formula.",
+            "known_gaps": [],
+            "counts_as_complete_translation": false
+          }
+        }
+      },
+      "notes": [
+        "Uncorrected historical OCR. Diacritics, numerals, spelling and non-Latin scripts can be corrupt. Exact acquired XML and text dumps are retained.",
+        "These are source-page excerpts, not Sanskrit verse alignments or newly written translations. Related material remains in exact dumps. Per-section notes identify layers retained within an excerpt or separated by explicit boundaries.",
+        "An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation.",
+        "Only the specified Upanishad article spans are reader translation records. All other pages remain preserved and inventoried as unselected source material."
+      ],
+      "reader_priority": 33
+    },
+    {
+      "id": "ia-sastri-gopalatapani-1899-jan",
+      "label": "The Theosophist, volume XX, no. 4, January 1899 · R. Ananthakrishna Sastri",
+      "url": "https://archive.org/details/IAPSOP-theosophist_v20_n04_january_1899",
+      "license": "Public-domain historical publication (United States, publication-term assessment)",
+      "license_url": "https://www.copyright.gov/circs/circ15a.pdf",
+      "derived_text_license": "Public-domain historical translation and mechanical OCR, no new exclusive text licence asserted",
+      "rights_evidence": [
+        {
+          "url": "https://archive.org/details/IAPSOP-theosophist_v20_n04_january_1899",
+          "local_path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v20_n04_january_1899/IAPSOP-theosophist_v20_n04_january_1899_djvu.xml",
+          "selector": "OCR OBJECT[0] (zero-based), publication masthead or title page",
+          "statement": "The preserved edition identifies publication in 1899. The selected historical publication predates 1931. Attribution and original commentary remain attached to the source."
+        },
+        {
+          "url": "https://www.copyright.gov/circs/circ15a.pdf",
+          "selector": "Works Already Under Statutory Protection before 1978, maximum 95-year term",
+          "statement": "Project assessment: the published 1899 text is public domain in the United States after expiry of the historical publication term. Mechanical scan/OCR capture is not treated as a new exclusive textual licence. This assessment does not assert worldwide clearance or a blanket Internet Archive licence."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v20_n04_january_1899/IAPSOP-theosophist_v20_n04_january_1899_djvu.txt",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v20_n04_january_1899/IAPSOP-theosophist_v20_n04_january_1899_djvu.txt",
+          "sha256": "d6aa0f3ebb7eef8e3e2ca3cf1b1803f94631a1ea117db7b33cc0e7dc7328250e",
+          "bytes": 202126,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "a2afb9e606b3711b6b6bcfc8bd8b419ee82ffbaa"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v20_n04_january_1899/IAPSOP-theosophist_v20_n04_january_1899_djvu.xml",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v20_n04_january_1899/IAPSOP-theosophist_v20_n04_january_1899_djvu.xml",
+          "sha256": "5c7d42e3aa1a193000ececb8ac21f218f585d7b6b511bf122538f635c1013cec",
+          "bytes": 2596967,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "d077e2b3bf58cf2dab7c7d621390f93190b6f147"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v20_n04_january_1899/IAPSOP-theosophist_v20_n04_january_1899_scandata.xml",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v20_n04_january_1899/IAPSOP-theosophist_v20_n04_january_1899_scandata.xml",
+          "sha256": "85c19c4683ebe6fdf02e61834c2ffaf0ca4069cfd88da6c66081ad7a7092c451",
+          "bytes": 22927,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "e63ae2cd49d8bf00f00a6e08d7db55d8c6e0f130"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v20_n04_january_1899/metadata.json",
+          "url": "https://archive.org/metadata/IAPSOP-theosophist_v20_n04_january_1899",
+          "sha256": "7d774da1a8664d36b77acfb8b624c0aeb1bedc947cb062de1e6c68f2d082a534",
+          "bytes": 19056,
+          "role": "source_metadata"
+        }
+      ],
+      "status": "imported",
+      "text_type": "translation",
+      "language": "en",
+      "translator": "R. Ananthakrishna Sastri (also printed Sastry)",
+      "publication_year": 1899,
+      "retrieved_at": "2026-12-14",
+      "work_ids": [
+        "gopalatapani-upanishad"
+      ],
+      "attribution": "R. Ananthakrishna Sastri (also printed Sastry). The Theosophist, volume XX, no. 4, January 1899. Preserved OCR and scan inventory supplied by Internet Archive from the IAPSOP periodical collection.",
+      "coverage": {
+        "state": "selected_historical_translation_spans_captured_extent_qualified",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 1,
+        "translation_excerpt_count": 15,
+        "translation_page_count": 6,
+        "non_english_only_pages_excluded": 0,
+        "source_ocr_pages": 64,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "complete_work_claim": false,
+        "completeness": "source_capture_and_boundaries_verified_known_omissions_retained_scan_word_collation_pending",
+        "partial_work_ids": [
+          "gopalatapani-upanishad"
+        ],
+        "work_coverage": {
+          "gopalatapani-upanishad": {
+            "state": "partial_known_omissions",
+            "extent": "Pūrva Gopālatāpanī, first installment, January 1899, printed pages 212–219. Continued in February 1899, pages 289–298.",
+            "known_gaps": [
+              {
+                "kind": "unacquired_work_part",
+                "description": "The January and February 1899 installments contain Pūrva only. Uttara is not included.",
+                "missing_part": "Uttara"
+              }
+            ],
+            "counts_as_complete_translation": false
+          }
+        }
+      },
+      "notes": [
+        "Uncorrected historical OCR. Diacritics, numerals, spelling and non-Latin scripts can be corrupt. Exact acquired XML and text dumps are retained.",
+        "These are source-page excerpts, not Sanskrit verse alignments or newly written translations. Related material remains in exact dumps. Per-section notes identify layers retained within an excerpt or separated by explicit boundaries.",
+        "An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation.",
+        "Only the specified Upanishad article spans are reader translation records. All other pages remain preserved and inventoried as unselected source material.",
+        "PARTIAL WORK: these January and February 1899 installments end explicitly at the Pūrva Gopālatāpanī. They do not contain the Uttara text."
+      ],
+      "reader_priority": 34
+    },
+    {
+      "id": "ia-sastri-gopalatapani-1899-feb",
+      "label": "The Theosophist, volume XX, no. 5, February 1899 · R. Ananthakrishna Sastri",
+      "url": "https://archive.org/details/IAPSOP-theosophist_v20_n05_february_1899",
+      "license": "Public-domain historical publication (United States, publication-term assessment)",
+      "license_url": "https://www.copyright.gov/circs/circ15a.pdf",
+      "derived_text_license": "Public-domain historical translation and mechanical OCR, no new exclusive text licence asserted",
+      "rights_evidence": [
+        {
+          "url": "https://archive.org/details/IAPSOP-theosophist_v20_n05_february_1899",
+          "local_path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v20_n05_february_1899/IAPSOP-theosophist_v20_n05_february_1899_djvu.xml",
+          "selector": "OCR OBJECT[0] (zero-based), publication masthead or title page",
+          "statement": "The preserved edition identifies publication in 1899. The selected historical publication predates 1931. Attribution and original commentary remain attached to the source."
+        },
+        {
+          "url": "https://www.copyright.gov/circs/circ15a.pdf",
+          "selector": "Works Already Under Statutory Protection before 1978, maximum 95-year term",
+          "statement": "Project assessment: the published 1899 text is public domain in the United States after expiry of the historical publication term. Mechanical scan/OCR capture is not treated as a new exclusive textual licence. This assessment does not assert worldwide clearance or a blanket Internet Archive licence."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v20_n05_february_1899/IAPSOP-theosophist_v20_n05_february_1899_djvu.txt",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v20_n05_february_1899/IAPSOP-theosophist_v20_n05_february_1899_djvu.txt",
+          "sha256": "2a9369f802e9dc08e1c66aa73b5a20aab3bbeca24112b78c102acfe24d5df137",
+          "bytes": 197158,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "355953d1edab6a8f8224766c4d44041a4d8774cb"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v20_n05_february_1899/IAPSOP-theosophist_v20_n05_february_1899_djvu.xml",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v20_n05_february_1899/IAPSOP-theosophist_v20_n05_february_1899_djvu.xml",
+          "sha256": "378cd6a5d485018bc8744f8e0248cfe77390dc77b959e26bb34e27d448cfe93e",
+          "bytes": 2528765,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "dde1c2f3b124e51bd2b0c9457e391203f12694fb"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v20_n05_february_1899/IAPSOP-theosophist_v20_n05_february_1899_scandata.xml",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v20_n05_february_1899/IAPSOP-theosophist_v20_n05_february_1899_scandata.xml",
+          "sha256": "bd049b885a16e992b1d257f9c94170f7e8581cbbece1daab8f43bb387442084e",
+          "bytes": 22928,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "f0519b13a8a847f5b60934c98273ea0eb7ab4a5d"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v20_n05_february_1899/metadata.json",
+          "url": "https://archive.org/metadata/IAPSOP-theosophist_v20_n05_february_1899",
+          "sha256": "40f0433147e3f4aac5a743cd5e5cfcca69996083784392b4a2cedaf3f6482a2a",
+          "bytes": 19317,
+          "role": "source_metadata"
+        }
+      ],
+      "status": "imported",
+      "text_type": "translation",
+      "language": "en",
+      "translator": "R. Ananthakrishna Sastri (also printed Sastry)",
+      "publication_year": 1899,
+      "retrieved_at": "2026-12-14",
+      "work_ids": [
+        "gopalatapani-upanishad"
+      ],
+      "attribution": "R. Ananthakrishna Sastri (also printed Sastry). The Theosophist, volume XX, no. 5, February 1899. Preserved OCR and scan inventory supplied by Internet Archive from the IAPSOP periodical collection.",
+      "coverage": {
+        "state": "selected_historical_translation_spans_captured_extent_qualified",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 1,
+        "translation_excerpt_count": 28,
+        "translation_page_count": 9,
+        "non_english_only_pages_excluded": 0,
+        "source_ocr_pages": 64,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "complete_work_claim": false,
+        "completeness": "source_capture_and_boundaries_verified_known_omissions_retained_scan_word_collation_pending",
+        "partial_work_ids": [
+          "gopalatapani-upanishad"
+        ],
+        "work_coverage": {
+          "gopalatapani-upanishad": {
+            "state": "partial_known_omissions",
+            "extent": "Pūrva Gopālatāpanī, final installment, February 1899, printed pages 289–298. Its terminal formula closes Pūrva only.",
+            "known_gaps": [
+              {
+                "kind": "unacquired_work_part",
+                "description": "The January and February 1899 installments contain Pūrva only. Uttara is not included.",
+                "missing_part": "Uttara"
+              }
+            ],
+            "counts_as_complete_translation": false
+          }
+        }
+      },
+      "notes": [
+        "Uncorrected historical OCR. Diacritics, numerals, spelling and non-Latin scripts can be corrupt. Exact acquired XML and text dumps are retained.",
+        "These are source-page excerpts, not Sanskrit verse alignments or newly written translations. Related material remains in exact dumps. Per-section notes identify layers retained within an excerpt or separated by explicit boundaries.",
+        "An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation.",
+        "Only the specified Upanishad article spans are reader translation records. All other pages remain preserved and inventoried as unselected source material.",
+        "PARTIAL WORK: these January and February 1899 installments end explicitly at the Pūrva Gopālatāpanī. They do not contain the Uttara text."
+      ],
+      "reader_priority": 35
+    },
+    {
+      "id": "wikisource-satapatha-madhyandina-12",
+      "label": "Sanskrit Wikisource Śatapatha Brāhmaṇa, book 12, 29 pinned brāhmaṇa source pages",
+      "url": "https://sa.wikisource.org/w/index.php?oldid=267389",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "derived_text_license": "CC-BY-SA-4.0",
+      "rights_evidence": [
+        {
+          "url": "https://sa.wikisource.org/w/api.php?action=query&format=json&meta=siteinfo&siprop=rightsinfo",
+          "local_path": "corpus/vendor/wikisource/satapatha-12/siteinfo-rights.json",
+          "selector": "query.rightsinfo",
+          "statement": "Sanskrit Wikisource declares CC BY-SA 4.0. No explicit conflicting reuse restriction was found in the captured primary wikitexts. The printed edition and transcription provenance remain unverified."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/index-revision-267389.json",
+          "sha256": "ce76da22d7ef9cf95909f16fd404303c844cc6643d2fa49f56f9cfbaad33e5d2",
+          "bytes": 2549
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/chapter-discovery-01.json",
+          "sha256": "913af8d582af6e746a16b83625f45d23bd562cf613252be9238cc71ac2bf0a29",
+          "bytes": 7891
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/chapter-discovery-02.json",
+          "sha256": "3036f6154b10a851b266995ed3b67611d033f740b32303a34e777eff654e4c56",
+          "bytes": 18637
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/chapter-discovery-03.json",
+          "sha256": "f16dbecbb3a632b1ccedcc8ad8c9c3dbbc72cdd7d8295b33eaa22afd52488059",
+          "bytes": 21130
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/chapter-discovery-04.json",
+          "sha256": "6956f596015853b0331b44c684b1be7040440d2a532e53cfe3c736e286309963",
+          "bytes": 31261
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/chapter-discovery-05.json",
+          "sha256": "10214e4c178b93de973e407c21d283e722173da27fe6606793955e86c7369232",
+          "bytes": 19467
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/chapter-discovery-06.json",
+          "sha256": "b5f616334b39ea326c5128487082aa9e01b411e59e4d38be4056df65fbdca3f2",
+          "bytes": 7309
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/chapter-discovery-07.json",
+          "sha256": "bb92166e204482bf31f291f60e7aeddcc9bec8b0e50c40ac4d4e57fad59a016f",
+          "bytes": 34727
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/chapter-discovery-08.json",
+          "sha256": "6e80481f482b7018295595730805fe8e3ea4ec5b35500f7bbfac67092beb4ff0",
+          "bytes": 51266
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/chapter-discovery-09.json",
+          "sha256": "7f08fc90c94018db8983031d5996169b8d52b6496ba78c29877008ea44a46533",
+          "bytes": 21734
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/section-discovery-01.json",
+          "sha256": "230eb3995708dbfa56055044f4a059e3af9c985f7b3c203cb4f04711006a51bb",
+          "bytes": 53634
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/section-discovery-02.json",
+          "sha256": "1fab5022a53dcd2eace3481eea170432a97a8df560c951ce776838739a139f8c",
+          "bytes": 72817
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/section-discovery-03.json",
+          "sha256": "18a565ba5fa1a70c51d8d728d855a1bcba970b219f48711888fb679b7e7b566b",
+          "bytes": 77036
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/section-discovery-04.json",
+          "sha256": "5d44e2bd4d9ec17afeaa21e3a8c3a72db7b51c266d4c470a5c8472bd05fc14be",
+          "bytes": 110207
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/section-discovery-05.json",
+          "sha256": "7eaf581428844a76e002a6eeeed0e4af45d326eaf9010e89ef04c7fb04f846c9",
+          "bytes": 132856
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/section-discovery-06.json",
+          "sha256": "5922b2387d0d61be8e466b0ada2499a1ea5cf55f59dc3d6d2078ba526126b1d4",
+          "bytes": 101730
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/sections-pinned-01.json",
+          "sha256": "83bb4f89a7a46bd170127f8dcf383435c1b107e2c55d9ca80329918da0c12fa1",
+          "bytes": 126411
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/sections-pinned-02.json",
+          "sha256": "1a6f94ca50750d6d9331ff04dfbbf7909f65a4dd217cfe676b019c9038b6646d",
+          "bytes": 187203
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/sections-pinned-03.json",
+          "sha256": "5fc8007205c7314b88d5a9281c4558271c4f8e69facfd45479c7f6a7b18d751c",
+          "bytes": 234546
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/chapters-pinned.json",
+          "sha256": "bad7549977ff8447eaa79db3e7003227f9260e31b203eaee2c715693c2e56b78",
+          "bytes": 213102
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/siteinfo-rights.json",
+          "sha256": "b366938388c49843131dcbf219c15a2a9498bda78d82498dcc4693cd835aceb1",
+          "bytes": 162
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-00-00-01.json",
+          "sha256": "920740c2bca7412ec588a4260ead786091d582151f71c3a415ea18dd76cece23",
+          "bytes": 1887
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-01-00-01.json",
+          "sha256": "e0afdca44b81f7f4496efc3e3bcbec4892d35a6c06b0ec9b3848fed23367cd52",
+          "bytes": 1946
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-01-01-01.json",
+          "sha256": "3c4c3f5f3692ad0a2f4c54b213cde4fd9129cb21b5ad2016df9ff23aac1b3218",
+          "bytes": 1006
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-01-02-01.json",
+          "sha256": "075ff33561812c0fd687a5160d31a340d4fd159189bbd5822831b3155ae0b1ee",
+          "bytes": 1676
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-01-03-01.json",
+          "sha256": "b3fae1edb91ce9a3f1a469ce8a62da7ce36e1717740c261c1af494134b562e9b",
+          "bytes": 1829
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-01-04-01.json",
+          "sha256": "07015149ebb80c23fc54eddf8d2dcd0d726a3190050a32b9aef31f914a325396",
+          "bytes": 1445
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-02-00-01.json",
+          "sha256": "f33d08d02a695380c908d5f32f739a4ac41078e8d3128ab8e377e622d77271d6",
+          "bytes": 1786
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-02-01-01.json",
+          "sha256": "c10795bf6a6a5bf51b6bb344198a8dbab0ecafb63e8cd6dfe38d1fb251f7c092",
+          "bytes": 1680
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-02-02-01.json",
+          "sha256": "21c8fafea0331f1b532947de49ee6f3099678ac8636b6bb4ca55251a6c26331e",
+          "bytes": 1675
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-02-03-01.json",
+          "sha256": "d9468d2bffe17f9cd15780243b033de52569a066e3f68c99364d98a9aedd7b86",
+          "bytes": 1676
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-02-04-01.json",
+          "sha256": "dd9c30fc6575e27a4775e7b7f0af246e3f28540c6b93bda22c40c7bc639080ad",
+          "bytes": 1517
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-03-00-01.json",
+          "sha256": "a03cffa095e5e184caee49656968d37f54686e811f0de5bc7a5a1101909ab4f2",
+          "bytes": 1785
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-03-01-01.json",
+          "sha256": "5a5ce9dc178a34a6bcf1f35483486b5f39b9571efb617a5a207b98c117033b4d",
+          "bytes": 1829
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-03-02-01.json",
+          "sha256": "118e29937622a9beb48b7ff22c087e57ad74f8514e4f2f702d8ada46ab088908",
+          "bytes": 1676
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-03-03-01.json",
+          "sha256": "c4ea26a8f62661f6b3efacc0faf0f98d1e2320abe9ac736fa1fe6a16bf135b2a",
+          "bytes": 1832
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-03-04-01.json",
+          "sha256": "60080f4851c2481b433da94d7e7568e6f09a85b61a12eaddc4f6a04f7fd786db",
+          "bytes": 1155
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-03-05-01.json",
+          "sha256": "be585118c3dff42e66491ba576630724066ec2ddc7155449e338ee4ae98ccd7c",
+          "bytes": 1664
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-04-00-01.json",
+          "sha256": "3ca4b740602b146485b0b15186dea7f588747b31aa0b8b7d6f15f4cb5ea97ad6",
+          "bytes": 1786
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-04-01-01.json",
+          "sha256": "338e352620a80f53127daba319b3ea8b2d9d80dd242302f74d40c93e3c2c8aaa",
+          "bytes": 1817
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-04-02-01.json",
+          "sha256": "7b498fa75b0dbbe853f0dfefbe42bd33ab8b99714799fc59c22718ea34d031d9",
+          "bytes": 1664
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-04-03-01.json",
+          "sha256": "2f7acaebf91b8bb0473a86abbf4057cd6bbd225004eb02b3d26df06b5e965877",
+          "bytes": 1665
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-04-04-01.json",
+          "sha256": "5c6f223b5b02b83dc16efc4d38e95384a5014a213fdadc3d91b0ea1a0afbd995",
+          "bytes": 2277
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-05-00-01.json",
+          "sha256": "68109b3426298e1d1686cfb4e95c4ed895db87128d69f201ff0efc1a6270cf9a",
+          "bytes": 1935
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-05-01-01.json",
+          "sha256": "2dc60bf8de6c109884925a1dded5a160c88aa2fa2d629557ee59f1c74b93762a",
+          "bytes": 2272
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-05-02-01.json",
+          "sha256": "9043eed7780fdead5e2b3ee57132783ad8c4ef928e7b1d079df71b2b10f980b7",
+          "bytes": 2281
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-06-00-01.json",
+          "sha256": "6e590f10d43fbdb044c9640a000d5994c1f34db45f7e2f572a918c8095f4351c",
+          "bytes": 1786
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-06-01-01.json",
+          "sha256": "0347032dd1ce12b41df82e15f3edbd30c95a04d03a7beddde5c7a45ba2b4f7ab",
+          "bytes": 1668
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-07-00-01.json",
+          "sha256": "fdf6096f029d1cdba814696cb2eea738dbe5b3f514e33e48c2c4504edf9b632b",
+          "bytes": 1936
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-07-01-01.json",
+          "sha256": "dcf8fa3312ac23a258d67c7bac2637670639c1d8d398c9cb7bf649281dcbee3c",
+          "bytes": 2127
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-07-02-01.json",
+          "sha256": "5f5274a2a84adc22d27d5751df0d6bf5f47aa8b0cd40389a3fc5cda83b558a25",
+          "bytes": 1818
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-07-03-01.json",
+          "sha256": "a3b4965df3b4a5f2d0cfbd2d0293cf73292307423dc4f1cdf9333953b1677751",
+          "bytes": 1976
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-08-00-01.json",
+          "sha256": "1ec83945d5e8582ad0ce19fdb885f1bd4995d28c9199895af3f2939f2689ebf5",
+          "bytes": 1781
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-08-01-01.json",
+          "sha256": "a5a0e630762bacfd7baf9ba8e5d67f1ea31f39d8409c81aa8dbcd4842108fa87",
+          "bytes": 1976
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-08-02-01.json",
+          "sha256": "45385ccd873930c08fb97827437ebd8cbc66523f00971d7130f1765164bce8d3",
+          "bytes": 2436
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-08-03-01.json",
+          "sha256": "52466a7b4bf32cde154c9da436067597bcb718ae57f20b0387ff1e548691af3c",
+          "bytes": 1974
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-09-00-01.json",
+          "sha256": "d84b7de08ee3a97e05a4fac3b87eb447e57676698bdd47faafd28974f9738786",
+          "bytes": 1939
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-09-01-01.json",
+          "sha256": "e8cdcce0670864c933699f63f1d56e2dadb05d160868c26d9ae2912cc0c06503",
+          "bytes": 3071
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-09-02-01.json",
+          "sha256": "3ba677b5a507635afa151a9929729b41f584d9200a0650f8ff6ed0a49e31cf1e",
+          "bytes": 1822
+        },
+        {
+          "path": "corpus/vendor/wikisource/satapatha-12/history-09-03-01.json",
+          "sha256": "d6d4af7ab87b7ff93bb1f09557064bf173aa35b675881f915a0fbd28a50218dc",
+          "bytes": 1817
+        }
+      ],
+      "status": "imported",
+      "retrieved_at": "2026-12-13T19:51:49.180784+00:00",
+      "work_ids": [
+        "shatapatha-brahmana-madhyandina"
+      ],
+      "attribution": "Sanskrit Wikisource contributors. Exact revisions, contributor-history URLs and captured revision histories are retained in data/satapatha-wiki-witness.json. Retain attribution and CC BY-SA 4.0 terms for the derived transcription. Display removes wiki markup and separates modern commentary without correcting Sanskrit.",
+      "notes": [
+        "All 29 brāhmaṇa pages linked through nine chapters from book-index revision 267389 are captured. Completeness means this pinned digital inventory, not a critical edition or manuscript census.",
+        "One whole-source view is one brāhmaṇa page. No canonical paragraph alignment, reading progress or independent review is inferred.",
+        "This is a separate witness from the 13 pinned TextGrid books. Book 12 remains absent from that TextGrid selection.",
+        "Two abbreviated numeric labels and one unnumbered paragraph are preserved. Seven modern image links, two inline reference notes and two trailing commentary blocks are separated from primary display.",
+        "The nine chapter indexes contain editorial summaries and contribute no primary views."
+      ]
     }
   ]
 }

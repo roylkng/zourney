@@ -182,10 +182,24 @@ def validate_english_translations(root=ROOT):
             require(row["english_edition_files_captured"] == (row["work_id"] in acquired_work_ids), "English capture status differs")
             require(row["proofreading_complete"] is False and row["verse_alignment_complete"] is False,
                     "Unverified proofreading or verse alignment marked complete")
+            require(row["complete_english_work_verified"] is False, "Source presence promoted to complete English work")
+            expected_source_ids = [s["id"] for s in acquired_sources if row["work_id"] in s.get("work_ids", [])]
+            require(row["english_source_ids"] == expected_source_ids, "English source inventory differs from the source register")
+            expected_gaps = []
+            for source_id in expected_source_ids:
+                source_coverage = sources[source_id].get("coverage", {})
+                specific = source_coverage.get("work_coverage", {}).get(row["work_id"], {})
+                if row["work_id"] in source_coverage.get("partial_work_ids", []) or specific.get("known_gaps"):
+                    expected_gaps.append({"source_id": source_id, "extent": specific.get("extent"),
+                                          "known_gaps": specific.get("known_gaps", [])})
+            require(row["known_english_gaps"] == expected_gaps, "Known English source gaps dropped from coverage")
+            expected_status = "not_acquired" if not row["english_edition_files_captured"] else "captured_with_known_gaps" if expected_gaps else "captured_extent_not_certified"
+            require(row["english_capture_status"] == expected_status, "English capture qualification differs")
     named = coverage["upanishads_108"]
     require(len(named) == 108 and len({r["work_id"] for r in named}) == 108, "English scope omits or duplicates Upanishads")
     require(coverage["counts"]["muktika_members_with_english_files"] == sum(r["english_edition_files_captured"] for r in named), "English Upanishad total differs")
     require(coverage["counts"]["muktika_members_without_english_files"] == sum(not r["english_edition_files_captured"] for r in named), "English Upanishad gaps concealed")
+    require(coverage["counts"]["muktika_members_with_known_english_gaps"] == sum(bool(r["known_english_gaps"]) for r in named), "Known partial-English count differs")
     return {"translation_records": len(rows), "translation_works": len(by_work), "ocr_translation_pages_reconstructed": reconstructed,
             "ocr_source_pages_accounted_for": total_pages, "empty_body_pages_excluded_from_content": empty_pages,
             "muktika_english_captures": coverage["counts"]["muktika_members_with_english_files"],

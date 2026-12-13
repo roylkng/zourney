@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "scope": "Evidence-based survival distinctions and project coverage gaps for Vedic Saṃhitās, Brāhmaṇas and Āraṇyakas. This is an extensible audit, not a closed historical inventory.",
   "repository_evidence": {
     "git_head_at_audit": "e34a5b22daf057fca02c2178bfca0c33ca8bb800",
@@ -33,27 +33,25 @@
       "Vedic Aranyakas": 6
     },
     "project_status_counts": {
-      "normalized_selected_witness": 12,
-      "catalogued_no_registered_whole_work_witness": 23,
-      "captured_source_views_extent_unverified": 1,
+      "normalized_selected_witness": 13,
+      "captured_source_views_extent_unverified": 3,
+      "catalogued_no_registered_whole_work_witness": 20,
       "captured_embedded_hymn_extent_needs_review": 1
     },
-    "normalized_vedic_source_records": 44164,
+    "normalized_vedic_source_records": 51358,
     "historical_veda_families_represented": 4,
     "core_samhita_acquisition_gaps": [
-      "vajasaneyi-samhita-kanva",
       "kapisthala-katha-samhita",
-      "samaveda-samhita-ranayaniya",
       "samaveda-samhita-jaiminiya"
     ],
     "knowledge_loss_percentage": null,
     "knowledge_loss_percentage_reason": "Ancient enumerations, extant texts and living recitation lineages are different units. Branches overlap in wording and vary in scope. No justified common denominator is available.",
-    "normalized_non_embedded_work_identities": 12,
+    "normalized_non_embedded_work_identities": 13,
     "captured_embedded_hymn_identities": 1,
     "counting_note": "Catalogue identities overlap and include embedded hymns. Structured witnesses and chapter-scale views are distinct. A captured witness does not establish critical completeness or recover its entire transmission history.",
-    "captured_source_view_work_identities": 1,
+    "captured_source_view_work_identities": 3,
     "core_samhita_named_targets": 12,
-    "core_samhita_source_present": 8
+    "core_samhita_source_present": 10
   },
   "traditional_count_claims": [
     {
@@ -160,10 +158,12 @@
         "Yajurveda"
       ],
       "kind": "samhita_recension",
-      "project_status": "catalogued_no_registered_whole_work_witness",
+      "project_status": "captured_source_views_extent_unverified",
       "normalized_source_records": 0,
       "normalized_paths": [],
-      "registered_source_ids": [],
+      "registered_source_ids": [
+        "ia-kanva-samhita-agadi-1915"
+      ],
       "catalogue_source_links": [
         {
           "url": "https://vedicheritage.gov.in/samhitas/yajurveda/",
@@ -171,12 +171,12 @@
         }
       ],
       "priority": 1,
-      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "extent_warning": "The 1915 scan jumps from the opening of chapter 39 to the end of chapter 40 verse 14. Source presence is substantial, but this witness is incomplete. Four blank body scan pages are excluded from OCR-content views.",
       "retrieved_overview_evidence_ids": [
         "ignca_yajurveda",
         "jamison_witzel"
       ],
-      "separate_source_views": 0
+      "separate_source_views": 369
     },
     {
       "work_id": "taittiriya-samhita",
@@ -338,10 +338,12 @@
         "Samaveda"
       ],
       "kind": "samhita_recension",
-      "project_status": "catalogued_no_registered_whole_work_witness",
+      "project_status": "captured_source_views_extent_unverified",
       "normalized_source_records": 0,
       "normalized_paths": [],
-      "registered_source_ids": [],
+      "registered_source_ids": [
+        "ia-benfey-samaveda-ranayaniya-1848"
+      ],
       "catalogue_source_links": [
         {
           "url": "https://vedicheritage.gov.in/samhitas/samaveda-samhitas/",
@@ -349,11 +351,11 @@
         }
       ],
       "priority": 1,
-      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "extent_warning": "The 1848 Benfey Sanskrit body has two repeated printed pages. All copies are preserved. Source views do not certify full collation or acquisition of the songbooks and oral tradition.",
       "retrieved_overview_evidence_ids": [
         "ignca_samaveda"
       ],
-      "separate_source_views": 0
+      "separate_source_views": 164
     },
     {
       "work_id": "samaveda-samhita-jaiminiya",
@@ -374,7 +376,7 @@
         }
       ],
       "priority": 1,
-      "extent_warning": "Catalogue identities and source records are not disjoint books or uniform verse counts.",
+      "extent_warning": "Caland 1907 is preserved as an abbreviated concordance and selected-verse reference. It has no primary source views and does not close the full Saṃhitā acquisition gap.",
       "retrieved_overview_evidence_ids": [
         "ignca_samaveda"
       ],
@@ -510,10 +512,27 @@
         "Yajurveda"
       ],
       "kind": "brahmana_recension",
-      "project_status": "catalogued_no_registered_whole_work_witness",
-      "normalized_source_records": 0,
-      "normalized_paths": [],
-      "registered_source_ids": [],
+      "project_status": "normalized_selected_witness",
+      "normalized_source_records": 7194,
+      "normalized_paths": [
+        "corpus/normalized/satapatha-madhyandina-textgrid.jsonl"
+      ],
+      "registered_source_ids": [
+        "textgrid-satapatha-madhyandina-01",
+        "textgrid-satapatha-madhyandina-02",
+        "textgrid-satapatha-madhyandina-03",
+        "textgrid-satapatha-madhyandina-04",
+        "textgrid-satapatha-madhyandina-05",
+        "textgrid-satapatha-madhyandina-06",
+        "textgrid-satapatha-madhyandina-07",
+        "textgrid-satapatha-madhyandina-08",
+        "textgrid-satapatha-madhyandina-09",
+        "textgrid-satapatha-madhyandina-10",
+        "textgrid-satapatha-madhyandina-11",
+        "textgrid-satapatha-madhyandina-13",
+        "textgrid-satapatha-madhyandina-14",
+        "wikisource-satapatha-madhyandina-12"
+      ],
       "catalogue_source_links": [
         {
           "url": "https://vedicheritage.gov.in/brahmanas/shatapatha-brahmana/",
@@ -529,7 +548,7 @@
       "retrieved_overview_evidence_ids": [
         "ignca_brahmanas"
       ],
-      "separate_source_views": 0
+      "separate_source_views": 29
     },
     {
       "work_id": "shatapatha-brahmana-kanva",
@@ -1446,15 +1465,15 @@
     },
     {
       "path": "data/source-register.json",
-      "sha256": "515d0d0591198a0a870fc9f6bba1610969af3ac74ab61aa7a1aa0d0fec4e6354"
+      "sha256": "ac27c1ed31b9bf9ae8f67fdd48d243e790c22e6d23b97af17c09891a7704d3b9"
     },
     {
       "path": "data/study-scope.json",
-      "sha256": "8b1137be55f17360cbee8e4b96bd95a9c61baa35d9a0b5f892adc9e9d8f890f5"
+      "sha256": "5253383a1ffd6644aa248d05839448199120a486560ab04158dad10fcc22a777"
     },
     {
       "path": "data/reading-checkpoint.json",
-      "sha256": "d3cb405e9536f43352af9d98069339748c5cdafac9bbe17a9ed387d338576167"
+      "sha256": "3ff910e840af46171916861b8624a3498f83b86c93b20d2e30ca11a7324cb3b7"
     }
   ]
 }

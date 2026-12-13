@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "audit_date": "2026-12-13",
+  "audit_date": "2026-12-14",
   "audit_scope": "Independent source identity, edition extent and page classification audit for historical Vedic English OCR. This evidence report does not enroll sources in the reader or change source-register entries.",
   "page_index_basis": "ZERO-based ordinal of each DjVu XML OBJECT, including objects with no WORD text.",
   "range_semantics": "start and end are INCLUSIVE. end_exclusive is supplied separately. Ranges partition every OBJECT exactly once.",
@@ -2536,6 +2536,139 @@
       "source_id": "ia-griffith-atharvaveda-1895-v1",
       "reader_eligible": true,
       "reader_translation_records": 468
+    },
+    {
+      "item": "rigvedasanhitc02wils",
+      "source_url": "https://archive.org/details/rigvedasanhitc02wils",
+      "xml_file": "corpus/vendor/internet-archive/rigvedasanhitc02wils/rigvedasanhitc02wils_djvu.xml",
+      "xml_sha256": "2f5129efb6fd43d4431278b528cd4d52f481f7e2d8f0e471f18218e9ab4665c1",
+      "expected_pages": 384,
+      "actual_printed_title": "Rig-Veda Sanhitá: A Collection of Ancient Hindu Hymns, Constituting the Second Ashtaka, or Book, of the Rig-Veda",
+      "actual_printed_year": 1854,
+      "edition": "Second Aṣṭaka, volume II, original 1854 publication",
+      "extent": "RV 1.122–3.6, printed translation pages 1–336. This is one of the six Wilson volumes.",
+      "recommended_import_mode": "page_source_view_with_separate_gap_supplement_evidence",
+      "canonical_verse_alignment_established": false,
+      "human_reading_or_expert_review_count_added": 0,
+      "ranges": [
+        {
+          "id": "front",
+          "classification": "ancillary",
+          "subtype": "title_introduction_errata",
+          "start": 0,
+          "end": 33,
+          "end_exclusive": 34,
+          "page_count": 34,
+          "printed_pages": "preliminary material",
+          "opening_object": 0,
+          "opening_markers": [
+            "IJIMI  'i  lillilillillllllii",
+            "imiua'j",
+            ".lllliilllllii:"
+          ]
+        },
+        {
+          "id": "translation",
+          "classification": "translation",
+          "subtype": "translation_with_translator_commentary",
+          "start": 34,
+          "end": 369,
+          "end_exclusive": 370,
+          "page_count": 336,
+          "printed_pages": "1–336",
+          "opening_object": 34,
+          "opening_markers": [
+            "RIG- VEDA    SANHITA.",
+            "SECOND     A  S  H  T  A  K  A.",
+            "FIRST  ADHYAYA."
+          ]
+        },
+        {
+          "id": "indexes",
+          "classification": "ancillary",
+          "subtype": "hymn_and_name_indexes",
+          "start": 370,
+          "end": 379,
+          "end_exclusive": 380,
+          "page_count": 10,
+          "printed_pages": "337–346",
+          "opening_object": 370,
+          "opening_markers": [
+            "INDEX    OP   THE    SUKTAS.",
+            "ASHTAKA  II.",
+            "MAN  DAL  A  I.  {continued)."
+          ]
+        },
+        {
+          "id": "trailing",
+          "classification": "ancillary",
+          "subtype": "blank_and_library_matter",
+          "start": 380,
+          "end": 383,
+          "end_exclusive": 384,
+          "page_count": 4,
+          "printed_pages": "unnumbered",
+          "opening_object": 380,
+          "opening_markers": []
+        }
+      ],
+      "material_omissions": [],
+      "notes": [
+        "The captured title image at leaf 5 reads H. H. Wilson, second Ashtaka, Wm. H. Allen and Co., London, 1854. Series-level Archive metadata gives 1854–1888 and Trübner, which is not the publisher/date of this volume.",
+        "OBJECT 34 starts printed page 1 at hymn CXXII (RV 1.122). OBJECT 369 ends printed page 336 at RV 3.6.11 with END OF THE SECOND ASHTAKA. The following objects are indexes and library matter.",
+        "All 335 supplied numeric scan page labels for the translation-body objects match the declared 1–336 sequence. Printed page 1 is inferred from its opening position and the following labelled page 2.",
+        "The scan metadata lists 394 leaves, of which ten are excluded from access derivatives: six marked Delete (0, 42, 43, 52, 53, 389) and four colour/white calibration cards (390–393). The remaining 384 leaves exactly match the OCR OBJECT usemaps. Interior omitted leaves 42, 43, 52 and 53 do not imply four missing printed pages. No text was fabricated for excluded leaves.",
+        "Printed pages 17–19 and 174–175 were visually compared with captured page images. RV 1.126.6–7 is English on page 18, and all six verses of RV 1.179 are English on pages 174–175. Eight selected scan transcriptions are kept in a separate evidence ledger, without changing the raw OCR or completed-study counts.",
+        "All 384 OCR OBJECTs are accounted for. The 34 front-matter objects include title, introduction and errata. The 14 trailing objects include hymn/name indexes and library matter."
+      ],
+      "audited_xml_filename": "rigvedasanhitc02wils_djvu.xml",
+      "source_xml_url": "https://archive.org/download/rigvedasanhitc02wils/rigvedasanhitc02wils_djvu.xml",
+      "xml_bytes": 7844516,
+      "xml_md5": "c57426a5d3406f7c3b2603976dac4651",
+      "archive_file_record": {
+        "name": "rigvedasanhitc02wils_djvu.xml",
+        "source": "derivative",
+        "format": "Djvu XML",
+        "original": "rigvedasanhitc02wils_hocr.html",
+        "mtime": "1702647725",
+        "size": "7844516",
+        "md5": "c57426a5d3406f7c3b2603976dac4651",
+        "crc32": "ca9968ae",
+        "sha1": "27a332e2cb46029df2b54eb82c8fb042682b445f"
+      },
+      "archive_file_size_and_md5_match": true,
+      "metadata_evidence": {
+        "capture_url": "https://archive.org/metadata/rigvedasanhitc02wils",
+        "selected_catalogue_fields": {
+          "identifier": "rigvedasanhitc02wils",
+          "title": "Rig-veda Sanhitá : a collection of ancient Hindu hymns",
+          "creator": [
+            "Wilson, H. H. (Horace Hayman), 1786-1860",
+            "Cowell, Edward Byles, 1826-1903",
+            "Webster, William Frederick"
+          ],
+          "date": "1854-1888",
+          "publisher": "London : Trübner and co.",
+          "language": "eng",
+          "possible-copyright-status": "NOT_IN_COPYRIGHT",
+          "copyright-region": "US"
+        }
+      },
+      "selection_status": "reader_nonempty_ocr_views",
+      "printed_identity_evidence": {
+        "title_object": 4,
+        "title_scan_leaf": 5,
+        "title_image": "corpus/vendor/internet-archive/rigvedasanhitc02wils/scan-evidence/leaf0005.jpg",
+        "terminal_object": 369,
+        "terminal_scan_leaf": 374,
+        "terminal_image": "corpus/vendor/internet-archive/rigvedasanhitc02wils/scan-evidence/leaf0374.jpg"
+      },
+      "empty_body_pages": [],
+      "printed_page_overrides": {},
+      "printed_page_anomalies": [],
+      "source_id": "ia-wilson-rigveda-1854-v2",
+      "reader_eligible": true,
+      "reader_translation_records": 336
     }
   ],
   "repository_path_policy": "Selected-source and retained-incomplete xml_file values are repository-relative import destinations under corpus/vendor/internet-archive. Source enrollment and existence are controlled by data/english-witnesses.json and the importer, not this audit. Only nonvendored rejected candidates have xml_file:null and retain remote URLs, filenames, metadata snapshots, checksums and page evidence.",

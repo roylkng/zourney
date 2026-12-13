@@ -178,3 +178,45 @@ Rigveda remains at sixty studied passages, 583 teaching entries and 579 source P
 A fresh read-only GitHub check found remote main still at `02417a83319e37cab4b1fe508a8215319a131983`. The prior automatic approval rejection remains unresolved. This continuation did not retry the rejected push or use an alternate publication route. The validated accumulated checkpoint is ready for explicit current-thread publication approval, with a recoverable archive prepared separately.
 
 The [acquisition continuation](acquisition-continuation.md) identifies the next work: the 65 English Upaniṣad gaps, four missing named Sanskrit Saṃhitā witnesses, source defects and translation omissions, followed by explicit evidence-linked alignment and the larger knowledge map. Imports must not turn into reading or review completion claims.
+
+## 2026-12-14 · Historical witnesses, Śatapatha and explicit partial coverage
+
+The continuation recovered the prepared `eb7bad7` archive into an independent checkout. Source acquisition remained the immediate priority. The named English Upaniṣad presence rises from 43 to 58 of 108, and Sanskrit source presence rises from eight to ten of the twelve named Saṃhitā targets. These are presence measurements, not complete-work or completed-study claims.
+
+### Fifteen additional English identities
+
+Six historical source components supply 127 exact English excerpts on 99 pages across fifteen new identities: Kālāgnirudra, Atharvaśikhā, Atharvaśiras, Jābāla, Jābāli, Bhasmajābāla, Rudrākṣajābāla, Vāsudeva, Rudrahṛdaya, Bṛhajjābāla, Śarabha, Pañcabrahma, Dakṣiṇāmūrti, Yogacūḍāmaṇi and Gopālatāpanī. All 1,664 source pages and their projected characters are accounted for. The archive preserves the exact upstream files, source-specific rights assessments, bibliographic evidence and explicit OCR qualifications.
+
+Three material gaps survive into machine-readable coverage. Bṛhajjābāla lacks printed pages 520–521 in the Deepika XII scan, and the XIII continuation does not repair them. Dakṣiṇāmūrti's translator explicitly withholds five mantras. Its three Sanskrit-only pages remain in the dump but not the English counts. Gopālatāpanī contains Pūrva only, with explicitly labelled commentaries separated from numbered renderings. Three commentary-only pages are excluded. Fifty named works remain without acquired English wording.
+
+### Sanskrit scans and reference-only evidence
+
+Benfey's 1848 Sāmaveda supplies 164 Rāṇāyanīya source page views. Both copies of repeated printed pages 54 and 55 are preserved. The 1915 Kāṇva edition supplies 369 nonempty views, with four scan-image-confirmed blank pages. Its terminal gap runs from the opening of chapter 39 to the tail of chapter 40 verse 14. Source presence does not make that partial scan complete.
+
+Caland's 1907 Jaiminīya volume was inspected as an abbreviated concordance and selected-verse source. It remains reference-only, with no normalized primary records, source views or primary acquisition count. Full Jaiminīya and Kapiṣṭhala-Kaṭha remain the two named Sanskrit acquisition gaps. The three scans together preserve fifteen exact files and account for 1,196 OCR objects. Image links distinguish raw scan leaf coordinates from derivative PDF/OCR object indices.
+
+### Śatapatha witness acquisition and boundary repair
+
+Thirteen versioned TextGrid/GRETIL book components supply 7,194 source-labelled units and preserve all 1,622,693 parsed body characters. The source series lacks book twelve. It also retains repeated and malformed labels, mechanically introduced numbering, prior normalization and a book-fourteen note about deleted defective material. The underlying printed edition is not specified in the captured headers.
+
+An independent boundary review caught twenty-one section-level addresses in book fourteen whose wording initially inherited preceding paragraph labels. The corrected importer and independent comparison now agree at all 7,194 numeric boundaries. Sixty empty headings remain ancillary, twenty malformed labels receive no inferred canonical address, sixty-four unbracketed labels are retained, and a fused book-one numeric prefix remains unresolved rather than silently corrected.
+
+A separate Sanskrit Wikisource capture supplies book twelve as 29 whole brāhmaṇa views from nine chapter indexes. The sixty exact API response files retain pinned revisions, rights evidence and complete acquired contributor histories for all 39 logical pages. The primary pages preserve 458 literal numbering labels and 102,131 raw wikitext characters. Seven modern image links, two reference notes and two trailing commentary blocks remain in the original capture and outside primary display. Printed-edition descent and critical completeness are unverified. The provisional Mādhyandina mapping does not merge this witness with TextGrid.
+
+### Wilson's distinct Rigveda supplement
+
+The actual 1854 title, second Aṣṭaka, coverage and terminal pages were verified. The source yields 336 OCR reader pages from 384 source objects. Eight separate scan-linked verse transcriptions give all six verses of RV 1.179 and the English of RV 1.126.6–7. These supplement Griffith's missing notice and Latin wording without rewriting his edition. All 335 supplied numeric body page labels agree with the retained page inventory.
+
+### Combined verification and remaining work
+
+The normal build and full integrity gate pass with 300 verified vendor files, 189 registered sources, 159 catalogue identities, 128 identities with primary wording, 53,163 structured records across 37 identities, and 704 source views. English content totals 4,947 records across 63 identities, with OCR pages, hymn bodies and selected excerpts kept distinct.
+
+The independent coverage review found a validation weakness that could hide a partial-work warning by removing a source ID from generated coverage. The validator now derives source membership from the register before checking gaps. The same in-memory negative case is rejected. The full source gate checks exact hashes, complete character partitions, selected English spans, exclusions, source provenance, reader index round-trips, search and live HTTP behavior. All 120 Rigveda source comparisons still pass.
+
+Study remains sixty Rigveda passages, 583 teaching entries and 579 source Padapāṭha units. Māṇḍūkya retains twelve narrative and twelve source-token studies over the same passages, with 152 graphic tokens, 138 analysis groups and 209 teaching components. Independent human review remains zero. The next passage remains `rv.01.007.01`. The evidence model remains four entities, nine assertions, sixteen evidence spans and six relations.
+
+The [acquisition continuation](acquisition-continuation.md) names the next source gaps, missing portions and scan repairs. New imports do not imply completed reading or license a premature unified interpretation.
+
+### Publication status
+
+Automatic approval review rejected `git push origin main` during this continuation. Its stated reason was that the trusted current user instruction was “continue” and earlier publication authorization recovered from conversation context was not accepted for the accumulated default-branch mutation. No alternative route or retry followed the rejection. The fully validated local checkpoint and a recoverable archive are prepared, while publication awaits explicit approval for the identified final commit to `roylkng/zourney` main.

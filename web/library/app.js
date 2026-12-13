@@ -136,7 +136,7 @@ function sourceEntry(source) {
   const urls = [["Source", source.url], ["Repository", source.repository], ["Reuse terms", source.license_url]];
   const links = element("p");
   for (const [label, url] of urls) if (url) add(links, link(label, url), document.createTextNode("  "));
-  add(node, links, definition([["Source ID", source.id], ["Text layer", source.text_type], ["Language", source.language], ["Status", source.status], ["License", source.license], ["Text license", source.derived_text_license], ["Pinned revision", source.commit || source.revision_id || source.source_revision_id], ["Attribution", source.attribution]]));
+  add(node, links, definition([["Source ID", source.id], ["Text layer", source.text_type], ["Language", source.language], ["Status", source.status], ["License", source.license], ["Text license", source.derived_text_license], ["Pinned revision", source.commit || source.revision_id || source.source_revision_id || source.source_version], ["Attribution", source.attribution]]));
   if (source.notes?.length) add(node, list(source.notes));
   if (source.warnings?.length) add(node, list(source.warnings));
   if (source.local_files?.length) {
@@ -427,7 +427,7 @@ function renderRecord(detail) {
   if (detail.kind === "passage" && !detail.word_reading && !detail.narrative_reading && !detail.word_ledger) add(node, paragraph("This source record has no project translation or reading study yet.", "study-note"));
   if (detail.assertions?.length) add(node, details(`Assertions citing this passage (${detail.assertions.length})`, detail.assertions.map(assertionCard)));
   const provenance = element("div", "provenance");
-  add(provenance, definition([["Archive record", `${detail.provenance.canonical_path} · line ${detail.provenance.canonical_line}`], ["Source reference", record.source_ref], ["Source path", record.source_path], ["Source SHA-256", record.source_sha256], ["Revision", record.source_revision_id || record.source_revid], ["Source boundary", record.source_span || record.source_spans], ["Source unit kind", record.source_record_kind || record.passage_unit || record.unit_kind]]));
+  add(provenance, definition([["Archive record", `${detail.provenance.canonical_path} · line ${detail.provenance.canonical_line}`], ["Source reference", record.source_ref], ["Source path", record.source_path], ["Source SHA-256", record.source_sha256], ["Revision", record.source_revision_id || record.source_revid || record.source_version], ["Source boundary", record.source_span || record.source_spans], ["Source unit kind", record.source_record_kind || record.passage_unit || record.unit_kind]]));
   if (record.source_url) add(provenance, link("Open upstream source", record.source_url));
   add(provenance, detail.sources.map(sourceEntry));
   add(node, details("Exact provenance, witnesses and reuse terms", provenance));

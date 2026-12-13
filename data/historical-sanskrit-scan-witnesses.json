@@ -1,0 +1,449 @@
+{
+  "schema_version": 1,
+  "scope": "Historical Sanskrit scan witnesses, with page-level OCR and explicit non-completeness. Caland 1907 is reference only.",
+  "coordinate_convention": "All source OBJECT and PDF indices are zero-based. Archive /page/nN links use scan leaf numbers from XML usemap. Caland leaf numbers are one greater than the corresponding PDF/OBJECT index for the cited title and opening-text pages.",
+  "witnesses": [
+    {
+      "source_id": "ia-benfey-samaveda-ranayaniya-1848",
+      "work_id": "samaveda-samhita-ranayaniya",
+      "archive_identifier": "diehymnendessma00benfgoog",
+      "view_id_stem": "benfey-ranayaniya-1848",
+      "short_title": "Benfey 1848, Sāmaveda Rāṇāyanīya",
+      "label": "Theodor Benfey, Die Hymnen des Sāma-Veda (1848), Rāṇāyanīya Sanskrit scan and uncorrected OCR",
+      "publication_year": 1848,
+      "reader_enabled": true,
+      "counts_as_acquired_primary": true,
+      "expected_ocr_objects": 665,
+      "expected_pdf_pages": 665,
+      "body_object_ranges_inclusive": [
+        [
+          71,
+          234
+        ]
+      ],
+      "identity_status": "printed_title_and_colophons_with_griffith_explicit_recensional_identification",
+      "edition_status": "historical_accented_sanskrit_edition_scan_ocr_unverified_known_duplicates",
+      "license": "Public-domain historical edition in the United States (1848 publication)",
+      "license_url": "https://www.copyright.gov/circs/circ15a.pdf",
+      "attribution": "Theodor Benfey, Die Hymnen des Sâma-Veda, herausgegeben, übersetzt und mit Glossar versehen. Leipzig: F. A. Brockhaus, 1848. Harvard University copy digitized by Google, hosted by Internet Archive, item diehymnendessma00benfgoog. Original scan marks and notices are retained.",
+      "completeness": "selected_sanskrit_body_captured_with_known_duplicate_scan_pages_full_collation_pending",
+      "known_anomalies": [
+        {
+          "kind": "duplicate_scan_page",
+          "objects": [
+            124,
+            126
+          ],
+          "printed_page": 54,
+          "description": "Printed Sanskrit page 54 appears twice at scan OBJECTs 124 and 126. Both are retained. They are two scan objects, not two distinct primary passages."
+        },
+        {
+          "kind": "duplicate_scan_page",
+          "objects": [
+            125,
+            127
+          ],
+          "printed_page": 55,
+          "description": "Printed Sanskrit page 55 appears twice at scan OBJECTs 125 and 127. Both are retained. They are two scan objects, not two distinct primary passages."
+        }
+      ],
+      "inspected_pages": [
+        {
+          "object_index": 7,
+          "evidence": "Printed title names Theodor Benfey, Die Hymnen des Sâma-Veda, Leipzig, F. A. Brockhaus, 1848."
+        },
+        {
+          "object_index": 71,
+          "evidence": "First Sanskrit body page, Purvārcika beginning with Agni ā yāhi vītaye."
+        },
+        {
+          "object_index": 124,
+          "evidence": "Printed page 54, visually matched to OBJECT 126."
+        },
+        {
+          "object_index": 125,
+          "evidence": "Printed page 55, visually matched to OBJECT 127."
+        },
+        {
+          "object_index": 133,
+          "evidence": "Purvārcika terminal colophon, printed page 61."
+        },
+        {
+          "object_index": 134,
+          "evidence": "Uttarārcika opening, following the Purvārcika terminal page."
+        },
+        {
+          "object_index": 234,
+          "evidence": "Printed Sanskrit page 162, ninth prapāṭhaka end and Uttarārcika terminal colophon."
+        },
+        {
+          "object_index": 235,
+          "evidence": "Divider outside selected Sanskrit body. Later pages include German apparatus, translation and glossary, retained as ancillary raw source."
+        }
+      ],
+      "reader_warnings": [
+        "Uncorrected machine OCR is unreliable for Sanskrit spelling, accents, numerals, line order and marginal notes. Use the preserved scan images as the authority.",
+        "This is one scanned page, not one mantra or a normalized Sanskrit passage. Headers, colophons, manuscript-style annotations and recognition errors remain visible.",
+        "Source capture does not establish completed reading, independent review or verse-level completeness. No Sanskrit characters have been corrected or normalized.",
+        "The scan repeats printed pages 54–55. All scan objects are retained in source order. A complete verse-by-verse image collation has not been performed."
+      ],
+      "reader_notes": [
+        "The selected Sanskrit body is OBJECTs 71–234 inclusive. These 164 scan objects include two identified repeated pages. They do not represent 164 disjoint canonical units.",
+        "Rāṇāyanīya identification is supported by Griffith’s 1907 preface, printed page iv, OBJECT 7, which places Benfey’s 1848 text in the same Rāṇāyanīya line as Stevenson. This does not replace a modern recension-level collation.",
+        "The full 665-page volume is preserved. German translation, introduction, glossary and apparatus outside the selected Sanskrit range do not count as English translation.",
+        "The selected edition body is the Purvārcika and Uttarārcika verse text. Its acquisition does not establish possession of all Rāṇāyanīya songbooks or the complete oral performance tradition."
+      ],
+      "bibliographic_evidence": [
+        {
+          "url": "https://archive.org/details/diehymnendessma00benfgoog/page/n7/mode/1up",
+          "selector": "PDF page index 7",
+          "statement": "Printed bibliographic title and 1848 date visually inspected."
+        },
+        {
+          "url": "https://archive.org/details/hymnsofsmaveda00grifiala/page/n7/mode/1up",
+          "local_path": "corpus/vendor/internet-archive/hymnsofsmaveda00grifiala/hymnsofsmaveda00grifiala_djvu.xml",
+          "selector": "DjVu OBJECT 7, printed preface iv",
+          "statement": "Griffith explicitly associates Benfey’s 1848 edition with the Rāṇāyanīya text and states that he follows Benfey."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/diehymnendessma00benfgoog/metadata.json",
+          "role": "exact_archive_metadata",
+          "bytes": 127960,
+          "sha256": "42e42cf7154307f43bd9d1a1cda62469d759984e9e1a41a2b70f6e4502ad8c9a",
+          "url": "https://archive.org/metadata/diehymnendessma00benfgoog"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/diehymnendessma00benfgoog/source.pdf",
+          "role": "exact_scan_pdf",
+          "bytes": 24736069,
+          "sha256": "a066a3b4832704c988955f4ee0643a6ed1e3d14ebeb103dc6a860db01dde4101",
+          "url": "https://archive.org/download/diehymnendessma00benfgoog/diehymnendessma00benfgoog.pdf",
+          "upstream_filename": "diehymnendessma00benfgoog.pdf",
+          "upstream_md5": "c524ba7a5abb5629695debcae1027194",
+          "upstream_sha1": "a02240eba5c945123c9d72c324a9ef573e87b7ff"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/diehymnendessma00benfgoog/source_djvu.xml",
+          "role": "exact_djvu_ocr_xml",
+          "bytes": 34614337,
+          "sha256": "0ea43e54026090cc0262ab9fc8e1bbc3ce5a868d30db6d388d528cfb09f1950e",
+          "url": "https://archive.org/download/diehymnendessma00benfgoog/diehymnendessma00benfgoog_djvu.xml",
+          "upstream_filename": "diehymnendessma00benfgoog_djvu.xml",
+          "upstream_md5": "24d9e9570f7c3faf0d4222b06f425d1c",
+          "upstream_sha1": "16302038f3bc80d77d17966fc2d776155f562c46"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/diehymnendessma00benfgoog/source_page_numbers.json",
+          "role": "exact_archive_page_number_predictions",
+          "bytes": 120056,
+          "sha256": "18135ab2972407e3c439f997644ae14e18d322cdafb39ac3b1f011e85a8a4278",
+          "url": "https://archive.org/download/diehymnendessma00benfgoog/diehymnendessma00benfgoog_page_numbers.json",
+          "upstream_filename": "diehymnendessma00benfgoog_page_numbers.json",
+          "upstream_md5": "ffd67d095f907000d3a57298eebb8c0a",
+          "upstream_sha1": "8670eaad8c9983a9533cd4ce6c5d5a83026adaca"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/diehymnendessma00benfgoog/source_scandata.xml",
+          "role": "exact_scan_layout_metadata",
+          "bytes": 201582,
+          "sha256": "c1ab22ff1295b9aeb935fba1cf5feb61ba624f45cc5d3946bd90fc8c7b311e70",
+          "url": "https://archive.org/download/diehymnendessma00benfgoog/diehymnendessma00benfgoog_scandata.xml",
+          "upstream_filename": "diehymnendessma00benfgoog_scandata.xml",
+          "upstream_md5": "bdde226ec0695b029439008b04b1c8cb",
+          "upstream_sha1": "ed653882920833ceaf8b0dc3c367330819ba4199"
+        }
+      ],
+      "retrieved_at": "2026-12-14",
+      "archive_url": "https://archive.org/details/diehymnendessma00benfgoog",
+      "revision_policy": "Internet Archive supplies no immutable revision ID for this item. SHA-256 pins each exact acquired file and the metadata response."
+    },
+    {
+      "source_id": "ia-kanva-samhita-agadi-1915",
+      "work_id": "vajasaneyi-samhita-kanva",
+      "archive_identifier": "fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-",
+      "view_id_stem": "kanva-agadi-1915",
+      "short_title": "Kāṇva Saṃhitā, Agadi 1915",
+      "label": "Śukla Yajurveda Kāṇva Saṃhitā, Subrahmaṇya Śāstrī and collaborators, Agadi 1915, incomplete scan and uncorrected OCR",
+      "publication_year": 1915,
+      "reader_enabled": true,
+      "counts_as_acquired_primary": true,
+      "expected_ocr_objects": 391,
+      "expected_pdf_pages": 391,
+      "body_object_ranges_inclusive": [
+        [
+          12,
+          384
+        ]
+      ],
+      "identity_status": "printed_kanva_terminal_colophon_and_publisher_date_inspected",
+      "edition_status": "historical_sanskrit_edition_incomplete_scan_ocr_unverified",
+      "license": "Public-domain historical edition in the United States (1915 publication); archive uploader additionally marks the item CC0 1.0",
+      "license_url": "https://www.copyright.gov/circs/circ15a.pdf",
+      "attribution": "Śukla Yajurveda Kāṇva Saṃhitā, corrected by Subrahmaṇya Śāstrī and named collaborators. Anandavan, Agadi: Śrī Śeṣācala Mudraṇālaya, 1915. Scan supplied through the eGangotri/Kirtikant Sharma collection and hosted by Internet Archive. Editorial and publisher attribution is retained from the scanned colophon.",
+      "completeness": "incomplete_scan_known_textual_jump_between_chapters_39_and_40",
+      "known_anomalies": [
+        {
+          "kind": "scan_textual_gap",
+          "objects": [
+            383,
+            384
+          ],
+          "description": "The scan jumps from the opening of chapter 39, through its first three numbered sections at OBJECT 383, to the tail of chapter 40 verse 14 at OBJECT 384. The intervening primary wording is absent in this scan sequence. The exact number of lost leaves has not been established.",
+          "affected_extent": "Remainder of chapter 39 after its opening three numbered sections, chapter 40 verses 1–13, and the beginning of verse 14.",
+          "coverage_consequence": "This witness supplies substantial Kāṇva source presence but does not close complete-text acquisition."
+        }
+      ],
+      "inspected_pages": [
+        {
+          "object_index": 10,
+          "evidence": "Errata before the Sanskrit body."
+        },
+        {
+          "object_index": 12,
+          "evidence": "Opening of the Saṃhitā, beginning iṣe tvā and containing the opening numbered sections."
+        },
+        {
+          "object_index": 382,
+          "evidence": "End of chapter 38, with explicit chapter colophon."
+        },
+        {
+          "object_index": 383,
+          "evidence": "Opening of chapter 39, first three numbered sections, followed immediately in the scan by OBJECT 384."
+        },
+        {
+          "object_index": 384,
+          "evidence": "Tail of chapter 40 verse 14 followed by verses 15–18, chapter 40 colophon and Kāṇva Saṃhitā terminal colophon. The intervening leaves are absent from this sequence."
+        },
+        {
+          "object_index": 385,
+          "evidence": "Publisher colophon names Subrahmaṇya Śāstrī and collaborators, Śeṣācala press at Agadi, and prints 1915. OCR misrecognizes the date, so the scan image was used."
+        },
+        {
+          "object_index": 98,
+          "evidence": "No OCR WORD elements. The corresponding PDF page was visually inspected and is blank apart from scan background and faint show-through."
+        },
+        {
+          "object_index": 220,
+          "evidence": "No OCR WORD elements. The corresponding PDF page was visually inspected and is blank apart from scan background and faint show-through."
+        },
+        {
+          "object_index": 222,
+          "evidence": "No OCR WORD elements. The corresponding PDF page was visually inspected and is blank apart from scan background and faint show-through."
+        },
+        {
+          "object_index": 223,
+          "evidence": "No OCR WORD elements. The corresponding PDF page was visually inspected and is blank apart from scan background and faint show-through."
+        }
+      ],
+      "reader_warnings": [
+        "Uncorrected machine OCR is unreliable for Sanskrit spelling, accents, numerals, line order and marginal notes. Use the preserved scan images as the authority.",
+        "This is one scanned page, not one mantra or a normalized Sanskrit passage. Headers, colophons, manuscript-style annotations and recognition errors remain visible.",
+        "Source capture does not establish completed reading, independent review or verse-level completeness. No Sanskrit characters have been corrected or normalized.",
+        "This scan is incomplete. Near its end it jumps from the opening of chapter 39 to chapter 40 verse 14. Missing wording has not been supplied from another recension."
+      ],
+      "reader_notes": [
+        "Selected Sanskrit body: OBJECTs 12–384 inclusive, 373 scan objects. Exact original OCR and PDF are preserved, including defective sequencing.",
+        "The preserved PDF is the Internet Archive _text.pdf derivative, downloaded without alteration. The larger original PDF was not acquired. Its role and exact upstream filename are recorded.",
+        "The title and ending identify Kāṇva. Presence of a terminal colophon does not establish that all intermediate pages survive.",
+        "The uploader’s CC0 marker supplements the jurisdiction-scoped historical-edition assessment. It is not used to claim ownership of the ancient text or global clearance of unrelated modern editions.",
+        "Four selected body scan objects, 98, 220, 222 and 223, have no OCR WORDs. Their images were inspected and are blank. They remain in the preserved PDF and the complete object audit but create no reader rows. The body produces 369 nonempty OCR-page views."
+      ],
+      "bibliographic_evidence": [
+        {
+          "url": "https://archive.org/details/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-/page/n384/mode/1up",
+          "selector": "PDF page index 384",
+          "statement": "Terminal text explicitly identifies Śukla Yajurveda Kāṇva Saṃhitā and chapter 40."
+        },
+        {
+          "url": "https://archive.org/details/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-/page/n385/mode/1up",
+          "selector": "PDF page index 385",
+          "statement": "Printed publisher colophon supplies collaborators, press and 1915 publication date."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-/metadata.json",
+          "role": "exact_archive_metadata",
+          "bytes": 10901,
+          "sha256": "779ded048818f93d6fd6aee527a8cbae406bce3bc6182361667188e2528d39eb",
+          "url": "https://archive.org/metadata/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-/source_djvu.xml",
+          "role": "exact_djvu_ocr_xml",
+          "bytes": 3860692,
+          "sha256": "fcdb2c65dd3405ea25dc9bb6e25a5afe94c4cd090efe2a2e0109935852cc1dd4",
+          "url": "https://archive.org/download/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-/Shukla%20Yajurveda%20Kanva%20Samhita%20Edited%20By%20Subrahmanya%20Shastri%20Sanskrit%20Veda%20Pothi%20Illustrated%20Anandavan%20Agadi%201915%20-%20Shri%20Sheshachal%20Mudranalaya_djvu.xml",
+          "upstream_filename": "Shukla Yajurveda Kanva Samhita Edited By Subrahmanya Shastri Sanskrit Veda Pothi Illustrated Anandavan Agadi 1915 - Shri Sheshachal Mudranalaya_djvu.xml",
+          "upstream_md5": "54816aa735f23c2cc7f4dde789cf00c9",
+          "upstream_sha1": "f7a5671671adbbb24e3a5682f07d2463148429f5"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-/source_page_numbers.json",
+          "role": "exact_archive_page_number_predictions",
+          "bytes": 66577,
+          "sha256": "8083815ccd42702adba9cde1ced9201c61dc6f451648a25d6bdf12cacf5029ff",
+          "url": "https://archive.org/download/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-/Shukla%20Yajurveda%20Kanva%20Samhita%20Edited%20By%20Subrahmanya%20Shastri%20Sanskrit%20Veda%20Pothi%20Illustrated%20Anandavan%20Agadi%201915%20-%20Shri%20Sheshachal%20Mudranalaya_page_numbers.json",
+          "upstream_filename": "Shukla Yajurveda Kanva Samhita Edited By Subrahmanya Shastri Sanskrit Veda Pothi Illustrated Anandavan Agadi 1915 - Shri Sheshachal Mudranalaya_page_numbers.json",
+          "upstream_md5": "b3283d367d3eaa46312551873ab02475",
+          "upstream_sha1": "3039934287700c0caccebaf9c65049286f03feae"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-/source_scandata.xml",
+          "role": "exact_scan_layout_metadata",
+          "bytes": 125735,
+          "sha256": "b4ec341a672f48c0e922445e5cdb95c59784ebdc959bbdde295e297a5f96b6a8",
+          "url": "https://archive.org/download/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-/Shukla%20Yajurveda%20Kanva%20Samhita%20Edited%20By%20Subrahmanya%20Shastri%20Sanskrit%20Veda%20Pothi%20Illustrated%20Anandavan%20Agadi%201915%20-%20Shri%20Sheshachal%20Mudranalaya_scandata.xml",
+          "upstream_filename": "Shukla Yajurveda Kanva Samhita Edited By Subrahmanya Shastri Sanskrit Veda Pothi Illustrated Anandavan Agadi 1915 - Shri Sheshachal Mudranalaya_scandata.xml",
+          "upstream_md5": "08a2b0b20c9d35ecad58c0318ea8e006",
+          "upstream_sha1": "fe2cd0e90c8ba786458bdc2792fb1ec8be99956c"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-/source_text.pdf",
+          "role": "exact_scan_pdf",
+          "bytes": 17550634,
+          "sha256": "b898fb1d731a8ba75c24c48c5293419597997971505962edf04c0915746bf223",
+          "url": "https://archive.org/download/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-/Shukla%20Yajurveda%20Kanva%20Samhita%20Edited%20By%20Subrahmanya%20Shastri%20Sanskrit%20Veda%20Pothi%20Illustrated%20Anandavan%20Agadi%201915%20-%20Shri%20Sheshachal%20Mudranalaya_text.pdf",
+          "upstream_filename": "Shukla Yajurveda Kanva Samhita Edited By Subrahmanya Shastri Sanskrit Veda Pothi Illustrated Anandavan Agadi 1915 - Shri Sheshachal Mudranalaya_text.pdf",
+          "upstream_md5": "1e90cb1af289c1ff81a97c42d3bf07f6",
+          "upstream_sha1": "0849d571333092bf791317b07d7ff2870ad008a2"
+        }
+      ],
+      "retrieved_at": "2026-12-14",
+      "archive_url": "https://archive.org/details/fvmg_shukla-yajurveda-kanva-samhita-edited-by-subrahmanya-shastri-sanskrit-veda-",
+      "revision_policy": "Internet Archive supplies no immutable revision ID for this item. SHA-256 pins each exact acquired file and the metadata response.",
+      "inspected_blank_body_objects": [
+        98,
+        220,
+        222,
+        223
+      ]
+    },
+    {
+      "source_id": "ia-caland-jaiminiya-abbreviated-1907",
+      "work_id": "samaveda-samhita-jaiminiya",
+      "archive_identifier": "diejaiminyasahit00calauoft",
+      "view_id_stem": "caland-jaiminiya-1907",
+      "short_title": "Caland 1907, abbreviated Jaiminīya edition",
+      "label": "Willem Caland, Die Jaiminīya-Saṃhitā (1907), abbreviated edition and concordance, reference only",
+      "publication_year": 1907,
+      "reader_enabled": false,
+      "counts_as_acquired_primary": false,
+      "expected_ocr_objects": 140,
+      "expected_pdf_pages": 140,
+      "body_object_ranges_inclusive": [],
+      "identity_status": "printed_title_and_author_explicit_abbreviation_method_inspected",
+      "edition_status": "abbreviated_historical_edition_with_selected_full_verses_not_full_continuous_text",
+      "license": "Public-domain historical edition in the United States (1907 publication)",
+      "license_url": "https://www.copyright.gov/circs/circ15a.pdf",
+      "attribution": "Willem Caland, Die Jaiminīya-Saṃhitā, mit einer Einleitung über die Sāmavedaliteratur. Breslau: M. & H. Marcus, 1907. University of Toronto copy digitized and hosted by Internet Archive, item diejaiminyasahit00calauoft.",
+      "completeness": "complete_selected_scan_files_of_an_abbreviated_edition_not_a_full_samhita_text",
+      "known_anomalies": [
+        {
+          "kind": "edition_abbreviation",
+          "objects": [
+            43,
+            44
+          ],
+          "description": "Caland explains on printed page 36 that most verses are represented by their opening and closing words with Kauthuma numbers between them. Selected new or divergent verses are printed in full. This is not a complete continuous Jaiminīya Saṃhitā text.",
+          "coverage_consequence": "Retain as a reference witness. Do not mark the full Jaiminīya Saṃhitā acquired or generate normalized primary passages from its concordance."
+        },
+        {
+          "kind": "ocr_language_failure",
+          "objects": [],
+          "description": "Many Roman-script and German lines were incorrectly recognized as Devanagari by the archived OCR. Raw OCR is retained for provenance, not promoted as usable full Sanskrit text."
+        }
+      ],
+      "inspected_pages": [
+        {
+          "object_index": 6,
+          "evidence": "Title identifies Willem Caland, Die Jaiminīya-Saṃhitā, Breslau, M. & H. Marcus, 1907."
+        },
+        {
+          "object_index": 43,
+          "evidence": "Printed page 36 explains first-word/last-word abbreviation, Kauthuma concordance numbers and selective full printing."
+        },
+        {
+          "object_index": 44,
+          "evidence": "Printed page 37 begins Jaiminīya-Saṃhitā, with opening words, parenthetical concordance number and closing words in separate columns."
+        },
+        {
+          "object_index": 96,
+          "evidence": "Printed page 89 continues the abbreviated first/last-word and concordance format."
+        },
+        {
+          "object_index": 134,
+          "evidence": "Printed page 127 ends supplementary editorial remarks. The scan contains 140 total pages."
+        }
+      ],
+      "reader_warnings": [],
+      "reader_notes": [],
+      "bibliographic_evidence": [
+        {
+          "url": "https://archive.org/details/diejaiminyasahit00calauoft/page/n7/mode/1up",
+          "selector": "PDF page index 6",
+          "statement": "Printed title and publication date inspected."
+        },
+        {
+          "url": "https://archive.org/details/diejaiminyasahit00calauoft/page/n44/mode/1up",
+          "selector": "PDF page index 43, printed page 36",
+          "statement": "Caland states the abbreviation and selective full-printing method."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/diejaiminyasahit00calauoft/metadata.json",
+          "role": "exact_archive_metadata",
+          "bytes": 32817,
+          "sha256": "79699a3018e0b7153f2d70280540bbb6bc92bfc1f5ea2f6a881e38e5448a685c",
+          "url": "https://archive.org/metadata/diejaiminyasahit00calauoft"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/diejaiminyasahit00calauoft/source.pdf",
+          "role": "exact_scan_pdf",
+          "bytes": 6643752,
+          "sha256": "0d4348c515a732799a4ab0f9fec9598ee7fbdac689bb32857a466c1297b16ba2",
+          "url": "https://archive.org/download/diejaiminyasahit00calauoft/diejaiminyasahit00calauoft.pdf",
+          "upstream_filename": "diejaiminyasahit00calauoft.pdf",
+          "upstream_md5": "c30d83d9fef8c54aa414d354a1bc6954",
+          "upstream_sha1": "6917122c7fc77eea178251dc410ec8abd6538f65"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/diejaiminyasahit00calauoft/source_djvu.xml",
+          "role": "exact_djvu_ocr_xml",
+          "bytes": 3214144,
+          "sha256": "279f06318e320fbb72ea464f973a013dac85d6345f4acb298725d2337919266e",
+          "url": "https://archive.org/download/diejaiminyasahit00calauoft/diejaiminyasahit00calauoft_djvu.xml",
+          "upstream_filename": "diejaiminyasahit00calauoft_djvu.xml",
+          "upstream_md5": "e50d7130ef95caf4cd09753979a2ebf8",
+          "upstream_sha1": "ca1581757e800d795546fe50dd907b58be72bcd5"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/diejaiminyasahit00calauoft/source_page_numbers.json",
+          "role": "exact_archive_page_number_predictions",
+          "bytes": 23711,
+          "sha256": "6e2419cd9355516e999c296850369d906cfb40dace3d25f66560e2a93a7bdf0b",
+          "url": "https://archive.org/download/diejaiminyasahit00calauoft/diejaiminyasahit00calauoft_page_numbers.json",
+          "upstream_filename": "diejaiminyasahit00calauoft_page_numbers.json",
+          "upstream_md5": "bb137fb55192b9e82a90539626880a53",
+          "upstream_sha1": "203fc97c99e32179611cd15e8141e97db3c086b8"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/diejaiminyasahit00calauoft/source_scandata.xml",
+          "role": "exact_scan_layout_metadata",
+          "bytes": 75758,
+          "sha256": "fc752ecc8f28039912b585322c9cdc3d814c6b18b1cc79bae510b13c40861134",
+          "url": "https://archive.org/download/diejaiminyasahit00calauoft/diejaiminyasahit00calauoft_scandata.xml",
+          "upstream_filename": "diejaiminyasahit00calauoft_scandata.xml",
+          "upstream_md5": "d4781af0ec5f72df7dd5940d85efa009",
+          "upstream_sha1": "6ce665dfe0e7f7d28e5b64169d496816ed4dd1a0"
+        }
+      ],
+      "retrieved_at": "2026-12-14",
+      "archive_url": "https://archive.org/details/diejaiminyasahit00calauoft",
+      "revision_policy": "Internet Archive supplies no immutable revision ID for this item. SHA-256 pins each exact acquired file and the metadata response."
+    }
+  ]
+}

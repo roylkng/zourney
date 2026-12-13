@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "ocr_witnesses": [
     {
       "source_id": "ia-aiyar-thirty-minor-1914",
@@ -1232,6 +1232,68 @@
         "OBJECTS255 and256 have continuous V.29 stanzas1–12. An earlier snippet-only suggestion of missing3–4 was corrected by reading the full page. Those verses are present.",
         "OBJECT343 ends the final BookVI hymn with damaged/truncated OCR text. Preserve it without speculative repair. OCR watermarks and cropped or misrecognized headers make many printed page numerals unreadable.",
         "The appendix names some passages also supplied by the Sanskrit sources. Do not count Latin as English and do not fabricate a Sanskrit-English alignment."
+      ],
+      "extent_audit_path": "data/english-veda-source-audit.json"
+    },
+    {
+      "source_id": "ia-wilson-rigveda-1854-v2",
+      "archive_id": "rigvedasanhitc02wils",
+      "source_url": "https://archive.org/details/rigvedasanhitc02wils",
+      "xml_path": "corpus/vendor/internet-archive/rigvedasanhitc02wils/rigvedasanhitc02wils_djvu.xml",
+      "xml_sha256": "2f5129efb6fd43d4431278b528cd4d52f481f7e2d8f0e471f18218e9ab4665c1",
+      "expected_pages": 384,
+      "translator": "H. H. Wilson",
+      "translator_short": "Wilson",
+      "edition_title": "Rig-Veda Sanhitá, second Aṣṭaka (volume II)",
+      "publication_year": 1854,
+      "page_groups": [
+        {
+          "work_id": "rigveda-samhita-sakala",
+          "title": "Rigveda, second Aṣṭaka, RV 1.122–3.6",
+          "start_page": 34,
+          "end_page_exclusive": 370,
+          "first_printed_page": 1,
+          "opening_text": "SdKTA    II.    (CXXII.)",
+          "closing_text": "END  OF  THE  SECOND  ASHTAKA.",
+          "source_notes": [
+            "OBJECT 34 starts printed page 1 at hymn CXXII (RV 1.122). OBJECT 369 ends printed page 336 at RV 3.6.11 with END OF THE SECOND ASHTAKA. The following objects are indexes and library matter.",
+            "All 335 supplied numeric scan page labels for the translation-body objects match the declared 1–336 sequence. Printed page 1 is inferred from its opening position and the following labelled page 2.",
+            "The scan metadata lists 394 leaves, of which ten are excluded from access derivatives: six marked Delete (0, 42, 43, 52, 53, 389) and four colour/white calibration cards (390–393). The remaining 384 leaves exactly match the OCR OBJECT usemaps. Interior omitted leaves 42, 43, 52 and 53 do not imply four missing printed pages. No text was fabricated for excluded leaves.",
+            "Printed pages 17–19 and 174–175 were visually compared with captured page images. RV 1.126.6–7 is English on page 18, and all six verses of RV 1.179 are English on pages 174–175. Eight selected scan transcriptions are kept in a separate evidence ledger, without changing the raw OCR or completed-study counts."
+          ]
+        }
+      ],
+      "ancillary_ranges": [
+        {
+          "start_page": 0,
+          "end_page_exclusive": 34,
+          "classification": "front_matter_and_errata"
+        },
+        {
+          "start_page": 370,
+          "end_page_exclusive": 380,
+          "classification": "hymn_and_name_indexes"
+        },
+        {
+          "start_page": 380,
+          "end_page_exclusive": 384,
+          "classification": "trailing_blank_and_library_matter"
+        }
+      ],
+      "source_warnings": [
+        "Uncorrected historical OCR. Page words, footnotes, spelling and Sanskrit transliteration remain as acquired.",
+        "This page preserves Wilson’s translation and commentary together. Neither is the Sanskrit primary wording.",
+        "The volume covers the second Aṣṭaka, corresponding to RV 1.122–3.6. This is not a complete Rigveda translation.",
+        "Main text has 336 nonempty OCR pages. Extent and metadata agreement do not certify every scan word or every Sanskrit-English equivalence.",
+        "Wilson interprets the text through Sāyaṇa. His explanatory additions and inherited readings remain his translation choices, not project conclusions."
+      ],
+      "notes": [
+        "The captured title image at leaf 5 reads H. H. Wilson, second Ashtaka, Wm. H. Allen and Co., London, 1854. Series-level Archive metadata gives 1854–1888 and Trübner, which is not the publisher/date of this volume.",
+        "OBJECT 34 starts printed page 1 at hymn CXXII (RV 1.122). OBJECT 369 ends printed page 336 at RV 3.6.11 with END OF THE SECOND ASHTAKA. The following objects are indexes and library matter.",
+        "All 335 supplied numeric scan page labels for the translation-body objects match the declared 1–336 sequence. Printed page 1 is inferred from its opening position and the following labelled page 2.",
+        "The scan metadata lists 394 leaves, of which ten are excluded from access derivatives: six marked Delete (0, 42, 43, 52, 53, 389) and four colour/white calibration cards (390–393). The remaining 384 leaves exactly match the OCR OBJECT usemaps. Interior omitted leaves 42, 43, 52 and 53 do not imply four missing printed pages. No text was fabricated for excluded leaves.",
+        "Printed pages 17–19 and 174–175 were visually compared with captured page images. RV 1.126.6–7 is English on page 18, and all six verses of RV 1.179 are English on pages 174–175. Eight selected scan transcriptions are kept in a separate evidence ledger, without changing the raw OCR or completed-study counts.",
+        "All 384 OCR OBJECTs are accounted for. The 34 front-matter objects include title, introduction and errata. The 14 trailing objects include hymn/name indexes and library matter."
       ],
       "extent_audit_path": "data/english-veda-source-audit.json"
     }

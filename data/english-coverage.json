@@ -1,17 +1,18 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "counts": {
-    "translation_records": 4484,
+    "translation_records": 4947,
     "translation_records_by_kind": {
-      "translation_ocr_page": 3457,
-      "translation_section": 1027
+      "translation_ocr_page": 3793,
+      "translation_section": 1154
     },
-    "works_with_english_reader_records": 48,
-    "works_with_english_edition_files": 48,
-    "english_source_editions_or_components": 11,
-    "muktika_members_with_english_files": 43,
-    "muktika_members_without_english_files": 65,
+    "works_with_english_reader_records": 63,
+    "works_with_english_edition_files": 63,
+    "english_source_editions_or_components": 18,
+    "muktika_members_with_english_files": 58,
+    "muktika_members_without_english_files": 50,
+    "muktika_members_with_known_english_gaps": 3,
     "principal_upanishads_with_english_files": 13,
     "samhita_targets_with_english_files": 5
   },
@@ -25,9 +26,13 @@
       "english_source_ids": [
         "ia-griffith-rigveda-1897-v2",
         "wikisource-rigveda-griffith-1896",
-        "ia-griffith-rigveda-1896-v1-defective"
+        "ia-griffith-rigveda-1896-v1-defective",
+        "ia-wilson-rigveda-1854-v2"
       ],
-      "english_reader_records": 1634,
+      "english_reader_records": 1970,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -41,6 +46,9 @@
         "ia-griffith-white-yajurveda-1899"
       ],
       "english_reader_records": 308,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -48,10 +56,13 @@
     {
       "work_id": "vajasaneyi-samhita-kanva",
       "title": "Vājasaneyi Saṃhitā, Kāṇva",
-      "sanskrit_primary_captured": false,
+      "sanskrit_primary_captured": true,
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -66,6 +77,9 @@
         "ia-keith-taittiriya-1914-v2"
       ],
       "english_reader_records": 637,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -77,6 +91,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -88,6 +105,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -99,6 +119,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -110,6 +133,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -117,12 +143,15 @@
     {
       "work_id": "samaveda-samhita-ranayaniya",
       "title": "Sāmaveda Saṃhitā, Rāṇāyanīya",
-      "sanskrit_primary_captured": false,
+      "sanskrit_primary_captured": true,
       "english_edition_files_captured": true,
       "english_source_ids": [
         "ia-griffith-samaveda-1907"
       ],
       "english_reader_records": 333,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -134,6 +163,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -148,6 +180,9 @@
         "ia-griffith-atharvaveda-1895-v1"
       ],
       "english_reader_records": 914,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -159,6 +194,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -174,6 +212,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 4,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -187,6 +228,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 6,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -200,6 +244,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 21,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -213,6 +260,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 13,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -226,6 +276,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 12,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -239,6 +292,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 3,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -252,6 +308,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 19,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -265,6 +324,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 8,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -278,6 +340,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 98,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -291,6 +356,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 104,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -304,6 +372,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 18,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -317,6 +388,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 47,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -330,6 +404,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 33,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -346,6 +423,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 4,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -360,6 +440,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 6,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -374,6 +457,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 21,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -388,6 +474,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 13,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -402,6 +491,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 12,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -416,6 +508,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 3,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -430,6 +525,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 19,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -444,6 +542,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 8,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -458,6 +559,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 98,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -472,6 +576,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 104,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -486,6 +593,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 4,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -500,6 +610,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 3,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -509,9 +622,14 @@
       "work_id": "jabala-upanishad",
       "title": "Jābāla Upaniṣad",
       "sanskrit_primary_captured": true,
-      "english_edition_files_captured": false,
-      "english_source_ids": [],
-      "english_reader_records": 0,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-sastri-deepika-1911-1912"
+      ],
+      "english_reader_records": 4,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -526,6 +644,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 18,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -540,6 +661,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 4,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -552,6 +676,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -566,6 +693,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 8,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -580,6 +710,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 2,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -592,6 +725,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -606,6 +742,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 3,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -620,6 +759,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 4,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -629,9 +771,14 @@
       "work_id": "atharvasiras-upanishad",
       "title": "Atharvaśiras Upaniṣad",
       "sanskrit_primary_captured": true,
-      "english_edition_files_captured": false,
-      "english_source_ids": [],
-      "english_reader_records": 0,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-sastri-deepika-1911-1912"
+      ],
+      "english_reader_records": 6,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -641,9 +788,14 @@
       "work_id": "atharvasikha-upanishad",
       "title": "Atharvaśikhā Upaniṣad",
       "sanskrit_primary_captured": true,
-      "english_edition_files_captured": false,
-      "english_source_ids": [],
-      "english_reader_records": 0,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-sastri-deepika-1911-1912"
+      ],
+      "english_reader_records": 3,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -658,6 +810,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 47,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -672,6 +827,9 @@
         "ia-hume-thirteen-upanishads-1921"
       ],
       "english_reader_records": 33,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -681,9 +839,44 @@
       "work_id": "brhajjabala-upanishad",
       "title": "Bṛhajjābāla Upaniṣad",
       "sanskrit_primary_captured": true,
-      "english_edition_files_captured": false,
-      "english_source_ids": [],
-      "english_reader_records": 0,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-sastri-deepika-1911-1912",
+        "ia-sastri-deepika-1912-1913"
+      ],
+      "english_reader_records": 17,
+      "english_capture_status": "captured_with_known_gaps",
+      "known_english_gaps": [
+        {
+          "source_id": "ia-sastri-deepika-1911-1912",
+          "extent": "First installment, printed pages 515–519 only. Brahmanas I–II and the beginning of III are present. Printed pages 520–521 are absent from this captured source sequence. The July 1912 continuation in volume XIII begins at Brahmana IV.",
+          "known_gaps": [
+            {
+              "kind": "missing_source_pages",
+              "description": "Printed pages 520–521 of volume XII are absent. The volume XIII continuation starts at Brahmana IV and does not supply them.",
+              "printed_pages": [
+                520,
+                521
+              ]
+            }
+          ]
+        },
+        {
+          "source_id": "ia-sastri-deepika-1912-1913",
+          "extent": "July 1912 continuation, Brahmanas IV–VIII, printed pages 32–43. The preceding installment belongs to volume XII, pages 515–521, whose pages 520–521 are absent from the captured witness.",
+          "known_gaps": [
+            {
+              "kind": "missing_source_pages",
+              "description": "Printed pages 520–521 of volume XII are absent. The volume XIII continuation starts at Brahmana IV and does not supply them.",
+              "printed_pages": [
+                520,
+                521
+              ]
+            }
+          ]
+        }
+      ],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -696,6 +889,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -705,9 +901,14 @@
       "work_id": "kalagnirudra-upanishad",
       "title": "Kālāgnirudra Upaniṣad",
       "sanskrit_primary_captured": true,
-      "english_edition_files_captured": false,
-      "english_source_ids": [],
-      "english_reader_records": 0,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-sastri-deepika-1911-1912"
+      ],
+      "english_reader_records": 2,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -722,6 +923,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 7,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -736,6 +940,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 17,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -748,6 +955,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -760,6 +970,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -774,6 +987,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 5,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -788,6 +1004,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 6,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -800,6 +1019,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -814,6 +1036,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 3,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -828,6 +1053,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 28,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -842,6 +1070,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 6,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -856,6 +1087,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 10,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -868,6 +1102,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -882,6 +1119,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 10,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -896,6 +1136,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 4,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -910,6 +1153,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 39,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -922,6 +1168,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -934,6 +1183,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -943,9 +1195,14 @@
       "work_id": "yogacudamani-upanishad",
       "title": "Yogacūḍāmaṇi Upaniṣad",
       "sanskrit_primary_captured": true,
-      "english_edition_files_captured": false,
-      "english_source_ids": [],
-      "english_reader_records": 0,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-kumbakonam-yogacudamani-1891"
+      ],
+      "english_reader_records": 6,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -958,6 +1215,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -972,6 +1232,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 11,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -981,9 +1244,32 @@
       "work_id": "daksinamurti-upanishad",
       "title": "Dakṣiṇāmūrti Upaniṣad",
       "sanskrit_primary_captured": true,
-      "english_edition_files_captured": false,
-      "english_source_ids": [],
-      "english_reader_records": 0,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-mahadeva-daksinamurti-1920"
+      ],
+      "english_reader_records": 9,
+      "english_capture_status": "captured_with_known_gaps",
+      "known_english_gaps": [
+        {
+          "source_id": "ia-mahadeva-daksinamurti-1920",
+          "extent": "The 1920 second-edition appendix, printed pages 211–222, including Sanskrit and the published English translation. The translator deliberately omits five mantras from English.",
+          "known_gaps": [
+            {
+              "kind": "translator_omission",
+              "description": "The 1920 translation deliberately withholds five mantras, explicitly described on printed page 217.",
+              "omitted_mantra_syllable_counts": [
+                24,
+                9,
+                18,
+                12,
+                32
+              ]
+            }
+          ]
+        }
+      ],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -993,9 +1279,14 @@
       "work_id": "sarabha-upanishad",
       "title": "Śarabha Upaniṣad",
       "sanskrit_primary_captured": true,
-      "english_edition_files_captured": false,
-      "english_source_ids": [],
-      "english_reader_records": 0,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-sastri-deepika-1912-1913"
+      ],
+      "english_reader_records": 4,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1010,6 +1301,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 2,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1022,6 +1316,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1034,6 +1331,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1046,6 +1346,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1058,6 +1361,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1067,9 +1373,14 @@
       "work_id": "vasudeva-upanishad",
       "title": "Vāsudeva Upaniṣad",
       "sanskrit_primary_captured": true,
-      "english_edition_files_captured": false,
-      "english_source_ids": [],
-      "english_reader_records": 0,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-sastri-deepika-1911-1912"
+      ],
+      "english_reader_records": 4,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1082,6 +1393,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1096,6 +1410,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 19,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1110,6 +1427,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 12,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1124,6 +1444,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 2,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1136,6 +1459,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1150,6 +1476,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 3,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1162,6 +1491,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1174,6 +1506,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1186,6 +1521,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1198,6 +1536,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1210,6 +1551,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1222,6 +1566,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1234,6 +1581,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1246,6 +1596,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1258,6 +1611,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1270,6 +1626,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1284,6 +1643,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 6,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1296,6 +1658,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1308,6 +1673,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1320,6 +1688,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1332,6 +1703,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1344,6 +1718,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1356,6 +1733,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1368,6 +1748,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1380,6 +1763,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1392,6 +1778,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1404,6 +1793,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1416,6 +1808,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1425,9 +1820,14 @@
       "work_id": "rudrahrdaya-upanishad",
       "title": "Rudrahṛdaya Upaniṣad",
       "sanskrit_primary_captured": true,
-      "english_edition_files_captured": false,
-      "english_source_ids": [],
-      "english_reader_records": 0,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-sastri-deepika-1911-1912"
+      ],
+      "english_reader_records": 4,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1442,6 +1842,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 13,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1451,9 +1854,14 @@
       "work_id": "bhasmajabala-upanishad",
       "title": "Bhasmajābāla Upaniṣad",
       "sanskrit_primary_captured": true,
-      "english_edition_files_captured": false,
-      "english_source_ids": [],
-      "english_reader_records": 0,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-sastri-deepika-1911-1912"
+      ],
+      "english_reader_records": 12,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1463,9 +1871,14 @@
       "work_id": "rudraksajabala-upanishad",
       "title": "Rudrākṣajābāla Upaniṣad",
       "sanskrit_primary_captured": true,
-      "english_edition_files_captured": false,
-      "english_source_ids": [],
-      "english_reader_records": 0,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-sastri-deepika-1911-1912"
+      ],
+      "english_reader_records": 6,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1478,6 +1891,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1490,6 +1906,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1504,6 +1923,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 4,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1516,6 +1938,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1525,9 +1950,14 @@
       "work_id": "pancabrahma-upanishad",
       "title": "Pañcabrahma Upaniṣad",
       "sanskrit_primary_captured": true,
-      "english_edition_files_captured": false,
-      "english_source_ids": [],
-      "english_reader_records": 0,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-sastri-deepika-1912-1913"
+      ],
+      "english_reader_records": 4,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1540,6 +1970,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1549,9 +1982,38 @@
       "work_id": "gopalatapani-upanishad",
       "title": "Gopālatāpanī Upaniṣad",
       "sanskrit_primary_captured": true,
-      "english_edition_files_captured": false,
-      "english_source_ids": [],
-      "english_reader_records": 0,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-sastri-gopalatapani-1899-jan",
+        "ia-sastri-gopalatapani-1899-feb"
+      ],
+      "english_reader_records": 43,
+      "english_capture_status": "captured_with_known_gaps",
+      "known_english_gaps": [
+        {
+          "source_id": "ia-sastri-gopalatapani-1899-jan",
+          "extent": "Pūrva Gopālatāpanī, first installment, January 1899, printed pages 212–219. Continued in February 1899, pages 289–298.",
+          "known_gaps": [
+            {
+              "kind": "unacquired_work_part",
+              "description": "The January and February 1899 installments contain Pūrva only. Uttara is not included.",
+              "missing_part": "Uttara"
+            }
+          ]
+        },
+        {
+          "source_id": "ia-sastri-gopalatapani-1899-feb",
+          "extent": "Pūrva Gopālatāpanī, final installment, February 1899, printed pages 289–298. Its terminal formula closes Pūrva only.",
+          "known_gaps": [
+            {
+              "kind": "unacquired_work_part",
+              "description": "The January and February 1899 installments contain Pūrva only. Uttara is not included.",
+              "missing_part": "Uttara"
+            }
+          ]
+        }
+      ],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1564,6 +2026,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1576,6 +2041,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1590,6 +2058,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 23,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1602,6 +2073,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1614,6 +2088,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1626,6 +2103,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1638,6 +2118,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1652,6 +2135,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 2,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1661,9 +2147,14 @@
       "work_id": "jabali-upanishad",
       "title": "Jābāli Upaniṣad",
       "sanskrit_primary_captured": true,
-      "english_edition_files_captured": false,
-      "english_source_ids": [],
-      "english_reader_records": 0,
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-sastri-deepika-1911-1912"
+      ],
+      "english_reader_records": 3,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1676,6 +2167,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1688,6 +2182,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1700,6 +2197,9 @@
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
+      "english_capture_status": "not_acquired",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -1714,6 +2214,9 @@
         "ia-aiyar-thirty-minor-1914"
       ],
       "english_reader_records": 12,
+      "english_capture_status": "captured_extent_not_certified",
+      "known_english_gaps": [],
+      "complete_english_work_verified": false,
       "proofreading_complete": false,
       "verse_alignment_complete": false,
       "project_study_increment_from_import": 0
@@ -2336,6 +2839,411 @@
         "Body starts OBJECT 19 at RV 1.1, and ends OBJECT 658 at RV 6.75. The 640 body OBJECTs contain 638 distinct printed pages from an intended 648-page body. Do not count the image-page total as continuous coverage.",
         "Source images were not inspected for every page. Gap finding uses printed pagination plus discontinuous translation and duplicate text in independently parsed WORD-based page text. No page was fabricated, renumbered, deduplicated, or silently restored.",
         "Index and appendix text should remain accessible from the raw dump even if this witness is not promoted to the reader."
+      ]
+    },
+    {
+      "source_id": "ia-wilson-rigveda-1854-v2",
+      "label": "Wilson, Rigveda, second Aṣṭaka, RV 1.122–3.6 (1854), original-edition OCR",
+      "url": "https://archive.org/details/rigvedasanhitc02wils",
+      "translator": "H. H. Wilson",
+      "publication_year": 1854,
+      "work_ids": [
+        "rigveda-samhita-sakala"
+      ],
+      "reader_records": 336,
+      "coverage": {
+        "state": "selected_ocr_files_captured_translation_body_ranges_checked",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 1,
+        "translation_ocr_pages": 336,
+        "source_ocr_pages": 384,
+        "body_ocr_objects": 336,
+        "empty_body_objects": 0,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "completeness": "second_ashtaka_extent_checked_not_whole_rigveda",
+        "material_omissions": []
+      },
+      "notes": [
+        "Uncorrected historical OCR. Page words, footnotes, spelling and Sanskrit transliteration remain as acquired.",
+        "This page preserves Wilson’s translation and commentary together. Neither is the Sanskrit primary wording.",
+        "The volume covers the second Aṣṭaka, corresponding to RV 1.122–3.6. This is not a complete Rigveda translation.",
+        "Main text has 336 nonempty OCR pages. Extent and metadata agreement do not certify every scan word or every Sanskrit-English equivalence.",
+        "Wilson interprets the text through Sāyaṇa. His explanatory additions and inherited readings remain his translation choices, not project conclusions.",
+        "The captured title image at leaf 5 reads H. H. Wilson, second Ashtaka, Wm. H. Allen and Co., London, 1854. Series-level Archive metadata gives 1854–1888 and Trübner, which is not the publisher/date of this volume.",
+        "OBJECT 34 starts printed page 1 at hymn CXXII (RV 1.122). OBJECT 369 ends printed page 336 at RV 3.6.11 with END OF THE SECOND ASHTAKA. The following objects are indexes and library matter.",
+        "All 335 supplied numeric scan page labels for the translation-body objects match the declared 1–336 sequence. Printed page 1 is inferred from its opening position and the following labelled page 2.",
+        "The scan metadata lists 394 leaves, of which ten are excluded from access derivatives: six marked Delete (0, 42, 43, 52, 53, 389) and four colour/white calibration cards (390–393). The remaining 384 leaves exactly match the OCR OBJECT usemaps. Interior omitted leaves 42, 43, 52 and 53 do not imply four missing printed pages. No text was fabricated for excluded leaves.",
+        "Printed pages 17–19 and 174–175 were visually compared with captured page images. RV 1.126.6–7 is English on page 18, and all six verses of RV 1.179 are English on pages 174–175. Eight selected scan transcriptions are kept in a separate evidence ledger, without changing the raw OCR or completed-study counts.",
+        "All 384 OCR OBJECTs are accounted for. The 34 front-matter objects include title, introduction and errata. The 14 trailing objects include hymn/name indexes and library matter."
+      ]
+    },
+    {
+      "source_id": "ia-sastri-deepika-1911-1912",
+      "label": "The Light of Truth or Siddhanta Dipika and Agamic Review, volume XII (July 1911–June 1912) · R. A. Sastry",
+      "url": "https://archive.org/details/SiddhantaDeepikaVolume12",
+      "translator": "R. A. Sastry, also signed R. A. S.",
+      "publication_year": 1912,
+      "work_ids": [
+        "kalagnirudra-upanishad",
+        "atharvasikha-upanishad",
+        "atharvasiras-upanishad",
+        "jabala-upanishad",
+        "jabali-upanishad",
+        "bhasmajabala-upanishad",
+        "rudraksajabala-upanishad",
+        "vasudeva-upanishad",
+        "rudrahrdaya-upanishad",
+        "brhajjabala-upanishad"
+      ],
+      "reader_records": 49,
+      "coverage": {
+        "state": "selected_historical_translation_spans_captured_extent_qualified",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 10,
+        "translation_excerpt_count": 49,
+        "translation_page_count": 49,
+        "non_english_only_pages_excluded": 0,
+        "source_ocr_pages": 557,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "complete_work_claim": false,
+        "completeness": "source_capture_and_boundaries_verified_known_omissions_retained_scan_word_collation_pending",
+        "partial_work_ids": [
+          "brhajjabala-upanishad"
+        ],
+        "work_coverage": {
+          "kalagnirudra-upanishad": {
+            "state": "selected_published_extent_captured_unproofread",
+            "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+            "known_gaps": [],
+            "counts_as_complete_translation": false
+          },
+          "atharvasikha-upanishad": {
+            "state": "selected_published_extent_captured_unproofread",
+            "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+            "known_gaps": [],
+            "counts_as_complete_translation": false
+          },
+          "atharvasiras-upanishad": {
+            "state": "selected_published_extent_captured_unproofread",
+            "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+            "known_gaps": [],
+            "counts_as_complete_translation": false
+          },
+          "jabala-upanishad": {
+            "state": "selected_published_extent_captured_unproofread",
+            "extent": "Sections I–VI are present. The final source page includes the translator's discussion of four classes of jīvanmukta.",
+            "known_gaps": [],
+            "counts_as_complete_translation": false
+          },
+          "jabali-upanishad": {
+            "state": "selected_published_extent_captured_unproofread",
+            "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+            "known_gaps": [],
+            "counts_as_complete_translation": false
+          },
+          "bhasmajabala-upanishad": {
+            "state": "selected_published_extent_captured_unproofread",
+            "extent": "Sections I and II are present through the terminal formula. The unrelated acrostic beginning on the last shared page is excluded.",
+            "known_gaps": [],
+            "counts_as_complete_translation": false
+          },
+          "rudraksajabala-upanishad": {
+            "state": "selected_published_extent_captured_unproofread",
+            "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+            "known_gaps": [],
+            "counts_as_complete_translation": false
+          },
+          "vasudeva-upanishad": {
+            "state": "selected_published_extent_captured_unproofread",
+            "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+            "known_gaps": [],
+            "counts_as_complete_translation": false
+          },
+          "rudrahrdaya-upanishad": {
+            "state": "selected_published_extent_captured_unproofread",
+            "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+            "known_gaps": [],
+            "counts_as_complete_translation": false
+          },
+          "brhajjabala-upanishad": {
+            "state": "partial_known_omissions",
+            "extent": "First installment, printed pages 515–519 only. Brahmanas I–II and the beginning of III are present. Printed pages 520–521 are absent from this captured source sequence. The July 1912 continuation in volume XIII begins at Brahmana IV.",
+            "known_gaps": [
+              {
+                "kind": "missing_source_pages",
+                "description": "Printed pages 520–521 of volume XII are absent. The volume XIII continuation starts at Brahmana IV and does not supply them.",
+                "printed_pages": [
+                  520,
+                  521
+                ]
+              }
+            ],
+            "counts_as_complete_translation": false
+          }
+        }
+      },
+      "notes": [
+        "Uncorrected historical OCR. Diacritics, numerals, spelling and non-Latin scripts can be corrupt. Exact acquired XML and text dumps are retained.",
+        "These are source-page excerpts, not Sanskrit verse alignments or newly written translations. Related material remains in exact dumps. Per-section notes identify layers retained within an excerpt or separated by explicit boundaries.",
+        "An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation.",
+        "Only the specified Upanishad article spans are reader translation records. All other pages remain preserved and inventoried as unselected source material.",
+        "INCOMPLETE SOURCE: printed pages 520–521 are missing between OCR OBJECTs 529 and 530. The text breaks mid-sentence. Do not represent the combined volume XII–XIII excerpts as a complete Bṛhajjābāla translation."
+      ]
+    },
+    {
+      "source_id": "ia-sastri-deepika-1912-1913",
+      "label": "The Light of Truth or Siddhanta Dipika and Agamic Review, volume XIII (selected July–September 1912 installments) · R. A. Sastry",
+      "url": "https://archive.org/details/SiddhantaDeepikaVolume13",
+      "translator": "R. A. Sastry, also signed R. A. S.",
+      "publication_year": 1912,
+      "work_ids": [
+        "brhajjabala-upanishad",
+        "sarabha-upanishad",
+        "pancabrahma-upanishad"
+      ],
+      "reader_records": 20,
+      "coverage": {
+        "state": "selected_historical_translation_spans_captured_extent_qualified",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 3,
+        "translation_excerpt_count": 20,
+        "translation_page_count": 20,
+        "non_english_only_pages_excluded": 0,
+        "source_ocr_pages": 599,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "complete_work_claim": false,
+        "completeness": "source_capture_and_boundaries_verified_known_omissions_retained_scan_word_collation_pending",
+        "partial_work_ids": [
+          "brhajjabala-upanishad"
+        ],
+        "work_coverage": {
+          "brhajjabala-upanishad": {
+            "state": "partial_known_omissions",
+            "extent": "July 1912 continuation, Brahmanas IV–VIII, printed pages 32–43. The preceding installment belongs to volume XII, pages 515–521, whose pages 520–521 are absent from the captured witness.",
+            "known_gaps": [
+              {
+                "kind": "missing_source_pages",
+                "description": "Printed pages 520–521 of volume XII are absent. The volume XIII continuation starts at Brahmana IV and does not supply them.",
+                "printed_pages": [
+                  520,
+                  521
+                ]
+              }
+            ],
+            "counts_as_complete_translation": false
+          },
+          "sarabha-upanishad": {
+            "state": "selected_published_extent_captured_unproofread",
+            "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+            "known_gaps": [],
+            "counts_as_complete_translation": false
+          },
+          "pancabrahma-upanishad": {
+            "state": "selected_published_extent_captured_unproofread",
+            "extent": "The selected published translation runs from its heading to its terminal formula. OCR-word and recension collation remain pending.",
+            "known_gaps": [],
+            "counts_as_complete_translation": false
+          }
+        }
+      },
+      "notes": [
+        "Uncorrected historical OCR. Diacritics, numerals, spelling and non-Latin scripts can be corrupt. Exact acquired XML and text dumps are retained.",
+        "These are source-page excerpts, not Sanskrit verse alignments or newly written translations. Related material remains in exact dumps. Per-section notes identify layers retained within an excerpt or separated by explicit boundaries.",
+        "An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation.",
+        "Only the specified Upanishad article spans are reader translation records. All other pages remain preserved and inventoried as unselected source material.",
+        "PARTIAL COMBINED WITNESS: this continuation does not replace the missing printed pages 520–521 in volume XII."
+      ]
+    },
+    {
+      "source_id": "ia-mahadeva-daksinamurti-1920",
+      "label": "The Vedanta Doctrine of Sri Sankaracharya, second edition, Dakshinamurti-Upanishad appendix · A. Mahadeva Sastri",
+      "url": "https://archive.org/details/in.ernet.dli.2015.92950",
+      "translator": "A. Mahadeva Sastri",
+      "publication_year": 1920,
+      "work_ids": [
+        "daksinamurti-upanishad"
+      ],
+      "reader_records": 9,
+      "coverage": {
+        "state": "selected_historical_translation_spans_captured_extent_qualified",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 1,
+        "translation_excerpt_count": 9,
+        "translation_page_count": 9,
+        "non_english_only_pages_excluded": 3,
+        "source_ocr_pages": 314,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "complete_work_claim": false,
+        "completeness": "source_capture_and_boundaries_verified_known_omissions_retained_scan_word_collation_pending",
+        "partial_work_ids": [
+          "daksinamurti-upanishad"
+        ],
+        "work_coverage": {
+          "daksinamurti-upanishad": {
+            "state": "partial_known_omissions",
+            "extent": "The 1920 second-edition appendix, printed pages 211–222, including Sanskrit and the published English translation. The translator deliberately omits five mantras from English.",
+            "known_gaps": [
+              {
+                "kind": "translator_omission",
+                "description": "The 1920 translation deliberately withholds five mantras, explicitly described on printed page 217.",
+                "omitted_mantra_syllable_counts": [
+                  24,
+                  9,
+                  18,
+                  12,
+                  32
+                ]
+              }
+            ],
+            "counts_as_complete_translation": false
+          }
+        }
+      },
+      "notes": [
+        "Uncorrected historical OCR. Diacritics, numerals, spelling and non-Latin scripts can be corrupt. Exact acquired XML and text dumps are retained.",
+        "These are source-page excerpts, not Sanskrit verse alignments or newly written translations. Related material remains in exact dumps. Per-section notes identify layers retained within an excerpt or separated by explicit boundaries.",
+        "An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation.",
+        "Only the specified Upanishad article spans are reader translation records. All other pages remain preserved and inventoried as unselected source material.",
+        "TRANSLATOR OMISSION: printed page 217 explicitly withholds five mantras of 24, 9, 18, 12 and 32 syllables. This edition is not a complete English rendering of all the Sanskrit wording."
+      ]
+    },
+    {
+      "source_id": "ia-kumbakonam-yogacudamani-1891",
+      "label": "The Theosophist, volume XII, no. 10, July 1891 · Two members of Kumbakonam T. S.",
+      "url": "https://archive.org/details/IAPSOP-theosophist_v12_n10_july_1891",
+      "translator": "Two members of Kumbakonam T. S., as credited by the publication",
+      "publication_year": 1891,
+      "work_ids": [
+        "yogacudamani-upanishad"
+      ],
+      "reader_records": 6,
+      "coverage": {
+        "state": "selected_historical_translation_spans_captured_extent_qualified",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 1,
+        "translation_excerpt_count": 6,
+        "translation_page_count": 6,
+        "non_english_only_pages_excluded": 0,
+        "source_ocr_pages": 66,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "complete_work_claim": false,
+        "completeness": "source_capture_and_boundaries_verified_known_omissions_retained_scan_word_collation_pending",
+        "partial_work_ids": [],
+        "work_coverage": {
+          "yogacudamani-upanishad": {
+            "state": "selected_published_extent_captured_unproofread",
+            "extent": "July 1891 article, printed pages 613–618, from title and byline through terminal formula.",
+            "known_gaps": [],
+            "counts_as_complete_translation": false
+          }
+        }
+      },
+      "notes": [
+        "Uncorrected historical OCR. Diacritics, numerals, spelling and non-Latin scripts can be corrupt. Exact acquired XML and text dumps are retained.",
+        "These are source-page excerpts, not Sanskrit verse alignments or newly written translations. Related material remains in exact dumps. Per-section notes identify layers retained within an excerpt or separated by explicit boundaries.",
+        "An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation.",
+        "Only the specified Upanishad article spans are reader translation records. All other pages remain preserved and inventoried as unselected source material."
+      ]
+    },
+    {
+      "source_id": "ia-sastri-gopalatapani-1899-jan",
+      "label": "The Theosophist, volume XX, no. 4, January 1899 · R. Ananthakrishna Sastri",
+      "url": "https://archive.org/details/IAPSOP-theosophist_v20_n04_january_1899",
+      "translator": "R. Ananthakrishna Sastri (also printed Sastry)",
+      "publication_year": 1899,
+      "work_ids": [
+        "gopalatapani-upanishad"
+      ],
+      "reader_records": 15,
+      "coverage": {
+        "state": "selected_historical_translation_spans_captured_extent_qualified",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 1,
+        "translation_excerpt_count": 15,
+        "translation_page_count": 6,
+        "non_english_only_pages_excluded": 0,
+        "source_ocr_pages": 64,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "complete_work_claim": false,
+        "completeness": "source_capture_and_boundaries_verified_known_omissions_retained_scan_word_collation_pending",
+        "partial_work_ids": [
+          "gopalatapani-upanishad"
+        ],
+        "work_coverage": {
+          "gopalatapani-upanishad": {
+            "state": "partial_known_omissions",
+            "extent": "Pūrva Gopālatāpanī, first installment, January 1899, printed pages 212–219. Continued in February 1899, pages 289–298.",
+            "known_gaps": [
+              {
+                "kind": "unacquired_work_part",
+                "description": "The January and February 1899 installments contain Pūrva only. Uttara is not included.",
+                "missing_part": "Uttara"
+              }
+            ],
+            "counts_as_complete_translation": false
+          }
+        }
+      },
+      "notes": [
+        "Uncorrected historical OCR. Diacritics, numerals, spelling and non-Latin scripts can be corrupt. Exact acquired XML and text dumps are retained.",
+        "These are source-page excerpts, not Sanskrit verse alignments or newly written translations. Related material remains in exact dumps. Per-section notes identify layers retained within an excerpt or separated by explicit boundaries.",
+        "An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation.",
+        "Only the specified Upanishad article spans are reader translation records. All other pages remain preserved and inventoried as unselected source material.",
+        "PARTIAL WORK: these January and February 1899 installments end explicitly at the Pūrva Gopālatāpanī. They do not contain the Uttara text."
+      ]
+    },
+    {
+      "source_id": "ia-sastri-gopalatapani-1899-feb",
+      "label": "The Theosophist, volume XX, no. 5, February 1899 · R. Ananthakrishna Sastri",
+      "url": "https://archive.org/details/IAPSOP-theosophist_v20_n05_february_1899",
+      "translator": "R. Ananthakrishna Sastri (also printed Sastry)",
+      "publication_year": 1899,
+      "work_ids": [
+        "gopalatapani-upanishad"
+      ],
+      "reader_records": 28,
+      "coverage": {
+        "state": "selected_historical_translation_spans_captured_extent_qualified",
+        "counts_as_acquired_primary": false,
+        "translation_work_count": 1,
+        "translation_excerpt_count": 28,
+        "translation_page_count": 9,
+        "non_english_only_pages_excluded": 0,
+        "source_ocr_pages": 64,
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "complete_work_claim": false,
+        "completeness": "source_capture_and_boundaries_verified_known_omissions_retained_scan_word_collation_pending",
+        "partial_work_ids": [
+          "gopalatapani-upanishad"
+        ],
+        "work_coverage": {
+          "gopalatapani-upanishad": {
+            "state": "partial_known_omissions",
+            "extent": "Pūrva Gopālatāpanī, final installment, February 1899, printed pages 289–298. Its terminal formula closes Pūrva only.",
+            "known_gaps": [
+              {
+                "kind": "unacquired_work_part",
+                "description": "The January and February 1899 installments contain Pūrva only. Uttara is not included.",
+                "missing_part": "Uttara"
+              }
+            ],
+            "counts_as_complete_translation": false
+          }
+        }
+      },
+      "notes": [
+        "Uncorrected historical OCR. Diacritics, numerals, spelling and non-Latin scripts can be corrupt. Exact acquired XML and text dumps are retained.",
+        "These are source-page excerpts, not Sanskrit verse alignments or newly written translations. Related material remains in exact dumps. Per-section notes identify layers retained within an excerpt or separated by explicit boundaries.",
+        "An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation.",
+        "Only the specified Upanishad article spans are reader translation records. All other pages remain preserved and inventoried as unselected source material.",
+        "PARTIAL WORK: these January and February 1899 installments end explicitly at the Pūrva Gopālatāpanī. They do not contain the Uttara text."
       ]
     }
   ]

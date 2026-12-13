@@ -343,7 +343,7 @@ def main():
     katha_importer = ROOT / "scripts/import_gretil.py"
     if katha_importer.exists():
         runpy.run_path(str(katha_importer), run_name="__main__")
-    for name in ("import_prose.py", "import_additional.py", "import_vedic_prose.py", "import_samhitas.py", "import_upanishads.py", "import_khilani.py", "import_source_views.py", "import_kathaka_views.py", "import_maitrayani.py", "import_english_translations.py", "import_rigveda_english.py"):
+    for name in ("import_prose.py", "import_additional.py", "import_vedic_prose.py", "import_samhitas.py", "import_upanishads.py", "import_khilani.py", "import_source_views.py", "import_kathaka_views.py", "import_maitrayani.py", "import_satapatha.py", "import_satapatha_wiki.py", "import_historical_sanskrit_scans.py", "import_english_translations.py", "import_historical_upanishad_english.py", "import_rigveda_english.py"):
         importer = ROOT / "scripts" / name
         if importer.exists():
             runpy.run_path(str(importer), run_name="__main__")

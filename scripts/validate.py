@@ -631,10 +631,20 @@ def validate(root, standalone=False):
     kathaka_views = validate_kathaka_views(root)
     from validate_maitrayani import validate_maitrayani
     maitrayani = validate_maitrayani(root)
+    from validate_satapatha import validate_satapatha
+    satapatha = validate_satapatha(root)
+    from validate_satapatha_wiki import validate_satapatha_wiki
+    satapatha_wiki = validate_satapatha_wiki(root)
+    from validate_historical_sanskrit_scans import validate_historical_sanskrit_scans
+    historical_sanskrit = validate_historical_sanskrit_scans(root)
     from validate_english_translations import validate_english_translations
     english = validate_english_translations(root)
+    from validate_historical_upanishad_english import validate_historical_upanishad_english
+    historical_upanishad_english = validate_historical_upanishad_english(root)
     from validate_rigveda_english import validate_rigveda_english
     english_rigveda = validate_rigveda_english(root)
+    from validate_wilson_supplements import validate_wilson_supplements
+    wilson_supplements = validate_wilson_supplements(root)
     from validate_word_ledgers import validate_all as validate_word_ledgers
     word_ledgers = validate_word_ledgers(root)
     from validate_upanishads import validate as validate_upanishads
@@ -662,8 +672,13 @@ def validate(root, standalone=False):
             "khilani_witness":khilani,
             "kathaka_source_views":kathaka_views,
             "maitrayani_witnesses":maitrayani,
+            "satapatha_witnesses":satapatha,
+            "satapatha_wikisource_book12":satapatha_wiki,
+            "historical_sanskrit_scans":historical_sanskrit,
             "english_translation_witnesses":english,
+            "historical_upanishad_english":historical_upanishad_english,
             "english_rigveda_witness":english_rigveda,
+            "wilson_rigveda_supplements":wilson_supplements,
             "source_token_ledgers":word_ledgers,
             "upanishad_witnesses": upanishads,
             "upanishad_scope": study,

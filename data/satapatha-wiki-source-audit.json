@@ -1,0 +1,1353 @@
+{
+  "schema_version": 1,
+  "source_id": "wikisource-satapatha-madhyandina-12",
+  "source_pages": 29,
+  "chapter_indexes": 9,
+  "section_counts_by_chapter": {
+    "1": 4,
+    "2": 4,
+    "3": 5,
+    "4": 4,
+    "5": 2,
+    "6": 1,
+    "7": 3,
+    "8": 3,
+    "9": 3
+  },
+  "view_types": {
+    "primary_text_block": 29
+  },
+  "source_characters": 102131,
+  "source_numbering_labels": 458,
+  "excluded_annotation_counts": {
+    "source_modern_image_markup": 7,
+    "source_reference_annotation": 2
+  },
+  "textgrid_book_12_still_absent": true,
+  "witnesses_merged": false,
+  "structured_passages_added": 0,
+  "reading_records_added": 0,
+  "views": [
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.01.01",
+      "source_page_id": 24182,
+      "source_revision_id": 159358,
+      "source_chars": 2786,
+      "source_projection_sha256": "76120402aa988c9a9667e8f7df5042d3b9b3f1e609407699b1e906118d49972d",
+      "poem_blocks": 1,
+      "source_label_count": 11,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 55,
+          "kind": "source_layout_markup",
+          "sha256": "1a693540c86fade3b7a8bae18e283bbda656ff7c9a3f7353188735ddfd75007c"
+        },
+        {
+          "start": 55,
+          "end": 2772,
+          "kind": "selected_source_wording",
+          "sha256": "df6b012ce7d4f5de96aa47c35cbfac6f3ffff0602175ea3d0f89d1da9864d575"
+        },
+        {
+          "start": 2772,
+          "end": 2779,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 2779,
+          "end": 2786,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.01.02",
+      "source_page_id": 14801,
+      "source_revision_id": 159359,
+      "source_chars": 807,
+      "source_projection_sha256": "57d2f9931aabe35c7414ab56fb652ea8048cdf2c0a2a06ac0b5ed446c095ee6b",
+      "poem_blocks": 1,
+      "source_label_count": 3,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 793,
+          "kind": "selected_source_wording",
+          "sha256": "85dacf5840db52b2573457ff5ea982036bb46e7165c4021aede95fc1928dc8f8"
+        },
+        {
+          "start": 793,
+          "end": 800,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 800,
+          "end": 807,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.01.03",
+      "source_page_id": 14802,
+      "source_revision_id": 159360,
+      "source_chars": 3458,
+      "source_projection_sha256": "631170ee53fba140c95188d0d485281c718c2c3dc045b00d8ed4cec5687a56f0",
+      "poem_blocks": 1,
+      "source_label_count": 23,
+      "partition": [
+        {
+          "start": 0,
+          "end": 37,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "0c3d3122ef8d86ab7a0792ac3d43479cb48f0d0f3454fd02fda9fa1d5148c800"
+        },
+        {
+          "start": 37,
+          "end": 87,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 87,
+          "end": 3444,
+          "kind": "selected_source_wording",
+          "sha256": "266946a9ae60b3be2ef6cad04d7ecd225b6f13371e0ddc4d3c894c6cb470b68e"
+        },
+        {
+          "start": 3444,
+          "end": 3451,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 3451,
+          "end": 3458,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.01.04",
+      "source_page_id": 14803,
+      "source_revision_id": 140863,
+      "source_chars": 845,
+      "source_projection_sha256": "cb176a51445ea681ff5b2281746fb373dc1ba633d63ac7868ff30f6172d4ca98",
+      "poem_blocks": 1,
+      "source_label_count": 3,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 831,
+          "kind": "selected_source_wording",
+          "sha256": "d9ee099f7f755205cc40a847d052e1c36c3b8985349c3e95c9d5bc6bf23324ad"
+        },
+        {
+          "start": 831,
+          "end": 838,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 838,
+          "end": 845,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.02.01",
+      "source_page_id": 14804,
+      "source_revision_id": 140861,
+      "source_chars": 1927,
+      "source_projection_sha256": "7c0ce1adf97df2102fa967cf1da0d128ae7d5a73c2731790e6768861c410cf88",
+      "poem_blocks": 1,
+      "source_label_count": 9,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 1913,
+          "kind": "selected_source_wording",
+          "sha256": "277e86dd8c56f81b8bca0b02946fe3a3fd0cf0d00ccfe5cbdec9366e2d545dc3"
+        },
+        {
+          "start": 1913,
+          "end": 1920,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 1920,
+          "end": 1927,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.02.02",
+      "source_page_id": 14805,
+      "source_revision_id": 158713,
+      "source_chars": 3933,
+      "source_projection_sha256": "70184a0e9c4170c641b3d37b7a56ef4cdc18d9788a277a070c98a79aa50ceefd",
+      "poem_blocks": 1,
+      "source_label_count": 23,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 3919,
+          "kind": "selected_source_wording",
+          "sha256": "ab3e259243c5cd4fa386a680120aecd13e4274f5773d1b4e675a8cd35a494a5f"
+        },
+        {
+          "start": 3919,
+          "end": 3926,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 3926,
+          "end": 3933,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.02.03",
+      "source_page_id": 14806,
+      "source_revision_id": 159361,
+      "source_chars": 3733,
+      "source_projection_sha256": "29987029d4d56b57bf12fd0bfbe0d57403fb2f48a9c6e3618070bdd2b950a0f0",
+      "poem_blocks": 1,
+      "source_label_count": 13,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 3719,
+          "kind": "selected_source_wording",
+          "sha256": "2914753154f85e537e3ae310c6b20cf4bd8aeb0c7dfc2cbee5e2127f951cdace"
+        },
+        {
+          "start": 3719,
+          "end": 3726,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 3726,
+          "end": 3733,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.02.04",
+      "source_page_id": 14807,
+      "source_revision_id": 158675,
+      "source_chars": 2464,
+      "source_projection_sha256": "a5ca2e6c71fc06946096beaac664ea55d66ac6822265fa04cf7e55afe24d7be0",
+      "poem_blocks": 1,
+      "source_label_count": 16,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 2450,
+          "kind": "selected_source_wording",
+          "sha256": "11190620cf7b2b4cba0417e960def184fff49501e35f9f9ca890d325dc2d91e2"
+        },
+        {
+          "start": 2450,
+          "end": 2457,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 2457,
+          "end": 2464,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.03.01",
+      "source_page_id": 14808,
+      "source_revision_id": 159362,
+      "source_chars": 1267,
+      "source_projection_sha256": "79ea486fc515fec31c18822046272e026da9c86caed4eaa821b41d4a58d29f7f",
+      "poem_blocks": 1,
+      "source_label_count": 9,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 1253,
+          "kind": "selected_source_wording",
+          "sha256": "61c2025de049ea60c34f8e8f5427fe85e19f191b7a7facf3d38b6e96efbdd268"
+        },
+        {
+          "start": 1253,
+          "end": 1260,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 1260,
+          "end": 1267,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.03.02",
+      "source_page_id": 14809,
+      "source_revision_id": 159363,
+      "source_chars": 2025,
+      "source_projection_sha256": "998133863fadddb3e87f6c7ee8e762caa2d4af70d0ee66d0ae10412801ffd8f8",
+      "poem_blocks": 1,
+      "source_label_count": 8,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 2011,
+          "kind": "selected_source_wording",
+          "sha256": "c95bacfb9945736840c4a67f02a304592ff08bb18989768b7e9c2df726d19591"
+        },
+        {
+          "start": 2011,
+          "end": 2018,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 2018,
+          "end": 2025,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.03.03",
+      "source_page_id": 14810,
+      "source_revision_id": 159364,
+      "source_chars": 2468,
+      "source_projection_sha256": "3334572c9a7f328ea75086c5d05eefbafc3c0117a3607134b79f367dce52ac75",
+      "poem_blocks": 1,
+      "source_label_count": 14,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 2454,
+          "kind": "selected_source_wording",
+          "sha256": "9efdc503ecb8bc243cc7d1bb9ad77fb89751e8a149a5c72fc22ba36cabe08840"
+        },
+        {
+          "start": 2454,
+          "end": 2461,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 2461,
+          "end": 2468,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.03.04",
+      "source_page_id": 24183,
+      "source_revision_id": 223492,
+      "source_chars": 1636,
+      "source_projection_sha256": "7ce9d09f746dbc23eabb8276f87f050796d787791c61851458a2e4782ec0f918",
+      "poem_blocks": 1,
+      "source_label_count": 11,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 55,
+          "kind": "source_layout_markup",
+          "sha256": "1a693540c86fade3b7a8bae18e283bbda656ff7c9a3f7353188735ddfd75007c"
+        },
+        {
+          "start": 55,
+          "end": 1525,
+          "kind": "selected_source_wording",
+          "sha256": "a51250c94b047207aa3f8604aefeb2eb6406c23097c8c6ff168cf4da2c3c5310"
+        },
+        {
+          "start": 1525,
+          "end": 1532,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 1532,
+          "end": 1636,
+          "kind": "source_footer_and_commentary",
+          "sha256": "81245e62bbee760017ddfc4159cd2bc6f75b4f45727cdd466c857a18c58aecc5"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.03.05",
+      "source_page_id": 14842,
+      "source_revision_id": 159366,
+      "source_chars": 2352,
+      "source_projection_sha256": "6c4718fed32e9ffdc845dd4da6fa06cfda2829688ba8aedd7f242da961ff2f27",
+      "poem_blocks": 1,
+      "source_label_count": 13,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 2338,
+          "kind": "selected_source_wording",
+          "sha256": "08d3fde8c08d34959ed952d3ecef97221a9fbbe50360f92d975a8624d6750bad"
+        },
+        {
+          "start": 2338,
+          "end": 2345,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 2345,
+          "end": 2352,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.04.01",
+      "source_page_id": 14843,
+      "source_revision_id": 217444,
+      "source_chars": 4048,
+      "source_projection_sha256": "7370f2d28dd192c61a09c3e97db82c06f506771e06290a501fe036397d2a2018",
+      "poem_blocks": 1,
+      "source_label_count": 12,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 4034,
+          "kind": "selected_source_wording",
+          "sha256": "16745e4ecb359c677eae5e4bbbd4d0690650617d7509681d0803f393dd3ac39d"
+        },
+        {
+          "start": 4034,
+          "end": 4041,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 4041,
+          "end": 4048,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.04.02",
+      "source_page_id": 14844,
+      "source_revision_id": 159368,
+      "source_chars": 3650,
+      "source_projection_sha256": "9f576914bce660fe2c5125f39a4a3bfe3e56b75b7a347a0530042db9eb04c7bd",
+      "poem_blocks": 1,
+      "source_label_count": 10,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 3636,
+          "kind": "selected_source_wording",
+          "sha256": "236cdc5650e4b8331b9f7433e6fce9880d9f0a5038c9ad793e3a34b2dda75692"
+        },
+        {
+          "start": 3636,
+          "end": 3643,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 3643,
+          "end": 3650,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.04.03",
+      "source_page_id": 14845,
+      "source_revision_id": 159369,
+      "source_chars": 3047,
+      "source_projection_sha256": "101b916a755e8fbbde1ae8799a265f4b77c21b70ae69e489792f86790fbf46fe",
+      "poem_blocks": 1,
+      "source_label_count": 10,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 3033,
+          "kind": "selected_source_wording",
+          "sha256": "5558c5aeb80bf31975a6e649ea3fb28d8762ffa3b7a755c4cd6c75289a1ec82d"
+        },
+        {
+          "start": 3033,
+          "end": 3040,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 3040,
+          "end": 3047,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.04.04",
+      "source_page_id": 14846,
+      "source_revision_id": 198219,
+      "source_chars": 4731,
+      "source_projection_sha256": "62bfa2b7254b2666107ea3cc394ed4a1daa1a362d75e71ccf94ab42ca0e4effe",
+      "poem_blocks": 1,
+      "source_label_count": 7,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 4717,
+          "kind": "selected_source_wording",
+          "sha256": "9d8c6bb4f9e95f704b7eec58f45ddad4f26002c1b41971291901e067d289cc5e"
+        },
+        {
+          "start": 4717,
+          "end": 4724,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 4724,
+          "end": 4731,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.05.01",
+      "source_page_id": 14847,
+      "source_revision_id": 159371,
+      "source_chars": 3196,
+      "source_projection_sha256": "a14b9f1e0db866ae7f42e9bff52a1d94a90417e4c90e68769e13ec13235577e7",
+      "poem_blocks": 1,
+      "source_label_count": 17,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 3182,
+          "kind": "selected_source_wording",
+          "sha256": "16b3a6ff53c2f93716069bd88dee00e12d8e6554625fb3ca78dfcfae4f5471e8"
+        },
+        {
+          "start": 3182,
+          "end": 3189,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 3189,
+          "end": 3196,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.05.02",
+      "source_page_id": 14848,
+      "source_revision_id": 333330,
+      "source_chars": 3334,
+      "source_projection_sha256": "7cad34048b373e91f456020816bc55de21b5f3cbfac351d3964a6141d03b720d",
+      "poem_blocks": 2,
+      "source_label_count": 15,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 1255,
+          "kind": "selected_source_wording",
+          "sha256": "e5f6a3948ac9c8074e1a12530fa6c478a7815ce9fa65c34d521ea70183f1f1af"
+        },
+        {
+          "start": 1255,
+          "end": 1262,
+          "kind": "source_layout_markup",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        },
+        {
+          "start": 1262,
+          "end": 1310,
+          "kind": "source_modern_image_markup",
+          "sha256": "a41539ae01f563096caae18cda7c50dd312dd98a0607b46709c98ebebdadd976"
+        },
+        {
+          "start": 1310,
+          "end": 1311,
+          "kind": "selected_source_wording",
+          "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068"
+        },
+        {
+          "start": 1311,
+          "end": 1344,
+          "kind": "source_modern_image_markup",
+          "sha256": "f1822332e5dccc2edf2ee5158779635940cd63129fa9739e144095845c780679"
+        },
+        {
+          "start": 1344,
+          "end": 1345,
+          "kind": "selected_source_wording",
+          "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068"
+        },
+        {
+          "start": 1345,
+          "end": 1377,
+          "kind": "source_modern_image_markup",
+          "sha256": "62c63ebc22be30ec8243ea1d1f4297d6beabb3436d1b3f4c6d84f7da872ee9d7"
+        },
+        {
+          "start": 1377,
+          "end": 1378,
+          "kind": "selected_source_wording",
+          "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068"
+        },
+        {
+          "start": 1378,
+          "end": 1427,
+          "kind": "source_modern_image_markup",
+          "sha256": "4ec1e965d7ebaffe00bc449d691755ff03b4af826548c595c593e388a068c2c1"
+        },
+        {
+          "start": 1427,
+          "end": 1428,
+          "kind": "selected_source_wording",
+          "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068"
+        },
+        {
+          "start": 1428,
+          "end": 1492,
+          "kind": "source_modern_image_markup",
+          "sha256": "856fbfd6829b2c48feeac58da3b23ddaf2caad58ba1f001bc2d436bf3c7daa29"
+        },
+        {
+          "start": 1492,
+          "end": 1494,
+          "kind": "selected_source_wording",
+          "sha256": "75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070"
+        },
+        {
+          "start": 1494,
+          "end": 1500,
+          "kind": "source_layout_markup",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 1500,
+          "end": 1550,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 1550,
+          "end": 3320,
+          "kind": "selected_source_wording",
+          "sha256": "324060f71ceba37f41ba33525d8385101f52a91d3a752f0534452eb712801324"
+        },
+        {
+          "start": 3320,
+          "end": 3327,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 3327,
+          "end": 3334,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.06.01",
+      "source_page_id": 14849,
+      "source_revision_id": 159373,
+      "source_chars": 6411,
+      "source_projection_sha256": "ba68dd85b00c21d346b92ce89f6af8526c9e081c73a7615311aee524fe9edbf3",
+      "poem_blocks": 1,
+      "source_label_count": 41,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 6397,
+          "kind": "selected_source_wording",
+          "sha256": "8b213c26ec0f3874b97a309d4ab6d87a9c867262b29e53dac7f2bebb529d0c8a"
+        },
+        {
+          "start": 6397,
+          "end": 6404,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 6404,
+          "end": 6411,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.07.01",
+      "source_page_id": 14850,
+      "source_revision_id": 337990,
+      "source_chars": 2727,
+      "source_projection_sha256": "f3df2a3ad68580d39ce3c791ba59a4a5f4af53904f48bfb3fa16f38378a62276",
+      "poem_blocks": 1,
+      "source_label_count": 14,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 2713,
+          "kind": "selected_source_wording",
+          "sha256": "b61b16077a5d42de5f89dbf612d808e52e8d87291c614824f5b6e8c9aacee060"
+        },
+        {
+          "start": 2713,
+          "end": 2720,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 2720,
+          "end": 2727,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.07.02",
+      "source_page_id": 14851,
+      "source_revision_id": 158694,
+      "source_chars": 4191,
+      "source_projection_sha256": "3ac3724dd2342c5508772c3dabf691f8db67ea15747549cfde1605294f298e95",
+      "poem_blocks": 1,
+      "source_label_count": 21,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 4177,
+          "kind": "selected_source_wording",
+          "sha256": "71b85863143a1e9a0f4ca1bf3077fb566e580485d58db2ca550bb0773c5aab54"
+        },
+        {
+          "start": 4177,
+          "end": 4184,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 4184,
+          "end": 4191,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.07.03",
+      "source_page_id": 14852,
+      "source_revision_id": 371682,
+      "source_chars": 5771,
+      "source_projection_sha256": "e9ec401bfe88c25acb8822b3efa7d53db8d31478cfa10e2f4f1a4aa2f9f522f0",
+      "poem_blocks": 1,
+      "source_label_count": 22,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 1024,
+          "kind": "selected_source_wording",
+          "sha256": "cbb7b69aadbeff61824a766096209ef304901aebcf2727bec4780b73efc57dca"
+        },
+        {
+          "start": 1024,
+          "end": 1081,
+          "kind": "source_reference_annotation",
+          "sha256": "a7057e68bc23d9c3c32ce5c0f9c878b4efcfe7f55c78be225444e5b5b84568f5"
+        },
+        {
+          "start": 1081,
+          "end": 5757,
+          "kind": "selected_source_wording",
+          "sha256": "b31574da75248f325c670687ceed401fd1b87447be035c72f3d0172e59bf89f4"
+        },
+        {
+          "start": 5757,
+          "end": 5764,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 5764,
+          "end": 5771,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.08.01",
+      "source_page_id": 14853,
+      "source_revision_id": 303932,
+      "source_chars": 5305,
+      "source_projection_sha256": "fcc313b8c8fe474bb63fa5c94ede796152af4bbd282e2434ff895a3fce0d0330",
+      "poem_blocks": 1,
+      "source_label_count": 22,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 5291,
+          "kind": "selected_source_wording",
+          "sha256": "1aa4ff2309b94d2f1f0cadb45a32c5e8a4edb5c773cda8dc6acb53180034d222"
+        },
+        {
+          "start": 5291,
+          "end": 5298,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 5298,
+          "end": 5305,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.08.02",
+      "source_page_id": 14854,
+      "source_revision_id": 176738,
+      "source_chars": 6883,
+      "source_projection_sha256": "da4e866d6be6b5887660b45ef6a81125be1639e840a30ededbde96cd71717c3f",
+      "poem_blocks": 1,
+      "source_label_count": 36,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 6869,
+          "kind": "selected_source_wording",
+          "sha256": "0fe6606817003e6a1df02b986d4ad1169077d797a926472c28c663826fc8fe67"
+        },
+        {
+          "start": 6869,
+          "end": 6876,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 6876,
+          "end": 6883,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.08.03",
+      "source_page_id": 14855,
+      "source_revision_id": 297657,
+      "source_chars": 7187,
+      "source_projection_sha256": "caaf0bc858a132f4c78d6ee9d86ce6616b6a5c1ad50b86056c221674de8a8cbb",
+      "poem_blocks": 1,
+      "source_label_count": 31,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 7173,
+          "kind": "selected_source_wording",
+          "sha256": "57bd1e257739721e61ccc80abbab8f3f66ad894870bb6c7e2d7bd1fb67641a80"
+        },
+        {
+          "start": 7173,
+          "end": 7180,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 7180,
+          "end": 7187,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.09.01",
+      "source_page_id": 14856,
+      "source_revision_id": 400453,
+      "source_chars": 5370,
+      "source_projection_sha256": "70b4b3b97db8480a9a22bede49d366addeb0682a4805ebf1cafca6ecfb0b62c7",
+      "poem_blocks": 1,
+      "source_label_count": 17,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 57,
+          "kind": "selected_source_wording",
+          "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+        },
+        {
+          "start": 57,
+          "end": 136,
+          "kind": "source_modern_image_markup",
+          "sha256": "804663f7816923d81998d9b43b02544cb53b86bf0c5dfbbe7921dedf953f0bb3"
+        },
+        {
+          "start": 136,
+          "end": 137,
+          "kind": "selected_source_wording",
+          "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+        },
+        {
+          "start": 137,
+          "end": 198,
+          "kind": "source_modern_image_markup",
+          "sha256": "40fbf05b9045d60d2ec766194f12257d31114c1de07447e3f3f78dd2695cddf7"
+        },
+        {
+          "start": 198,
+          "end": 527,
+          "kind": "selected_source_wording",
+          "sha256": "80eadfd1e2d92ee98054150a90e9054ba4ed2c39bacd9dfd20c1f1591ef92f64"
+        },
+        {
+          "start": 527,
+          "end": 658,
+          "kind": "source_reference_annotation",
+          "sha256": "3362cb6eb8dff0d3557dd863ce1a35e0e1398c0ea9e8babafb46d3e808e893b1"
+        },
+        {
+          "start": 658,
+          "end": 4589,
+          "kind": "selected_source_wording",
+          "sha256": "6a770efde699474b2042eb2a0035d99570ed70af4d203ea11c728f130702da40"
+        },
+        {
+          "start": 4589,
+          "end": 4596,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 4596,
+          "end": 5370,
+          "kind": "source_footer_and_commentary",
+          "sha256": "c3520d9f10ebd9ef70125ef39def3751d32edba732d9c2ac2f8085d5d75ee5a3"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.09.02",
+      "source_page_id": 14857,
+      "source_revision_id": 159286,
+      "source_chars": 3181,
+      "source_projection_sha256": "c25f4583788da899f91d5978b46f21e1f9f68cc992a0b75abaed345c5525bcdb",
+      "poem_blocks": 1,
+      "source_label_count": 12,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 3167,
+          "kind": "selected_source_wording",
+          "sha256": "b728997da95dee8faba7ba2e8c6b93c72cfe31a3a3502f81d798c3c269a86e2e"
+        },
+        {
+          "start": 3167,
+          "end": 3174,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 3174,
+          "end": 3181,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    },
+    {
+      "view_id": "sourceview.satapatha.wikisource.12.09.03",
+      "source_page_id": 14858,
+      "source_revision_id": 159378,
+      "source_chars": 3398,
+      "source_projection_sha256": "40da47d8043217524881db5a7e04995e126d1a80a9379831b1efc53d92a28c50",
+      "poem_blocks": 1,
+      "source_label_count": 15,
+      "partition": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "source_heading_and_wrapper",
+          "sha256": "ef02112bee8953bfcce40386538ee8d008d38b736e4a947bdd1f9944e221a19f"
+        },
+        {
+          "start": 6,
+          "end": 56,
+          "kind": "source_layout_markup",
+          "sha256": "fd8e4a7a698e3dfbcb5f29ef0e12603c525218424c489dcfb48da1a71fe870d1"
+        },
+        {
+          "start": 56,
+          "end": 3384,
+          "kind": "selected_source_wording",
+          "sha256": "4b15d9b22bd1dcc39d68c671a24c4044729eb2377e4d2f98fb898d736bfd1c8f"
+        },
+        {
+          "start": 3384,
+          "end": 3391,
+          "kind": "source_layout_markup",
+          "sha256": "411fdb22d8d9298e5d32f2cdcc7e865f8f3bf55c5ad15133b18e1b86bb7a2499"
+        },
+        {
+          "start": 3391,
+          "end": 3398,
+          "kind": "source_footer_and_commentary",
+          "sha256": "64e73e0a8833d23b45efb64529540ae8a38684b45645ca585105c3deb93faa5f"
+        }
+      ]
+    }
+  ]
+}
