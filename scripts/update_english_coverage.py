@@ -49,6 +49,8 @@ def main():
     upanishads = [{"muktika_no": row["muktika_no"], **status(row["work_id"])} for row in members]
     samhitas = [status(work_id) for work_id in scope["minimum_samhita_witnesses"]]
     principals = [status(work_id) for work_id in scope["principal_upanishad_selection"]]
+    vedic_prose = [status(work_id) for work_id, work in works.items()
+                   if work["family"] in ("Vedic Brahmanas", "Vedic Aranyakas")]
     counts = {"translation_records": sum(by_work.values()), "translation_records_by_kind": dict(kinds),
               "works_with_english_reader_records": len(by_work),
               "works_with_english_edition_files": sum(bool(value) for value in acquired.values()),
@@ -57,10 +59,15 @@ def main():
               "muktika_members_without_english_files": sum(not row["english_edition_files_captured"] for row in upanishads),
               "muktika_members_with_known_english_gaps": sum(bool(row["known_english_gaps"]) for row in upanishads),
               "principal_upanishads_with_english_files": sum(row["english_edition_files_captured"] for row in principals),
-              "samhita_targets_with_english_files": sum(row["english_edition_files_captured"] for row in samhitas)}
+              "samhita_targets_with_english_files": sum(row["english_edition_files_captured"] for row in samhitas),
+              "vedic_prose_catalogue_targets": len(vedic_prose),
+              "vedic_prose_with_sanskrit_primary": sum(row["sanskrit_primary_captured"] for row in vedic_prose),
+              "vedic_prose_with_english_files": sum(row["english_edition_files_captured"] for row in vedic_prose),
+              "vedic_prose_with_known_english_gaps": sum(bool(row["known_english_gaps"]) for row in vedic_prose)}
     report = {"schema_version": 1, "as_of": read("data/collection-config.json")["as_of"], "counts": counts,
               "counting_rule": "English source-file presence, page or hymn views, proofreading, Sanskrit alignment and project study are distinct. A captured edition can contain omissions, Latin passages and OCR defects.",
               "samhitas": samhitas, "principal_upanishads": principals, "upanishads_108": upanishads,
+              "vedic_prose": vedic_prose,
               "sources": [{"source_id": source["id"], "label": source["label"], "url": source["url"],
                            "translator": source.get("translator"), "publication_year": source.get("publication_year"),
                            "work_ids": source.get("work_ids", []), "reader_records": source_counts[source["id"]],
@@ -80,8 +87,15 @@ def main():
     for row in upanishads:
         label = "Captured, known missing portions" if row["known_english_gaps"] else "Captured, extent not certified" if row["english_edition_files_captured"] else "Not acquired"
         lines.append(f"| {row['muktika_no']} | {row['title']} | {label} | {row['english_reader_records']} |")
+    lines += ["", "## Brāhmaṇa and Āraṇyaka catalogue targets", "",
+              "These are the current catalogue identities, including separately catalogued fragments and embedded texts. They are not a claim to exhaust every surviving Vedic prose text. Sanskrit source presence can be partial. See each source's extent audit.", "",
+              "| Work | Sanskrit source wording | English source status | English reader pages or sections |",
+              "|---|---|---|---:|"]
+    for row in vedic_prose:
+        label = "Captured, known missing portions" if row["known_english_gaps"] else "Captured, extent not certified" if row["english_edition_files_captured"] else "Not acquired"
+        lines.append(f"| {row['title']} | {'Present, extent qualified' if row['sanskrit_primary_captured'] else 'Not acquired'} | {label} | {row['english_reader_records']:,} |")
     lines += ["", "## Specifically recorded English gaps", ""]
-    for row in upanishads:
+    for row in upanishads + vedic_prose:
         for qualification in row["known_english_gaps"]:
             for gap in qualification["known_gaps"]:
                 lines.append(f"- **{row['title']}** ({qualification['source_id']}): {gap['description']}")

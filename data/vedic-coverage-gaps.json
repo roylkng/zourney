@@ -33,12 +33,12 @@
       "Vedic Aranyakas": 6
     },
     "project_status_counts": {
-      "normalized_selected_witness": 13,
-      "captured_source_views_extent_unverified": 3,
-      "catalogued_no_registered_whole_work_witness": 20,
+      "normalized_selected_witness": 14,
+      "captured_source_views_extent_unverified": 9,
+      "catalogued_no_registered_whole_work_witness": 13,
       "captured_embedded_hymn_extent_needs_review": 1
     },
-    "normalized_vedic_source_records": 51358,
+    "normalized_vedic_source_records": 51400,
     "historical_veda_families_represented": 4,
     "core_samhita_acquisition_gaps": [
       "kapisthala-katha-samhita",
@@ -46,10 +46,10 @@
     ],
     "knowledge_loss_percentage": null,
     "knowledge_loss_percentage_reason": "Ancient enumerations, extant texts and living recitation lineages are different units. Branches overlap in wording and vary in scope. No justified common denominator is available.",
-    "normalized_non_embedded_work_identities": 13,
+    "normalized_non_embedded_work_identities": 14,
     "captured_embedded_hymn_identities": 1,
     "counting_note": "Catalogue identities overlap and include embedded hymns. Structured witnesses and chapter-scale views are distinct. A captured witness does not establish critical completeness or recover its entire transmission history.",
-    "captured_source_view_work_identities": 3,
+    "captured_source_view_work_identities": 9,
     "core_samhita_named_targets": 12,
     "core_samhita_source_present": 10
   },
@@ -454,10 +454,12 @@
         "Rigveda"
       ],
       "kind": "brahmana",
-      "project_status": "catalogued_no_registered_whole_work_witness",
+      "project_status": "captured_source_views_extent_unverified",
       "normalized_source_records": 0,
       "normalized_paths": [],
-      "registered_source_ids": [],
+      "registered_source_ids": [
+        "wikisource-aitareya-brahmana-prose"
+      ],
       "catalogue_source_links": [
         {
           "url": "https://vedicheritage.gov.in/brahmanas/",
@@ -469,7 +471,7 @@
       "retrieved_overview_evidence_ids": [
         "ignca_brahmanas"
       ],
-      "separate_source_views": 0
+      "separate_source_views": 8
     },
     {
       "work_id": "kausitaki-brahmana",
@@ -558,10 +560,12 @@
         "Yajurveda"
       ],
       "kind": "brahmana_recension",
-      "project_status": "catalogued_no_registered_whole_work_witness",
+      "project_status": "captured_source_views_extent_unverified",
       "normalized_source_records": 0,
       "normalized_paths": [],
-      "registered_source_ids": [],
+      "registered_source_ids": [
+        "wikisource-satapatha-kanva-excerpts"
+      ],
       "catalogue_source_links": [
         {
           "url": "https://vedicheritage.gov.in/brahmanas/kanva-shatapatha-brahmanas/",
@@ -580,7 +584,7 @@
       "retrieved_overview_evidence_ids": [
         "ignca_brahmanas"
       ],
-      "separate_source_views": 0
+      "separate_source_views": 1
     },
     {
       "work_id": "taittiriya-brahmana",
@@ -590,10 +594,12 @@
         "Yajurveda"
       ],
       "kind": "brahmana",
-      "project_status": "catalogued_no_registered_whole_work_witness",
+      "project_status": "captured_source_views_extent_unverified",
       "normalized_source_records": 0,
       "normalized_paths": [],
-      "registered_source_ids": [],
+      "registered_source_ids": [
+        "wikisource-taittiriya-brahmana-unaccented"
+      ],
       "catalogue_source_links": [
         {
           "url": "https://vedicheritage.gov.in/brahmanas/",
@@ -605,7 +611,7 @@
       "retrieved_overview_evidence_ids": [
         "ignca_brahmanas"
       ],
-      "separate_source_views": 0
+      "separate_source_views": 1
     },
     {
       "work_id": "tandya-brahmana",
@@ -680,10 +686,12 @@
         "Samaveda"
       ],
       "kind": "brahmana",
-      "project_status": "catalogued_no_registered_whole_work_witness",
+      "project_status": "captured_source_views_extent_unverified",
       "normalized_source_records": 0,
       "normalized_paths": [],
-      "registered_source_ids": [],
+      "registered_source_ids": [
+        "wikisource-jaiminiya-brahmana"
+      ],
       "catalogue_source_links": [
         {
           "url": "https://vedicheritage.gov.in/brahmanas/",
@@ -695,7 +703,7 @@
       "retrieved_overview_evidence_ids": [
         "ignca_brahmanas"
       ],
-      "separate_source_views": 0
+      "separate_source_views": 121
     },
     {
       "work_id": "gopatha-brahmana",
@@ -742,10 +750,12 @@
         "Rigveda"
       ],
       "kind": "aranyaka",
-      "project_status": "catalogued_no_registered_whole_work_witness",
+      "project_status": "captured_source_views_extent_unverified",
       "normalized_source_records": 0,
       "normalized_paths": [],
-      "registered_source_ids": [],
+      "registered_source_ids": [
+        "wikisource-aitareya-aranyaka-prose"
+      ],
       "catalogue_source_links": [
         {
           "url": "https://vedicheritage.gov.in/aranyakas/aitareyaranyaka/",
@@ -760,7 +770,7 @@
       "retrieved_overview_evidence_ids": [
         "ignca_aranyakas"
       ],
-      "separate_source_views": 0
+      "separate_source_views": 1
     },
     {
       "work_id": "sankhayana-aranyaka",
@@ -799,10 +809,12 @@
         "Yajurveda"
       ],
       "kind": "aranyaka",
-      "project_status": "catalogued_no_registered_whole_work_witness",
+      "project_status": "captured_source_views_extent_unverified",
       "normalized_source_records": 0,
       "normalized_paths": [],
-      "registered_source_ids": [],
+      "registered_source_ids": [
+        "wikisource-taittiriya-aranyaka-unaccented"
+      ],
       "catalogue_source_links": [
         {
           "url": "https://vedicheritage.gov.in/aranyakas/taittiriya-aranyaka/",
@@ -817,7 +829,7 @@
       "retrieved_overview_evidence_ids": [
         "ignca_aranyakas"
       ],
-      "separate_source_views": 0
+      "separate_source_views": 10
     },
     {
       "work_id": "jaiminiya-upanishad-brahmana",
@@ -827,10 +839,14 @@
         "Samaveda"
       ],
       "kind": "overlapping_brahmana_aranyaka",
-      "project_status": "catalogued_no_registered_whole_work_witness",
-      "normalized_source_records": 0,
-      "normalized_paths": [],
-      "registered_source_ids": [],
+      "project_status": "normalized_selected_witness",
+      "normalized_source_records": 42,
+      "normalized_paths": [
+        "corpus/normalized/jaiminiya-upanishad-brahmana.jsonl"
+      ],
+      "registered_source_ids": [
+        "sanskrit-library-jaiminiya-upanishad-brahmana"
+      ],
       "catalogue_source_links": [
         {
           "url": "https://vedicheritage.gov.in/brahmanas/jaiminiyopanishad-brahmana/",
@@ -1465,7 +1481,7 @@
     },
     {
       "path": "data/source-register.json",
-      "sha256": "ac27c1ed31b9bf9ae8f67fdd48d243e790c22e6d23b97af17c09891a7704d3b9"
+      "sha256": "1044578a78d9530a22efae7ba7e7bc80a428339a922fd4c290b0c415494df307"
     },
     {
       "path": "data/study-scope.json",

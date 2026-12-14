@@ -2,9 +2,9 @@
 
 Generated from the acquired source register and actual English reader records.
 
-The reader has **4,947 English source records** across **63 work identities**. The records are OCR pages and edition-level sections, not a combined verse total.
+The reader has **7,910 English source records** across **71 work identities**. The records are OCR pages and edition-level sections, not a combined verse total.
 
-Some published English source text is captured for **58 of the 108 named Upaniṣads**. **50 remain without a captured English edition**. At least **3 captured identities have specifically recorded missing portions**. All 13 members of the principal selection have an English source capture. These are source-presence figures. Complete English works, translation accuracy and completed study are not certified.
+Some published English source text is captured for **61 of the 108 named Upaniṣads**. **47 remain without a captured English edition**. At least **4 captured identities have specifically recorded missing portions**. All 13 members of the principal selection have an English source capture. These are source-presence figures. Complete English works, translation accuracy and completed study are not certified.
 
 ## Saṃhitā witness targets
 
@@ -47,7 +47,7 @@ English files do not fill a missing Sanskrit witness. In particular, Griffith id
 | 16 | Āruṇeya Upaniṣad | Not acquired | 0 |
 | 17 | Garbha Upaniṣad | Captured, extent not certified | 8 |
 | 18 | Nārāyaṇa Upaniṣad | Captured, extent not certified | 2 |
-| 19 | Paramahaṃsa Upaniṣad | Not acquired | 0 |
+| 19 | Paramahaṃsa Upaniṣad | Captured, extent not certified | 21 |
 | 20 | Amṛtabindu Upaniṣad | Captured, extent not certified | 3 |
 | 21 | Amṛtanāda Upaniṣad | Captured, extent not certified | 4 |
 | 22 | Atharvaśiras Upaniṣad | Captured, extent not certified | 6 |
@@ -60,7 +60,7 @@ English files do not fill a missing Sanskrit witness. In particular, Griffith id
 | 29 | Maitreyī Upaniṣad | Captured, extent not certified | 7 |
 | 30 | Subāla Upaniṣad | Captured, extent not certified | 17 |
 | 31 | Kṣurikā Upaniṣad | Not acquired | 0 |
-| 32 | Mantrikā Upaniṣad | Not acquired | 0 |
+| 32 | Mantrikā Upaniṣad | Captured, known missing portions | 2 |
 | 33 | Sarvasāra Upaniṣad | Captured, extent not certified | 5 |
 | 34 | Nirālamba Upaniṣad | Captured, extent not certified | 6 |
 | 35 | Śukarahasya Upaniṣad | Not acquired | 0 |
@@ -124,7 +124,7 @@ English files do not fill a missing Sanskrit witness. In particular, Griffith id
 | 93 | Pañcabrahma Upaniṣad | Captured, extent not certified | 4 |
 | 94 | Prāṇāgnihotra Upaniṣad | Not acquired | 0 |
 | 95 | Gopālatāpanī Upaniṣad | Captured, known missing portions | 43 |
-| 96 | Kṛṣṇa Upaniṣad | Not acquired | 0 |
+| 96 | Kṛṣṇa Upaniṣad | Captured, extent not certified | 3 |
 | 97 | Yājñavalkya Upaniṣad | Not acquired | 0 |
 | 98 | Varāha Upaniṣad | Captured, extent not certified | 23 |
 | 99 | Śāṭyāyanī Upaniṣad | Not acquired | 0 |
@@ -138,13 +138,45 @@ English files do not fill a missing Sanskrit witness. In particular, Griffith id
 | 107 | Bahvṛca Upaniṣad | Not acquired | 0 |
 | 108 | Muktikā Upaniṣad | Captured, extent not certified | 12 |
 
+## Brāhmaṇa and Āraṇyaka catalogue targets
+
+These are the current catalogue identities, including separately catalogued fragments and embedded texts. They are not a claim to exhaust every surviving Vedic prose text. Sanskrit source presence can be partial. See each source's extent audit.
+
+| Work | Sanskrit source wording | English source status | English reader pages or sections |
+|---|---|---|---:|
+| Aitareya Brāhmaṇa | Present, extent qualified | Captured, extent not certified | 237 |
+| Kauṣītaki Brāhmaṇa | Present, extent qualified | Captured, extent not certified | 184 |
+| Śatapatha Brāhmaṇa, Mādhyandina | Present, extent qualified | Captured, known missing portions | 2,230 |
+| Śatapatha Brāhmaṇa, Kāṇva | Present, extent qualified | Not acquired | 0 |
+| Taittirīya Brāhmaṇa | Present, extent qualified | Not acquired | 0 |
+| Tāṇḍya Brāhmaṇa | Present, extent qualified | Not acquired | 0 |
+| Chāndogya Brāhmaṇa | Not acquired | Not acquired | 0 |
+| Jaiminīya Brāhmaṇa | Present, extent qualified | Not acquired | 0 |
+| Gopatha Brāhmaṇa | Present, extent qualified | Not acquired | 0 |
+| Aitareya Āraṇyaka | Present, extent qualified | Captured, extent not certified | 141 |
+| Śāṅkhāyana Āraṇyaka | Present, extent qualified | Not acquired | 0 |
+| Taittirīya Āraṇyaka | Present, extent qualified | Not acquired | 0 |
+| Jaiminīya Upaniṣad Brāhmaṇa | Present, extent qualified | Captured, extent not certified | 145 |
+| Ṣaḍviṃśa Brāhmaṇa | Not acquired | Not acquired | 0 |
+| Sāmavidhāna Brāhmaṇa | Not acquired | Not acquired | 0 |
+| Ārṣeya Brāhmaṇa, Kauthuma | Not acquired | Not acquired | 0 |
+| Devatādhyāya Brāhmaṇa | Not acquired | Not acquired | 0 |
+| Saṃhitopaniṣad Brāhmaṇa | Not acquired | Not acquired | 0 |
+| Vaṃśa Brāhmaṇa | Not acquired | Not acquired | 0 |
+| Jaiminīya Ārṣeya Brāhmaṇa | Not acquired | Not acquired | 0 |
+| Kāṭhaka Brāhmaṇa, remnants | Not acquired | Not acquired | 0 |
+| Kāṭhaka Āraṇyaka | Not acquired | Not acquired | 0 |
+| Nārāyaṇa Sūkta | Present, extent qualified | Not acquired | 0 |
+
 ## Specifically recorded English gaps
 
 - **Bṛhajjābāla Upaniṣad** (ia-sastri-deepika-1911-1912): Printed pages 520–521 of volume XII are absent. The volume XIII continuation starts at Brahmana IV and does not supply them.
 - **Bṛhajjābāla Upaniṣad** (ia-sastri-deepika-1912-1913): Printed pages 520–521 of volume XII are absent. The volume XIII continuation starts at Brahmana IV and does not supply them.
+- **Mantrikā Upaniṣad** (ia-schrader-mantrika-specimen-1907): The published specimen contains English renderings of only verses 1 and 2. The remaining Cūlikā/Mantrikā text is not present in this article and remains unacquired in English.
 - **Dakṣiṇāmūrti Upaniṣad** (ia-mahadeva-daksinamurti-1920): The 1920 translation deliberately withholds five mantras, explicitly described on printed page 217.
 - **Gopālatāpanī Upaniṣad** (ia-sastri-gopalatapani-1899-jan): The January and February 1899 installments contain Pūrva only. Uttara is not included.
 - **Gopālatāpanī Upaniṣad** (ia-sastri-gopalatapani-1899-feb): The January and February 1899 installments contain Pūrva only. Uttara is not included.
+- **Śatapatha Brāhmaṇa, Mādhyandina** (ia-eggeling-satapatha-1900-v5): Eggeling’s five-volume translation stops at XIV.3.2.31. XIV.4–9, constituting the Bṛhadāraṇyaka, is explicitly excluded by the introduction. A separately captured Upaniṣad edition does not automatically complete this witness.
 
 ## Captured editions
 
@@ -364,6 +396,133 @@ English files do not fill a missing Sanskrit witness. In particular, Griffith id
 - An observed opening and terminal formula establish the selected published extent, not independent proof of a complete or accurate translation.
 - Only the specified Upanishad article spans are reader translation records. All other pages remain preserved and inventoried as unselected source material.
 - PARTIAL WORK: these January and February 1899 installments end explicitly at the Pūrva Gopālatāpanī. They do not contain the Uttara text.
+
+### Eggeling, The Śatapatha-Brāhmaṇa, Mādhyandina school, part 1 (1882), original-edition OCR
+
+[Source](https://archive.org/details/satapathabrhma01eggeuoft). Reader records: 450.
+
+- Uncorrected historical OCR. Translation, editorial additions, page headers and footnotes remain together on each captured source page.
+- A page record is not a canonical Sanskrit passage, an aligned verse, a completed reading, or an independent philological review.
+- The declared work boundaries were checked. The text of every physical scan page has not been proofread.
+- This published volume is one part of Eggeling’s translation. Even the complete five-volume series excludes XIV.4–9.
+- This is published part 1, covering books I–II. The final translated paragraph is II.6.4.9.
+- The five Eggeling volumes together stop at XIV.3.2.31. XIV.4–9, the Bṛhadāraṇyaka, is excluded from this series by its translator. A separately captured Upaniṣad translation is not silently merged with this witness.
+- Printed page 1 contains only Eggeling’s editorial introduction. The first translated paragraph begins on printed page 2. The introduction remains in the raw source and is excluded from the translation-body count.
+
+### Eggeling, The Śatapatha-Brāhmaṇa, Mādhyandina school, part 2 (1885), original-edition OCR
+
+[Source](https://archive.org/details/satapathabrhma02eggeuoft). Reader records: 455.
+
+- Uncorrected historical OCR. Translation, editorial additions, page headers and footnotes remain together on each captured source page.
+- A page record is not a canonical Sanskrit passage, an aligned verse, a completed reading, or an independent philological review.
+- The declared work boundaries were checked. The text of every physical scan page has not been proofread.
+- This published volume is one part of Eggeling’s translation. Even the complete five-volume series excludes XIV.4–9.
+- This is published part 2, covering books III–IV. The final translated paragraph is IV.6.9.25.
+- The five Eggeling volumes together stop at XIV.3.2.31. XIV.4–9, the Bṛhadāraṇyaka, is excluded from this series by its translator. A separately captured Upaniṣad translation is not silently merged with this witness.
+
+### Eggeling, The Śatapatha-Brāhmaṇa, Mādhyandina school, part 3 (1894), original-edition OCR
+
+[Source](https://archive.org/details/satapathabrhma03eggeuoft). Reader records: 417.
+
+- Uncorrected historical OCR. Translation, editorial additions, page headers and footnotes remain together on each captured source page.
+- A page record is not a canonical Sanskrit passage, an aligned verse, a completed reading, or an independent philological review.
+- The declared work boundaries were checked. The text of every physical scan page has not been proofread.
+- This published volume is one part of Eggeling’s translation. Even the complete five-volume series excludes XIV.4–9.
+- This is published part 3, covering books V–VII. The final translated paragraph is VII.5.2.62.
+- The five Eggeling volumes together stop at XIV.3.2.31. XIV.4–9, the Bṛhadāraṇyaka, is excluded from this series by its translator. A separately captured Upaniṣad translation is not silently merged with this witness.
+
+### Eggeling, The Śatapatha-Brāhmaṇa, Mādhyandina school, part 4 (1897), original-edition OCR
+
+[Source](https://archive.org/details/satapathabrhma04eggeuoft). Reader records: 398.
+
+- Uncorrected historical OCR. Translation, editorial additions, page headers and footnotes remain together on each captured source page.
+- A page record is not a canonical Sanskrit passage, an aligned verse, a completed reading, or an independent philological review.
+- The declared work boundaries were checked. The text of every physical scan page has not been proofread.
+- This published volume is one part of Eggeling’s translation. Even the complete five-volume series excludes XIV.4–9.
+- This is published part 4, covering books VIII–X. The final translated paragraph is X.6.5.8.
+- The five Eggeling volumes together stop at XIV.3.2.31. XIV.4–9, the Bṛhadāraṇyaka, is excluded from this series by its translator. A separately captured Upaniṣad translation is not silently merged with this witness.
+- Printed pages 150–155 are an inserted translation of Vājasaneyi Saṃhitā XVI, with introduction. They are retained as related source material but excluded from Śatapatha body counts. Śatapatha IX.1.1.1 begins on printed page 156.
+
+### Eggeling, The Śatapatha-Brāhmaṇa, Mādhyandina school, part 5 (1900), original-edition OCR
+
+[Source](https://archive.org/details/satapathabrhma05eggeuoft). Reader records: 510.
+
+- Uncorrected historical OCR. Translation, editorial additions, page headers and footnotes remain together on each captured source page.
+- A page record is not a canonical Sanskrit passage, an aligned verse, a completed reading, or an independent philological review.
+- The declared work boundaries were checked. The text of every physical scan page has not been proofread.
+- This published volume is one part of Eggeling’s translation. Even the complete five-volume series excludes XIV.4–9.
+- This is published part 5, covering books XI–XIV.3. The final translated paragraph is XIV.3.2.31.
+- The five Eggeling volumes together stop at XIV.3.2.31. XIV.4–9, the Bṛhadāraṇyaka, is excluded from this series by its translator. A separately captured Upaniṣad translation is not silently merged with this witness.
+
+### Keith, Rigveda Brahmanas: The Aitareya and Kauṣītaki Brāhmaṇas of the Rigveda (1920), original-edition OCR
+
+[Source](https://archive.org/details/rigvedabrahanasa00keit). Reader records: 421.
+
+- Uncorrected historical OCR. Translation, editorial additions, page headers and footnotes remain together on each captured source page.
+- A page record is not a canonical Sanskrit passage, an aligned verse, a completed reading, or an independent philological review.
+- The declared work boundaries were checked. The text of every physical scan page has not been proofread.
+- The Aitareya translation begins on printed page 107 and ends on 343 at VIII.28. The Kauṣītaki translation begins on 347 and ends on 530 at XXX.11.
+- Printed pages 105 and 345 are section titles. The intervening blank pages and printed page 344 are excluded from English text counts. The image at leaf 360 confirms page 344 is blank despite a stray OCR letter.
+
+### Keith, The Aitareya Āraṇyaka, edited with introduction, translation, notes, indexes and appendix (1909), original-edition OCR
+
+[Source](https://archive.org/details/in.gov.ignca.23677). Reader records: 141.
+
+- Uncorrected historical OCR. Translation, editorial additions, page headers and footnotes remain together on each captured source page.
+- A page record is not a canonical Sanskrit passage, an aligned verse, a completed reading, or an independent philological review.
+- The declared work boundaries were checked. The text of every physical scan page has not been proofread.
+- This volume has severe OCR errors. Use the linked scan for exact wording.
+- The English section occupies printed pages 161–304. Three commentary-only pages, printed 258–260, remain in the exact raw source but are excluded from the English body count.
+- Book IV is translated. Printed page 261 contains the closing preliminary discussion and then the English Mahānāmnī verses. Its image was checked to prevent incorrectly treating the entire fourth book as missing.
+- The Sanskrit edition at printed pages 75–160 and the Śāṅkhāyana appendix are preserved in the raw volume. This English source does not count them as separately acquired Sanskrit primary text.
+- OCR quality is especially poor in this volume. The title image confirms 1909 where OCR misreads the date. Exact page projection is not a readable or proofread edition certification.
+
+### The Theosophist, volume XIX, no. 9, June 1898 · R. Anantakrishna Sastri
+
+[Source](https://archive.org/details/IAPSOP-theosophist_v19_n09_june_1898). Reader records: 3.
+
+- Uncorrected historical OCR. Exact scan PDF, original OCR text, XML and retrieved metadata are preserved. Spelling, diacritics and punctuation can be corrupt.
+- Work-level identity only. Source page spans are not Sanskrit verse alignments, corrected text, project readings or independent philological review.
+- The source presents a commentary-informed English rendering. Parentheses and explanatory wording within numbered items remain part of that historical rendering.
+- The 33 printed article item numbers are not harmonized with a Sanskrit edition. The terminal signature establishes the article boundary, not a critically complete work claim.
+- Article starts after Lilian Edger’s unrelated article on printed page 555 and ends before Theosophy in all Lands on page 559.
+- The primary English capture begins with the printed Om. and item 1. Historical introduction, running headings, translator signature and other article material remain separately recoverable in the audit.
+
+### The Jivanmukti-viveka; or, The path to liberation in this life, chapter V, Tookaram Tatya, Bombay, 1897 · M. N. Dvivedi
+
+[Source](https://archive.org/details/jivanmuktiviveka00madhiala). Reader records: 21.
+
+- Uncorrected historical OCR. Exact scan PDF, original OCR text, XML and retrieved metadata are preserved. Spelling, diacritics and punctuation can be corrupt.
+- Work-level identity only. Source page spans are not Sanskrit verse alignments, corrected text, project readings or independent philological review.
+- This is an embedded quotation witness, not a standalone English edition of the Upanishad. The chapter explicitly says it will quote the Paramahamsopanishad and explain it as it proceeds.
+- The quoted danda passage on printed page 181 is included as part of this text series. Adjacent quotations attributed to Manu, Daksha, Pitamaha, Brahmopanishad and other sources are retained only as related material.
+- The containing chapter has been followed from its identification of the Upanishad through its terminal quotation. Exhaustive correspondence with a selected Sanskrit recension and any unquoted invocatory formulae has not been established.
+- Archive metadata reports 230 pages while the captured PDF and DjVu XML each expose 226 pages. No claim is made that every physical scan leaf has been reconciled. The selected chapter’s printed sequence 164–190 is continuous.
+- The translator and publication year are printed on the 1897 title page. The preserved cover retains the original all-rights-reserved notice. Reuse relies on the expired historical publication term, not absence of a notice.
+- Every selected block is explicitly presented as the text under discussion. Commentary and secondary quotations, including the lengthy Brahmopanishad quotation on pages 178–179, are excluded from Paramahamsa translation rows.
+- The opening question and the terminal declaration are both captured. This establishes the selected quotation series, not an independent claim of a complete critical translation.
+
+### The Theosophist, volume XXVIII, no. 8, May 1907 · F. Otto Schrader
+
+[Source](https://archive.org/details/IAPSOP-theosophist_v28_n8_may_1907). Reader records: 2.
+
+- Uncorrected historical OCR. Exact scan PDF, original OCR text, XML and retrieved metadata are preserved. Spelling, diacritics and punctuation can be corrupt.
+- Work-level identity only. Source page spans are not Sanskrit verse alignments, corrected text, project readings or independent philological review.
+- PARTIAL WORK: two-verse specimen only. The article is explicitly labelled the beginning of the text and is not a complete English translation.
+- Schrader distinguishes Cūlikā and southern Mantrikā readings in his apparatus. Its mapping to the Mantrikā catalogue identity preserves that explicit source qualification and does not assert identical recensions or Sanskrit verse alignment.
+- The Sanskrit lines in the article remain in raw OCR and related context. They do not count as normalized Sanskrit acquisition. The article’s notes quote other works and must not be mistaken for additional Mantrikā translation.
+- The original article title explicitly supplies the Cūlikā/Mantrikā name relationship. The seven editions, six manuscripts and other witnesses discussed are the editor’s claims, not independent project collations.
+- English text ends at the ruled boundary before READINGS/READING on both pages. Only those two English blocks are translation records. The full eight-page article remains recoverable as source context.
+
+### Hanns Oertel, Jaiminīya or Talavakāra Upaniṣad Brāhmaṇa (1896), bilingual historical scan and OCR
+
+[Source](https://archive.org/details/jstor-592488). Reader records: 145.
+
+- The 183 scan objects comprise one modern rights cover and the complete 182-page historical article, printed 79–260.
+- Printed 81–225 contains the 145 bilingual translation-bearing pages. Roman Sanskrit, English and critical footnotes share pages. Exact OCR page projections retain all layers.
+- Printed 226 begins the separate NOTES section. The subsequent notes, indexes and final corrections through printed 260 are ancillary and outside translation-body counts.
+- The article title, opening body, final body, notes boundary, final corrections and rights notice were visually checked. Exact printed labels were cross-checked against the captured JSTOR article XML.
+- No automatic Sanskrit-English verse alignment is asserted. This source does not add Sanskrit normalized passages or project readings.
 
 ## What remains
 

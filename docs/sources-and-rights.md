@@ -10,6 +10,8 @@ The included VedaWeb and GRETIL Sanskrit witnesses carry source-specific declara
 
 Included Wikisource snapshots carry [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) terms from the preserved site rights declaration. Each page has pinned revision and contributor-history attribution. A site declaration does not independently establish an unnamed printed edition or override a contrary notice within a particular source. Captured candidates were checked for such notices.
 
+The newly acquired Sanskrit Library Jaiminīya Upaniṣad Brāhmaṇa has a source-specific [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) grant retained with its catalogue page and reader response. The separately acquired Oertel 1896 article retains the JSTOR Early Journal Content notice expressly permitting noncommercial online posting and redistribution. Neither source establishes unrestricted commercial reuse. Their exact evidence, attribution and limits are in the source register and Jaiminīya witness manifest.
+
 These source-text terms do not automatically license project software, unrelated notes, or every text mentioned by the source institutions. VedaWeb's combined TEI header describes resources under several different licences. The two imported edition files have their own explicit CC BY-NC-SA 4.0 declarations.
 
 Ancient authorship does not by itself determine the terms of a particular electronic edition, transcription, translation, annotation, photograph, or recording. A repository's software licence is also not automatically a licence for every text it contains. We retain the actual source-specific grants instead of treating public access as permission for unrestricted reuse.

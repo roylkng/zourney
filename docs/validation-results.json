@@ -1,7 +1,7 @@
 {
-  "vendored_files_verified": 300,
+  "vendored_files_verified": 424,
   "catalogue_records": 159,
-  "normalized_passages": 53163,
+  "normalized_passages": 53205,
   "rigveda": {
     "books": 10,
     "hymns": 1028,
@@ -155,14 +155,52 @@
     "structured_passages_added": 0,
     "reading_records_added": 0
   },
+  "jaiminiya_upanishad_brahmana": {
+    "source_records": 42,
+    "token_lines": 3161,
+    "source_tokens": 21954,
+    "translation_body_pages": 145,
+    "historical_article_pages": 182,
+    "unresolved_u007f_characters": 147,
+    "project_readings_added": 0,
+    "samhita_targets_completed": 0
+  },
+  "more_vedic_prose": {
+    "source_views": 142,
+    "work_identities": 6,
+    "raw_files": 43,
+    "attributed_source_pages": 152,
+    "source_characters_accounted": 2465680,
+    "selected_source_characters": 2313100,
+    "source_label_defects_preserved": true,
+    "unverified_canonical_passages_created": 0
+  },
   "english_translation_witnesses": {
-    "translation_records": 4947,
-    "translation_works": 63,
-    "ocr_translation_pages_reconstructed": 3793,
-    "ocr_source_pages_accounted_for": 4611,
+    "translation_records": 7910,
+    "translation_works": 71,
+    "ocr_translation_pages_reconstructed": 6730,
+    "ocr_source_pages_accounted_for": 8446,
     "empty_body_pages_excluded_from_content": 12,
-    "muktika_english_captures": 58,
+    "muktika_english_captures": 61,
     "sanskrit_or_study_counts_increased_by_translation": false
+  },
+  "english_vedic_prose": {
+    "source_volumes": 7,
+    "english_prose_ocr_pages": 2792,
+    "numeric_metadata_page_labels_checked": 2780,
+    "source_pages_fully_partitioned": true,
+    "study_or_expert_review_added": 0
+  },
+  "more_upanishad_english": {
+    "sources": 3,
+    "translation_excerpts": 26,
+    "translation_pages": 22,
+    "source_pages": 372,
+    "work_identities": 3,
+    "known_partial_work_identities": 1,
+    "commentary_only_pages_excluded": 18,
+    "non_english_only_pages_excluded": 0,
+    "all_source_pages_and_projected_characters_accounted_for": true
   },
   "historical_upanishad_english": {
     "sources": 6,
@@ -239,7 +277,7 @@
   "source_padapatha_units": 579,
   "independent_reviews": 0,
   "library_store": {
-    "database": "/workspace/scratch/b5751a694eaa/zourney/build/library.sqlite3",
+    "database": "/workspace/scratch/eede6934a508/zourney/build/library.sqlite3",
     "checks": [
       "Static DOM IDs, JavaScript ID references, form labels, local assets and text-node rendering checks passed",
       "Every canonical work, source, passage, source view, translation, study, assertion and relation round-trips exactly, with canonical file/line provenance",
@@ -248,12 +286,12 @@
     ],
     "counts": {
       "works": 159,
-      "sources": 189,
-      "structured_passages": 53163,
-      "structured_works": 37,
-      "source_views": 704,
-      "translation_records": 4947,
-      "translation_works": 63,
+      "sources": 207,
+      "structured_passages": 53205,
+      "structured_works": 38,
+      "source_views": 846,
+      "translation_records": 7910,
+      "translation_works": 71,
       "word_studies": 60,
       "narrative_studies": 12,
       "source_token_studies": 12,
@@ -269,8 +307,8 @@
       "assertion_relations": 6
     },
     "fts5": true,
-    "initial_static_and_catalogue_bytes": 107950,
-    "initial_with_default_reading_bytes": 232585,
+    "initial_static_and_catalogue_bytes": 107972,
+    "initial_with_default_reading_bytes": 232607,
     "status": "passed"
   },
   "knowledge": {

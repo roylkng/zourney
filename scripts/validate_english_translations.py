@@ -176,8 +176,11 @@ def validate_english_translations(root=ROOT):
     require(coverage["counts"]["works_with_english_reader_records"] == len(by_work), "English work total differs")
     acquired_sources = [s for s in sources.values() if s.get("text_type") == "translation" and s.get("local_files")]
     acquired_work_ids = {work_id for s in acquired_sources for work_id in s.get("work_ids", [])}
-    for key in ("samhitas", "principal_upanishads", "upanishads_108"):
+    primary_index = {work["id"]: work for work in read("data/collection-index.json")["works"]}
+    for key in ("samhitas", "principal_upanishads", "upanishads_108", "vedic_prose"):
         for row in coverage[key]:
+            require(row["sanskrit_primary_captured"] == bool(primary_index[row["work_id"]]["source_ids"]),
+                    "Bilingual coverage Sanskrit source presence differs from the primary index")
             require(row["english_reader_records"] == by_work[row["work_id"]], "English per-work total differs")
             require(row["english_edition_files_captured"] == (row["work_id"] in acquired_work_ids), "English capture status differs")
             require(row["proofreading_complete"] is False and row["verse_alignment_complete"] is False,
@@ -200,6 +203,18 @@ def validate_english_translations(root=ROOT):
     require(coverage["counts"]["muktika_members_with_english_files"] == sum(r["english_edition_files_captured"] for r in named), "English Upanishad total differs")
     require(coverage["counts"]["muktika_members_without_english_files"] == sum(not r["english_edition_files_captured"] for r in named), "English Upanishad gaps concealed")
     require(coverage["counts"]["muktika_members_with_known_english_gaps"] == sum(bool(r["known_english_gaps"]) for r in named), "Known partial-English count differs")
+    prose = coverage["vedic_prose"]
+    expected_prose = {work_id for work_id, work in works.items()
+                      if work["family"] in ("Vedic Brahmanas", "Vedic Aranyakas")}
+    require({row["work_id"] for row in prose} == expected_prose and len(prose) == len(expected_prose),
+            "Vedic prose coverage omits or duplicates catalogue targets")
+    require(coverage["counts"]["vedic_prose_catalogue_targets"] == len(prose), "Vedic prose target total differs")
+    require(coverage["counts"]["vedic_prose_with_sanskrit_primary"] == sum(row["sanskrit_primary_captured"] for row in prose),
+            "Vedic prose Sanskrit source total differs")
+    require(coverage["counts"]["vedic_prose_with_english_files"] == sum(row["english_edition_files_captured"] for row in prose),
+            "Vedic prose English source total differs")
+    require(coverage["counts"]["vedic_prose_with_known_english_gaps"] == sum(bool(row["known_english_gaps"]) for row in prose),
+            "Known Vedic prose English omissions concealed")
     return {"translation_records": len(rows), "translation_works": len(by_work), "ocr_translation_pages_reconstructed": reconstructed,
             "ocr_source_pages_accounted_for": total_pages, "empty_body_pages_excluded_from_content": empty_pages,
             "muktika_english_captures": coverage["counts"]["muktika_members_with_english_files"],

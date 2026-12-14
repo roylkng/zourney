@@ -1,0 +1,449 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-14",
+  "source_count": 7,
+  "translation_page_count": 2792,
+  "counting_rule": "Source OCR pages with translation are counted separately from canonical passages, exact excerpts, completed study and expert review.",
+  "witnesses": [
+    {
+      "source_id": "ia-eggeling-satapatha-1882-v1",
+      "archive_id": "satapathabrhma01eggeuoft",
+      "xml_path": "corpus/vendor/internet-archive/satapathabrhma01eggeuoft/satapathabrhma01eggeuoft_djvu.xml",
+      "xml_sha256": "79d9a8d6b9ba2d738a58c57e89ae4e7672fdcea1242e60045d8746b04341dfd4",
+      "page_metadata_path": "corpus/vendor/internet-archive/satapathabrhma01eggeuoft/satapathabrhma01eggeuoft_page_numbers.json",
+      "page_metadata_sha256": "14b78153455f17363e61404fc2579647eb6e6be42fa11347289af3230c75e39c",
+      "expected_pages": 548,
+      "title_object_index": 8,
+      "title_scan_leaf": 9,
+      "translation_page_count": 450,
+      "body_ranges": [
+        {
+          "work_id": "shatapatha-brahmana-madhyandina",
+          "start_page": 53,
+          "end_page_exclusive": 503,
+          "page_count": 450,
+          "printed_range": [
+            2,
+            451
+          ],
+          "final_reference": "II.6.4.9",
+          "numeric_metadata_labels_checked": 447,
+          "objects_without_numeric_labels": [
+            53,
+            501,
+            502
+          ]
+        }
+      ],
+      "ancillary_ranges": [
+        {
+          "start_page": 0,
+          "end_page_exclusive": 53,
+          "classification": "front_matter_and_introduction"
+        },
+        {
+          "start_page": 503,
+          "end_page_exclusive": 548,
+          "classification": "corrections_indexes_and_publisher_or_library_matter"
+        }
+      ],
+      "scan_evidence_files": [
+        "corpus/vendor/internet-archive/satapathabrhma01eggeuoft/scan-evidence/leaf0009.jpg"
+      ],
+      "notes": [
+        "This is published part 1, covering books I–II. The final translated paragraph is II.6.4.9.",
+        "The five Eggeling volumes together stop at XIV.3.2.31. XIV.4–9, the Bṛhadāraṇyaka, is excluded from this series by its translator. A separately captured Upaniṣad translation is not silently merged with this witness.",
+        "Printed page 1 contains only Eggeling’s editorial introduction. The first translated paragraph begins on printed page 2. The introduction remains in the raw source and is excluded from the translation-body count."
+      ],
+      "full_page_proofreading_complete": false,
+      "canonical_verse_alignment_established": false,
+      "human_reading_or_expert_review_count_added": 0
+    },
+    {
+      "source_id": "ia-eggeling-satapatha-1885-v2",
+      "archive_id": "satapathabrhma02eggeuoft",
+      "xml_path": "corpus/vendor/internet-archive/satapathabrhma02eggeuoft/satapathabrhma02eggeuoft_djvu.xml",
+      "xml_sha256": "aebe3c248e90ff2311cf56b712dbd11ea421fc7f89a1f8dc78009826ce6ebde6",
+      "page_metadata_path": "corpus/vendor/internet-archive/satapathabrhma02eggeuoft/satapathabrhma02eggeuoft_page_numbers.json",
+      "page_metadata_sha256": "cc2c33d0b9e8d1f6d29a06c9b2370f5e02ffcad986a884e87b2dea8071508a75",
+      "expected_pages": 528,
+      "title_object_index": 8,
+      "title_scan_leaf": 9,
+      "translation_page_count": 455,
+      "body_ranges": [
+        {
+          "work_id": "shatapatha-brahmana-madhyandina",
+          "start_page": 36,
+          "end_page_exclusive": 491,
+          "page_count": 455,
+          "printed_range": [
+            1,
+            455
+          ],
+          "final_reference": "IV.6.9.25",
+          "numeric_metadata_labels_checked": 453,
+          "objects_without_numeric_labels": [
+            36,
+            37
+          ]
+        }
+      ],
+      "ancillary_ranges": [
+        {
+          "start_page": 0,
+          "end_page_exclusive": 36,
+          "classification": "front_matter_and_introduction"
+        },
+        {
+          "start_page": 491,
+          "end_page_exclusive": 528,
+          "classification": "corrections_indexes_and_publisher_or_library_matter"
+        }
+      ],
+      "scan_evidence_files": [
+        "corpus/vendor/internet-archive/satapathabrhma02eggeuoft/scan-evidence/leaf0009.jpg"
+      ],
+      "notes": [
+        "This is published part 2, covering books III–IV. The final translated paragraph is IV.6.9.25.",
+        "The five Eggeling volumes together stop at XIV.3.2.31. XIV.4–9, the Bṛhadāraṇyaka, is excluded from this series by its translator. A separately captured Upaniṣad translation is not silently merged with this witness."
+      ],
+      "full_page_proofreading_complete": false,
+      "canonical_verse_alignment_established": false,
+      "human_reading_or_expert_review_count_added": 0
+    },
+    {
+      "source_id": "ia-eggeling-satapatha-1894-v3",
+      "archive_id": "satapathabrhma03eggeuoft",
+      "xml_path": "corpus/vendor/internet-archive/satapathabrhma03eggeuoft/satapathabrhma03eggeuoft_djvu.xml",
+      "xml_sha256": "c6f705372da245836b2d52223387c8047d205bcd1bf46620fae50084220755e2",
+      "page_metadata_path": "corpus/vendor/internet-archive/satapathabrhma03eggeuoft/satapathabrhma03eggeuoft_page_numbers.json",
+      "page_metadata_sha256": "0afc513b9666d3a054ed1310b14533704320c18f3b8a417dfe5dad906dbb71b7",
+      "expected_pages": 468,
+      "title_object_index": 8,
+      "title_scan_leaf": 9,
+      "translation_page_count": 417,
+      "body_ranges": [
+        {
+          "work_id": "shatapatha-brahmana-madhyandina",
+          "start_page": 32,
+          "end_page_exclusive": 449,
+          "page_count": 417,
+          "printed_range": [
+            1,
+            417
+          ],
+          "final_reference": "VII.5.2.62",
+          "numeric_metadata_labels_checked": 415,
+          "objects_without_numeric_labels": [
+            32,
+            33
+          ]
+        }
+      ],
+      "ancillary_ranges": [
+        {
+          "start_page": 0,
+          "end_page_exclusive": 32,
+          "classification": "front_matter_and_introduction"
+        },
+        {
+          "start_page": 449,
+          "end_page_exclusive": 468,
+          "classification": "corrections_indexes_and_publisher_or_library_matter"
+        }
+      ],
+      "scan_evidence_files": [
+        "corpus/vendor/internet-archive/satapathabrhma03eggeuoft/scan-evidence/leaf0009.jpg"
+      ],
+      "notes": [
+        "This is published part 3, covering books V–VII. The final translated paragraph is VII.5.2.62.",
+        "The five Eggeling volumes together stop at XIV.3.2.31. XIV.4–9, the Bṛhadāraṇyaka, is excluded from this series by its translator. A separately captured Upaniṣad translation is not silently merged with this witness."
+      ],
+      "full_page_proofreading_complete": false,
+      "canonical_verse_alignment_established": false,
+      "human_reading_or_expert_review_count_added": 0
+    },
+    {
+      "source_id": "ia-eggeling-satapatha-1897-v4",
+      "archive_id": "satapathabrhma04eggeuoft",
+      "xml_path": "corpus/vendor/internet-archive/satapathabrhma04eggeuoft/satapathabrhma04eggeuoft_djvu.xml",
+      "xml_sha256": "c860e83c0786cfa5c7a6364410e19496df0fbac945cdcd898629419bceef0cdd",
+      "page_metadata_path": "corpus/vendor/internet-archive/satapathabrhma04eggeuoft/satapathabrhma04eggeuoft_page_numbers.json",
+      "page_metadata_sha256": "4cf474ac3d2c7bf8a19235d803ba2ea5c9bacc9dcde4a7e009fdee460b718d4c",
+      "expected_pages": 456,
+      "title_object_index": 8,
+      "title_scan_leaf": 9,
+      "translation_page_count": 398,
+      "body_ranges": [
+        {
+          "work_id": "shatapatha-brahmana-madhyandina",
+          "start_page": 32,
+          "end_page_exclusive": 181,
+          "page_count": 149,
+          "printed_range": [
+            1,
+            149
+          ],
+          "final_reference": "VIII.7.4.21",
+          "numeric_metadata_labels_checked": 147,
+          "objects_without_numeric_labels": [
+            32,
+            33
+          ]
+        },
+        {
+          "work_id": "shatapatha-brahmana-madhyandina",
+          "start_page": 187,
+          "end_page_exclusive": 436,
+          "page_count": 249,
+          "printed_range": [
+            156,
+            404
+          ],
+          "final_reference": "X.6.5.8",
+          "numeric_metadata_labels_checked": 248,
+          "objects_without_numeric_labels": [
+            435
+          ]
+        }
+      ],
+      "ancillary_ranges": [
+        {
+          "start_page": 0,
+          "end_page_exclusive": 32,
+          "classification": "front_matter_and_introduction"
+        },
+        {
+          "start_page": 181,
+          "end_page_exclusive": 187,
+          "classification": "inserted_vajasaneyi_samhita_xvi_translation_and_introduction"
+        },
+        {
+          "start_page": 436,
+          "end_page_exclusive": 456,
+          "classification": "corrections_indexes_and_publisher_or_library_matter"
+        }
+      ],
+      "scan_evidence_files": [
+        "corpus/vendor/internet-archive/satapathabrhma04eggeuoft/scan-evidence/leaf0009.jpg",
+        "corpus/vendor/internet-archive/satapathabrhma04eggeuoft/scan-evidence/leaf0184.jpg",
+        "corpus/vendor/internet-archive/satapathabrhma04eggeuoft/scan-evidence/leaf0190.jpg"
+      ],
+      "notes": [
+        "This is published part 4, covering books VIII–X. The final translated paragraph is X.6.5.8.",
+        "The five Eggeling volumes together stop at XIV.3.2.31. XIV.4–9, the Bṛhadāraṇyaka, is excluded from this series by its translator. A separately captured Upaniṣad translation is not silently merged with this witness.",
+        "Printed pages 150–155 are an inserted translation of Vājasaneyi Saṃhitā XVI, with introduction. They are retained as related source material but excluded from Śatapatha body counts. Śatapatha IX.1.1.1 begins on printed page 156."
+      ],
+      "full_page_proofreading_complete": false,
+      "canonical_verse_alignment_established": false,
+      "human_reading_or_expert_review_count_added": 0
+    },
+    {
+      "source_id": "ia-eggeling-satapatha-1900-v5",
+      "archive_id": "satapathabrhma05eggeuoft",
+      "xml_path": "corpus/vendor/internet-archive/satapathabrhma05eggeuoft/satapathabrhma05eggeuoft_djvu.xml",
+      "xml_sha256": "e78d772b971330dbad2975a4191ec170ea1656eede22c93be89486823946ade0",
+      "page_metadata_path": "corpus/vendor/internet-archive/satapathabrhma05eggeuoft/satapathabrhma05eggeuoft_page_numbers.json",
+      "page_metadata_sha256": "fe375f56f10e8f3d0d8f39bdcd7f3a1c5489e75d732a3a98ee061485de5b182f",
+      "expected_pages": 664,
+      "title_object_index": 8,
+      "title_scan_leaf": 9,
+      "translation_page_count": 510,
+      "body_ranges": [
+        {
+          "work_id": "shatapatha-brahmana-madhyandina",
+          "start_page": 56,
+          "end_page_exclusive": 566,
+          "page_count": 510,
+          "printed_range": [
+            1,
+            510
+          ],
+          "final_reference": "XIV.3.2.31",
+          "numeric_metadata_labels_checked": 508,
+          "objects_without_numeric_labels": [
+            56,
+            57
+          ]
+        }
+      ],
+      "ancillary_ranges": [
+        {
+          "start_page": 0,
+          "end_page_exclusive": 56,
+          "classification": "front_matter_and_introduction"
+        },
+        {
+          "start_page": 566,
+          "end_page_exclusive": 664,
+          "classification": "corrections_indexes_and_publisher_or_library_matter"
+        }
+      ],
+      "scan_evidence_files": [
+        "corpus/vendor/internet-archive/satapathabrhma05eggeuoft/scan-evidence/leaf0009.jpg",
+        "corpus/vendor/internet-archive/satapathabrhma05eggeuoft/scan-evidence/leaf0017.jpg",
+        "corpus/vendor/internet-archive/satapathabrhma05eggeuoft/scan-evidence/leaf0566.jpg"
+      ],
+      "notes": [
+        "This is published part 5, covering books XI–XIV.3. The final translated paragraph is XIV.3.2.31.",
+        "The five Eggeling volumes together stop at XIV.3.2.31. XIV.4–9, the Bṛhadāraṇyaka, is excluded from this series by its translator. A separately captured Upaniṣad translation is not silently merged with this witness."
+      ],
+      "full_page_proofreading_complete": false,
+      "canonical_verse_alignment_established": false,
+      "human_reading_or_expert_review_count_added": 0
+    },
+    {
+      "source_id": "ia-keith-rigveda-brahmanas-1920",
+      "archive_id": "rigvedabrahanasa00keit",
+      "xml_path": "corpus/vendor/internet-archive/rigvedabrahanasa00keit/rigvedabrahanasa00keit_djvu.xml",
+      "xml_sha256": "ff3bc0c29d771417c3a1dab835e77d938136f5dc3e5d659f66896a7b9e5a1543",
+      "page_metadata_path": "corpus/vendor/internet-archive/rigvedabrahanasa00keit/rigvedabrahanasa00keit_page_numbers.json",
+      "page_metadata_sha256": "01447725e51b39b37123c9b6a40a0a58764d54a6b890bf064d9d1f5624e93431",
+      "expected_pages": 584,
+      "title_object_index": 6,
+      "title_scan_leaf": 7,
+      "translation_page_count": 421,
+      "body_ranges": [
+        {
+          "work_id": "aitareya-brahmana",
+          "start_page": 122,
+          "end_page_exclusive": 359,
+          "page_count": 237,
+          "printed_range": [
+            107,
+            343
+          ],
+          "final_reference": "VIII.28",
+          "numeric_metadata_labels_checked": 237,
+          "objects_without_numeric_labels": []
+        },
+        {
+          "work_id": "kausitaki-brahmana",
+          "start_page": 362,
+          "end_page_exclusive": 546,
+          "page_count": 184,
+          "printed_range": [
+            347,
+            530
+          ],
+          "final_reference": "XXX.11",
+          "numeric_metadata_labels_checked": 184,
+          "objects_without_numeric_labels": []
+        }
+      ],
+      "ancillary_ranges": [
+        {
+          "start_page": 0,
+          "end_page_exclusive": 120,
+          "classification": "front_matter_and_introduction"
+        },
+        {
+          "start_page": 120,
+          "end_page_exclusive": 122,
+          "classification": "aitareya_section_title_and_blank"
+        },
+        {
+          "start_page": 359,
+          "end_page_exclusive": 360,
+          "classification": "blank_after_aitareya"
+        },
+        {
+          "start_page": 360,
+          "end_page_exclusive": 362,
+          "classification": "kausitaki_section_title_and_blank"
+        },
+        {
+          "start_page": 546,
+          "end_page_exclusive": 584,
+          "classification": "indexes_and_trailing_library_matter"
+        }
+      ],
+      "scan_evidence_files": [
+        "corpus/vendor/internet-archive/rigvedabrahanasa00keit/scan-evidence/leaf0360.jpg",
+        "corpus/vendor/internet-archive/rigvedabrahanasa00keit/scan-evidence/leaf0007.jpg",
+        "corpus/vendor/internet-archive/rigvedabrahanasa00keit/scan-evidence/leaf0123.jpg",
+        "corpus/vendor/internet-archive/rigvedabrahanasa00keit/scan-evidence/leaf0546.jpg",
+        "corpus/vendor/internet-archive/rigvedabrahanasa00keit/scan-evidence/leaf0363.jpg"
+      ],
+      "notes": [
+        "The Aitareya translation begins on printed page 107 and ends on 343 at VIII.28. The Kauṣītaki translation begins on 347 and ends on 530 at XXX.11.",
+        "Printed pages 105 and 345 are section titles. The intervening blank pages and printed page 344 are excluded from English text counts. The image at leaf 360 confirms page 344 is blank despite a stray OCR letter."
+      ],
+      "full_page_proofreading_complete": false,
+      "canonical_verse_alignment_established": false,
+      "human_reading_or_expert_review_count_added": 0
+    },
+    {
+      "source_id": "ia-keith-aitareya-aranyaka-1909",
+      "archive_id": "in.gov.ignca.23677",
+      "xml_path": "corpus/vendor/internet-archive/in.gov.ignca.23677/23677_djvu.xml",
+      "xml_sha256": "575b1b862c50e0713fbc82e8dbc2fe0ee4867733dcbdbe09aa066ea585509b24",
+      "page_metadata_path": "corpus/vendor/internet-archive/in.gov.ignca.23677/23677_page_numbers.json",
+      "page_metadata_sha256": "0c737c7029c0860b4e2e60eb69b84f5724625a24fb25d42421a40b417d01842a",
+      "expected_pages": 404,
+      "title_object_index": 5,
+      "title_scan_leaf": 5,
+      "translation_page_count": 141,
+      "body_ranges": [
+        {
+          "work_id": "aitareya-aranyaka",
+          "start_page": 171,
+          "end_page_exclusive": 268,
+          "page_count": 97,
+          "printed_range": [
+            161,
+            257
+          ],
+          "final_reference": "III.2.6",
+          "numeric_metadata_labels_checked": 97,
+          "objects_without_numeric_labels": []
+        },
+        {
+          "work_id": "aitareya-aranyaka",
+          "start_page": 271,
+          "end_page_exclusive": 315,
+          "page_count": 44,
+          "printed_range": [
+            261,
+            304
+          ],
+          "final_reference": "V.3.3",
+          "numeric_metadata_labels_checked": 44,
+          "objects_without_numeric_labels": []
+        }
+      ],
+      "ancillary_ranges": [
+        {
+          "start_page": 0,
+          "end_page_exclusive": 171,
+          "classification": "front_matter_introduction_sanskrit_text_and_critical_notes"
+        },
+        {
+          "start_page": 268,
+          "end_page_exclusive": 271,
+          "classification": "commentary_only_on_mahanamni_verses"
+        },
+        {
+          "start_page": 315,
+          "end_page_exclusive": 404,
+          "classification": "sankhayana_sanskrit_appendix_indexes_and_trailing_matter"
+        }
+      ],
+      "scan_evidence_files": [
+        "corpus/vendor/internet-archive/in.gov.ignca.23677/scan-evidence/leaf0005.jpg",
+        "corpus/vendor/internet-archive/in.gov.ignca.23677/scan-evidence/leaf0314.jpg",
+        "corpus/vendor/internet-archive/in.gov.ignca.23677/scan-evidence/leaf0271.jpg",
+        "corpus/vendor/internet-archive/in.gov.ignca.23677/scan-evidence/leaf0171.jpg"
+      ],
+      "notes": [
+        "The English section occupies printed pages 161–304. Three commentary-only pages, printed 258–260, remain in the exact raw source but are excluded from the English body count.",
+        "Book IV is translated. Printed page 261 contains the closing preliminary discussion and then the English Mahānāmnī verses. Its image was checked to prevent incorrectly treating the entire fourth book as missing.",
+        "The Sanskrit edition at printed pages 75–160 and the Śāṅkhāyana appendix are preserved in the raw volume. This English source does not count them as separately acquired Sanskrit primary text.",
+        "OCR quality is especially poor in this volume. The title image confirms 1909 where OCR misreads the date. Exact page projection is not a readable or proofread edition certification."
+      ],
+      "full_page_proofreading_complete": false,
+      "canonical_verse_alignment_established": false,
+      "human_reading_or_expert_review_count_added": 0
+    }
+  ]
+}

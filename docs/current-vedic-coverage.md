@@ -18,19 +18,19 @@ Generated from registered source bytes, normalized records and separate source v
 | Sāmaveda Saṃhitā, Jaiminīya | Acquisition pending | 0 | 0 |
 | Atharvaveda Saṃhitā, Śaunaka | Selected witness structured | 773 | 0 |
 | Atharvaveda Saṃhitā, Paippalāda | Selected witness structured | 7,828 | 0 |
-| Aitareya Brāhmaṇa | Acquisition pending | 0 | 0 |
+| Aitareya Brāhmaṇa | Source pages captured, extent unverified | 0 | 8 |
 | Kauṣītaki Brāhmaṇa | Selected witness structured | 6,914 | 0 |
 | Śatapatha Brāhmaṇa, Mādhyandina | Selected witness structured | 7,194 | 29 |
-| Śatapatha Brāhmaṇa, Kāṇva | Acquisition pending | 0 | 0 |
-| Taittirīya Brāhmaṇa | Acquisition pending | 0 | 0 |
+| Śatapatha Brāhmaṇa, Kāṇva | Source pages captured, extent unverified | 0 | 1 |
+| Taittirīya Brāhmaṇa | Source pages captured, extent unverified | 0 | 1 |
 | Tāṇḍya Brāhmaṇa | Selected witness structured | 3,564 | 0 |
 | Chāndogya Brāhmaṇa | Acquisition pending | 0 | 0 |
-| Jaiminīya Brāhmaṇa | Acquisition pending | 0 | 0 |
+| Jaiminīya Brāhmaṇa | Source pages captured, extent unverified | 0 | 121 |
 | Gopatha Brāhmaṇa | Selected witness structured | 5,242 | 0 |
-| Aitareya Āraṇyaka | Acquisition pending | 0 | 0 |
+| Aitareya Āraṇyaka | Source pages captured, extent unverified | 0 | 1 |
 | Śāṅkhāyana Āraṇyaka | Selected witness structured | 146 | 0 |
-| Taittirīya Āraṇyaka | Acquisition pending | 0 | 0 |
-| Jaiminīya Upaniṣad Brāhmaṇa | Acquisition pending | 0 | 0 |
+| Taittirīya Āraṇyaka | Source pages captured, extent unverified | 0 | 10 |
+| Jaiminīya Upaniṣad Brāhmaṇa | Selected witness structured | 42 | 0 |
 | Ṛgveda Khilāni | Selected witness structured | 604 | 0 |
 | Ṛgveda Saṃhitā, Āśvalāyana | Acquisition pending | 0 | 0 |
 | Ṣaḍviṃśa Brāhmaṇa | Acquisition pending | 0 | 0 |

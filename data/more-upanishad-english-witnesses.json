@@ -1,0 +1,813 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-14",
+  "projection": "djvu-word-line-projection-v1",
+  "scope": "Additional public-domain historical English source presence for three Muktika identities. A captured quotation series and a two-verse specimen retain their own extent qualifications.",
+  "known_partial_work_ids": [
+    "mantrika-upanishad"
+  ],
+  "witnesses": [
+    {
+      "source_id": "ia-sastri-krishna-1898",
+      "archive_id": "IAPSOP-theosophist_v19_n09_june_1898",
+      "source_url": "https://archive.org/details/IAPSOP-theosophist_v19_n09_june_1898",
+      "xml_path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v19_n09_june_1898/IAPSOP-theosophist_v19_n09_june_1898_djvu.xml",
+      "xml_sha256": "8256ea153d5891d162378fdc506e3f706af4284780d60353570eccd1debc7ec8",
+      "expected_pages": 66,
+      "translator": "R. Anantakrishna Sastri (also catalogued Ananthakrishna Sastri or Sastry)",
+      "translator_short": "R. Anantakrishna Sastri",
+      "edition_title": "The Theosophist, volume XIX, no. 9, June 1898",
+      "publication_year": 1898,
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v19_n09_june_1898/IAPSOP-theosophist_v19_n09_june_1898.pdf",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v19_n09_june_1898/IAPSOP-theosophist_v19_n09_june_1898.pdf",
+          "sha256": "d7b79bff4822d78e84a5dcbd6e66fd17edab3c103a26c80f0f3916670f1582f0",
+          "bytes": 5868828,
+          "role": "historical_edition_scan_pdf",
+          "upstream_sha1": "652b356d756bac556ab438c3f76db80d0527c25b"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v19_n09_june_1898/IAPSOP-theosophist_v19_n09_june_1898_djvu.txt",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v19_n09_june_1898/IAPSOP-theosophist_v19_n09_june_1898_djvu.txt",
+          "sha256": "f64aadac954833d2f1763fa9919bb408420f280c210dd6ab9a63ca55a92e430f",
+          "bytes": 210998,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "85ef1cc38138f4faa5fbec4b0dd24d50b234734b"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v19_n09_june_1898/IAPSOP-theosophist_v19_n09_june_1898_djvu.xml",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v19_n09_june_1898/IAPSOP-theosophist_v19_n09_june_1898_djvu.xml",
+          "sha256": "8256ea153d5891d162378fdc506e3f706af4284780d60353570eccd1debc7ec8",
+          "bytes": 2702621,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "10a8a53cc50f9eb286b3cae266e8e22fb61c8e10"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v19_n09_june_1898/IAPSOP-theosophist_v19_n09_june_1898_scandata.xml",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v19_n09_june_1898/IAPSOP-theosophist_v19_n09_june_1898_scandata.xml",
+          "sha256": "39b4b3e29048087cd3d013deddd78c7d944e605474ae3797fffa374b1cd5fcf4",
+          "bytes": 23179,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "e78f17dacbfd288fa829ba57b48bf414aecc5ef3"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v19_n09_june_1898/metadata.json",
+          "url": "https://archive.org/metadata/IAPSOP-theosophist_v19_n09_june_1898",
+          "sha256": "97217de131353597fa0fa0087f20ded8f09ad30eebbc89fbc45e3bb236c95c32",
+          "bytes": 19754,
+          "role": "source_metadata"
+        }
+      ],
+      "date_evidence": {
+        "object_index": 0,
+        "anchor": "VOL. XIX. NO. 9, JUNE 1898."
+      },
+      "source_warnings": [
+        "Uncorrected historical OCR. Exact scan PDF, original OCR text, XML and retrieved metadata are preserved. Spelling, diacritics and punctuation can be corrupt.",
+        "Work-level identity only. Source page spans are not Sanskrit verse alignments, corrected text, project readings or independent philological review."
+      ],
+      "sections": [
+        {
+          "work_id": "krsna-upanishad",
+          "title": "Kṛṣṇa Upaniṣad",
+          "extent": "Krishnopanishad, article on printed pages 555–559. The complete numbered English article body, items 1–33 on pages 557–559, is captured, with its introduction and signature separated. The translator explicitly follows Appayadikshita’s commentary.",
+          "printed_page_basis": "Publisher page numerals and continuous article pagination, checked at the opening and terminal scan pages. OCR misreads the printed 558 as 556 on OBJECT[45].",
+          "opening_text": "KRISHNOPANISHAD.",
+          "closing_text": "R. ANANTAKRISHNA SAN TRI.",
+          "known_gaps": [],
+          "observed_source_layers": [
+            "English translation explicitly based on Appayadikshita’s commentary",
+            "Translator introduction and interpretive explanation retained separately in the article audit",
+            "Original printed item numbers and OCR errors retained"
+          ],
+          "source_warnings": [
+            "The source presents a commentary-informed English rendering. Parentheses and explanatory wording within numbered items remain part of that historical rendering.",
+            "The 33 printed article item numbers are not harmonized with a Sanskrit edition. The terminal signature establishes the article boundary, not a critically complete work claim."
+          ],
+          "source_notes": [
+            "Article starts after Lilian Edger’s unrelated article on printed page 555 and ends before Theosophy in all Lands on page 559.",
+            "The primary English capture begins with the printed Om. and item 1. Historical introduction, running headings, translator signature and other article material remain separately recoverable in the audit."
+          ],
+          "page_spans": [
+            {
+              "object_index": 44,
+              "start": 410,
+              "end": 2480,
+              "page_text_sha256": "9217a6a49e0e854eb4972464f6836d5875de5c3d5a5ad6badf394eb52f953026",
+              "text_sha256": "c05181993905eed0f730e2f1b957040d8b8ad7677b31ff48501f24ba13c8c233",
+              "printed_page": "557",
+              "published_source_label": "Printed items 1–14, preceded by Om."
+            },
+            {
+              "object_index": 45,
+              "start": 27,
+              "end": 2434,
+              "page_text_sha256": "7fed35b225ef08513af391ae968db6290478b15d776e338906111f5dcb701608",
+              "text_sha256": "d7d1f6ece74cfd8a5b613faedad3d2e0d0006537bc1b2e2abaebafb81392e79d",
+              "printed_page": "558",
+              "published_source_label": "Printed items 15–30"
+            },
+            {
+              "object_index": 46,
+              "start": 35,
+              "end": 408,
+              "page_text_sha256": "bb85780c740e3840ec4c84c650cbaf2681983b7c818877f12744c399a299436a",
+              "text_sha256": "f8051c4cfdb825e175bc64c56169221bdfeacc2448edf8fa9d351aae55bde9ca",
+              "printed_page": "559",
+              "published_source_label": "Printed items 31–33"
+            }
+          ],
+          "article_page_spans": [
+            {
+              "object_index": 42,
+              "start": 1526,
+              "end": 3005,
+              "page_text_sha256": "e2ea2b3d87fd4791149350965944116f442fcbe67ce7087c586d0e6d4126dcdb",
+              "text_sha256": "b5f885a13bf50f6db7e30b88deac50e94ed4e068d131d682b1e3c75e8ccd45b8",
+              "printed_page": "555"
+            },
+            {
+              "object_index": 43,
+              "start": 0,
+              "end": 3163,
+              "page_text_sha256": "88e1b630480c019eb1b787edcf5fbb7eee2b5abfc6fc36916bdd867f658e1856",
+              "text_sha256": "88e1b630480c019eb1b787edcf5fbb7eee2b5abfc6fc36916bdd867f658e1856",
+              "printed_page": "556"
+            },
+            {
+              "object_index": 44,
+              "start": 0,
+              "end": 2480,
+              "page_text_sha256": "9217a6a49e0e854eb4972464f6836d5875de5c3d5a5ad6badf394eb52f953026",
+              "text_sha256": "9217a6a49e0e854eb4972464f6836d5875de5c3d5a5ad6badf394eb52f953026",
+              "printed_page": "557"
+            },
+            {
+              "object_index": 45,
+              "start": 0,
+              "end": 2434,
+              "page_text_sha256": "7fed35b225ef08513af391ae968db6290478b15d776e338906111f5dcb701608",
+              "text_sha256": "7fed35b225ef08513af391ae968db6290478b15d776e338906111f5dcb701608",
+              "printed_page": "558"
+            },
+            {
+              "object_index": 46,
+              "start": 0,
+              "end": 434,
+              "page_text_sha256": "bb85780c740e3840ec4c84c650cbaf2681983b7c818877f12744c399a299436a",
+              "text_sha256": "584d51686da83e18a2c4e027eb71669a9ad7421ca81bf999fb810a023deecbbc",
+              "printed_page": "559"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "ia-dvivedi-paramahamsa-1897",
+      "archive_id": "jivanmuktiviveka00madhiala",
+      "source_url": "https://archive.org/details/jivanmuktiviveka00madhiala",
+      "xml_path": "corpus/vendor/internet-archive/jivanmuktiviveka00madhiala/jivanmuktiviveka00madhiala_djvu.xml",
+      "xml_sha256": "56b1600b11d797f4d1840d999652c794941d952e71e526302ec2f52b6ed765f0",
+      "expected_pages": 226,
+      "translator": "Manilal N. Dvivedi, translating Vidyaranya’s Jivanmukti-viveka quotation series",
+      "translator_short": "M. N. Dvivedi",
+      "edition_title": "The Jivanmukti-viveka; or, The path to liberation in this life, chapter V, Tookaram Tatya, Bombay, 1897",
+      "publication_year": 1897,
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/jivanmuktiviveka00madhiala/jivanmuktiviveka00madhiala.pdf",
+          "url": "https://archive.org/download/jivanmuktiviveka00madhiala/jivanmuktiviveka00madhiala.pdf",
+          "sha256": "a7649a6169f0802acb7d78a19234f77ee5603e1e98ff0b66bb3c8a819aeda9db",
+          "bytes": 12040856,
+          "role": "historical_edition_scan_pdf",
+          "upstream_sha1": "082ed60b4d27d1f6d32bcf1e9c9b0f909bdd99a1"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/jivanmuktiviveka00madhiala/jivanmuktiviveka00madhiala_djvu.txt",
+          "url": "https://archive.org/download/jivanmuktiviveka00madhiala/jivanmuktiviveka00madhiala_djvu.txt",
+          "sha256": "a47b5b63cd8b9a5519e922582d585a88a719c736e27a140f3d855e337d7715ce",
+          "bytes": 486382,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "00c538a03b089a5fd0fb0b71dd913522aef318ba"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/jivanmuktiviveka00madhiala/jivanmuktiviveka00madhiala_djvu.xml",
+          "url": "https://archive.org/download/jivanmuktiviveka00madhiala/jivanmuktiviveka00madhiala_djvu.xml",
+          "sha256": "56b1600b11d797f4d1840d999652c794941d952e71e526302ec2f52b6ed765f0",
+          "bytes": 5770292,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "6b799d370914f2d3c5988438038b5e35f838fab9"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/jivanmuktiviveka00madhiala/metadata.json",
+          "url": "https://archive.org/metadata/jivanmuktiviveka00madhiala",
+          "sha256": "cc95e8c28992df853a64daa22e84e10bd3521f2b4c656848b56c3275a2f40db9",
+          "bytes": 48262,
+          "role": "source_metadata"
+        }
+      ],
+      "date_evidence": {
+        "object_index": 4,
+        "anchor": "1897."
+      },
+      "source_warnings": [
+        "Uncorrected historical OCR. Exact scan PDF, original OCR text, XML and retrieved metadata are preserved. Spelling, diacritics and punctuation can be corrupt.",
+        "Work-level identity only. Source page spans are not Sanskrit verse alignments, corrected text, project readings or independent philological review."
+      ],
+      "sections": [
+        {
+          "work_id": "paramahamsa-upanishad",
+          "title": "Paramahaṃsa Upaniṣad",
+          "extent": "The Paramahamsopanishad quotation series embedded in Vidyaranya’s Jivanmukti-viveka, translated by Manilal N. Dvivedi in 1897, chapter V, printed pages 164–190. Twenty-one unnumbered quoted blocks run from Narada’s question through the closing Brahman declaration. Intervening exposition and quotations of other texts are separated.",
+          "printed_page_basis": "Publisher pagination in chapter V. Printed page is the OCR OBJECT index minus 17. Missing or corrupt OCR page numerals are inferred from the continuous printed sequence and preserved PDF, not silently inserted into quoted text.",
+          "opening_text": "RENUNCIATION-OF-THE-ACCOMPLISHED.",
+          "closing_text": "End  of  the  fifth  Chapter  on  \"Renuciation-\nof-the-accomplished.\"",
+          "known_gaps": [],
+          "observed_source_layers": [
+            "Embedded English rendering of quoted Paramahamsopanishad text within a translation of Vidyaranya’s Jivanmukti-viveka",
+            "Vidyaranya’s argument, quotations from other works, Dvivedi’s notes and chapter framework retained separately",
+            "Quotation punctuation and uncorrected OCR preserved without repairing the historical translation"
+          ],
+          "source_warnings": [
+            "This is an embedded quotation witness, not a standalone English edition of the Upanishad. The chapter explicitly says it will quote the Paramahamsopanishad and explain it as it proceeds.",
+            "The quoted danda passage on printed page 181 is included as part of this text series. Adjacent quotations attributed to Manu, Daksha, Pitamaha, Brahmopanishad and other sources are retained only as related material.",
+            "The containing chapter has been followed from its identification of the Upanishad through its terminal quotation. Exhaustive correspondence with a selected Sanskrit recension and any unquoted invocatory formulae has not been established.",
+            "Archive metadata reports 230 pages while the captured PDF and DjVu XML each expose 226 pages. No claim is made that every physical scan leaf has been reconciled. The selected chapter’s printed sequence 164–190 is continuous."
+          ],
+          "source_notes": [
+            "The translator and publication year are printed on the 1897 title page. The preserved cover retains the original all-rights-reserved notice. Reuse relies on the expired historical publication term, not absence of a notice.",
+            "Every selected block is explicitly presented as the text under discussion. Commentary and secondary quotations, including the lengthy Brahmopanishad quotation on pages 178–179, are excluded from Paramahamsa translation rows.",
+            "The opening question and the terminal declaration are both captured. This establishes the selected quotation series, not an independent claim of a complete critical translation."
+          ],
+          "page_spans": [
+            {
+              "object_index": 181,
+              "start": 323,
+              "end": 481,
+              "page_text_sha256": "8be1c044f86f008cc28fb84fd64a1ed60c4303fae560583bbce836a8188f3e7c",
+              "text_sha256": "63ec67e6a09004e02bc26ce2433cc426e218e2ccc94b15f693993e23eebaaf6d",
+              "printed_page": "164"
+            },
+            {
+              "object_index": 183,
+              "start": 706,
+              "end": 813,
+              "page_text_sha256": "27d3e476c565106f81583aaa28e6deaf43b4619cc43d0d0429401eb0498d73b1",
+              "text_sha256": "06c5d8fd4968ff1278b0a52ecb5dc6be70e07f9fecd1b8f3a15550c8aaf64741",
+              "printed_page": "166"
+            },
+            {
+              "object_index": 183,
+              "start": 1856,
+              "end": 2035,
+              "page_text_sha256": "27d3e476c565106f81583aaa28e6deaf43b4619cc43d0d0429401eb0498d73b1",
+              "text_sha256": "3ab25f6f7577503b4aa1ac078cbae9fd143e60596209dedcc5abb9c930fce0c9",
+              "printed_page": "166"
+            },
+            {
+              "object_index": 184,
+              "start": 1474,
+              "end": 1603,
+              "page_text_sha256": "0f0cee12fcb4fec0d8f36c45403bd9754a1e9fb18fe23f3e1d328abe4beefb46",
+              "text_sha256": "85437a8f02398b4340050b03a06c314e141cf7b3315441459b6c3cd1c67e8bac",
+              "printed_page": "167"
+            },
+            {
+              "object_index": 185,
+              "start": 517,
+              "end": 1036,
+              "page_text_sha256": "84da78243fb870f6bf07fad84c6318d14916610814dbbc73b9660b44d34eafcf",
+              "text_sha256": "73abd0757d7261a630fc1c1542ea0256d00c3ed03d370c2bce253a1695589fd6",
+              "printed_page": "168"
+            },
+            {
+              "object_index": 189,
+              "start": 1415,
+              "end": 1447,
+              "page_text_sha256": "b311b2fc3c07c4777dcdd40825bd4d69ea1b575bd8d851654e46b63ee0d8f114",
+              "text_sha256": "1ea288d45d4dde74a8674c701798b6e3d41292a64f639f2c1949d0c5551e4b45",
+              "printed_page": "172"
+            },
+            {
+              "object_index": 190,
+              "start": 184,
+              "end": 362,
+              "page_text_sha256": "70b7e25d4a1566b7f9914067a5a1fd8576738c5fb0bbd9ade46c59f17bd7ffaf",
+              "text_sha256": "5a056b68058a670d1d38241105e435a0da0112eaa08bbffea15cc52ef2fce4eb",
+              "printed_page": "173"
+            },
+            {
+              "object_index": 190,
+              "start": 1120,
+              "end": 1261,
+              "page_text_sha256": "70b7e25d4a1566b7f9914067a5a1fd8576738c5fb0bbd9ade46c59f17bd7ffaf",
+              "text_sha256": "01f69f3f1e3a509bbd81a937aa0e47ec74bd8e2d146ba98d1bb88056966fc0f8",
+              "printed_page": "173"
+            },
+            {
+              "object_index": 191,
+              "start": 822,
+              "end": 1034,
+              "page_text_sha256": "309dbad3a12abf66ed9dd877ebf101ef86ccecb7d756e0351e458a13d46c9a6d",
+              "text_sha256": "60455698e3fd7d183674ef10de4c6f6f6ca0406cf21578236b65d6c782d0edda",
+              "printed_page": "174"
+            },
+            {
+              "object_index": 192,
+              "start": 637,
+              "end": 747,
+              "page_text_sha256": "80dd22dacb208716ae80bc6d157a2ab3cdd7968fb5c332d8fd4f635062404396",
+              "text_sha256": "07aade4c11685afae605d020d936ef36a6bb6e17ba63c41783de1b7e2c516c56",
+              "printed_page": "175"
+            },
+            {
+              "object_index": 192,
+              "start": 2119,
+              "end": 2213,
+              "page_text_sha256": "80dd22dacb208716ae80bc6d157a2ab3cdd7968fb5c332d8fd4f635062404396",
+              "text_sha256": "7abd236cdfc546c69ad716b0bd6653dc28b9a9e6f2273cd6d7fedca387c0a5d7",
+              "printed_page": "175"
+            },
+            {
+              "object_index": 193,
+              "start": 2411,
+              "end": 2456,
+              "page_text_sha256": "092ca1ed85a29be966ae3ac64302abf718be6555ad2682f7f1a8affe4074a4d2",
+              "text_sha256": "9986ddfdf1bba6f93321ef0b6ea07c25a32e08daa69805d55d38a7b6fa9d0837",
+              "printed_page": "176"
+            },
+            {
+              "object_index": 194,
+              "start": 867,
+              "end": 913,
+              "page_text_sha256": "6f32519045c981aa9ef14f1a7343927e3073efad5f914e81fb71d4a4831a64c1",
+              "text_sha256": "a6753a94a982b70ea69e1a3c059aa646caa0858fca2e189d726e2fc2611179e2",
+              "printed_page": "177"
+            },
+            {
+              "object_index": 194,
+              "start": 1199,
+              "end": 1318,
+              "page_text_sha256": "6f32519045c981aa9ef14f1a7343927e3073efad5f914e81fb71d4a4831a64c1",
+              "text_sha256": "02a0e64dea4ed4a05e9bea3022b0a328b3cac7d85ef7bcab273b78afb21f088f",
+              "printed_page": "177"
+            },
+            {
+              "object_index": 195,
+              "start": 929,
+              "end": 1125,
+              "page_text_sha256": "efeab327cac2e3cbe8a96afebff2f6da3db324b34746756be1ede7f85dc0b4e6",
+              "text_sha256": "318a09c20379ab419d54a701929a0bb89d91f9f0d2af36b236dda7d0c6cfb6a2",
+              "printed_page": "178"
+            },
+            {
+              "object_index": 197,
+              "start": 1417,
+              "end": 1494,
+              "page_text_sha256": "5ef3b8d62ccdfb22f68a1ec4a358830aaa2d431dbdbbec55180a940b33514c7f",
+              "text_sha256": "04cd1d07cb9143b52bcb2b960cc2b7361cf328e82d59ad716aa3e250aa3211fb",
+              "printed_page": "180"
+            },
+            {
+              "object_index": 198,
+              "start": 539,
+              "end": 1049,
+              "page_text_sha256": "e51b22c4d12c05c2c452e56feb45486b20125417bba095a6f7ddc56a8d80601a",
+              "text_sha256": "b1d42c2f7910420b843b62fbee9f4ad7a8498d6afaa5907430f6759edb3d457a",
+              "printed_page": "181"
+            },
+            {
+              "object_index": 200,
+              "start": 1215,
+              "end": 1735,
+              "page_text_sha256": "addfe30f8213709813c3ec37366b4dcbd3314d9febc81bb42dcd90b6ee8fc293",
+              "text_sha256": "b8a16aef0de5dea9fbe390f6d70c58b613b46664b30afa8be0310968615a2fee",
+              "printed_page": "183"
+            },
+            {
+              "object_index": 204,
+              "start": 1137,
+              "end": 1635,
+              "page_text_sha256": "af6aaffa2c27e231de929de7b077b24def97b3133fcb98376b1328ce647b3cb5",
+              "text_sha256": "57fd045c832930a5cd40cdbf83defc5d86f5b0335ba7aedfaa26e5eb7a1e74d2",
+              "printed_page": "187"
+            },
+            {
+              "object_index": 206,
+              "start": 991,
+              "end": 1352,
+              "page_text_sha256": "99eb711651c3ed7962809820178c5402e0aeb0a2e89ee8f612723bcf1c56cf40",
+              "text_sha256": "118316a662ed1a67ff5b1b6c6c0a502e2ee7db382d85fe7c8803365e3b693092",
+              "printed_page": "189"
+            },
+            {
+              "object_index": 207,
+              "start": 911,
+              "end": 1135,
+              "page_text_sha256": "87042b1fad4fcdf36eb829dfbf9a69f58dbae704187b9c18c88e7a0696c92837",
+              "text_sha256": "3c11433927d8e3fe9b3f765887cb57d0abe093ccee7b963494bb2f4ea72192ab",
+              "printed_page": "190"
+            }
+          ],
+          "article_page_spans": [
+            {
+              "object_index": 181,
+              "start": 4,
+              "end": 2026,
+              "page_text_sha256": "8be1c044f86f008cc28fb84fd64a1ed60c4303fae560583bbce836a8188f3e7c",
+              "text_sha256": "be74d749593e534b52a82cf403e264218c38679c4da87b6307599be2def31942",
+              "printed_page": "164"
+            },
+            {
+              "object_index": 182,
+              "start": 0,
+              "end": 2116,
+              "page_text_sha256": "61860ef9d1a298bfda8a9e3996c47a10b8d488dd7f8bc85a970b4ce8ea9a9ff0",
+              "text_sha256": "61860ef9d1a298bfda8a9e3996c47a10b8d488dd7f8bc85a970b4ce8ea9a9ff0",
+              "printed_page": "165"
+            },
+            {
+              "object_index": 183,
+              "start": 0,
+              "end": 2174,
+              "page_text_sha256": "27d3e476c565106f81583aaa28e6deaf43b4619cc43d0d0429401eb0498d73b1",
+              "text_sha256": "27d3e476c565106f81583aaa28e6deaf43b4619cc43d0d0429401eb0498d73b1",
+              "printed_page": "166"
+            },
+            {
+              "object_index": 184,
+              "start": 0,
+              "end": 2288,
+              "page_text_sha256": "0f0cee12fcb4fec0d8f36c45403bd9754a1e9fb18fe23f3e1d328abe4beefb46",
+              "text_sha256": "0f0cee12fcb4fec0d8f36c45403bd9754a1e9fb18fe23f3e1d328abe4beefb46",
+              "printed_page": "167"
+            },
+            {
+              "object_index": 185,
+              "start": 0,
+              "end": 2294,
+              "page_text_sha256": "84da78243fb870f6bf07fad84c6318d14916610814dbbc73b9660b44d34eafcf",
+              "text_sha256": "84da78243fb870f6bf07fad84c6318d14916610814dbbc73b9660b44d34eafcf",
+              "printed_page": "168"
+            },
+            {
+              "object_index": 186,
+              "start": 0,
+              "end": 2339,
+              "page_text_sha256": "a9af5a8e5b3803c2af6676b3a482776973669a719a5e797dc15ea3f9965239ae",
+              "text_sha256": "a9af5a8e5b3803c2af6676b3a482776973669a719a5e797dc15ea3f9965239ae",
+              "printed_page": "169"
+            },
+            {
+              "object_index": 187,
+              "start": 0,
+              "end": 2745,
+              "page_text_sha256": "998084be9ac7445f4f052fe9cc027d167e7053fe191a13f624bc46dd73505827",
+              "text_sha256": "998084be9ac7445f4f052fe9cc027d167e7053fe191a13f624bc46dd73505827",
+              "printed_page": "170"
+            },
+            {
+              "object_index": 188,
+              "start": 0,
+              "end": 2554,
+              "page_text_sha256": "8a850759a0c9673355530347e21f96fec94c9460b4f49ec22c0a47dcebd438f2",
+              "text_sha256": "8a850759a0c9673355530347e21f96fec94c9460b4f49ec22c0a47dcebd438f2",
+              "printed_page": "171"
+            },
+            {
+              "object_index": 189,
+              "start": 0,
+              "end": 2170,
+              "page_text_sha256": "b311b2fc3c07c4777dcdd40825bd4d69ea1b575bd8d851654e46b63ee0d8f114",
+              "text_sha256": "b311b2fc3c07c4777dcdd40825bd4d69ea1b575bd8d851654e46b63ee0d8f114",
+              "printed_page": "172"
+            },
+            {
+              "object_index": 190,
+              "start": 0,
+              "end": 2240,
+              "page_text_sha256": "70b7e25d4a1566b7f9914067a5a1fd8576738c5fb0bbd9ade46c59f17bd7ffaf",
+              "text_sha256": "70b7e25d4a1566b7f9914067a5a1fd8576738c5fb0bbd9ade46c59f17bd7ffaf",
+              "printed_page": "173"
+            },
+            {
+              "object_index": 191,
+              "start": 0,
+              "end": 2381,
+              "page_text_sha256": "309dbad3a12abf66ed9dd877ebf101ef86ccecb7d756e0351e458a13d46c9a6d",
+              "text_sha256": "309dbad3a12abf66ed9dd877ebf101ef86ccecb7d756e0351e458a13d46c9a6d",
+              "printed_page": "174"
+            },
+            {
+              "object_index": 192,
+              "start": 0,
+              "end": 2360,
+              "page_text_sha256": "80dd22dacb208716ae80bc6d157a2ab3cdd7968fb5c332d8fd4f635062404396",
+              "text_sha256": "80dd22dacb208716ae80bc6d157a2ab3cdd7968fb5c332d8fd4f635062404396",
+              "printed_page": "175"
+            },
+            {
+              "object_index": 193,
+              "start": 0,
+              "end": 2544,
+              "page_text_sha256": "092ca1ed85a29be966ae3ac64302abf718be6555ad2682f7f1a8affe4074a4d2",
+              "text_sha256": "092ca1ed85a29be966ae3ac64302abf718be6555ad2682f7f1a8affe4074a4d2",
+              "printed_page": "176"
+            },
+            {
+              "object_index": 194,
+              "start": 0,
+              "end": 2201,
+              "page_text_sha256": "6f32519045c981aa9ef14f1a7343927e3073efad5f914e81fb71d4a4831a64c1",
+              "text_sha256": "6f32519045c981aa9ef14f1a7343927e3073efad5f914e81fb71d4a4831a64c1",
+              "printed_page": "177"
+            },
+            {
+              "object_index": 195,
+              "start": 0,
+              "end": 2167,
+              "page_text_sha256": "efeab327cac2e3cbe8a96afebff2f6da3db324b34746756be1ede7f85dc0b4e6",
+              "text_sha256": "efeab327cac2e3cbe8a96afebff2f6da3db324b34746756be1ede7f85dc0b4e6",
+              "printed_page": "178"
+            },
+            {
+              "object_index": 196,
+              "start": 0,
+              "end": 2284,
+              "page_text_sha256": "91b82362c4142c9a557d58372fe7b68bf8c4c6e9c7420d1d14d5795cb1b0f74d",
+              "text_sha256": "91b82362c4142c9a557d58372fe7b68bf8c4c6e9c7420d1d14d5795cb1b0f74d",
+              "printed_page": "179"
+            },
+            {
+              "object_index": 197,
+              "start": 0,
+              "end": 2406,
+              "page_text_sha256": "5ef3b8d62ccdfb22f68a1ec4a358830aaa2d431dbdbbec55180a940b33514c7f",
+              "text_sha256": "5ef3b8d62ccdfb22f68a1ec4a358830aaa2d431dbdbbec55180a940b33514c7f",
+              "printed_page": "180"
+            },
+            {
+              "object_index": 198,
+              "start": 0,
+              "end": 2225,
+              "page_text_sha256": "e51b22c4d12c05c2c452e56feb45486b20125417bba095a6f7ddc56a8d80601a",
+              "text_sha256": "e51b22c4d12c05c2c452e56feb45486b20125417bba095a6f7ddc56a8d80601a",
+              "printed_page": "181"
+            },
+            {
+              "object_index": 199,
+              "start": 0,
+              "end": 2295,
+              "page_text_sha256": "8a0d9206e591fee93d361f06ea64e952cc2aa33a9f316b03ffca761f139fcbef",
+              "text_sha256": "8a0d9206e591fee93d361f06ea64e952cc2aa33a9f316b03ffca761f139fcbef",
+              "printed_page": "182"
+            },
+            {
+              "object_index": 200,
+              "start": 0,
+              "end": 1844,
+              "page_text_sha256": "addfe30f8213709813c3ec37366b4dcbd3314d9febc81bb42dcd90b6ee8fc293",
+              "text_sha256": "addfe30f8213709813c3ec37366b4dcbd3314d9febc81bb42dcd90b6ee8fc293",
+              "printed_page": "183"
+            },
+            {
+              "object_index": 201,
+              "start": 0,
+              "end": 2289,
+              "page_text_sha256": "52460f8dfe55952d1298a5c70ebe41cd64f5bac973a77ea526b545fe06c60f21",
+              "text_sha256": "52460f8dfe55952d1298a5c70ebe41cd64f5bac973a77ea526b545fe06c60f21",
+              "printed_page": "184"
+            },
+            {
+              "object_index": 202,
+              "start": 0,
+              "end": 2117,
+              "page_text_sha256": "c7dfe763084b71e00faa550d22472020ae12356a20077d1db9b15e82806eea6c",
+              "text_sha256": "c7dfe763084b71e00faa550d22472020ae12356a20077d1db9b15e82806eea6c",
+              "printed_page": "185"
+            },
+            {
+              "object_index": 203,
+              "start": 0,
+              "end": 2029,
+              "page_text_sha256": "ad6c87f91320b41a666f3273979c60088d7dd716ebfc7a0b2bdb46ff7ce2b479",
+              "text_sha256": "ad6c87f91320b41a666f3273979c60088d7dd716ebfc7a0b2bdb46ff7ce2b479",
+              "printed_page": "186"
+            },
+            {
+              "object_index": 204,
+              "start": 0,
+              "end": 2054,
+              "page_text_sha256": "af6aaffa2c27e231de929de7b077b24def97b3133fcb98376b1328ce647b3cb5",
+              "text_sha256": "af6aaffa2c27e231de929de7b077b24def97b3133fcb98376b1328ce647b3cb5",
+              "printed_page": "187"
+            },
+            {
+              "object_index": 205,
+              "start": 0,
+              "end": 2043,
+              "page_text_sha256": "1e15868dfe1e317318bedab24bf1583709bf0ddf15d70abe5b745f20c6cc71b6",
+              "text_sha256": "1e15868dfe1e317318bedab24bf1583709bf0ddf15d70abe5b745f20c6cc71b6",
+              "printed_page": "188"
+            },
+            {
+              "object_index": 206,
+              "start": 0,
+              "end": 2263,
+              "page_text_sha256": "99eb711651c3ed7962809820178c5402e0aeb0a2e89ee8f612723bcf1c56cf40",
+              "text_sha256": "99eb711651c3ed7962809820178c5402e0aeb0a2e89ee8f612723bcf1c56cf40",
+              "printed_page": "189"
+            },
+            {
+              "object_index": 207,
+              "start": 0,
+              "end": 1979,
+              "page_text_sha256": "87042b1fad4fcdf36eb829dfbf9a69f58dbae704187b9c18c88e7a0696c92837",
+              "text_sha256": "87042b1fad4fcdf36eb829dfbf9a69f58dbae704187b9c18c88e7a0696c92837",
+              "printed_page": "190"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "ia-schrader-mantrika-specimen-1907",
+      "archive_id": "IAPSOP-theosophist_v28_n8_may_1907",
+      "source_url": "https://archive.org/details/IAPSOP-theosophist_v28_n8_may_1907",
+      "xml_path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v28_n8_may_1907/IAPSOP-theosophist_v28_n8_may_1907_djvu.xml",
+      "xml_sha256": "66cf7a4990889f4cd4651cce667797c8b41e448168796a04ef0c8efc297f5a69",
+      "expected_pages": 80,
+      "translator": "F. Otto Schrader (signed Dr. Otto Schrader)",
+      "translator_short": "F. Otto Schrader",
+      "edition_title": "The Theosophist, volume XXVIII, no. 8, May 1907",
+      "publication_year": 1907,
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v28_n8_may_1907/IAPSOP-theosophist_v28_n8_may_1907.pdf",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v28_n8_may_1907/IAPSOP-theosophist_v28_n8_may_1907.pdf",
+          "sha256": "29ee9dd74b35559cdb4700ccfd4a2999e06002b276566ff618a10ef674d22d18",
+          "bytes": 7813015,
+          "role": "historical_edition_scan_pdf",
+          "upstream_sha1": "3a0301b9e1f65140b3589299f646c53aca1b68c7"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v28_n8_may_1907/IAPSOP-theosophist_v28_n8_may_1907_djvu.txt",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v28_n8_may_1907/IAPSOP-theosophist_v28_n8_may_1907_djvu.txt",
+          "sha256": "666e4078def9a708d03180578ba8dd9826650ef02addc8d0c71ae1b2402ff077",
+          "bytes": 201694,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "d652062d673016ba19f03ee6688a453b09f89c0f"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v28_n8_may_1907/IAPSOP-theosophist_v28_n8_may_1907_djvu.xml",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v28_n8_may_1907/IAPSOP-theosophist_v28_n8_may_1907_djvu.xml",
+          "sha256": "66cf7a4990889f4cd4651cce667797c8b41e448168796a04ef0c8efc297f5a69",
+          "bytes": 2694835,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "d32b7aa5d7321761d0e4ce6e6c702f874d100345"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v28_n8_may_1907/IAPSOP-theosophist_v28_n8_may_1907_scandata.xml",
+          "url": "https://archive.org/download/IAPSOP-theosophist_v28_n8_may_1907/IAPSOP-theosophist_v28_n8_may_1907_scandata.xml",
+          "sha256": "be39a84ed7587163a13f36f7556fdc846365d51e6dec78d70549f696b1c65846",
+          "bytes": 28602,
+          "role": "historical_edition_ocr_or_scan_inventory",
+          "upstream_sha1": "c0358cb9be9a0639722d09907aecb6e8dbe364fa"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/IAPSOP-theosophist_v28_n8_may_1907/metadata.json",
+          "url": "https://archive.org/metadata/IAPSOP-theosophist_v28_n8_may_1907",
+          "sha256": "521e33dc580c552e6b9089ef6d5a2641c252b4d6a28d83b57bb1f704e1816f77",
+          "bytes": 22047,
+          "role": "source_metadata"
+        }
+      ],
+      "date_evidence": {
+        "object_index": 0,
+        "anchor": "VOL. XXVIII., NO. 8, MAY 1907."
+      },
+      "source_warnings": [
+        "Uncorrected historical OCR. Exact scan PDF, original OCR text, XML and retrieved metadata are preserved. Spelling, diacritics and punctuation can be corrupt.",
+        "Work-level identity only. Source page spans are not Sanskrit verse alignments, corrected text, project readings or independent philological review."
+      ],
+      "sections": [
+        {
+          "work_id": "mantrika-upanishad",
+          "title": "Cūlikā / Mantrikā Upaniṣad specimen",
+          "extent": "A Specimen of Our Forthcoming Upanisad Edition, subtitled The Beginning of Cūlikā Upaniṣad, Called Mantrika in the South, printed pages 619–626. Only the English renderings of verses 1 and 2, on pages 620 and 624 respectively, occur in this specimen.",
+          "printed_page_basis": "Publisher printed page numerals visible in the preserved scan. OCR OBJECT[59] is page 620 and OBJECT[63] is page 624.",
+          "opening_text": "A SPECIMEN OF OUR FORTHCOMING\nUPANISAD EDITION.",
+          "closing_text": "DR. OTTO SCHRADER.",
+          "known_gaps": [
+            {
+              "kind": "unacquired_work_part",
+              "description": "The published specimen contains English renderings of only verses 1 and 2. The remaining Cūlikā/Mantrikā text is not present in this article and remains unacquired in English.",
+              "missing_part": "All text after the specimen’s verse 2"
+            }
+          ],
+          "observed_source_layers": [
+            "English translation of the two opening verses",
+            "Sanskrit lines, variant readings, explanatory notes and critical notes retained separately as related article material",
+            "Preliminary notice and terminal author signature retained in the audit"
+          ],
+          "source_warnings": [
+            "PARTIAL WORK: two-verse specimen only. The article is explicitly labelled the beginning of the text and is not a complete English translation.",
+            "Schrader distinguishes Cūlikā and southern Mantrikā readings in his apparatus. Its mapping to the Mantrikā catalogue identity preserves that explicit source qualification and does not assert identical recensions or Sanskrit verse alignment.",
+            "The Sanskrit lines in the article remain in raw OCR and related context. They do not count as normalized Sanskrit acquisition. The article’s notes quote other works and must not be mistaken for additional Mantrikā translation."
+          ],
+          "source_notes": [
+            "The original article title explicitly supplies the Cūlikā/Mantrikā name relationship. The seven editions, six manuscripts and other witnesses discussed are the editor’s claims, not independent project collations.",
+            "English text ends at the ruled boundary before READINGS/READING on both pages. Only those two English blocks are translation records. The full eight-page article remains recoverable as source context."
+          ],
+          "page_spans": [
+            {
+              "object_index": 59,
+              "start": 83,
+              "end": 252,
+              "page_text_sha256": "51bc5a96016681fb9b753ee6d1dafb755b00d50f20868e6212f0290fe2600cf5",
+              "text_sha256": "c7dbd6b5b0ce39b87befeb838cb17cfe614ae3b83bccc82eef2cd75bb8f76f54",
+              "printed_page": "620",
+              "published_source_label": "1"
+            },
+            {
+              "object_index": 63,
+              "start": 250,
+              "end": 466,
+              "page_text_sha256": "8e3cb5faaf891ab17b580dec9e731475e12a3e782af436da01eae8f106f250a8",
+              "text_sha256": "fdb5febb179a725c15da8e36e0064152d3b431b52ca581e6c14e95c224dae835",
+              "printed_page": "624",
+              "published_source_label": "2"
+            }
+          ],
+          "article_page_spans": [
+            {
+              "object_index": 58,
+              "start": 11,
+              "end": 1829,
+              "page_text_sha256": "29895db176dfeb8b64a9b6ec7b20cbe5acb842a09710eee55cf0061ff03a758d",
+              "text_sha256": "395a4367b0d99a916caa39f45c5bd53d55b40080f7a2014b230382782e36d9d5",
+              "printed_page": "619"
+            },
+            {
+              "object_index": 59,
+              "start": 0,
+              "end": 2004,
+              "page_text_sha256": "51bc5a96016681fb9b753ee6d1dafb755b00d50f20868e6212f0290fe2600cf5",
+              "text_sha256": "51bc5a96016681fb9b753ee6d1dafb755b00d50f20868e6212f0290fe2600cf5",
+              "printed_page": "620"
+            },
+            {
+              "object_index": 60,
+              "start": 0,
+              "end": 2481,
+              "page_text_sha256": "69b138772c7006d7372f5399229ee1b2f0986dca9af33713320e00e4a71d0eb0",
+              "text_sha256": "69b138772c7006d7372f5399229ee1b2f0986dca9af33713320e00e4a71d0eb0",
+              "printed_page": "621"
+            },
+            {
+              "object_index": 61,
+              "start": 0,
+              "end": 2480,
+              "page_text_sha256": "09547fad851b483bf7eedeb1731dd5cff70d56818d2d90a37d3082e5253303fb",
+              "text_sha256": "09547fad851b483bf7eedeb1731dd5cff70d56818d2d90a37d3082e5253303fb",
+              "printed_page": "622"
+            },
+            {
+              "object_index": 62,
+              "start": 0,
+              "end": 1937,
+              "page_text_sha256": "b10a32eb3b90382581d70111a726363667df5eb8f08c5b7fe526ef0a77e89434",
+              "text_sha256": "b10a32eb3b90382581d70111a726363667df5eb8f08c5b7fe526ef0a77e89434",
+              "printed_page": "623"
+            },
+            {
+              "object_index": 63,
+              "start": 0,
+              "end": 1757,
+              "page_text_sha256": "8e3cb5faaf891ab17b580dec9e731475e12a3e782af436da01eae8f106f250a8",
+              "text_sha256": "8e3cb5faaf891ab17b580dec9e731475e12a3e782af436da01eae8f106f250a8",
+              "printed_page": "624"
+            },
+            {
+              "object_index": 64,
+              "start": 0,
+              "end": 2465,
+              "page_text_sha256": "91fb2a0c8d6cd83dec87c099435197bed45ba947154e51b67300e4f67e05f4fd",
+              "text_sha256": "91fb2a0c8d6cd83dec87c099435197bed45ba947154e51b67300e4f67e05f4fd",
+              "printed_page": "625"
+            },
+            {
+              "object_index": 65,
+              "start": 0,
+              "end": 1463,
+              "page_text_sha256": "20af05288be55a1839df3f4a7946510aa88490a45cb05c1cf135fec7ae7da1c8",
+              "text_sha256": "9947188d36162ab4c219b12a4dc6d05040e92970b3e947b63223bf9d4dcd3b39",
+              "printed_page": "626"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

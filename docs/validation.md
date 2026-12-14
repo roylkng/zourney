@@ -2,7 +2,37 @@
 
 Validation records for 14 December 2026. Run `python scripts/build.py` and `python scripts/validate.py` against the current archive. The latest full machine-readable gate result is in [validation-results.json](validation-results.json). Source-specific historical checks below retain the scope of their original run.
 
-## Latest combined source-acquisition gate
+## Latest Vedic prose and English acquisition gate
+
+The normal build and complete integrity validator passed after the additional Sanskrit prose, Jaiminīya Upaniṣad Brāhmaṇa and historical English acquisitions. The complete current machine-readable result is [validation-results.json](validation-results.json).
+
+| Check | Current verified result |
+|---|---|
+| Exact acquired files | 424 vendor files, all registered SHA-256 hashes matched |
+| Catalogue and source presence | 159 catalogue identities, 135 with primary wording, 207 registered sources |
+| Structured source records | 53,205 heterogeneous records across 38 work identities |
+| Separate source views | 846, including 142 new Sanskrit prose views |
+| New Wikisource prose | Six work identities, 43 raw files, 152 attributed pages, all 2,465,680 raw page characters accounted for |
+| Primary and annotation separation | 2,313,100 selected source characters. Explicit references, commentary, images and variants retained in separate exact spans. One mixed Bhṛguvallī view remains mixed |
+| Jaiminīya Upaniṣad Brāhmaṇa | 42 source anuvāka groups, all 3,161 token lines and 21,954 raw tokens reconstructed. All 147 unresolved U+007F characters preserved |
+| Oertel bilingual article | 182 historical printed pages plus rights cover. Body pages 81–225 yield 145 English OCR views |
+| English reader | 7,910 records across 71 identities: 6,730 OCR pages, 1,027 hymn bodies and 153 historical excerpts |
+| English OCR inventories | 8,446 source objects partitioned. Twelve earlier empty body objects remain outside content counts |
+| New historical prose | Seven volumes, 2,792 English body pages. All 2,780 supplied numeric body-page labels checked against source-leaf identity and expected sequences |
+| Additional English Upaniṣads | Three sources, 26 exact excerpts on 22 pages. All 372 source pages inventoried. Eighteen related-only pages excluded |
+| Named English Upaniṣads | 61 of 108 have some English wording. Forty-seven have none. Four captured identities retain explicit known gaps |
+| Vedic prose coverage table | All 23 current catalogue targets included, with 13 Sanskrit presences and five English presences. Fragment and embedded-work qualifications retained |
+| Study and knowledge | All earlier reading, word-study and evidence-model counts unchanged. Independent human philological reviews remain zero |
+| Reader and live HTTP | Canonical record round-trips, edition navigation, search, attribution, read-only HTTP behavior and error paths pass |
+| First-load response bodies | 107,972 bytes for interface, metadata and catalogue, 232,607 bytes including the default reading |
+
+A separate English source review found two material boundary corrections before publication. Śatapatha part I's printed page 1 is introduction only. Part IV's pages 150–155 insert Vājasaneyi Saṃhitā XVI rather than Śatapatha body text. Both remain in the exact source files outside the relevant body counts. Captured scan images support the latter boundary. Eggeling's omission of XIV.4–9 remains explicit. Aitareya Āraṇyaka Book IV is retained because its translation begins after the introductory discussion on page 261.
+
+The Sanskrit prose validator independently reconstructs all source envelopes and character partitions. A separate HTML parser checks preservation of letters, combining marks and numbers in display conversion. Source defects, the composite Taittirīya Āraṇyaka navigation, Jaiminīya's redirect and numbering defects, and the two-section Kāṇva extent are asserted rather than repaired silently.
+
+Changed import and validation modules compiled successfully, and the whitespace check passed. The full reader gate verifies the current combined archive. No additional rendered pixel-layout verification, complete image-to-OCR collation or human philological approval is claimed.
+
+## Earlier Śatapatha and historical-witness gate
 
 The normal build and complete integrity validator passed after the Śatapatha, historical Sanskrit, Wilson and fifteen additional English Upaniṣad acquisitions. The result is preserved in [validation-results.json](validation-results.json).
 

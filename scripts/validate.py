@@ -637,8 +637,16 @@ def validate(root, standalone=False):
     satapatha_wiki = validate_satapatha_wiki(root)
     from validate_historical_sanskrit_scans import validate_historical_sanskrit_scans
     historical_sanskrit = validate_historical_sanskrit_scans(root)
+    from validate_jaiminiya_upanisad_brahmana import validate_jaiminiya_upanisad_brahmana
+    jaiminiya_upanishad_brahmana = validate_jaiminiya_upanisad_brahmana(root)
+    from validate_more_vedic_prose import validate_more_vedic_prose
+    more_vedic_prose = validate_more_vedic_prose(root)
     from validate_english_translations import validate_english_translations
     english = validate_english_translations(root)
+    from validate_english_prose import validate_english_prose
+    english_prose = validate_english_prose(root)
+    from validate_more_upanishad_english import validate_more_upanishad_english
+    more_upanishad_english = validate_more_upanishad_english(root)
     from validate_historical_upanishad_english import validate_historical_upanishad_english
     historical_upanishad_english = validate_historical_upanishad_english(root)
     from validate_rigveda_english import validate_rigveda_english
@@ -675,7 +683,11 @@ def validate(root, standalone=False):
             "satapatha_witnesses":satapatha,
             "satapatha_wikisource_book12":satapatha_wiki,
             "historical_sanskrit_scans":historical_sanskrit,
+            "jaiminiya_upanishad_brahmana":jaiminiya_upanishad_brahmana,
+            "more_vedic_prose":more_vedic_prose,
             "english_translation_witnesses":english,
+            "english_vedic_prose":english_prose,
+            "more_upanishad_english":more_upanishad_english,
             "historical_upanishad_english":historical_upanishad_english,
             "english_rigveda_witness":english_rigveda,
             "wilson_rigveda_supplements":wilson_supplements,
