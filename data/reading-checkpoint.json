@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.05.036.01",
+  "next_passage": "rv.05.037.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -3923,7 +3923,13 @@
     "rv.05.035.05",
     "rv.05.035.06",
     "rv.05.035.07",
-    "rv.05.035.08"
+    "rv.05.035.08",
+    "rv.05.036.01",
+    "rv.05.036.02",
+    "rv.05.036.03",
+    "rv.05.036.04",
+    "rv.05.036.05",
+    "rv.05.036.06"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -20313,6 +20319,30 @@
     {
       "passage_id": "rv.05.035.08",
       "questions": "The compound puram-dhyā is 'to the town hoping'. The unit śaviṣṭha is 'the mightiest'. The reading of vāryam as 'the to-be-sought' is provisional. The verse has dadhīmahi and manāmahe as its two verbs."
+    },
+    {
+      "passage_id": "rv.05.036.01",
+      "questions": "The unit dātum dāmanaḥ has an internal space and is read as a dative plus a noun. The reading of na vaṃsa-gaḥ as 'not, the flute player' is provisional. The unit dugdham aṃśum also carries an internal space. The verse has gamat and pibatu as its two verbs."
+    },
+    {
+      "passage_id": "rv.05.036.02",
+      "questions": "Three source artifacts occur in this verse: the run-together unit hanūiti, the unit gīḥ-bhiḥ with an irregular hyphen, and the run-together śipreiti. The compound hari-vaḥ recurs from RV 5.34.4 and RV 5.36.4. The reading of śipreiti as 'the splashing' is provisional."
+    },
+    {
+      "passage_id": "rv.05.036.03",
+      "questions": "The padapāṭha unit it is an attached particle retained verbatim. The unit vepate is read as 'trembles'. The compound adri-vaḥ recurs from RV 5.35.5 and both occurrences are recorded. The unit kuvit is an interrogative particle whose sense is not settled."
+    },
+    {
+      "passage_id": "rv.05.036.04",
+      "questions": "The unit grāvāiva carries the enclitic iva attached and is retained verbatim. The compound āśuṣāṇaḥ is 'the soon-praised'. The unit sevyena is read as 'the worshipped'. The reading of dakṣiṇit as 'the right-directing' is provisional."
+    },
+    {
+      "passage_id": "rv.05.036.05",
+      "questions": "The padapāṭha unit vṛṣakrato itivṛṣa-krato carries an attached iti gloss run together and a compound hyphen, and is retained verbatim. The unit su-śipra is 'the well-splashing'. The reading of vṛṣa-rathaḥ as 'the bull-charioted' is provisional. The verse has three imperatives or optatives."
+    },
+    {
+      "passage_id": "rv.05.036.06",
+      "questions": "The unit vājinī-vān carries a compound hyphen and is retained verbatim; it reads as vājinī-vān. The unit sacamānau is 'the accompanying'. The reading of duvaḥ-yā as 'the twice-going' is provisional. The verse has adiṣṭa and namantām."
     }
   ],
   "hymn_open_questions": [
@@ -24301,6 +24331,17 @@
         "V2's numeral sequence four-three-five is retained without resolving what is counted.",
         "vāja-sātaye (V6) and vāja-yantam (V7) recur from RV 5.31 and RV 5.33 in variant forms; all occurrences are recorded and none merged.",
         "sādhiṣṭhaḥ, avase, dustaram (V1); catasraḥ, avaḥ (V2); vṛṣan-tamasya, vṛṣa-jūtiḥ, ābhūbhiḥ, turvaṇiḥ (V3); rādhase, satrāham, paiṃsyam (V4); amitra-yantam, adri-vaḥ, vṛkta-barhiṣaḥ (V5-V6); sa-yāvānam (V7); puram-dhyā, śaviṣṭha, vāryam (V8) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.05.036",
+      "questions": [
+        "Five source artifacts are preserved verbatim: the attached particle it (V3), the run-together gloss units hanūiti and śipreiti (V2), the irregular hyphen in gīḥ-bhiḥ (V2), the compound hyphens in vājinī-vān (V6) and in vṛṣakrato itivṛṣa-krato (V5), and the enclitic attached in grāvāiva (V4).",
+        "V1's dātum/dāmanaḥ and dugdham/aṃśum were first merged and then corrected: the source holds each as a separate pada unit, and the packet now records them separately.",
+        "vṛṣā occurs four times in V5 alone and is preserved four times; no occurrence is merged.",
+        "hari-vaḥ recurs in V2 and V4 and adri-vaḥ from RV 5.35.5; all occurrences are recorded and none merged.",
+        "vaṃsa-gaḥ, vepate, amateḥ, kuvit, āśuṣāṇaḥ, sevyena (V3-V4); rohitau, sacamānau, adiṣṭa, duvaḥ-yā (V6); śipreiti, śravaḥ-vṛṣaṇam (V2, V5) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
