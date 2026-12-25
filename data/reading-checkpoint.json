@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.05.034.01",
+  "next_passage": "rv.05.035.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -3906,7 +3906,16 @@
     "rv.05.033.07",
     "rv.05.033.08",
     "rv.05.033.09",
-    "rv.05.033.10"
+    "rv.05.033.10",
+    "rv.05.034.01",
+    "rv.05.034.02",
+    "rv.05.034.03",
+    "rv.05.034.04",
+    "rv.05.034.05",
+    "rv.05.034.06",
+    "rv.05.034.07",
+    "rv.05.034.08",
+    "rv.05.034.09"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -20228,6 +20237,42 @@
     {
       "passage_id": "rv.05.033.10",
       "questions": "The unit lakṣmaṇyasya is read as 'of the marked'. The compound sam-varaṇasya is 'the sheltering'. The reading of vrajam as 'the enclosure' is provisional. The unit gman recurs from RV 5.25.9 and its formation is hard; both occurrences are preserved."
+    },
+    {
+      "passage_id": "rv.05.034.01",
+      "questions": "The compound ajāta-śatrum is read as 'the not-born foe'. The unit svadhā is a noun and the closing puru-stutāya pra-taram dadhātana is a chain of dative and verb whose attachment is not explicit."
+    },
+    {
+      "passage_id": "rv.05.034.02",
+      "questions": "The unit apiprata is read as 'he has gone around'. The name uśanā recurs unresolved from RV 5.30.9 and RV 5.32.8; this is its third occurrence. The compound sahasra-bhṛṣṭim recurs from RV 5.29.2 and both occurrences are recorded. The reading of vadham as 'the aid' is provisional."
+    },
+    {
+      "passage_id": "rv.05.034.03",
+      "questions": "The padapāṭha unit ghraṃse is a hard noun read as 'the below-bowl'. The unit aha is 'today'. The unit apa-apa is an iterated particle. The reading of tanū-śubhram as 'the body fair' is provisional."
+    },
+    {
+      "passage_id": "rv.05.034.04",
+      "questions": "The padapāṭha unit oṃ iti is an attached gloss unit retained verbatim. The unit śakroaḥ carries an internal space and is retained verbatim; it reads as śakraḥ. The compound yatam-karaḥ is read as 'the striving-making'. The reading of vasvaḥ as 'O wealthy' is provisional."
+    },
+    {
+      "passage_id": "rv.05.034.05",
+      "questions": "The padapāṭha unit go--mati carries a doubled hyphen and is retained verbatim; it reads as go-mati. The compound amuyā is read as 'without deliverance'. The reading of ārabham and asunvatā as instrumental formations is provisional. The verse has three verbs joined by vā."
+    },
+    {
+      "passage_id": "rv.05.034.06",
+      "questions": "The unit vi-tvakṣaṇaḥ is 'the not-flaying'. The compound cakram-āsajaḥ is 'the wheel set in place'. The reading of yathāvaśam as 'as he pleases' is provisional. The unit vi-bhīṣaṇaḥ is read as 'the far-fearing'."
+    },
+    {
+      "passage_id": "rv.05.034.07",
+      "questions": "The unit duḥ-ge carries a compound hyphen and is retained verbatim; it reads as duḥ-ge, 'the easy to get'. The reading of bhojanam muṣe as 'the eating, he takes' is provisional. The unit sūnaram is read as 'the old man'. The closing acukrudhat is a negative formation."
+    },
+    {
+      "passage_id": "rv.05.034.08",
+      "questions": "The compound viśva-śardhasau is 'the all-faith-possessing'. The unit śubhriṣu is read as 'the fair-joying'. The compound pra-vepanī is 'forth, he pours forth'. The reading of yujam as 'the yoke' is provisional."
+    },
+    {
+      "passage_id": "rv.05.034.09",
+      "questions": "The compound agni-veśim is 'the Agni-received'. The unit āgni-veśim's relation to gṛṇīṣe is not explicit. The compound sam-yataḥ is 'together-strained'. The reading of ama-vat as 'not-hidden' is provisional."
     }
   ],
   "hymn_open_questions": [
@@ -24196,6 +24241,16 @@
         "Six source artifacts are preserved verbatim: the run-together unit tve iti (V6), the internal-space unit ti ṣṭha (V3), the doubled -sa in pauru-kutasyasya (V8), and the compound hyphens in māruta-aśvasya (V9) and in the doubled form of V8.",
         "Three units recur from earlier hymns in this mandala: itthā from RV 5.32.6, vāja-sātau from RV 5.33.1 and RV 5.33.7, and gman from RV 5.25.9. All occurrences are recorded and none merged.",
         "mahi, mahe, aśreḥ, yāḥ, dhiyasānaḥ, joṣam, vakṣaḥ, sakṣi (V1-V2);okasi (V4); śyetāsaḥ, saśce (V8); ānūkam (V9); papṛkṣeṇyam, nṛtamānaḥ, enīm, dāḥ (V6) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.05.034",
+      "questions": [
+        "Seven source artifacts are preserved verbatim: the attached units it (V4, V5) and oṃ iti (V4), the internal-space unit śakroaḥ (V4), the doubled hyphens in go--mati (V5) and the iterated apa-apa (V3), and the compound hyphens in duḥ-ge (V7) and upa-mām (V9).",
+        "V9's upa-mām is a single pada unit carrying a compound hyphen; it was caught by the assembler's unit-count check and merged rather than split.",
+        "uśanā recurs unresolved for the third time, from RV 5.30.9 and RV 5.32.8. sahasra-bhṛṣṭim recurs from RV 5.29.2. All occurrences are recorded and none merged.",
+        "ajarā, amitā, dasmam, sunotana, pacata, dadhātana (V1); apiprata, vadham, yamat (V2); ghraṃse, aha, tanū-śubhram, kava-sakhaḥ (V3); śakroaḥ, yatam-karaḥ, vasvaḥ, ākaraḥ (V4); vaṣṭi, amuyā, cana, deva-yum, vraje (V5); vi-tvakṣaṇaḥ, cakram-āsajaḥ, vi-bhīṣaḥ (V6); sūnaram, duḥ-ge (V7); śubhriṣu (V8); agni-veśim, śatrim, ama-vat, tveṣam (V9) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
