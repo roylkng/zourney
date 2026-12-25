@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.05.046.01",
+  "next_passage": "rv.05.047.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4034,7 +4034,15 @@
     "rv.05.045.08",
     "rv.05.045.09",
     "rv.05.045.10",
-    "rv.05.045.11"
+    "rv.05.045.11",
+    "rv.05.046.01",
+    "rv.05.046.02",
+    "rv.05.046.03",
+    "rv.05.046.04",
+    "rv.05.046.05",
+    "rv.05.046.06",
+    "rv.05.046.07",
+    "rv.05.046.08"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -20868,6 +20876,38 @@
     {
       "passage_id": "rv.05.045.11",
       "questions": "nava-gvāḥ recurs from RV 5.45.7 and both occurrences are recorded. The unit svaḥ-sām is 'heaven-sām'. The compound deva-gopāḥ is 'the god-cared-for'. The reading of tuturyāma as 'we have praised' is provisional. The unit ati aṃhaḥ is 'beyond, the day'. The verse repeats ayā dhiyā twice."
+    },
+    {
+      "passage_id": "rv.05.046.01",
+      "questions": "The compound puraḥ-etā carries a compound hyphen and is retained verbatim. The unit avasyuvam is 'the not-harming'. The unit prataraṇīm is 'the restless'. The reading of na āvṛtam as 'not, the covered' is provisional. The verse has an extended chain with two negations."
+    },
+    {
+      "passage_id": "rv.05.046.02",
+      "questions": "The padapāṭha unit viṣṇo iti carries an attached iti gloss and is retained verbatim. The reading of śardhaḥ as 'the faith' is provisional. The unit gnāḥ is 'the knowing'. The reading of juṣanta as 'they receive' is provisional. The verse names eleven deities in a chain."
+    },
+    {
+      "passage_id": "rv.05.046.03",
+      "questions": "Four source artifacts occur in this verse: the run-together unit indrāgnī iti, the attached gloss unit svar iti svaḥ, and the run-together sav itāram with an internal space. The reading of sav itāram as 'the Savitā-supporter' is provisional. The verse has huve as its main verb."
+    },
+    {
+      "passage_id": "rv.05.046.04",
+      "questions": "The compound draviṇaḥ-dā carries a compound hyphen and is retained verbatim. The unit asridhaḥ is 'the quick'. The unit ṛbhavaḥ is 'the ṛbhus'. The unit vibhvā is 'the all-ruling'. The reading of maṃsate as 'they follow' is provisional."
+    },
+    {
+      "passage_id": "rv.05.046.05",
+      "questions": "The compound divi-kṣayam carries a compound hyphen and is retained verbatim. The unit varūthyam is 'the Varuṇyā-shelter'. The reading of yajatam as 'the worshipping' is provisional. The unit śarma is 'the shelter'. The verse has gamat, āsade and yamat."
+    },
+    {
+      "passage_id": "rv.05.046.06",
+      "questions": "The compound su-śastayaḥ is 'the well-instructed'. The unit su-dītayaḥ is 'the well-loving'. The unit trāmaṇe is 'in the shelter'. The compound uru-vyacāḥ carries a compound hyphen and is retained verbatim. The reading of vi-bhaktā as 'the division-giving' is provisional."
+    },
+    {
+      "passage_id": "rv.05.046.07",
+      "questions": "The unit uśatīḥ recurs from RV 5.26.5, RV 5.31.10 and RV 5.43.11 unresolved. The compound vāja-sātaye recurs from RV 5.33.6 and RV 5.43.1 in a variant form. The unit pārthivāsaḥ is 'the earth-dwellers'. The reading of su-havāḥ as 'the well-invoking' is provisional."
+    },
+    {
+      "passage_id": "rv.05.046.08",
+      "questions": "Three source artifacts occur in this verse: the run-together unit rodasī iti, the compound hyphen in indrāṇī, and the unit rāṭ. The compound indrāṇī is 'Indra's wife'. The reading of agnāyī and aśvinī as possessives is provisional. The unit janīnām is 'of the born'."
     }
   ],
   "hymn_open_questions": [
@@ -24978,6 +25018,19 @@
         "accha recurs for the fifth time across RV 5.41.14, RV 5.42.15, RV 5.43.8, RV 5.45.5 and RV 5.45.9.",
         "V10 carries four negations in one verse and is preserved without resolving their scope.",
         "vidāḥ, guḥ, vrajinīḥ, āyatyāḥ (V1); amatim, dṛṃhata (V2); jihīta, bhūma, sādhata (V3); sma, s-yajñāḥ (V4); su-dhyaḥ, ducchunāḥ, varīyaḥ, āre (V5); vaṇik, vaṅkuḥ, purīṣam (V6); utsaḥ, navanta (V8); dīrgha-yāthe, urviyā, andhaḥ (V9); āśṛṇvatīḥ (V10); tuturyāma, ati aṃhaḥ (V11) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.05.046",
+      "questions": [
+        "Five source artifacts are preserved verbatim: the attached gloss units viṣṇo iti (V2), indrāgnī iti and svar iti svaḥ (V3) and rodasī iti (V8); the run-together unit sav itāram with an internal space (V3); and the compound hyphens in puraḥ-etā (V1), vi-mucam (V1), draviṇaḥ-dā (V4), divi-kṣayam (V5), uru-vyacāḥ (V6) and indrāṇī (V8).",
+        "V3's sav itāram carries an internal space that the source does not otherwise resolve; it is preserved as written.",
+        "uśatīḥ recurs for the fourth time at V7, after RV 5.26.5, RV 5.31.10 and RV 5.43.11. All four occurrences are recorded.",
+        "śardhaḥ recurs at V2, V5 and RV 5.33.5, RV 5.42.15; śarma at V5, V7 and RV 5.44.7. None is merged.",
+        "V2 names eleven deities in a single chain and V3 names nine more; both chains are preserved without abbreviation.",
+        "avasyuvam recurs from RV 5.31.10; mārutaḥ and mārutam from RV 5.42.15 and RV 5.46.2.",
+        "hayaḥ, vaśmi, vi-mucam, asridhaḥ, ṛbhavaḥ, vibhvā, maṃsate (V1, V4); varūthyam (V5); su-śastayaḥ, su-dītayaḥ, trāmaṇe, vi-bhaktā (V6); tujaye, su-havāḥ, yacchata (V7); rāṭ, janīnām, vyantu (V8) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
