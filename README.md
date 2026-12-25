@@ -10,6 +10,7 @@ A source-accountable study of the Vedas and Upaniṣads. Preserve the Sanskrit, 
 - **Rigveda word studies:** [1.1](notes/rigveda/01.001.md), [1.2](notes/rigveda/01.002.md), [1.3](notes/rigveda/01.003.md), [1.4](notes/rigveda/01.004.md), [1.5](notes/rigveda/01.005.md), [1.6](notes/rigveda/01.006.md). Sixty mantras, 583 teaching entries and 579 exact source Padapāṭha units.
 - **[Vedic and Upaniṣadic coverage](docs/study-coverage.md)** and **[current measurements](docs/coverage.md)**. Acquisition, source segmentation, narrative study, word analysis and review have separate states.
 - **[Textual map and chronology](docs/textual-map-and-chronology.md)**. How the Vedas, recensions and Upaniṣads relate.
+- **[Active TODO](docs/TODO.md)** — the live work list: Rigveda reading-packet progress (Mandalas 1–4 complete, 354 of 1,028 hymns), the nine open source defects, acquisition gaps, repo and tooling items, and the open scope question. Completed items are struck through rather than deleted.
 
 ## Current priority
 
