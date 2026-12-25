@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.06.012.01",
+  "next_passage": "rv.06.013.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4458,7 +4458,13 @@
     "rv.06.011.03",
     "rv.06.011.04",
     "rv.06.011.05",
-    "rv.06.011.06"
+    "rv.06.011.06",
+    "rv.06.012.01",
+    "rv.06.012.02",
+    "rv.06.012.03",
+    "rv.06.012.04",
+    "rv.06.012.05",
+    "rv.06.012.06"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -22988,6 +22994,30 @@
     {
       "passage_id": "rv.06.011.06",
       "questions": "Six source artifacts occur in this verse: the compound puru-aṇīka, which recurs from RV 6.5.2 and RV 6.10.2; the compound agni-bhiḥ, which recurs from RV 6.10.2; the ATTACHED GLOSS sūno iti, which reaches its FIFTH occurrence; the unit vavasānāḥ; the unit vṛjanam; and the unit ati. The unit sūno iti also occurs at RV 6.1.10, RV 6.4.1, RV 6.4.4 and RV 6.5.5. The reading of vṛjanam as 'the relief' is provisional."
+    },
+    {
+      "passage_id": "rv.06.012.01",
+      "questions": "Six source artifacts occur in this verse: the ATTACHED GLOSS rodasī iti, which reaches its EIGHTH occurrence; the compound ṛta-vā; the unit rāṭ; the unit todasya, which recurs from RV 6.8.6; and the unit duroṇe. The unit yajadhyai recurs from RV 6.11.3. The unit śociṣā recurs from RV 6.3.6 and RV 6.10.4. The reading of rāṭ as 'he gives' is provisional."
+    },
+    {
+      "passage_id": "rv.06.012.02",
+      "questions": "Seven source artifacts occur in this verse, tied with the highest count in this hymn: the ATTACHED GLOSS tve iti, which recurs from RV 6.1.3, RV 6.1.13 and RV 6.11.3; the unit sarvatātāiva, which carries an attached iva; the compound tri-sadhasthaḥ; the unit jaṃhaḥ; the unit yajatra; the unit apāke; and the unit maghāni. The unit tri-sadhasthaḥ recurs from RV 6.8.7 in the form tri-sadastha. The reading of yajatra as 'the sacrifice-place' is provisional."
+    },
+    {
+      "passage_id": "rv.06.012.03",
+      "questions": "Six source artifacts occur in this verse: the DOUBLED-HYPHEN unit vane--rāṭ; the unit vṛdhasānaḥ; the unit adroghaḥ; the unit cetati; the unit tman, which appears to be a truncated form of ātman; and the unit avartraḥ. The unit na occurs twice. The unit oṣadhīṣu recurs from RV 5.83.1 and RV 6.7.5. The reading of vane--rāṭ as 'the forest-giving' is provisional."
+    },
+    {
+      "passage_id": "rv.06.012.04",
+      "questions": "Seven source artifacts occur in this verse, tied with the highest count in this hymn: the unit etari; the compound dru-annaḥ; the unit vanvan; the unit usraḥ; the unit pitāiva, which carries an attached iva; the unit jārayāyi; and the compound jāta-vedāḥ, which recurs from RV 6.4.2 and RV 6.10.1. The unit na occurs twice. The reading of dru-annaḥ as 'the food-eating' is provisional."
+    },
+    {
+      "passage_id": "rv.06.012.05",
+      "questions": "Seven source artifacts occur in this verse, tied with the highest count in this hymn: the compound anu-yāti, which recurs from RV 6.6.2; the unit sadyaḥ; the unit spandraḥ; the compound vi-sitaḥ, which recurs from RV 6.3.8 in the form vi-sitāḥ; the unit dhavīyān; the unit ṛṇaḥ; and the unit tāyuḥ. The unit rāṭ recurs from RV 6.12.1. The reading of dhavīyān as 'he shakes' is provisional."
+    },
+    {
+      "passage_id": "rv.06.012.06",
+      "questions": "Four source artifacts occur in this verse: the compound śata-himāḥ, which recurs from RV 6.4.8 and RV 6.10.7; the compound su-vīrāḥ, which recurs from RV 6.4.8 and RV 6.10.7; the unit nidāyāḥ; and the unit arvan. The unit śata-himāḥ and su-vīrāḥ occur together at the close of three hymns in this mandala. The reading of nidāyāḥ as 'the refuges' is provisional."
     }
   ],
   "hymn_open_questions": [
@@ -27791,6 +27821,21 @@
         "V1's mitrāvaruṇā names TWO gods as one compound, Mitra and Varuṇa. Recorded as the compound the source holds.",
         "V5's na and V6's na are negative particles standing beside verbal forms that are themselves negative (amyakṣi, aśrāyi); the double negation is recorded as the source holds it.",
         "adidyutat, apākaḥ, āyum, vepiṣṭhaḥ, rebhaḥ, iṣṭau, vṛñje, sruk, amyakṣi, aśrāyi, vavasānāḥ, vṛjanam (V1-V6) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.06.012",
+      "questions": [
+        "Twenty source artifacts are preserved verbatim across the six verses: the DOUBLED-HYPHEN unit vane--rāṭ (V3); TWO attached iti glosses — rodasī iti (V1), which reaches its EIGHTH occurrence, and tve iti (V2); the enclitic-attached units sarvatātāiva (V2) and pitāiva (V4); and the compound hyphens ṛta-vā (V1), tri-sadhasthaḥ (V2), jāta-vedāḥ (V4), dru-annaḥ (V4), anu-yāti (V5), vi-sitaḥ (V5), śata-himāḥ, su-vīrāḥ (V6).",
+        "V3's tman appears to be a TRUNCATED form of ātman. The source holds tman where the expected form would be ātman. Preserved verbatim rather than corrected — a truncation is a transcription-level difference, not a reading.",
+        "V2, V4 and V5 each carry seven source artifacts — the highest count in this hymn.",
+        "The doubled-hyphen family now spans SEVENTEEN units across the project, including three vane- forms (vane--jāḥ at RV 6.3.3 and vane--rāṭ here) and three dūre- forms.",
+        "V6's śata-himāḥ and su-vīrāḥ occur together at the close of THREE hymns in this mandala: RV 6.4.8, RV 6.10.7 and RV 6.12.6. The formula is recorded at each place.",
+        "rodasī iti reaches its EIGHTH occurrence; tve iti its FOURTH; sahasah its eighth; jāta-vedāḥ its third.",
+        "V3's na occurs twice and V4's na occurs twice; V5 holds both ṛṇaḥ and na, two negative particles in one verse.",
+        "rāṭ recurs at V1 and V5; todasya recurs from RV 6.8.6; anu-yāti recurs from RV 6.6.2. Each is recorded.",
+        "madhye, duroṇe, rāṭ, ṛta-vā, yajatra, jaṃhaḥ, vane--rāṭ, vṛdhasānaḥ, adroghaḥ, tman, avartraḥ, etari, dru-annaḥ, vanvan, usraḥ, jārayāyi, sadyaḥ, spandraḥ, dhavīyān, ṛṇaḥ, tāyuḥ, nidāyāḥ (V1-V6) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
