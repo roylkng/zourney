@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.05.078.01",
+  "next_passage": "rv.05.079.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4295,7 +4295,16 @@
     "rv.05.077.02",
     "rv.05.077.03",
     "rv.05.077.04",
-    "rv.05.077.05"
+    "rv.05.077.05",
+    "rv.05.078.01",
+    "rv.05.078.02",
+    "rv.05.078.03",
+    "rv.05.078.04",
+    "rv.05.078.05",
+    "rv.05.078.06",
+    "rv.05.078.07",
+    "rv.05.078.08",
+    "rv.05.078.09"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -22173,6 +22182,42 @@
     {
       "passage_id": "rv.05.077.05",
       "questions": "This verse is textually identical to RV 5.42.18, RV 5.43.17 and RV 5.76.5 — four positions in all — and all four are recorded in full. The register data/rigveda-recurring-verses.json groups the four. This is the fourth and last of the four, closing the group."
+    },
+    {
+      "passage_id": "rv.05.078.01",
+      "questions": "Three source artifacts occur in this verse: the compound-hyphen unit haṃsau-iva, which begins the refrain of this verse; the unit venatam, which recurs from RV 5.75.7; and the unit sutān. The opening seven units recur exactly from RV 5.75.7."
+    },
+    {
+      "passage_id": "rv.05.078.02",
+      "questions": "Three source artifacts occur in this verse: the compound-hyphen unit hariṇau-iva; the compound-hyphen unit gaurau-iva; and the refrain unit haṃsau-iva, which recurs from RV 5.78.1. The unit yavasam is 'the youth'. The reading of gaurau as 'the brown' is provisional."
+    },
+    {
+      "passage_id": "rv.05.078.03",
+      "questions": "Three source artifacts occur in this verse: the run-together attached gloss vājinīvasūitivājinī-vasū; the unit iṣṭaye, which recurs from RV 5.74.3; and the refrain unit haṃsau-iva. The expected count for the glossed unit would be three pada units; the source holds one."
+    },
+    {
+      "passage_id": "rv.05.078.04",
+      "questions": "Five source artifacts occur in this verse: the compound-hyphen unit ava-rohan; the unit nādhamānāiva, which carries the enclitic iva attached; the unit ajohavīt, a hard formation; the unit śam-tamena, which recurs from RV 5.76.3; and the compound ṛbīsam. The reading of śyenasya as 'of the hawk' is provisional."
+    },
+    {
+      "passage_id": "rv.05.078.05",
+      "questions": "Three source artifacts occur in this verse: the compound sūṣyantyāḥ-iva, which carries an attached iva and a compound hyphen; the unit sapta-vadhrim, which carries a compound hyphen and recurs from RV 5.78.6; and the unit vanaspate. The reading of yoniḥ as 'the enclosure' is provisional."
+    },
+    {
+      "passage_id": "rv.05.078.06",
+      "questions": "Four source artifacts occur in this verse: nādhamānāya, which recurs from RV 5.78.4 in the enclitic-attached form; sapta-vadhraye, which recurs from RV 5.78.5 in the compound-hyphen form; māyābhiḥ, which recurs from RV 5.58.2; and acathaḥ. The unit ca occurs twice in one verse."
+    },
+    {
+      "passage_id": "rv.05.078.07",
+      "questions": "Three source artifacts occur in this verse: the compound sam-iṅgayati; the compound niḥ-aitu, which recurs from RV 5.78.9; and the compound daśa-māsyaḥ, which recurs from RV 5.78.8 in the form daśa-māsya. The reading of garbhaḥ as 'the birth' is provisional and recurs from RV 5.41.6."
+    },
+    {
+      "passage_id": "rv.05.078.08",
+      "questions": "Two source artifacts occur in this verse: the compound daśa-māsya, which recurs from RV 5.78.7 in the form daśa-māsyaḥ; and the sequence ava ihi, which carries the enclitic i attached to ava. The unit jarāyuṇā is 'with the old age'. The unit vātaḥ recurs from RV 5.78.7."
+    },
+    {
+      "passage_id": "rv.05.078.09",
+      "questions": "Two source artifacts occur in this verse: the compound niḥ-aitu, which recurs from RV 5.78.7; and the three-fold repetition of jīvaḥ and jīvantyā, preserved in full. The unit akṣataḥ is 'the unhurt'. The reading of śaśayānaḥ as 'having nursed' is provisional."
     }
   ],
   "hymn_open_questions": [
@@ -26686,6 +26731,21 @@
         "RV 5.77.5 is the fourth and last of the four positions sharing one text with RV 5.42.18, RV 5.43.17 and RV 5.76.5. All four are recorded in full and the group is now closed.",
         "mayaḥ-bhuvā reaches eight occurrences through V5, tying this hymn back to RV 5.42, .43, .58 and .73.",
         "gṛdhrāt, araruṣaḥ, ajuṣṭam, vanīyān, vahan, caniṣṭham, sadam (V1-V4) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.05.078",
+      "questions": [
+        "Twenty-one source artifacts are preserved verbatim: the four-fold refrain unit haṃsau-iva (V1, V2, V3), hariṇau-iva and gaurau-iva (V2), the run-together attached gloss vājinīvasūitivājinī-vasū (V3), ava-rohan, ṛbīsam, ajohavīt, nādhamānāiva, śam-tamena (V4), sūṣyantyāḥ-iva, sapta-vadhrim (V5), nādhamānāya, sapta-vadhraye, māyābhiḥ (V6), sam-iṅgayati, niḥ-aitu, daśa-māsyaḥ (V7), daśa-māsya (V8), and niḥ-aitu again (V9).",
+        "V1's first seven pada units recur exactly from RV 5.75.7 — aśvinau, ā, iha, gacchatam, nāsatyā, mā, vi — and RV 5.75.7's eighth unit venatam is preserved at both places.",
+        "V8's ihi carries the enclitic i attached and stands as its own unit after ava. Recorded as the source holds it.",
+        "V9 repeats jīvaḥ twice and adds jīvantyā; all three are preserved without collapsing the repetition.",
+        "V6's ca occurs twice in one verse. V8's yathā occurs three times in one verse. Both repetitions are preserved.",
+        "The sapta-vadhra unit appears in two different forms across consecutive verses: sapta-vadhrim (V5, compound hyphen) and sapta-vadhraye (V6, compound hyphen, dative). Both are recorded.",
+        "nādhamānā appears in two forms across consecutive verses: nādhamānāiva (V4, enclitic-attached) and nādhamānāya (V6, dative). Both are recorded.",
+        "daśa-māsya appears in two forms across consecutive verses: daśa-māsyaḥ (V7) and daśa-māsya (V8). Both are recorded.",
+        "ṛbīsam, ajohavīt, yavasam, acathaḥ, jarāyuṇā, śaśayānaḥ, akṣataḥ, jīvantyā (V4-V9) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
