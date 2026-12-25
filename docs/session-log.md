@@ -218,9 +218,25 @@ Recorded in `data/readings-schema-normalization-audit.json`.
 | RV 5.84 | 3 | 41 | 4383 |
 | RV 5.85 | 8 | 153 | 4389 |
 | RV 5.86 | 6 | 85 | 4393 |
+| RV 5.87 | 9 | 180 | 4368 |
 
-`next_passage` = `rv.05.087.01`. **440 of 1,028 hymns, 4,393 of 10,552 verses (41.6%).**
-Eighty-six of Mandala 5's eighty-seven hymns are done.
+`next_passage` = `rv.06.001.01`. **441 of 1,028 hymns, 4,368 of 10,552 verses (41.4%).**
+
+**Mandala 5 is COMPLETE: 87 of 87 hymns, 727 verses, from `rv.05.001` to `rv.05.087.09`.**
+
+The running total above is the count of verses in `data/readings/`, not a count of passages in
+the checkpoint. RV 5.87's refrain unit `evayāmarut` closes all nine verses of the hymn **and of
+Mandala 5 itself**; its reading is not resolved and stands as the source holds it.
+
+RV 5.87 also holds the highest artifact count found in any hymn: **26 source artifacts preserved
+verbatim**, including the doubled-hyphen unit `śe--vṛdhaḥ` (V4), the internal-space unit
+`śardhāṃs i` (V7) and the attached gloss `sanutariti` (V8). The internal-space pattern now has
+four recorded instances across the mandala: `ucyas i` (RV 5.81.4), `p itā` (RV 5.83.6),
+`akar ity akaḥ` (RV 5.80.6) and `śardhāṃs i` (RV 5.87.7).
+
+Two nine-fold refrains were found in this stretch: the `mādhvī iti mama śrutam havam` four-unit
+refrain at RV 5.75, and the `evayāmarut` unit at RV 5.87. A two-unit refrain closed all ten verses
+of RV 5.79.
 
 **A wrong claim I made and corrected.** My first draft of the RV 5.26 packet asserted that its
 V7 and V8 parallel "RV 5.22.7 and RV 5.22.8". Those verses do not exist — RV 5.22 has four
