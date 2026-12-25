@@ -93,6 +93,31 @@ consonant. An empty `from` side had already been observed corrupting a compariso
 splicing a character between every glyph. **The 354 pre-existing packets are untouched and still
 pass the original path.**
 
+### A script gate, and two more codepoint corruptions found by it
+
+A stray character from an unrelated writing system slipped into authored content twice during this
+track, so it became a gate rather than a manual check: `scripts/assemble_rigveda_packet.py` now
+rejects authored content carrying a character from a script this project does not author in.
+Devanagari is deliberately allowed, because the Eichler witness is a Devanagari edition and packets
+quote its forms.
+
+Running that gate over the existing corpus found **two more confirmed codepoint corruptions**, each
+of the same class as the `bᛝhataḥ` case already on the TODO:
+
+- `rv-01-010.json`, lemma `brahmāᇇa` → `brahmāṇa`. U+11C7, a **Hangul Jamo** letter, stood in for
+  U+1E47 (ṇ).
+- `rv-01-114.json`, grammar `vaᅕkum-` → `vaṅkum-`. U+1155, a **Hangul Jamo** letter, stood in for
+  U+1E45 (ṅ).
+
+In both cases the word entry's own `surface` and `source_pada_unit` were already correct, so the
+intended character is confirmed against the preserved source rather than guessed from the corrupted
+string. With the earlier U+16DD case that is **three** confirmed corruptions, all of them a Hangul
+or Runic letter standing in for an IAST n- or r-with-dot-below. The corpus now scans clean. All
+three are recorded in `data/readings-schema-normalization-audit.json`.
+
+This matters beyond the three fixes: the corruption pattern is systematic, so a gate that runs on
+every assembly is worth more than three repairs.
+
 ### TODO §4 repairs, completed
 
 - `bᛝhataḥ` → `bṛhataḥ`. U+16DD, a Runic letter, in `interpretive_findings` of `rv-01-025.json`.
@@ -115,8 +140,10 @@ Recorded in `data/readings-schema-normalization-audit.json`.
 | RV 5.6 | 10 | 178 | 3709 |
 | RV 5.7 | 10 | 145 | 3719 |
 | RV 5.8 | 7 | 116 | 3726 |
+| RV 5.9 | 7 | 102 | 3733 |
 
-`next_passage` = `rv.05.009.01`. **362 of 1,028 hymns, 3,726 of 10,552 verses (35.3%).**
+`next_passage` = `rv.05.010.01`. **363 of 1,028 hymns, 3,733 of 10,552 verses (35.4%).**
+Nine of Mandala 5's eighty-seven hymns are done.
 
 **A fifth defect was found while building RV 5.5.** Verse 5.5.8 writes `asri dhah` as one pada unit
 carrying an internal space where the pipe separator normally divides units. That looked like a one-off,
@@ -128,7 +155,7 @@ compound hyphen, not a determination. Every such unit is preserved verbatim and 
 splitting would be a transcription correction rather than a source reading. The defect is recorded as
 `gretil-rvpp-internal-space-units`; there are now **14** open source defects.
 
-Eight of Mandala 5's eighty-seven hymns are done; the source for all ten mandalas is already
+; the source for all ten mandalas is already
 acquired and the extraction for all ten is already gated, so what remains in Mandala 5 is purely
 authored analysis.
 

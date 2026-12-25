@@ -45,6 +45,56 @@ UNRESOLVED_EXPLANATION = (
     "open question; neither source byte is changed to hide it.")
 
 
+def stray_scripts(text):
+    """Return characters from writing systems this project does not author in.
+
+    Authored content is IAST Sanskrit, English prose and JSON punctuation. A stray
+    character from an unrelated writing system is a transcription slip, not a
+    reading, and it has now happened more than once in this track. The one recorded
+    case in the existing corpus was U+16DD, a Runic letter, standing in for U+1E5B.
+    The IAST and Sanskrit diacritic ranges are expected and are never flagged.
+    """
+    found = []
+    for char in set(text):
+        code = ord(char)
+        if not char.isalpha():
+            continue
+        # Latin plus the IAST and Indic diacritic extensions are the authored set.
+        if code < 0x0180:
+            continue
+        if 0x1E00 <= code <= 0x1EFF:      # Latin Extended Additional (IAST)
+            continue
+        if 0x0180 <= code <= 0x024F:      # Latin Extended-B
+            continue
+        if 0x2C60 <= code <= 0x2C7F or 0xA700 <= code <= 0xA7FF:
+            continue
+        # Devanagari is authored deliberately: the Eichler witness is a Devanagari
+        # edition and packets quote its forms in witness comparisons.
+        if 0x0900 <= code <= 0x097F:
+            continue
+        found.append(char)
+    return sorted(found)
+
+
+def check_authored_language(authored):
+    """Reject authored content that carries a character from an unrelated script."""
+    problems = []
+
+    def walk(value, where):
+        if isinstance(value, str):
+            for char in stray_scripts(value):
+                problems.append(f"{where}: stray character U+{ord(char):04X} {char!r}")
+        elif isinstance(value, dict):
+            for key, item in value.items():
+                walk(item, f"{where}.{key}")
+        elif isinstance(value, list):
+            for index, item in enumerate(value):
+                walk(item, f"{where}[{index}]")
+
+    walk(authored, "authored")
+    return problems
+
+
 def load_audit_parser():
     spec = importlib.util.spec_from_file_location(
         "gretil_audit", ROOT / "scripts/audit_gretil_rigveda_witnesses.py")
@@ -102,6 +152,14 @@ def main():
     pada, line_map, _rejected = audit.read_padapatha(args.mandala)
     samhita = audit.read_samhita(args.mandala)
     authored = json.loads(args.authored.read_text(encoding="utf-8"))
+    language_problems = check_authored_language(authored)
+    if language_problems:
+        print(json.dumps({"status": "not_written",
+                          "problems": ["authored content carries a character from an "
+                                       "unrelated writing system: "
+                                       + "; ".join(language_problems)]},
+                         ensure_ascii=False, indent=1))
+        return 1
     prefix = f"{args.hymn:03d}."
     verses = [verse for verse in sorted(v for v in pada if v.startswith(prefix))]
     if not verses:

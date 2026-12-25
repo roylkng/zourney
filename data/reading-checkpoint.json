@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.05.009.01",
+  "next_passage": "rv.05.010.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -3728,7 +3728,14 @@
     "rv.05.008.04",
     "rv.05.008.05",
     "rv.05.008.06",
-    "rv.05.008.07"
+    "rv.05.008.07",
+    "rv.05.009.01",
+    "rv.05.009.02",
+    "rv.05.009.03",
+    "rv.05.009.04",
+    "rv.05.009.05",
+    "rv.05.009.06",
+    "rv.05.009.07"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -19338,6 +19345,34 @@
     {
       "passage_id": "rv.05.008.07",
       "questions": "pra-divaḥ is read as 'before heaven'. sumna-yavaḥ is a hard compound. oṣadhī-bhiḥ and ukṣitaḥ describe the watering. abhi jrayāṃsi pārthivā is a hard phrase whose sense is not settled. The source carries the final verbal form as two units, 'vi' and 't iṣṭhase', the second with an internal space; both are preserved verbatim and the split is not reconciled with the Saṃhitā reference."
+    },
+    {
+      "passage_id": "rv.05.009.01",
+      "questions": "haviṣmantaḥ is read as 'the offering-being-eaten'. martāsaḥ is a hard nominative plural. The relation of manye tvā jāta-vedasam to the following vakṣi clause is not explicit. The verse has two finite verbs and no explicit subject for vakṣi."
+    },
+    {
+      "passage_id": "rv.05.009.02",
+      "questions": "The padapāṭha unit carant i carries an internal space and is retained verbatim; it reads as caranti, 'they move'. dāsvataḥ is a hard formation read as 'of the Dāsu destruction'. The units sam yajñāsaḥ and sam vājāsaḥ are hard compounds. The verse has no finite verb beyond carant i."
+    },
+    {
+      "passage_id": "rv.05.009.03",
+      "questions": "The padapāṭha unit araṇī iti is an attached gloss unit retained verbatim. The verse begins with uta sma and has no finite verb; the whole is a noun phrase. The relation of śiśum yathā navam janiṣṭa to the rest is a simile whose syntactic grip is unclear."
+    },
+    {
+      "passage_id": "rv.05.009.04",
+      "questions": "The padapāṭha unit duḥ-gṛbhīyase is split from a longer form and is read as 'you hard-to-grasp'. The clause na hvāryāṇām puru yaḥ dagdhā asi vanā is read provisionally; the relation of yaḥ dagdhā asi to vanā is not explicit. The final na yavase is a negative dative whose attachment is unclear."
+    },
+    {
+      "passage_id": "rv.05.009.05",
+      "questions": "The padapāṭha unit tr itaḥ carries an internal space and is retained verbatim; it reads as tritaḥ, 'third'. The verse is syntactically dense: dhūminaḥ, dhamati, śiśīte and dhmātari form a chain whose relations are not explicit. The milking simile dhmātāiva dhamati śiśīte dhmātari is retained as written and is not expanded."
+    },
+    {
+      "passage_id": "rv.05.009.06",
+      "questions": "The compound dveṣaḥ-yutaḥ is 'joined to hatred'. The noun turyāma is read as 'the fourth state', a term whose sense is not settled from the supplied sources. duḥ-itā recurs from RV 5.4.9 and RV 5.2 and is retained as written."
+    },
+    {
+      "passage_id": "rv.05.009.07",
+      "questions": "The verse is a chain ofhortative and imperative forms: bhara, kṣepayat, poṣayat, bhuvat, edhi. The imperative edhi governs vṛdhe, 'the grower', whose sense is not settled. The relation of vājasya sātaye to the preceding causatives is not explicit."
     }
   ],
   "hymn_open_questions": [
@@ -23043,6 +23078,16 @@
         "ṛta-yavaḥ, sahaḥ-kṛta, viśva-dhāyasam, jarat-viṣam, hotrāvidam, vivicim, viśaḥ, dharṇasim, sudīti-bhiḥ, viśva-dhā, vayaḥ, pratna-thā, purustuta, purūṇi, titviṣāṇasya, tveṣam, uru-jrayasam, codayat-mati, sumna-yavaḥ, jrayāṃsi and pra-divaḥ could not be assigned a settled lemma or sense from the supplied sources.",
         "This is a first pass. No verse in this hymn has been independently reviewed.",
         "RV 5.8.7 carries the final verbal form as two units, 'vi' and 't iṣṭhase', the second with an internal space inside the word. Both are preserved verbatim."
+      ]
+    },
+    {
+      "id": "rv.05.009",
+      "questions": [
+        "Two source artifacts destroy or obscure a unit boundary and are preserved verbatim: the attached gloss unit araṇī iti (V3), and the internal spaces in carant i (V2) and tr itaḥ (V5).",
+        "Verse 5 is syntactically dense. The chain dhūminaḥ, dhamati, śiśīte and dhmātari is retained as written; the milking simile is not expanded and its referents are not asserted.",
+        "Verse 7 is a chain of five imperative or hortative forms with no explicit subject for most of them.",
+        "haviṣmantaḥ, martāsaḥ, dāsvataḥ, vṛkta-barhiṣaḥ, yajñāsaḥ, vājāsaḥ, śravasyavaḥ, duḥ-gṛbhīyase, hvāryāṇām, vanā, yavase, dhūminaḥ, dhamati, dhmātā-iva, dhmātari, turyāma, sātaye, sahasvaḥ and vṛdhe could not be assigned a settled lemma or sense from the supplied sources.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
   ],

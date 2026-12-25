@@ -21,6 +21,25 @@
     "1": 14
    },
    "note": "Each string was wrapped in a one-element list. No alternative text was added, removed or reworded, and each file kept its own original indentation so the diff stays reviewable."
-  }
+  },
+  "hangul_jamo_codepoint_fixes": [
+   {
+    "file": "data/readings/rv-01-010.json",
+    "occurrences": 1,
+    "mapping": {
+     "U+11C7": "U+1E47 ṇ"
+    },
+    "evidence": "The word entry for RV 1.10.1 unit 7 carries surface \"brahmāṇaḥ\" and source_pada_unit \"brahmāṇaḥ\", both correct. Only the lemma held U+11C7, which is a Hangul Jamo letter, in place of U+1E47."
+   },
+   {
+    "file": "data/readings/rv-01-114.json",
+    "occurrences": 1,
+    "mapping": {
+     "U+1155": "U+1E45 ṅ"
+    },
+    "evidence": "The word entry for RV 1.114.1 unit 5 carries surface \"vaṅkum\" and source_pada_unit \"vaṅkum\", both correct. Only the grammar string held U+1155, a Hangul Jamo letter, in place of U+1E45."
+   }
+  ],
+  "hangul_jamo_note": "Found by a new gate in scripts/assemble_rigveda_packet.py that rejects authored content carrying a character from an unrelated writing system. Devanagari is deliberately allowed because the Eichler witness is a Devanagari edition. Together with the earlier U+16DD case this makes three confirmed codepoint corruptions in which a Hangul or Runic letter stood in for an IAST n-with-dot-below or r-with-dot-below character. In every case the word entry's own surface and source_pada_unit were already correct, so the intended character is confirmed against the source rather than guessed from the corrupted string."
  }
 }
