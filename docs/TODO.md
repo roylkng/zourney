@@ -1,6 +1,6 @@
 # Active TODO
 
-**Last updated:** 2026-12-25 · **Checkpoint:** `rv.05.056.01` · **First-pass passages:** 4,173
+**Last updated:** 2026-12-25 · **Checkpoint:** `rv.05.058.01` · **First-pass passages:** 4,190
 
 This page is the live work list. It is kept current as work lands; completed items are
 struck through rather than deleted, so the history of what was actually done stays visible.
@@ -19,17 +19,17 @@ the Aufrecht and Eichler witnesses.
 | 2 | 43 | 429 | ✅ complete |
 | 3 | 62 | 617 | ✅ complete |
 | 4 | 58 | 589 | ✅ complete |
-| 5 | 87 | 727 | 🔶 **55 of 87 done** (`rv.05.001`–`rv.05.055`); **next** |
+| 5 | 87 | 727 | 🔶 **57 of 87 done** (`rv.05.001`–`rv.05.057`); **next** |
 | 6 | 75 | 765 | ⬜ pending |
 | 7 | 104 | 841 | ⬜ pending |
 | 8 | 103 | 1,716 | ⬜ pending |
 | 9 | 114 | 1,108 | ⬜ pending |
 | 10 | 191 | 1,754 | ⬜ pending |
-| **Total** | **1,028** | **10,552** | **409 done / 619 remaining (39.5%)** |
+| **Total** | **1,028** | **10,552** | **411 done / 617 remaining (39.7%)** |
 
 ### Next actions
 
-- [ ] **Mandala 5** — continue from `rv.05.056.01`. The source is already acquired and the
+- [ ] **Mandala 5** — continue from `rv.05.058.01`. The source is already acquired and the
       extraction is already gated, so the remaining work is purely authored analysis.
 - [x] ~~**Scan Mandala 5 for the multi-line verse defect.**~~ Done for **all ten mandalas**
       by `scripts/audit_gretil_rigveda_witnesses.py`. Mandala 5 has **4** wrapped verses and
