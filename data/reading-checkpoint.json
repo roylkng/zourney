@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.05.021.01",
+  "next_passage": "rv.05.024.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -3795,7 +3795,19 @@
     "rv.05.020.01",
     "rv.05.020.02",
     "rv.05.020.03",
-    "rv.05.020.04"
+    "rv.05.020.04",
+    "rv.05.021.01",
+    "rv.05.021.02",
+    "rv.05.021.03",
+    "rv.05.021.04",
+    "rv.05.022.01",
+    "rv.05.022.02",
+    "rv.05.022.03",
+    "rv.05.022.04",
+    "rv.05.023.01",
+    "rv.05.023.02",
+    "rv.05.023.03",
+    "rv.05.023.04"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -19673,6 +19685,54 @@
     {
       "passage_id": "rv.05.020.04",
       "questions": "The padapāṭha unit sukrato itisu-krato is a run-together unit joining an attached iti gloss with the following pada word and is retained verbatim. The padapāṭha unit dive--dive carries a doubled hyphen and is retained verbatim. The compound sadha-mādaḥ occurs twice and the repetition is preserved. The verse has no finite verb; syāma is optative and the syntax is a wish."
+    },
+    {
+      "passage_id": "rv.05.021.01",
+      "questions": "The padapāṭha unit aṅgi raḥ carries an internal space and is retained verbatim; it reads as Aṅgiraḥ, the proper name. manuṣvat occurs three times and is the verse's structural device. The relation of deva-yate yaja to the preceding units is not explicit, and the verse's syntax is a series of imperatives."
+    },
+    {
+      "passage_id": "rv.05.021.02",
+      "questions": "The units mānuṣe jane recur from RV 5.14.2 and are retained as written. The padapāṭha unit sarpiḥ-āsute carries a compound hyphen and is the same hard formation seen in RV 5.3.9. The verse's subject for yanti and āsute is the spoons and the juice respectively, and the reading is provisional."
+    },
+    {
+      "passage_id": "rv.05.021.03",
+      "questions": "sajoṣasaḥ is read as 'partaking of pleasure'. The compound saparyantaḥ is the same hard formation seen in RV 5.14.5. The verse has akrata and īḷate as its verbs and the subject of each is not explicit."
+    },
+    {
+      "passage_id": "rv.05.021.04",
+      "questions": "The padapāṭha unit dīdi hi carries an internal space and is retained verbatim; it reads as dīdihi, 'you long for'. The phrase yonim ā asadaḥ occurs twice and the repetition is preserved as written. The verse has no explicit subject for the repeated asadaḥ and the reading is provisional."
+    },
+    {
+      "passage_id": "rv.05.022.01",
+      "questions": "viśva-sāman is 'the chant all'. The relative clause yaḥ adhvareṣu īḍyaḥ hotā has īḍyaḥ as a future passive participle and hotā in apposition. mandra-tamaḥ is 'the lowest darkness', a superlative of mandra. The verse's only clear finite verb is viśi, and its subject is not explicit."
+    },
+    {
+      "passage_id": "rv.05.022.02",
+      "questions": "The compound ṛtvijam is 'the sacrificial priest'. The unit devavyacaḥ-tamaḥ is a superlative of a compound read as 'the god-speech most excellent'; its internal division is not settled. The verse has dadhāta and etu as its verbs and the relation between them is not explicit."
+    },
+    {
+      "passage_id": "rv.05.022.03",
+      "questions": "The padapāṭha unit cikitvit-manasam is a compound with a weakened gerund ending and is retained verbatim; it reads as 'knowing the mind'. The unit iyānāsaḥ is 'the ones coming hither'. The verse has amanmahi as its only verb and its syntax is dense."
+    },
+    {
+      "passage_id": "rv.05.022.04",
+      "questions": "The padapāṭha unit '/ tvā' carries a stray slash before the pronoun and is retained verbatim; it may be a source artifact. atrayaḥ occurs twice and names the Atri family; the repetition is preserved. The clause su-śipra dam-pate stomaiḥ vardhanti has two subjects and the relation is not explicit."
+    },
+    {
+      "passage_id": "rv.05.023.01",
+      "questions": "The compound pra-sahā is read as 'the overcoming of strength'. The relative clause yaḥ carṣaṇīḥ abhi āsā vājeṣu sasahat has a singular verb with a plural antecedent viśvāḥ; the agreement is not resolved by the source. The reading is provisional."
+    },
+    {
+      "passage_id": "rv.05.023.02",
+      "questions": "The padapāṭha unit go--mataḥ carries a doubled hyphen and is retained verbatim; it reads as go-mataḥ, 'cow-possessing'. The compound pṛtanāsaham is hard. The verse has bhara as its imperative and the chain of epithets at the end has no explicit verb."
+    },
+    {
+      "passage_id": "rv.05.023.03",
+      "questions": "The padapāṭha unit sadma-su is split and retained verbatim; it reads as sadma-su, 'well-made abode'. The unit vāryā is read as 'the to-be-avoided'. The final puru stands without a clear syntactic attachment and the sense of the closing pair is not settled."
+    },
+    {
+      "passage_id": "rv.05.023.04",
+      "questions": "The verse ends with dīdihi twice and the repetition is preserved. The compound viśva-carṣaṇiḥ recurs from RV 5.1.5 in a related sense. The clause abhi-māti sahaḥ dadhe is read as 'with thought he set strength'. The relation of eṣu kṣayeṣu ā revat to naḥ śukra dīdihi is not explicit."
     }
   ],
   "hymn_open_questions": [
@@ -23504,6 +23564,36 @@
         "Verse 4 has no finite verb in the indicative; syāma is optative and the whole verse is a wish.",
         "vāja-sātama (V1) recurs from RV 5.13.5 in the same uncertain sense; both are recorded separately.",
         "īrayanti, hvaraḥ and saścire (V2), and itthā, sahasāvan, sukrito, sadha-mādaḥ (V4) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.05.021",
+      "questions": [
+        "manuṣvat occurs three times in V1, which is that verse's structural device; the three clauses share a subject and carry no conjunctions.",
+        "Two source artifacts carry internal spaces and are preserved verbatim: aṅgi raḥ (V1) and dīdi hi (V4). A third, the compound sarpiḥ-āsute, recurs from RV 5.3.9.",
+        "V4 repeats yonim ā asadaḥ. The repetition is preserved as written and not collapsed.",
+        "deva-yate (V1), sajokasaḥ, saparyantaḥ (V3), deva-yajyayā, sasasya and asadaḥ (V4) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.05.022",
+      "questions": [
+        "The padapāṭha unit '/ tvā' in V4 carries a stray slash before the pronoun. It is preserved verbatim; the slash may be a source artifact and no correction is asserted.",
+        "atri-vat recurs from RV 5.7.8 and RV 5.15, and atrayaḥ appears twice in V4. The repetition is preserved.",
+        "Two source artifacts are preserved verbatim: the stray slash in '/ tvā' (V4) and the compound cikitvit-manasam (V3).",
+        "pāvaka-śociṣe, viśi (V1), devavyacaḥ-tamaḥ and ānuṣak (V2), avasaḥ, iyānāsaḥ, amanmahi and martāsaḥ (V3), and su-śipra, sahasya and deva-yate (V4) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.05.023",
+      "questions": [
+        "V1 has a singular relative verb (sasahat) against a plural antecedent (viśvāḥ). The source reads this way and the agreement is not resolved.",
+        "V4 repeats dīdihi. The repetition is preserved as written and not collapsed.",
+        "Two source artifacts are preserved verbatim: the doubled hyphen in go--mataḥ (V2) and the split compound sadma-su (V3).",
+        "sahantam, pra-sahā, carṣaṇīḥ and āsā (V1), pṛtanāsaham, sahasvaḥ and go--mataḥ (V2), janāsaḥ, sadma-su and vāryā (V3), and viśva-carṣaṇiḥ, abhi-māti, dadhe, eṣu and revat (V4) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
