@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.05.035.01",
+  "next_passage": "rv.05.036.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -3915,7 +3915,15 @@
     "rv.05.034.06",
     "rv.05.034.07",
     "rv.05.034.08",
-    "rv.05.034.09"
+    "rv.05.034.09",
+    "rv.05.035.01",
+    "rv.05.035.02",
+    "rv.05.035.03",
+    "rv.05.035.04",
+    "rv.05.035.05",
+    "rv.05.035.06",
+    "rv.05.035.07",
+    "rv.05.035.08"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -20273,6 +20281,38 @@
     {
       "passage_id": "rv.05.034.09",
       "questions": "The compound agni-veśim is 'the Agni-received'. The unit āgni-veśim's relation to gṛṇīṣe is not explicit. The compound sam-yataḥ is 'together-strained'. The reading of ama-vat as 'not-hidden' is provisional."
+    },
+    {
+      "passage_id": "rv.05.035.01",
+      "questions": "The padapāṭha unit ṭam is a bare attached particle retained verbatim. The unit carṣaṇ i-saham carries an internal space and is retained verbatim; it reads as carṣaṇi-saham. The reading of dustaram as 'the difficult to cross' is provisional."
+    },
+    {
+      "passage_id": "rv.05.035.02",
+      "questions": "The numeral catasraḥ is read as 'four'. The unit kṣitīnām is 'of the lands'. The reading of avaḥ as 'downward' is provisional and the numeral sequence four-three-five is retained without resolving what is counted."
+    },
+    {
+      "passage_id": "rv.05.035.03",
+      "questions": "The unit vareṇyam is 'the to-be-asked'. The reading of vṛṣa-jūtiḥ as 'the bull-giving protection' is provisional. The unit ābhūbhiḥ is read as 'with the quick'. The closing turvaṇiḥ is 'the ruling mighty'."
+    },
+    {
+      "passage_id": "rv.05.035.04",
+      "questions": "The unit rādhase is read as 'for the wealth'. The name vṛṣṇi is a Vṛṣṇi clan form addressed directly. The unit satrāham is read as 'to the sacrificing place'. The reading of paiṃsyam as 'the payload' is provisional."
+    },
+    {
+      "passage_id": "rv.05.035.05",
+      "questions": "The padapāṭha unit śatakrato itiśata-krato carries an attached iti gloss with an internal space and is retained verbatim. The compound adri-vaḥ is 'the mountain-going'. The reading of amitra-yantam as 'the foe-going' is provisional. The verse has ni yāhi as its main verb."
+    },
+    {
+      "passage_id": "rv.05.035.06",
+      "questions": "The padapāṭha unit it is an attached particle retained verbatim. The compound vṛtrahan-tama is 'the Vṛtra-slaying most'. The unit vṛkta-barhiṣaḥ is 'the vaṭa barhi sitting'. The compound vāja-sātaye recurs from RV 5.33.7 and RV 5.33.1 in a variant form; that occurrence is recorded."
+    },
+    {
+      "passage_id": "rv.05.035.07",
+      "questions": "The padapāṭha unit dhane--dhane carries a doubled hyphen and is retained verbatim; it reads as dhane dhane. The compound puraḥ-yāvānam is 'the hither-going'. The unit sa-yāvānam is 'the with-going'. The compound vāja-yantam recurs from RV 5.31.1 and both occurrences are recorded."
+    },
+    {
+      "passage_id": "rv.05.035.08",
+      "questions": "The compound puram-dhyā is 'to the town hoping'. The unit śaviṣṭha is 'the mightiest'. The reading of vāryam as 'the to-be-sought' is provisional. The verse has dadhīmahi and manāmahe as its two verbs."
     }
   ],
   "hymn_open_questions": [
@@ -24251,6 +24291,16 @@
         "V9's upa-mām is a single pada unit carrying a compound hyphen; it was caught by the assembler's unit-count check and merged rather than split.",
         "uśanā recurs unresolved for the third time, from RV 5.30.9 and RV 5.32.8. sahasra-bhṛṣṭim recurs from RV 5.29.2. All occurrences are recorded and none merged.",
         "ajarā, amitā, dasmam, sunotana, pacata, dadhātana (V1); apiprata, vadham, yamat (V2); ghraṃse, aha, tanū-śubhram, kava-sakhaḥ (V3); śakroaḥ, yatam-karaḥ, vasvaḥ, ākaraḥ (V4); vaṣṭi, amuyā, cana, deva-yum, vraje (V5); vi-tvakṣaṇaḥ, cakram-āsajaḥ, vi-bhīṣaḥ (V6); sūnaram, duḥ-ge (V7); śubhriṣu (V8); agni-veśim, śatrim, ama-vat, tveṣam (V9) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.05.035",
+      "questions": [
+        "Five source artifacts are preserved verbatim: the bare attached particles ṭam (V1) and it (V6), the internal-space unit carṣaṇ i-saham (V1) and the attached gloss with internal space śatakrato itiśata-krato (V5), and the doubled hyphen in dhane--dhane (V7).",
+        "V2's numeral sequence four-three-five is retained without resolving what is counted.",
+        "vāja-sātaye (V6) and vāja-yantam (V7) recur from RV 5.31 and RV 5.33 in variant forms; all occurrences are recorded and none merged.",
+        "sādhiṣṭhaḥ, avase, dustaram (V1); catasraḥ, avaḥ (V2); vṛṣan-tamasya, vṛṣa-jūtiḥ, ābhūbhiḥ, turvaṇiḥ (V3); rādhase, satrāham, paiṃsyam (V4); amitra-yantam, adri-vaḥ, vṛkta-barhiṣaḥ (V5-V6); sa-yāvānam (V7); puram-dhyā, śaviṣṭha, vāryam (V8) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
