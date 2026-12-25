@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "purpose": "The most severe pada-separation loss found in the GRETIL Rigveda padapāṭha witness. Five pada units each hold an entire verse: the spaces between words were lost and the visarga pair ḥḥ was written where the word boundary belonged. Each unit is recorded verbatim.",
+  "method": "Full ten-mandala scan. A unit is classified here when it contains the ḥḥ sequence AND exceeds 25 characters. The ḥḥ sequence is the positive marker: it appears where a space belonged, so it distinguishes a collapsed run from a genuinely long compound.",
+  "limits": "Token counts are reported as written and are 1 or 2 in every case, which is exactly why a token-count scan cannot find these. The true word count is not stated here because counting words inside a collapsed run would be a transcription correction, not a reading.",
+  "why-token-count-scan-fails": "An earlier scan keyed on units with three or more space-separated tokens and found 19 cases. It could not find these five, because a unit whose spaces were lost reads as ONE token. This is a limitation of the earlier method, not of the source.",
+  "distinct_from_earlier_findings": "RV 5.42.14 and RV 5.53.6 also lost pada separation, but their collapsed units still carry internal spaces. The five units here lost the spaces entirely and left ḥḥ in its place. They are the more severe class.",
+  "count": 5,
+  "units": [
+    {
+      "passage": "rv.079.05",
+      "character_count": 115,
+      "token_count_as_written": 1,
+      "unit_as_written": "annamḥtṛṣuḥādadhātiḥājyaiḥḥghṛtaiḥḥjuhotiḥpuṣyatiḥtasmaiḥsahasramḥakṣa-bhiḥḥviḥcakṣeḥagneḥviśvataḥḥpratyaṅḥasiḥtvam"
+    },
+    {
+      "passage": "rv.007.09",
+      "character_count": 93,
+      "token_count_as_written": 2,
+      "unit_as_written": "citrāyaḥraśmayaḥḥsu-yāmāḥḥdevaḥhotaḥḥmandra-taraḥḥcikitvānḥmahaḥḥdevānḥrodasī itiḥāḥihaḥvakṣi"
+    },
+    {
+      "passage": "rv.038.10",
+      "character_count": 81,
+      "token_count_as_written": 1,
+      "unit_as_written": "jyotiṣāḥapaḥḥtatānaḥsahasra-sāḥḥśata-sāḥḥvājīḥarvāḥpṛṇaktuḥmadhvāḥsamḥimāḥvacāṃsi"
+    },
+    {
+      "passage": "rv.046.01",
+      "character_count": 71,
+      "token_count_as_written": 2,
+      "unit_as_written": "upa-stheḥdadhi ḥḥyaḥḥdhāyiḥsaḥḥteḥvayāṃsiḥyantāḥvasūniḥvidhateḥtanū-pāḥ"
+    },
+    {
+      "passage": "rv.047.04",
+      "character_count": 55,
+      "token_count_as_written": 1,
+      "unit_as_written": "anu-madantiḥviprāḥḥpibaḥindraḥsomamḥsa-gaṇaḥḥmarut-bhiḥ"
+    }
+  ]
+}

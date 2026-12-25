@@ -10,7 +10,7 @@
     "sanskrit_prose_missing": 10,
     "sanskrit_prose_witness_located": 2,
     "samhita_missing": 2,
-    "source_defects": 17,
+    "source_defects": 18,
     "sanskrit_prose_acquired": 5
   },
   "english_upanishads": [
@@ -701,6 +701,16 @@
       "source": "gretil-rigveda-padapatha rvpp_01u.htm through rvpp_10u.htm",
       "detail": "A full ten-mandala scan found 83 units carrying three or more space-separated tokens. 64 of these attach an iti-family gloss and follow the well-understood 'X iti Y' pattern. The remaining 19 do not, and hold several words in a single pada unit. The two most severe are RV 5.42.14 (eight and six tokens) and RV 121.10 (eight and six tokens), each holding entire verse halves. Separation would be a transcription correction, so every one is preserved verbatim. Full per-passage detail is in data/rigveda-run-together-multiword-units.json.",
       "scan_scope": "All ten mandalas, 10,552 verses. Three units are special cases where the source itself supplies brackets, a question mark or a split accent mark.",
+      "counts_as_acquired_primary": false
+    },
+    {
+      "id": "gretil-rvpp-collapsed-whole-verse-units",
+      "title": "Five padapāṭha units each hold an entire verse with ḥḥ for the lost spaces",
+      "status": "recorded_not_repaired",
+      "source": "gretil-rigveda-padapatha rvpp_07u.htm, rvpp_38u.htm, rvpp_46u.htm, rvpp_47u.htm, rvpp_79u.htm",
+      "detail": "Five pada units each hold an entire verse. The spaces between words were lost and the visarga pair ḥḥ was written where the word boundary belonged, giving units of 55 to 115 characters that read as one token. The affected passages are RV 7.9 (93 characters), RV 38.10 (81), RV 46.1 (71), RV 47.4 (55) and RV 79.5 (115). These are the most severe pada-separation losses in the witness. Each is preserved verbatim; separating them would be a transcription correction. Full detail is in data/rigveda-collapsed-verse-units.json.",
+      "scan_scope": "All ten mandalas, 10,552 verses. The ḥḥ sequence with a length over 25 characters is the positive marker. An earlier token-count scan could not detect these because a unit whose spaces were lost reads as a single token.",
+      "relation_to_other_defects": "Distinct from gretil-rvpp-verse-half-pada-separation-lost (RV 5.42.14), which lost pada separation but kept internal spaces, and from gretil-rvpp-non-gloss-multiword-runs, which counts units that still carry spaces.",
       "counts_as_acquired_primary": false
     }
   ]
