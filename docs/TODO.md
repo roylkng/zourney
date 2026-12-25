@@ -1,6 +1,6 @@
 # Active TODO
 
-**Last updated:** 2026-12-25 · **Checkpoint:** `rv.05.024.01` · **First-pass passages:** 3,807
+**Last updated:** 2026-12-25 · **Checkpoint:** `rv.05.027.01` · **First-pass passages:** 3,827
 
 This page is the live work list. It is kept current as work lands; completed items are
 struck through rather than deleted, so the history of what was actually done stays visible.
@@ -19,17 +19,17 @@ the Aufrecht and Eichler witnesses.
 | 2 | 43 | 429 | ✅ complete |
 | 3 | 62 | 617 | ✅ complete |
 | 4 | 58 | 589 | ✅ complete |
-| 5 | 87 | 727 | 🔶 **23 of 87 done** (`rv.05.001`–`rv.05.023`); **next** |
+| 5 | 87 | 727 | 🔶 **26 of 87 done** (`rv.05.001`–`rv.05.026`); **next** |
 | 6 | 75 | 765 | ⬜ pending |
 | 7 | 104 | 841 | ⬜ pending |
 | 8 | 103 | 1,716 | ⬜ pending |
 | 9 | 114 | 1,108 | ⬜ pending |
 | 10 | 191 | 1,754 | ⬜ pending |
-| **Total** | **1,028** | **10,552** | **377 done / 651 remaining (36.7%)** |
+| **Total** | **1,028** | **10,552** | **380 done / 648 remaining (36.3%)** |
 
 ### Next actions
 
-- [ ] **Mandala 5** — continue from `rv.05.024.01`. The source is already acquired and the
+- [ ] **Mandala 5** — continue from `rv.05.027.01`. The source is already acquired and the
       extraction is already gated, so the remaining work is purely authored analysis.
 - [x] ~~**Scan Mandala 5 for the multi-line verse defect.**~~ Done for **all ten mandalas**
       by `scripts/audit_gretil_rigveda_witnesses.py`. Mandala 5 has **4** wrapped verses and
@@ -66,7 +66,7 @@ Authored content lives outside the packet in `work/authored/rv-MM-NNN.authored.j
 
 ---
 
-## 2. Source defects (14 open)
+## 2. Source defects (15 open)
 
 Recorded in `data/missing-items-register.json` and `docs/missing-items-register.md`.
 
@@ -77,6 +77,7 @@ Recorded in `data/missing-items-register.json` and `docs/missing-items-register.
 | `gretil-rvpp-verse-9-97-mislabel` | 🆕 **found + measured.** 1,108 markers, 1,107 distinct identifiers. |
 | `gretil-rv-hn-samhita-reference-incomplete` | 🆕 **found + measured.** M1 missing 61 verses, M7 missing 29. |
 | `gretil-rvpp-run-together-and-doubled-hyphen-units` | 🆕 **found + measured.** 703 run-together and 421 doubled-hyphen units. |
+| `rigveda-recurring-verse-texts` | 🆕 **found + measured.** The verse count counts *positions*, not distinct texts: 69 texts recur across 174 positions, so 105 positions are recurrences. The largest group occurs 14 times. |
 | `gretil-rvpp-internal-space-units` | 🆕 **found + measured.** 3,355 units carry an internal space instead of the pipe separator; 2,680 are normal attached `iti` glosses, and **675 destroy a unit boundary** (165 likely two-fused-words, 510 likely space-inside-one-word). |
 | `gretil-rvpp-merged-pada-units` | ⚠️ 4 confirmed instances (RV 3.7.9, 3.39.2, 3.47.4, 4.38.10). Preserved verbatim, never split. The wider class above now supersedes its scope. |
 | `vedaweb-aufrecht-orphan-pitch` | ⚠️ 28 CSV rows, all in RV 1.36. Documented. |

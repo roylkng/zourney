@@ -10,7 +10,7 @@
   "sanskrit_prose_missing": 10,
   "sanskrit_prose_witness_located": 2,
   "samhita_missing": 2,
-  "source_defects": 14,
+  "source_defects": 15,
   "sanskrit_prose_acquired": 5
  },
  "english_upanishads": [
@@ -675,6 +675,15 @@
    "action": "Preserve every such unit verbatim and never split it, because splitting would be a transcription correction rather than a source reading. Record the affected verse in the packet's open questions. The unit count drives the per-verse consistency gate, so a fused unit collapses two words into one word entry; that is recorded, not reconciled.",
    "status": "found_and_measured",
    "discovered_by": "scripts/audit_gretil_rigveda_witnesses.py, extended while building RV 5.5.8"
+  },
+  {
+   "category": "source_defect",
+   "id": "rigveda-recurring-verse-texts",
+   "description": "The Rigveda's verse count is a count of positions, not of distinct verse texts. In the preserved GRETIL Padapatha, 69 verse texts occur at more than one position, covering 174 positions, so 105 positions are recurrences of an earlier text. The largest group occurs 14 times, spanning RV 3.30.22 through RV 3.50.5 and also RV 10.89.18 and RV 10.104.11.",
+   "evidence": "data/rigveda-recurring-verses.json records all 69 groups by explicit passage identifier. Measurement: 10551 positions, 10446 distinct texts, 69 recurring texts, 105 positions beyond the first. Grouping is by folded comparable text after removing pitch, separators and Padapatha 'iti' glosses.",
+   "action": "Recorded, not repaired. Any claim of the form 'the Rigveda has N verses' must say whether N counts positions or distinct texts. Near-recurrence below exact identity is not measured and is not claimed.",
+   "status": "found_and_measured",
+   "discovered_by": "a verse-level comparison while reading RV 5.26"
   }
  ]
 }

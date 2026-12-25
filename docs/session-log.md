@@ -154,10 +154,32 @@ Recorded in `data/readings-schema-normalization-audit.json`.
 | RV 5.20 | 4 | 54 | 3793 |
 | RV 5.21 | 4 | 55 | 3797 |
 | RV 5.22 | 4 | 50 | 3801 |
-| RV 5.23 | 4 | 57 | 3807 |
+| RV 5.23 | 4 | 58 | 3807 |
+| RV 5.24 | 4 | 34 | 3809 |
+| RV 5.25 | 9 | 117 | 3818 |
+| RV 5.26 | 9 | 84 | 3827 |
 
-`next_passage` = `rv.05.024.01`. **377 of 1,028 hymns, 3,807 of 10,552 verses (36.1%).**
-Twenty-three of Mandala 5's eighty-seven hymns are done.
+`next_passage` = `rv.05.027.01`. **380 of 1,028 hymns, 3,827 of 10,552 verses (36.3%).**
+Twenty-six of Mandala 5's eighty-seven hymns are done.
+
+**A wrong claim I made and corrected.** My first draft of the RV 5.26 packet asserted that its
+V7 and V8 parallel "RV 5.22.7 and RV 5.22.8". Those verses do not exist — RV 5.22 has four
+verses. Checking against the preserved source, the real relation is that **RV 5.22.2 compresses
+the material of RV 5.26.7–8 from seventeen units to twelve**: RV 5.26.7 adds `hotra-vāham` and
+`yaviṣṭhyam`, and RV 5.26.8 adds `stṛṇīta barhiḥ āsade`. The packet now states that, and records
+the correction rather than quietly dropping it.
+
+**A structural finding: the Rigveda's verse count counts positions, not texts.** While checking
+that relation I compared every verse against every other. **69 verse texts occur at more than
+one position**, covering 174 positions, so **105 positions are recurrences**. The largest group
+occurs **14 times**, from RV 3.30.22 through RV 3.50.5 and also at RV 10.89.18 and RV 10.104.11.
+
+Measurement: 10,551 positions, 10,446 distinct texts. Recorded in
+`data/rigveda-recurring-verses.json` with all 69 groups by explicit passage identifier. Any
+statement of the form "the Rigveda has N verses" now has to say whether N counts positions or
+distinct texts. Near-recurrence below exact identity is not measured and is not claimed.
+
+Twenty-six of Mandala 5's eighty-seven hymns are done.
 
 **A fifth defect was found while building RV 5.5.** Verse 5.5.8 writes `asri dhah` as one pada unit
 carrying an internal space where the pipe separator normally divides units. That looked like a one-off,
