@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.05.077.01",
+  "next_passage": "rv.05.078.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4290,7 +4290,12 @@
     "rv.05.076.02",
     "rv.05.076.03",
     "rv.05.076.04",
-    "rv.05.076.05"
+    "rv.05.076.05",
+    "rv.05.077.01",
+    "rv.05.077.02",
+    "rv.05.077.03",
+    "rv.05.077.04",
+    "rv.05.077.05"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -22148,6 +22153,26 @@
     {
       "passage_id": "rv.05.076.05",
       "questions": "This verse is textually identical to RV 5.42.18, RV 5.43.17 and RV 5.77.5 — four positions in all — and all four are recorded in full. The register data/rigveda-recurring-verses.json groups the four. mayaḥ-bhuvā recurs from RV 5.42.1, .2, .18, .43.1, .8, .17, .58.2 and RV 5.73.9."
+    },
+    {
+      "passage_id": "rv.05.077.01",
+      "questions": "Four source artifacts occur in this verse: the compound prātaḥ-yāvānā; the attached gloss dadhāteiti, which holds a word and an iti gloss run together; the compound pūrva-bhājaḥ; and the unit araruṣaḥ. The expected count for the glossed unit would be two pada units; the source holds one. The unit prātaḥ recurs from RV 5.73.3 and RV 5.76.3."
+    },
+    {
+      "passage_id": "rv.05.077.02",
+      "questions": "Three source artifacts occur in this verse: the compound deva-yāḥ, which recurs from RV 5.76.1; the compound pūrvaḥ-pūrvaḥ, which carries a compound hyphen; and the unit vanīyān. The unit ajuṣṭam is 'not-asked', written without the expected hyphen. The unit sequence vi, ca, āvaḥ is three separate pada units, not one enclitic-attached run. The reading of hinota as 'you-sacrifice-not' is provisional and recurs from RV 5.51.4."
+    },
+    {
+      "passage_id": "rv.05.077.03",
+      "questions": "Five source artifacts occur in this verse, the highest count in this hymn: the compound hiraṇya-tvak; the compound madhu-varṇaḥ; the compound ghṛta-snuḥ; the compound vāta-raṃhāḥ; and the compound duḥ-ritāni. The unit manaḥ-javāḥ carries a compound hyphen and recurs from RV 5.42.9. The unit vatarte recurs from RV 5.61.10."
+    },
+    {
+      "passage_id": "rv.05.077.04",
+      "questions": "Three source artifacts occur in this verse: the compound anūrdhva-bhāsaḥ; the unit sadam, which carries the enclitic am attached; and the unit it, a bare enclitic standing between sadam and tuturyāt. The unit caniṣṭham is 'the least'. The unit pitvaḥ is 'he-protected'. The reading of vi-bhāge as 'in the sharing' is provisional and recurs from RV 5.42.11."
+    },
+    {
+      "passage_id": "rv.05.077.05",
+      "questions": "This verse is textually identical to RV 5.42.18, RV 5.43.17 and RV 5.76.5 — four positions in all — and all four are recorded in full. The register data/rigveda-recurring-verses.json groups the four. This is the fourth and last of the four, closing the group."
     }
   ],
   "hymn_open_questions": [
@@ -26648,6 +26673,19 @@
         "nūnam occurs twice in this hymn and recurs from RV 5.42.1 through RV 5.70.1.",
         "iṣam recurs from RV 5.38.2, .42.18, .57.6 and RV 5.70.2 at RV 5.76.4 — its fifth occurrence.",
         "asthuḥ, gamiṣṭhā, āgamiṣṭhā, avartim, ahnaḥ, pītiḥ, okaḥ, duroṇam, ūrjam, at-bhyaḥ (V1-V4) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.05.077",
+      "questions": [
+        "Nine source artifacts are preserved verbatim across the five verses: the compound hyphens prātaḥ-yāvānā (V1), pūrva-bhājaḥ (V1), deva-yāḥ (V2), pūrvaḥ-pūrvaḥ (V2), hiraṇya-tvak, madhu-varṇaḥ, ghṛta-snuḥ, manaḥ-javāḥ, vāta-raṃhāḥ, ati-yāthaḥ, duḥ-ritāni (V3), vi-bhāge (V4) and anūrdhva-bhāsaḥ (V4); the attached gloss dadhāteiti (V1); and the bare enclitic it standing alone between sadam and tuturyāt (V4).",
+        "V4's it is a bare enclitic standing as its own pada unit, not attached to either neighbour. The source holds sadam, it, tuturyāt as three units.",
+        "V2's vi, ca, āvaḥ is three separate pada units in the source, not one enclitic-attached run. Recorded as three.",
+        "V3 carries six compound hyphens in five consecutive pada positions — the densest run of that class recorded anywhere in this stretch.",
+        "RV 5.77.5 is the fourth and last of the four positions sharing one text with RV 5.42.18, RV 5.43.17 and RV 5.76.5. All four are recorded in full and the group is now closed.",
+        "mayaḥ-bhuvā reaches eight occurrences through V5, tying this hymn back to RV 5.42, .43, .58 and .73.",
+        "gṛdhrāt, araruṣaḥ, ajuṣṭam, vanīyān, vahan, caniṣṭham, sadam (V1-V4) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
