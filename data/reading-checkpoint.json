@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.05.082.01",
+  "next_passage": "rv.05.083.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4325,7 +4325,16 @@
     "rv.05.081.02",
     "rv.05.081.03",
     "rv.05.081.04",
-    "rv.05.081.05"
+    "rv.05.081.05",
+    "rv.05.082.01",
+    "rv.05.082.02",
+    "rv.05.082.03",
+    "rv.05.082.04",
+    "rv.05.082.05",
+    "rv.05.082.06",
+    "rv.05.082.07",
+    "rv.05.082.08",
+    "rv.05.082.09"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -22323,6 +22332,42 @@
     {
       "passage_id": "rv.05.081.05",
       "questions": "Five source artifacts occur in this verse, tied with the highest count in this hymn: the compound pra-savasya; the bare enclitic it standing between ekaḥ and uta; the compound yāma-bhiḥ; the compound śyāva-aśvaḥ; and the attached gloss savitariti, which recurs from RV 5.81.4. The unit īśiṣe is 'you rule'. The unit ānaśe is 'he extends'. The unit bhuvanam recurs from RV 5.61.13 in a related form."
+    },
+    {
+      "passage_id": "rv.05.082.01",
+      "questions": "Two source artifacts occur in this verse: the compound sarva-dhātamam; and the unit śreṣṭham. The compound sarva-dhātamam is a superlative compound whose exact sense the sources do not settle. The unit turam is 'the swift'. The reading of bhojanam as 'the food' is provisional."
+    },
+    {
+      "passage_id": "rv.05.082.02",
+      "questions": "Three source artifacts occur in this verse: the compound svayaśaḥ-taram, which carries a compound hyphen AND an attached -taram comparative; the unit kat cana, which splits the interrogative kat and the enclitic cana across two pada units; and the unit sva-rājyam, which carries a compound hyphen. The reading of svayaśaḥ-taram as 'the more-than-self-lordship' is provisional."
+    },
+    {
+      "passage_id": "rv.05.082.03",
+      "questions": "Four source artifacts occur in this verse: the unit suvāti, which recurs from RV 5.82.9; the unit bhagaḥ; the unit citram; and the unit īmahe. The unit dāśuṣe recurs from RV 5.34.7, .57.3, .75.2, .76.2 and RV 5.80.6. The unit ratnāni recurs from RV 5.75.3."
+    },
+    {
+      "passage_id": "rv.05.082.04",
+      "questions": "Three source artifacts occur in this verse: the attached gloss savitariti, which recurs from RV 5.81.4 and RV 5.81.5; the compound duḥ-svapnyam; and the unit sāvīḥ. The unit parā recurs from RV 5.82.5. The unit prajāvat is 'the people-possessing'. The reading of duḥ-svapnyam as 'the ill-sleeping' is provisional."
+    },
+    {
+      "passage_id": "rv.05.082.05",
+      "questions": "Two source artifacts occur in this verse: the compound duḥ-itāni; and the three-fold repetition of suva, which occurs at positions 6, 10 and 12. The unit yat is 'which'. The reading of bhadram as 'the good' is provisional. The unit ā recurs from RV 5.82.7."
+    },
+    {
+      "passage_id": "rv.05.082.06",
+      "questions": "Three source artifacts occur in this verse: the unit anāgasaḥ; the unit save; and the unit viśvā vāmāni, which reads as 'all the favourable'. The unit aditaye is 'to the maker'. The reading of anāgasaḥ as 'the not-sinning' is provisional."
+    },
+    {
+      "passage_id": "rv.05.082.07",
+      "questions": "Four source artifacts occur in this verse: the compound viśva-devam; the compound sat-patim; the compound su-uktaiḥ; and the compound satya-savam. The unit savitāram is 'the Savitṛ-giver'. The unit vṛṇīmahe recurs from RV 5.82.1. This is the shortest verse in the hymn at seven pada units."
+    },
+    {
+      "passage_id": "rv.05.082.08",
+      "questions": "Six source artifacts occur in this verse, the highest count in this hymn: THREE attached iti glosses in one verse — ime iti, ubhe iti, ahanī iti — plus the compound apra-yucchan; the compound su-ādhīḥ; and the sequence puraḥ eti. Each of the three glosses holds a word and an iti run together; the expected count would be six pada units where the source holds three."
+    },
+    {
+      "passage_id": "rv.05.082.09",
+      "questions": "Three source artifacts occur in this verse: the unit āśrāvayati; the unit ślokena; and the sequence pra ca suvāti, in which the enclitic ca stands as its own pada unit. The unit jātāni recurs from RV 5.75.9 in a related form. The unit suvāti recurs from RV 5.82.3."
     }
   ],
   "hymn_open_questions": [
@@ -26890,6 +26935,20 @@
         "savitā occurs at RV 5.81.2 and RV 5.81.3; bhavasi at RV 5.81.4 and RV 5.81.5; deva at RV 5.81.4 and RV 5.81.5; ekaḥ at RV 5.81.1 and RV 5.81.5. Each pair is recorded.",
         "uta occurs four times in V4 and three times in V5; both runs are preserved in full.",
         "mahī, asāvīt, vareṇyaḥ, akhyat, nākam, etaśaḥ, ucyas i, īśiṣe, ānaśe (V1-V5) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.05.082",
+      "questions": [
+        "Fourteen source artifacts are preserved verbatim across the nine verses: the compound hyphens sarva-dhātamam (V1), svayaśaḥ-taram (V2), sva-rājyam (V2), duḥ-svapnyam (V4), duḥ-itāni (V5), viśva-devam, sat-patim, su-uktaiḥ, satya-savam (V7), apra-yucchan, su-ādhīḥ (V8); the attached gloss savitariti (V4); and the THREE attached iti glosses ime iti, ubhe iti, ahanī iti (V8).",
+        "V8 carries three attached iti glosses in one verse. Each holds a word and an iti run together, so the expected count would be six pada units where the source holds three.",
+        "V2 splits the interrogative kat and the enclitic cana across two pada units; V9's enclitic ca stands as its own pada unit. Both are recorded as the source holds them.",
+        "V5 repeats suva three times at positions 6, 10 and 12; all three occurrences are preserved.",
+        "adya reaches its eleventh occurrence at RV 5.82.4, after RV 5.45.5 through RV 5.79.1.",
+        "V7 is the shortest verse in the hymn at eight pada units; V6 and V9 run to eight and ten.",
+        "deva recurs at RV 5.81.4, .5, RV 5.82.4 and RV 5.82.5; savituḥ at RV 5.82.1, .2, .6; savitā at RV 5.82.3, .8, .9. Each series is recorded.",
+        "vṛṇīmahe, śreṣṭham, turam, minanti, bhagaḥ, citram, īmahe, prajāvat, sāvīḥ, anāgasaḥ, aditaye, save, vāmāni, savitāram, ahanī, apra-yucchan, su-ādhīḥ (V1-V9) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
