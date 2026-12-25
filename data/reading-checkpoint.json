@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.05.039.01",
+  "next_passage": "rv.05.040.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -3939,7 +3939,12 @@
     "rv.05.038.02",
     "rv.05.038.03",
     "rv.05.038.04",
-    "rv.05.038.05"
+    "rv.05.038.05",
+    "rv.05.039.01",
+    "rv.05.039.02",
+    "rv.05.039.03",
+    "rv.05.039.04",
+    "rv.05.039.05"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -20393,6 +20398,26 @@
     {
       "passage_id": "rv.05.038.05",
       "questions": "The padapāṭha unit śatakrato itiśata-krato recurs for the third time and is retained verbatim. The unit abhiṣṭi-bhiḥ is 'with the aids'. The reading of su-gopāḥ as 'the well-cared-for' is provisional. The verse repeats su-gopāḥ and the repeated form is preserved."
+    },
+    {
+      "passage_id": "rv.05.039.01",
+      "questions": "The padapāṭha unit tvādātam was first split against the source and then corrected: the source holds it as a single unit carrying an internal space. The unit itividat-vaso carries an attached iti gloss run together with a compound hyphen and is retained verbatim. The unit ubhayāhasti is read as 'both are'. The compound vidadvaso recurs in the glossed form at RV 5.39.1 and its sense is not settled."
+    },
+    {
+      "passage_id": "rv.05.039.02",
+      "questions": "The compound dyukṣam is read as 'the heaven-attaining'. The unit akūpārasya is 'the not-shaking'. The reading of dāvane as 'in the giving' is provisional. The verse has ā bhara and vidyāma as its two verbs."
+    },
+    {
+      "passage_id": "rv.05.039.03",
+      "questions": "The compound pra-rādhyam is 'the forward-winnable'. The unit dṛḷhā is read as 'the firm'. The verse has darṣi as its main verb and sātaye as the purpose; the reading of ā vājam as 'forth the vāja' is provisional."
+    },
+    {
+      "passage_id": "rv.05.039.04",
+      "questions": "The unit maṃhiṣṭham is 'the greatest'. The compound pra-śastaye is 'for the praise'. The reading of jujuṣe as 'he has possessed' is provisional. The unit giraḥ is 'the speeches'."
+    },
+    {
+      "passage_id": "rv.05.039.05",
+      "questions": "The padapāṭha unit it is an attached particle retained verbatim. The padapāṭha unit oṃ iti is an attached gloss unit retained verbatim. The name atrayaḥ is a clan name that occurs twice and is preserved twice; the source does not gloss it. The reading of śumbhanti as 'they consolidate' is provisional."
     }
   ],
   "hymn_open_questions": [
@@ -24413,6 +24438,18 @@
         "V5 repeats su-gopāḥ and syāma; the repetitions are preserved as written.",
         "dustaram recurs from RV 5.35.1 and RV 5.35.7; adri-vaḥ from RV 5.35.5 and RV 5.36.3; nṛmṇam from RV 5.33.6; śaviṣṭha from RV 5.35.8.",
         "vi-bhvī, rātiḥ, maṃhaya (V1); iṣam (V2); mehanā, keta-sāpaḥ, gmaḥ, rājathaḥ (V3); dakṣasya, nṛ-manasyase (V4); su-gopāḥ (V5) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.05.039",
+      "questions": [
+        "Four source artifacts are preserved verbatim: the internal-space unit tvādātam (V1), the run-together unit itividat-vaso carrying an attached gloss and a compound hyphen (V1), the bare attached particle it (V5) and the attached gloss unit oṃ iti (V5).",
+        "V1's tvādātam was first split against the source and then corrected; the packet now records it as a single unit. The error was caught by the unit-count check before the packet was written.",
+        "adri-vaḥ occurs for the fifth time in this stretch, at RV 5.39.1 and RV 5.39.3, after RV 5.35.5, RV 5.36.3 and RV 5.38.3. All occurrences are recorded and none merged.",
+        "giraḥ and atrayaḥ each occur twice in V5 and are preserved twice; the source does not gloss atrayaḥ.",
+        "vareṇyam recurs from RV 5.35.3; mehanā from RV 5.38.3.",
+        "ātam's sense, ubhayāhasti (V1); dyukṣam, akūpārasya, dāvane (V2); dṛḷhā, darṣi, sātaye (V3); maṃhiṣṭham, maghonām, rājānam, carṣaṇīnām, pra-śastaye (V4); kāvyam, uktham, śaṃsyam, śumbhanti (V5) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
