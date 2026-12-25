@@ -8,3 +8,8 @@ __pycache__/
 *.sqlite3
 /build/
 /docs/collection.html
+
+# Oversized vendor scan PDFs that exceed the GitHub 100 MB per-file limit.
+# Bytes are preserved locally and their provenance (URL, bytes, sha256) is
+# recorded in data/source-register.json, so they remain re-acquirable.
+corpus/vendor/internet-archive/cWMF_arseya-brahmana-with-vedartha-prakasha-edited-by-rama-chandra-sharma-1967-tirupa/source.pdf

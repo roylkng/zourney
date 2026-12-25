@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-23",
   "scope": "Evidence-based survival distinctions and project coverage gaps for Vedic Saṃhitās, Brāhmaṇas and Āraṇyakas. This is an extensible audit, not a closed historical inventory.",
   "repository_evidence": {
     "git_head_at_audit": "e34a5b22daf057fca02c2178bfca0c33ca8bb800",
@@ -34,8 +34,8 @@
     },
     "project_status_counts": {
       "normalized_selected_witness": 14,
-      "captured_source_views_extent_unverified": 9,
-      "catalogued_no_registered_whole_work_witness": 13,
+      "captured_source_views_extent_unverified": 14,
+      "catalogued_no_registered_whole_work_witness": 8,
       "captured_embedded_hymn_extent_needs_review": 1
     },
     "normalized_vedic_source_records": 51400,
@@ -49,7 +49,7 @@
     "normalized_non_embedded_work_identities": 14,
     "captured_embedded_hymn_identities": 1,
     "counting_note": "Catalogue identities overlap and include embedded hymns. Structured witnesses and chapter-scale views are distinct. A captured witness does not establish critical completeness or recover its entire transmission history.",
-    "captured_source_view_work_identities": 9,
+    "captured_source_view_work_identities": 14,
     "core_samhita_named_targets": 12,
     "core_samhita_source_present": 10
   },
@@ -471,7 +471,7 @@
       "retrieved_overview_evidence_ids": [
         "ignca_brahmanas"
       ],
-      "separate_source_views": 8
+      "separate_source_views": 166
     },
     {
       "work_id": "kausitaki-brahmana",
@@ -611,7 +611,7 @@
       "retrieved_overview_evidence_ids": [
         "ignca_brahmanas"
       ],
-      "separate_source_views": 1
+      "separate_source_views": 331
     },
     {
       "work_id": "tandya-brahmana",
@@ -658,7 +658,7 @@
         "Samaveda"
       ],
       "kind": "brahmana",
-      "project_status": "catalogued_no_registered_whole_work_witness",
+      "project_status": "captured_source_views_extent_unverified",
       "normalized_source_records": 0,
       "normalized_paths": [],
       "registered_source_ids": [],
@@ -676,7 +676,7 @@
       "retrieved_overview_evidence_ids": [
         "ignca_brahmanas"
       ],
-      "separate_source_views": 0
+      "separate_source_views": 38
     },
     {
       "work_id": "jaiminiya-brahmana",
@@ -929,7 +929,7 @@
         "Samaveda"
       ],
       "kind": "brahmana",
-      "project_status": "catalogued_no_registered_whole_work_witness",
+      "project_status": "captured_source_views_extent_unverified",
       "normalized_source_records": 0,
       "normalized_paths": [],
       "registered_source_ids": [],
@@ -944,7 +944,7 @@
       "retrieved_overview_evidence_ids": [
         "ignca_brahmanas"
       ],
-      "separate_source_views": 0
+      "separate_source_views": 225
     },
     {
       "work_id": "samavidhana-brahmana",
@@ -979,7 +979,7 @@
         "Samaveda"
       ],
       "kind": "brahmana",
-      "project_status": "catalogued_no_registered_whole_work_witness",
+      "project_status": "captured_source_views_extent_unverified",
       "normalized_source_records": 0,
       "normalized_paths": [],
       "registered_source_ids": [],
@@ -994,7 +994,7 @@
       "retrieved_overview_evidence_ids": [
         "ignca_brahmanas"
       ],
-      "separate_source_views": 0
+      "separate_source_views": 268
     },
     {
       "work_id": "devatadhyaya-brahmana",
@@ -1054,7 +1054,7 @@
         "Samaveda"
       ],
       "kind": "brahmana",
-      "project_status": "catalogued_no_registered_whole_work_witness",
+      "project_status": "captured_source_views_extent_unverified",
       "normalized_source_records": 0,
       "normalized_paths": [],
       "registered_source_ids": [],
@@ -1069,7 +1069,7 @@
       "retrieved_overview_evidence_ids": [
         "ignca_brahmanas"
       ],
-      "separate_source_views": 0
+      "separate_source_views": 2
     },
     {
       "work_id": "jaiminiya-arseya-brahmana",
@@ -1104,7 +1104,7 @@
         "Yajurveda"
       ],
       "kind": "fragmentary_brahmana",
-      "project_status": "catalogued_no_registered_whole_work_witness",
+      "project_status": "captured_source_views_extent_unverified",
       "normalized_source_records": 0,
       "normalized_paths": [],
       "registered_source_ids": [],
@@ -1121,7 +1121,7 @@
         "ignca_brahmanas",
         "jamison_witzel"
       ],
-      "separate_source_views": 0
+      "separate_source_views": 10
     },
     {
       "work_id": "kathaka-aranyaka",
@@ -1481,7 +1481,7 @@
     },
     {
       "path": "data/source-register.json",
-      "sha256": "1044578a78d9530a22efae7ba7e7bc80a428339a922fd4c290b0c415494df307"
+      "sha256": "29ab0b44a840a099e1e5f316adeb6ee9d650cd170a909cc29525df2ac97397da"
     },
     {
       "path": "data/study-scope.json",
@@ -1489,7 +1489,7 @@
     },
     {
       "path": "data/reading-checkpoint.json",
-      "sha256": "3ff910e840af46171916861b8624a3498f83b86c93b20d2e30ca11a7324cb3b7"
+      "sha256": "f7772ed23bac6885e9d60b1c13e915f1bdfff2eaf3e1fa8e9d7e723959685f92"
     }
   ]
 }

@@ -444,6 +444,907 @@
       "retrieved_at": "2026-12-14",
       "archive_url": "https://archive.org/details/diejaiminyasahit00calauoft",
       "revision_policy": "Internet Archive supplies no immutable revision ID for this item. SHA-256 pins each exact acquired file and the metadata response."
+    },
+    {
+      "source_id": "ia-arseya-brahmana-tirupati-1967",
+      "work_id": "arseya-brahmana-kauthuma",
+      "archive_identifier": "cWMF_arseya-brahmana-with-vedartha-prakasha-edited-by-rama-chandra-sharma-1967-tirupa",
+      "view_id_stem": "arseya-tirupati-1967",
+      "short_title": "Ārṣeya Brāhmaṇa, Tirupati 1967",
+      "label": "Ārṣeya Brāhmaṇa with Śāyaṇa's Vedārthaprakāśa, ed. Bellikoth Ramachandra Sharma, Tirupati 1967, scan and uncorrected OCR",
+      "publication_year": 1967,
+      "reader_enabled": true,
+      "counts_as_acquired_primary": true,
+      "expected_ocr_objects": 380,
+      "expected_pdf_pages": 380,
+      "body_object_ranges_inclusive": [
+        [
+          24,
+          291
+        ]
+      ],
+      "identity_status": "printed_arseya_title_and_terminal_colophon_inspected",
+      "edition_status": "historical_sanskrit_edition_scan_ocr_unverified",
+      "license": "CC0 1.0 (archive uploader dedication). The Ārṣeya Brāhmaṇa is an ancient composition; the 1967 critical edition's editorial apparatus is retained as scanned and is not asserted as project-owned.",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Ārṣeya Brāhmaṇa with the Vedārthaprakāśa commentary of Śāyaṇa (Mādhavīya), critically edited by Bellikoth Ramachandra Sharma. Kendriya Sanskrit Vidyapeetha Series No. 8, Tirupati: Kendriya Sanskrit Vidyapeetha, 1967. Scan digitized by Arya Samaj Foundation Chennai and eGangotri, hosted by Internet Archive. Editorial and publisher attribution is retained from the scanned title page and colophon.",
+      "completeness": "scan_extent_unverified_against_printed_edition",
+      "known_anomalies": [],
+      "inspected_pages": [
+        {
+          "object_index": 24,
+          "evidence": "Body opening: Ārṣeya Brāhmaṇa title with Vedārthaprakāśa and invocation verses."
+        },
+        {
+          "object_index": 291,
+          "evidence": "Chapter-six colophon and terminal colophon verse."
+        },
+        {
+          "object_index": 292,
+          "evidence": "Critical Notes section begins (English editorial apparatus), outside the selected body."
+        },
+        {
+          "object_index": 376,
+          "evidence": "Blank object in back matter; no OCR WORDs."
+        }
+      ],
+      "reader_warnings": [
+        "Uncorrected machine OCR is unreliable for Sanskrit spelling, accents, numerals, line order and marginal notes. Use the preserved scan images as the authority.",
+        "This is one scanned page, not one mantra or a normalized Sanskrit passage. Headers, colophons, critical apparatus and recognition errors remain visible.",
+        "Source capture does not establish completed reading, independent review or verse-level completeness. No Sanskrit characters have been corrected or normalized.",
+        "The printed edition carries Śāyaṇa's Vedārthaprakāśa commentary intermixed with the Brāhmaṇa wording. Commentary is not separated into primary passages in this source view."
+      ],
+      "reader_notes": [
+        "Selected Sanskrit body: OBJECTs 24–291 inclusive, 268 scan objects. Exact original OCR and PDF are preserved.",
+        "Front matter (OBJECTs 0–23: title, preface, manuscript list, errata) and back matter (OBJECTs 292–379: critical notes, appendix, index) are retained in the audit but outside the selected body.",
+        "The body opening (OBJECT 24) carries the Ārṣeya Brāhmaṇa title and invocation; OBJECT 291 carries the chapter-six colophon and terminal colophon verse.",
+        "The uploader's CC0 marker is recorded. It is not used to claim ownership of the ancient text or global clearance of unrelated modern editions."
+      ],
+      "bibliographic_evidence": [
+        {
+          "url": "https://archive.org/details/cWMF_arseya-brahmana-with-vedartha-prakasha-edited-by-rama-chandra-sharma-1967-tirupa/page/n24/mode/1up",
+          "selector": "PDF page index 24",
+          "statement": "Body opening identifies आर्षेयब्राह्मणम् समन्वितम् सायणाचार्यवेदार्थप्रकाशेन with its invocation verses."
+        },
+        {
+          "url": "https://archive.org/details/cWMF_arseya-brahmana-with-vedartha-prakasha-edited-by-rama-chandra-sharma-1967-tirupa/page/n291/mode/1up",
+          "selector": "PDF page index 291",
+          "statement": "Chapter-six colophon and terminal colophon verse identify the work and its completion."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/cWMF_arseya-brahmana-with-vedartha-prakasha-edited-by-rama-chandra-sharma-1967-tirupa/metadata.json",
+          "role": "exact_archive_metadata",
+          "bytes": 9629,
+          "sha256": "15590c9153439b860fcd0641230f5d5ccbb025b386a11de87c164a9f10cc5810",
+          "url": "https://archive.org/metadata/cWMF_arseya-brahmana-with-vedartha-prakasha-edited-by-rama-chandra-sharma-1967-tirupa"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/cWMF_arseya-brahmana-with-vedartha-prakasha-edited-by-rama-chandra-sharma-1967-tirupa/source_djvu.xml",
+          "role": "exact_djvu_ocr_xml",
+          "bytes": 7866281,
+          "sha256": "fd1159f450175bd4e6e8bd51d349fb8e659c95c307e6fe60a58ffed8b44e1192",
+          "url": "https://archive.org/download/cWMF_arseya-brahmana-with-vedartha-prakasha-edited-by-rama-chandra-sharma-1967-tirupa/Arseya%20Brahmana%20With%20Vedartha%20Prakasha%20Edited%20By%20Rama%20Chandra%20Sharma%201967%20Tirupati%20-%20Kendriya%20Snskrit%20Vidyapeetha_djvu.xml",
+          "upstream_filename": "Arseya Brahmana With Vedartha Prakasha Edited By Rama Chandra Sharma 1967 Tirupati - Kendriya Snskrit Vidyapeetha_djvu.xml",
+          "upstream_md5": "78775a613690838e918c800adfcb3343",
+          "upstream_sha1": "3e9bd8c0b38ae415b3a6a0e228477d9519f7de4b"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/cWMF_arseya-brahmana-with-vedartha-prakasha-edited-by-rama-chandra-sharma-1967-tirupa/source_page_numbers.json",
+          "role": "exact_archive_page_number_predictions",
+          "bytes": 67145,
+          "sha256": "52921b1f16b47b83f402d9230803e9ab067b491432fdcbc36bb6682c7199528c",
+          "url": "https://archive.org/download/cWMF_arseya-brahmana-with-vedartha-prakasha-edited-by-rama-chandra-sharma-1967-tirupa/Arseya%20Brahmana%20With%20Vedartha%20Prakasha%20Edited%20By%20Rama%20Chandra%20Sharma%201967%20Tirupati%20-%20Kendriya%20Snskrit%20Vidyapeetha_page_numbers.json",
+          "upstream_filename": "Arseya Brahmana With Vedartha Prakasha Edited By Rama Chandra Sharma 1967 Tirupati - Kendriya Snskrit Vidyapeetha_page_numbers.json",
+          "upstream_md5": "e3cd62881543477bcae0a830e240b931",
+          "upstream_sha1": "351cdb1c7c99fea564fd44672b78905e87b5e9d4"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/cWMF_arseya-brahmana-with-vedartha-prakasha-edited-by-rama-chandra-sharma-1967-tirupa/source_scandata.xml",
+          "role": "exact_scan_layout_metadata",
+          "bytes": 135135,
+          "sha256": "57d94bb1e2bdd4ff357bdf30bcde0be351662560ca556f46d44f63013436a4db",
+          "url": "https://archive.org/download/cWMF_arseya-brahmana-with-vedartha-prakasha-edited-by-rama-chandra-sharma-1967-tirupa/Arseya%20Brahmana%20With%20Vedartha%20Prakasha%20Edited%20By%20Rama%20Chandra%20Sharma%201967%20Tirupati%20-%20Kendriya%20Snskrit%20Vidyapeetha_scandata.xml",
+          "upstream_filename": "Arseya Brahmana With Vedartha Prakasha Edited By Rama Chandra Sharma 1967 Tirupati - Kendriya Snskrit Vidyapeetha_scandata.xml",
+          "upstream_md5": "ccfd7e374f7364f1acb1e20d38677f3e",
+          "upstream_sha1": "860c21c717da875b1070a4e677c1f7c865d34d22"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/cWMF_arseya-brahmana-with-vedartha-prakasha-edited-by-rama-chandra-sharma-1967-tirupa/source.pdf",
+          "role": "exact_scan_pdf",
+          "bytes": 246697263,
+          "sha256": "d78a49694275307c3399635517550bbf7377437142aedf1b692b6117dc52be90",
+          "url": "https://archive.org/download/cWMF_arseya-brahmana-with-vedartha-prakasha-edited-by-rama-chandra-sharma-1967-tirupa/Arseya%20Brahmana%20With%20Vedartha%20Prakasha%20Edited%20By%20Rama%20Chandra%20Sharma%201967%20Tirupati%20-%20Kendriya%20Snskrit%20Vidyapeetha.pdf",
+          "upstream_filename": "Arseya Brahmana With Vedartha Prakasha Edited By Rama Chandra Sharma 1967 Tirupati - Kendriya Snskrit Vidyapeetha.pdf",
+          "upstream_md5": "eeefb075894f58fd920adf37d6dd12ac",
+          "upstream_sha1": "cec82520d11a03dfa0e76a71b0b53e4183470b2b"
+        }
+      ],
+      "retrieved_at": "2026-12-22",
+      "archive_url": "https://archive.org/details/cWMF_arseya-brahmana-with-vedartha-prakasha-edited-by-rama-chandra-sharma-1967-tirupa",
+      "revision_policy": "Internet Archive supplies no immutable revision ID for this item. SHA-256 pins each exact acquired file and the metadata response.",
+      "inspected_blank_body_objects": []
+    },
+    {
+      "source_id": "ia-sadvimsa-brahmana-shulba-2014",
+      "work_id": "sadvimsa-brahmana",
+      "archive_identifier": "shadvimsha_brahmana",
+      "view_id_stem": "sadvimsa-2014",
+      "short_title": "Ṣaḍviṃśa Brāhmaṇa, undated print",
+      "label": "Ṣaḍviṃśa Brāhmaṇa (Samaveda) with Śāyaṇa's Vedaprakāśa, historical print edition, scan and uncorrected OCR",
+      "publication_year": 2014,
+      "reader_enabled": true,
+      "counts_as_acquired_primary": true,
+      "expected_ocr_objects": 226,
+      "expected_pdf_pages": 226,
+      "body_object_ranges_inclusive": [
+        [
+          0,
+          224
+        ]
+      ],
+      "identity_status": "printed_sadvimsa_title_and_terminal_completion_marker_inspected",
+      "edition_status": "historical_sanskrit_edition_scan_ocr_unverified",
+      "license": "Public Domain Mark 1.0 (archive uploader dedication). The Ṣaḍviṃśa Brāhmaṇa is an ancient composition; no exclusive rights over the ancient text are asserted, and no global clearance of unrelated modern editions is claimed.",
+      "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "attribution": "Ṣaḍviṃśa Brāhmaṇa (Samaveda) with the Vedaprakāśa commentary of Śāyaṇa (Mādhavīya). Historical print edition, editor and date not stated on the scanned leaves; scan uploaded to Internet Archive by shashank shekhar shulba, 2014. Attribution retained from the uploader record; the ancient text is not project-owned.",
+      "completeness": "scan_extent_unverified_against_printed_edition",
+      "known_anomalies": [
+        {
+          "objects": [
+            225
+          ],
+          "description": "OBJECT 225 is a degraded OCR tail with no readable Sanskrit; retained in the audit but outside the selected body."
+        },
+        {
+          "objects": [],
+          "description": "The printed edition is undated and its editor is not stated on the scanned leaves; bibliographic identification rests on the internal title and completion-marker wording."
+        }
+      ],
+      "inspected_pages": [
+        {
+          "object_index": 0,
+          "evidence": "Body opening: Ṣaḍviṃśa Brāhmaṇa title with Śāyaṇa's Vedaprakāśa, invocation and प्रथमोऽध्यायः."
+        },
+        {
+          "object_index": 224,
+          "evidence": "Terminal completion marker (समाप्तः) at the end of the seventh chapter."
+        },
+        {
+          "object_index": 225,
+          "evidence": "Degraded OCR tail; no readable Sanskrit WORDs; retained in audit but outside the selected body."
+        }
+      ],
+      "reader_warnings": [
+        "Uncorrected machine OCR is unreliable for Sanskrit spelling, accents, numerals, line order and marginal notes. Use the preserved scan images as the authority.",
+        "This is one scanned page, not one mantra or a normalized Sanskrit passage. Headers, colophons and recognition errors remain visible.",
+        "Source capture does not establish completed reading, independent review or verse-level completeness. No Sanskrit characters have been corrected or normalized.",
+        "The printed edition carries Śāyaṇa's Vedaprakāśa commentary intermixed with the Brāhmaṇa wording. Commentary is not separated into primary passages in this source view.",
+        "The edition is undated and its editor is not stated on the scanned leaves; bibliographic identification rests on the internal title and colophon wording."
+      ],
+      "reader_notes": [
+        "Selected Sanskrit body: OBJECTs 0–224 inclusive, 225 scan objects. Exact original OCR and PDF are preserved.",
+        "The text opens directly at OBJECT 0 with the Ṣaḍviṃśa Brāhmaṇa title, Śāyaṇa's Vedaprakāśa reference, invocation and first chapter; there is no separate front matter.",
+        "OBJECT 224 carries the terminal completion marker (समाप्तः) at the end of the seventh chapter; OBJECT 225 is a degraded OCR tail with no readable Sanskrit and is retained in the audit but outside the selected body.",
+        "The printed edition's editor, publisher and date are not stated on the scanned leaves; the edition is undated. The scan was uploaded in 2014.",
+        "The uploader's Public Domain Mark is recorded. It is not used to claim ownership of the ancient text or global clearance of unrelated modern editions.",
+        "Śāyaṇa's Vedaprakāśa commentary is intermixed with the Brāhmaṇa wording in the scan and is not separated into primary passages in this source view."
+      ],
+      "bibliographic_evidence": [
+        {
+          "url": "https://archive.org/details/shadvimsha_brahmana/page/n0/mode/1up",
+          "selector": "PDF page index 0",
+          "statement": "Body opening identifies षटविंशब्राह्मणम् with Śāyaṇa's Vedaprakāśa, invocation and प्रथमोऽध्यायः."
+        },
+        {
+          "url": "https://archive.org/details/shadvimsha_brahmana/page/n224/mode/1up",
+          "selector": "PDF page index 224",
+          "statement": "Terminal completion marker (समाप्तः) at the end of the seventh chapter."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/metadata.json",
+          "role": "exact_archive_metadata",
+          "bytes": 70721,
+          "sha256": "9b2af5d926feaa9604d218dc887f8bb0c68dd9e5f5fc70ccd7a8c79856c3b122",
+          "url": "https://archive.org/metadata/shadvimsha_brahmana"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/source_djvu.xml",
+          "role": "exact_djvu_ocr_xml",
+          "bytes": 4177667,
+          "sha256": "1e236e7e27acc042dd08d7d05cea8fd96d2c39259e81f2286e4928dec4be4bb7",
+          "url": "https://archive.org/download/shadvimsha_brahmana/shadvimsha_brahmana_djvu.xml",
+          "upstream_filename": "shadvimsha_brahmana_djvu.xml",
+          "upstream_md5": "0a9172e563a3797c8b75856fa8fcad2b",
+          "upstream_sha1": "e37ca236de7dc0e0f3233aa685998cbbf8a05354"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/source_page_numbers.json",
+          "role": "exact_archive_page_number_predictions",
+          "bytes": 39849,
+          "sha256": "82bcedd0a1764bf66b0348f024ab57c7862450ca3977d1d3c36d60a856f10c91",
+          "url": "https://archive.org/download/shadvimsha_brahmana/shadvimsha_brahmana_page_numbers.json",
+          "upstream_filename": "shadvimsha_brahmana_page_numbers.json",
+          "upstream_md5": "8ee27302908f4a2dced040d7e4777e72",
+          "upstream_sha1": "59f9335df56657ec8eb49a9a98bb10a1bd8538bd"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/source_scandata.xml",
+          "role": "exact_scan_layout_metadata",
+          "bytes": 76341,
+          "sha256": "c1b5410579508b3264a24100f94c9a38f6a7dd9c55a7eaa77a6428b8635c31ff",
+          "url": "https://archive.org/download/shadvimsha_brahmana/shadvimsha_brahmana_scandata.xml",
+          "upstream_filename": "shadvimsha_brahmana_scandata.xml",
+          "upstream_md5": "1acfa865095d0d0941cf54e47b703157",
+          "upstream_sha1": "f6b27597a8a1fd7d98e7fbf3c64fa3bdebef0edd"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/source.pdf",
+          "role": "exact_scan_pdf",
+          "bytes": 8045391,
+          "sha256": "9e57c0ca4620858aa77778382190dc9a4491266d242ae5117d744b7b3519145e",
+          "url": "https://archive.org/download/shadvimsha_brahmana/shadvimsha_brahmana.pdf",
+          "upstream_filename": "shadvimsha_brahmana.pdf",
+          "upstream_md5": "3dddcf1035c91588a0aebfc8c0f3fc2b",
+          "upstream_sha1": "65db14901bf079d9325019934a7fe860a8b3b9f7"
+        }
+      ],
+      "retrieved_at": "2026-12-22",
+      "archive_url": "https://archive.org/details/shadvimsha_brahmana",
+      "revision_policy": "Internet Archive supplies no immutable revision ID for this item. SHA-256 pins each exact acquired file and the metadata response.",
+      "inspected_blank_body_objects": []
+    },
+    {
+      "source_id": "ia-chandogya-brahmana-shadvimsha-2014",
+      "work_id": "chandogya-brahmana",
+      "archive_identifier": "shadvimsha_brahmana",
+      "view_id_stem": "chandogya-2014",
+      "short_title": "Chāndogya Brāhmaṇa, undated print (partial)",
+      "label": "Chāndogya Brāhmaṇa (Samaveda), historical print edition, scan and uncorrected OCR (partial extent)",
+      "publication_year": 2014,
+      "reader_enabled": true,
+      "counts_as_acquired_primary": true,
+      "expected_ocr_objects": 39,
+      "expected_pdf_pages": 39,
+      "body_object_ranges_inclusive": [
+        [
+          0,
+          37
+        ]
+      ],
+      "identity_status": "printed_chandogya_title_inspected_no_terminal_colophon",
+      "edition_status": "historical_sanskrit_edition_scan_ocr_unverified",
+      "license": "Public Domain Mark 1.0 (archive uploader dedication). The Chāndogya Brāhmaṇa is an ancient composition; no exclusive rights over the ancient text are asserted, and no global clearance of unrelated modern editions is claimed.",
+      "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "attribution": "Chāndogya Brāhmaṇa (Samaveda). Historical print edition, editor and date not stated on the scanned leaves; scan uploaded to Internet Archive by shashank shekhar shulba, 2014. Attribution retained from the uploader record; the ancient text is not project-owned.",
+      "completeness": "partial_extent_uncertain_no_terminal_colophon",
+      "known_anomalies": [
+        {
+          "objects": [
+            38
+          ],
+          "description": "OBJECT 38 is a degraded OCR tail with no readable Sanskrit; retained in the audit but outside the selected body."
+        },
+        {
+          "objects": [],
+          "description": "No terminal colophon is legible; the work's completion is not confirmed. The scan is far shorter than the catalog's ten-chapter description, so it is a partial/uncertain-extent witness."
+        },
+        {
+          "objects": [],
+          "description": "The printed edition is undated and its editor is not stated on the scanned leaves."
+        }
+      ],
+      "inspected_pages": [
+        {
+          "object_index": 0,
+          "evidence": "Body opening: Chāndogya Brāhmaṇa title (छान्दोग्य-ब्राह्मणम्) with invocation."
+        },
+        {
+          "object_index": 38,
+          "evidence": "Degraded OCR tail; no readable Sanskrit WORDs; retained in audit but outside the selected body."
+        }
+      ],
+      "reader_warnings": [
+        "Uncorrected machine OCR is unreliable for Sanskrit spelling, accents, numerals, line order and marginal notes. Use the preserved scan images as the authority.",
+        "This is one scanned page, not one mantra or a normalized Sanskrit passage. Headers, colophons and recognition errors remain visible.",
+        "Source capture does not establish completed reading, independent review or verse-level completeness. No Sanskrit characters have been corrected or normalized.",
+        "Identity rests only on the internal title on OBJECT 0; no terminal colophon is legible. The witness may be partial.",
+        "The edition is undated and its editor is not stated on the scanned leaves; bibliographic identification rests on the internal title wording."
+      ],
+      "reader_notes": [
+        "Selected Sanskrit body: OBJECTs 0–37 inclusive, 38 scan objects. Exact original OCR and PDF are preserved.",
+        "The text opens directly at OBJECT 0 with the Chāndogya Brāhmaṇa title (छान्दोग्य-ब्राह्मणम्) and an invocation; there is no separate front matter.",
+        "OBJECT 38 is a degraded OCR tail with no readable Sanskrit and is retained in the audit but outside the selected body. No blank body objects.",
+        "No terminal colophon is legible in this scan; the work's completion is not confirmed from the leaves.",
+        "The catalog describes the Chāndogya Brāhmaṇa as a ten-chapter work whose chapters 3–10 form the Chāndogya Upaniṣad. This 38-object scan is far shorter than a complete ten-chapter work, so it is recorded as a partial/uncertain-extent witness, not a complete text.",
+        "The printed edition's editor, publisher and date are not stated on the scanned leaves; the edition is undated.",
+        "The uploader's Public Domain Mark is recorded. It is not used to claim ownership of the ancient text or global clearance of unrelated modern editions."
+      ],
+      "bibliographic_evidence": [
+        {
+          "url": "https://archive.org/details/shadvimsha_brahmana/page/n0/mode/1up",
+          "selector": "PDF page index 0",
+          "statement": "Body opening identifies छान्दोग्य-ब्राह्मणम् with an invocation."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/metadata.json",
+          "role": "exact_archive_metadata",
+          "bytes": 70721,
+          "sha256": "9b2af5d926feaa9604d218dc887f8bb0c68dd9e5f5fc70ccd7a8c79856c3b122",
+          "url": "https://archive.org/metadata/shadvimsha_brahmana"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/chandogya_djvu.xml",
+          "role": "exact_djvu_ocr_xml",
+          "bytes": 399825,
+          "sha256": "22da08d85e8f9400f5745407571b267bf7ea758acfb47f814f0fd79d904d8ab0",
+          "url": "https://archive.org/download/shadvimsha_brahmana/chandogya_brahmana_djvu.xml",
+          "upstream_filename": "chandogya_brahmana_djvu.xml",
+          "upstream_md5": "0a92a7526b93ee05d038cf44cf4d04e7",
+          "upstream_sha1": "9b0b5e0f84f2d86c4f201d24dd42f4937ba9a28d"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/chandogya_page_numbers.json",
+          "role": "exact_archive_page_number_predictions",
+          "bytes": 6601,
+          "sha256": "3be7480e6e8207008b84ba4aeefcc28610ec487177025f3992c0e9a7c6a938ad",
+          "url": "https://archive.org/download/shadvimsha_brahmana/chandogya_brahmana_page_numbers.json",
+          "upstream_filename": "chandogya_brahmana_page_numbers.json",
+          "upstream_md5": "cfa0f841504177589405d1728ca35dc4",
+          "upstream_sha1": "663f8a34fc3169bbcdea3d64af10f29dad5a2112"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/chandogya_scandata.xml",
+          "role": "exact_scan_layout_metadata",
+          "bytes": 13244,
+          "sha256": "83e3691157d01e6af5d947ea62962e71c3616d3f4cd6406092967e3c8cd0abd0",
+          "url": "https://archive.org/download/shadvimsha_brahmana/chandogya_brahmana_scandata.xml",
+          "upstream_filename": "chandogya_brahmana_scandata.xml",
+          "upstream_md5": "790fe968c753ef7755e9a7bf80dede77",
+          "upstream_sha1": "9bd21a21f62def88639fb1d5b83d0db9541547ba"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/chandogya.pdf",
+          "role": "exact_scan_pdf",
+          "bytes": 126161,
+          "sha256": "ebf478fe02e0a7e41e6a435cb5d4ca9f583cd4433db43de2e312d245bdc9450a",
+          "url": "https://archive.org/download/shadvimsha_brahmana/chandogya_brahmana.pdf",
+          "upstream_filename": "chandogya_brahmana.pdf",
+          "upstream_md5": "0831db3ad16c3c8b5f9258ddbfcdcf06",
+          "upstream_sha1": "2c7e2dc1960b3413bdbde281a860bdce3d9c77c3"
+        }
+      ],
+      "retrieved_at": "2026-12-23",
+      "archive_url": "https://archive.org/details/shadvimsha_brahmana",
+      "revision_policy": "Internet Archive supplies no immutable revision ID for this item. SHA-256 pins each exact acquired file and the metadata response.",
+      "inspected_blank_body_objects": []
+    },
+    {
+      "source_id": "ia-kathaka-brahmana-remnants-shadvimsha-2014",
+      "work_id": "kathaka-brahmana-remnants",
+      "archive_identifier": "shadvimsha_brahmana",
+      "view_id_stem": "kathaka-2014",
+      "short_title": "Kāṭhaka Brāhmaṇa remnants, undated print",
+      "label": "Kāṭhaka Brāhmaṇa remnants (Black Yajurveda), historical print edition, scan and uncorrected OCR (fragmentary)",
+      "publication_year": 2014,
+      "reader_enabled": true,
+      "counts_as_acquired_primary": true,
+      "expected_ocr_objects": 10,
+      "expected_pdf_pages": 10,
+      "body_object_ranges_inclusive": [
+        [
+          0,
+          9
+        ]
+      ],
+      "identity_status": "printed_title_inspected_noisy_ocr_no_terminal_colophon",
+      "edition_status": "historical_sanskrit_edition_scan_ocr_unverified",
+      "license": "Public Domain Mark 1.0 (archive uploader dedication). The text is an ancient composition; no exclusive rights over the ancient text are asserted, and no global clearance of unrelated modern editions is claimed.",
+      "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "attribution": "Kāṭhaka Brāhmaṇa remnants (Black Yajurveda / Kāṭhaka school). Historical print edition, editor and date not stated on the scanned leaves; scan uploaded to Internet Archive by shashank shekhar shulba, 2014. Attribution retained from the uploader record; the ancient text is not project-owned.",
+      "completeness": "partial_extent_uncertain_no_terminal_colophon",
+      "known_anomalies": [
+        {
+          "objects": [
+            9
+          ],
+          "description": "OBJECT 9 carries the shared item-level garbled OCR footer at its end but retains readable Sanskrit above it; retained in the body."
+        },
+        {
+          "objects": [
+            0
+          ],
+          "description": "A second title (स्रग्रयाधेयब्राह्यणम्) on OBJECT 0 is uninterpretable from the noisy OCR; it may be a related text or a recognition error."
+        },
+        {
+          "objects": [],
+          "description": "No terminal colophon is legible; the work's completion is not confirmed. The catalog records the Kāṭhaka Brāhmaṇa as remnants with no complete surviving witness inferred."
+        },
+        {
+          "objects": [],
+          "description": "The printed edition is undated and its editor is not stated on the scanned leaves."
+        }
+      ],
+      "inspected_pages": [
+        {
+          "object_index": 0,
+          "evidence": "Body opening: Kāṭhaka-titled Brāhmaṇa (कटठकनब्राह्यणम्) with ब्रह्मवादिनो वदन्ति पुरा invocation and a second uninterpretable title."
+        },
+        {
+          "object_index": 9,
+          "evidence": "Shared item-level garbled OCR footer at end; readable Sanskrit above it retained."
+        }
+      ],
+      "reader_warnings": [
+        "Uncorrected machine OCR is unreliable for Sanskrit spelling, accents, numerals, line order and marginal notes. Use the preserved scan images as the authority.",
+        "This is one scanned page, not one mantra or a normalized Sanskrit passage. Headers, colophons and recognition errors remain visible.",
+        "Source capture does not establish completed reading, independent review or verse-level completeness. No Sanskrit characters have been corrected or normalized."
+      ],
+      "reader_notes": [
+        "Selected Sanskrit body: OBJECTs 0–9 inclusive, 10 scan objects. Exact original OCR and PDF are preserved.",
+        "The text opens directly at OBJECT 0 with the work's title and invocation; there is no separate front matter.",
+        "The final body object carries the shared item-level garbled OCR footer at its end but retains readable Sanskrit above it; retained in the audit and body.",
+        "No terminal colophon is legible in this scan; the work's completion is not confirmed from the leaves.",
+        "The printed edition's editor, publisher and date are not stated on the scanned leaves; the edition is undated.",
+        "The uploader's Public Domain Mark is recorded. It is not used to claim ownership of the ancient text or global clearance of unrelated modern editions."
+      ],
+      "bibliographic_evidence": [
+        {
+          "url": "https://archive.org/details/shadvimsha_brahmana/page/n0/mode/1up",
+          "selector": "PDF page index 0",
+          "statement": "Body opening (OBJECT 0) identifies a Kāṭhaka-titled Brāhmaṇa (कटठकनब्राह्यणम्, noisy OCR) with the ब्रह्मवादिनो वदन्ति पुरा invocation and a second uninterpretable title (स्रग्रयाधेयब्राह्यणम्)."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/metadata.json",
+          "role": "exact_archive_metadata",
+          "bytes": 70721,
+          "sha256": "9b2af5d926feaa9604d218dc887f8bb0c68dd9e5f5fc70ccd7a8c79856c3b122",
+          "url": "https://archive.org/metadata/shadvimsha_brahmana"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/kathaka_djvu.xml",
+          "role": "exact_djvu_ocr_xml",
+          "bytes": 202302,
+          "sha256": "4f0d295f76bebb2f0b0a6b4802271fee1c3634d615f4197bf7528d67455afba3",
+          "url": "https://archive.org/download/shadvimsha_brahmana/kathaka_brahmana_djvu.xml",
+          "upstream_filename": "kathaka_brahmana_djvu.xml",
+          "upstream_md5": "995064850903be2e716f8f88934001a1",
+          "upstream_sha1": "e8c47c6ffc35e778c6b0e174d71170e1d70f7948"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/kathaka_page_numbers.json",
+          "role": "exact_archive_page_number_predictions",
+          "bytes": 1794,
+          "sha256": "0e7f69303a69cd4eded3873faf775e3f97104dda76f21430d4707a961bfa99af",
+          "url": "https://archive.org/download/shadvimsha_brahmana/kathaka_brahmana_page_numbers.json",
+          "upstream_filename": "kathaka_brahmana_page_numbers.json",
+          "upstream_md5": "67cef0e87fef902e77555f652950ff6d",
+          "upstream_sha1": "54e08bf9a03f295b32df155d81d859c29cba920a"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/kathaka_scandata.xml",
+          "role": "exact_scan_layout_metadata",
+          "bytes": 3583,
+          "sha256": "5e7905c201755313e696c7979913fe60d576fb7b9ffa1802e9dfa0bdc6e482e0",
+          "url": "https://archive.org/download/shadvimsha_brahmana/kathaka_brahmana_scandata.xml",
+          "upstream_filename": "kathaka_brahmana_scandata.xml",
+          "upstream_md5": "b5bd3236714fccffb113f768c77b6f8c",
+          "upstream_sha1": "6702dc23c217d79eb2155f982df5be5ba5bd9459"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/kathaka.pdf",
+          "role": "exact_scan_pdf",
+          "bytes": 86268,
+          "sha256": "c9acdcd8fdbcec7f6351fd82401bbab5dc5ba51618a07fe8e99ca28a52b1a0fc",
+          "url": "https://archive.org/download/shadvimsha_brahmana/kathaka_brahmana.pdf",
+          "upstream_filename": "kathaka_brahmana.pdf",
+          "upstream_md5": "5849ddaaf03a8fedd089821538632894",
+          "upstream_sha1": "903037d257ab3ae1fe5001d589474964c0ecaabe"
+        }
+      ],
+      "retrieved_at": "2026-12-23",
+      "archive_url": "https://archive.org/details/shadvimsha_brahmana",
+      "revision_policy": "Internet Archive supplies no immutable revision ID for this item. SHA-256 pins each exact acquired file and the metadata response.",
+      "inspected_blank_body_objects": []
+    },
+    {
+      "source_id": "ia-vamsa-brahmana-shadvimsha-2014",
+      "work_id": "vamsa-brahmana",
+      "archive_identifier": "shadvimsha_brahmana",
+      "view_id_stem": "vamsha-2014",
+      "short_title": "Vaṃśa Brāhmaṇa, undated print (fragment)",
+      "label": "Vaṃśa Brāhmaṇa (Kauthuma Samaveda), historical print edition, scan and uncorrected OCR (fragment)",
+      "publication_year": 2014,
+      "reader_enabled": true,
+      "counts_as_acquired_primary": true,
+      "expected_ocr_objects": 2,
+      "expected_pdf_pages": 2,
+      "body_object_ranges_inclusive": [
+        [
+          0,
+          1
+        ]
+      ],
+      "identity_status": "printed_title_inspected_noisy_ocr_no_terminal_colophon",
+      "edition_status": "historical_sanskrit_edition_scan_ocr_unverified",
+      "license": "Public Domain Mark 1.0 (archive uploader dedication). The text is an ancient composition; no exclusive rights over the ancient text are asserted, and no global clearance of unrelated modern editions is claimed.",
+      "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "attribution": "Vaṃśa Brāhmaṇa (Kauthuma Samaveda). Historical print edition, editor and date not stated on the scanned leaves; scan uploaded to Internet Archive by shashank shekhar shulba, 2014. Attribution retained from the uploader record; the ancient text is not project-owned.",
+      "completeness": "partial_extent_uncertain_no_terminal_colophon",
+      "known_anomalies": [
+        {
+          "objects": [
+            1
+          ],
+          "description": "OBJECT 1 carries the shared item-level garbled OCR footer at its end but retains readable Sanskrit above it; retained in the body."
+        },
+        {
+          "objects": [],
+          "description": "No terminal colophon is legible; the work's completion is not confirmed. This is a very short fragment (2 scan objects)."
+        },
+        {
+          "objects": [],
+          "description": "The printed edition is undated and its editor is not stated on the scanned leaves."
+        }
+      ],
+      "inspected_pages": [
+        {
+          "object_index": 0,
+          "evidence": "Body opening: Vaṃśa Brāhmaṇa title (वजब्राह्यण) with invocation and lineage material."
+        },
+        {
+          "object_index": 1,
+          "evidence": "Shared item-level garbled OCR footer at end; readable Sanskrit above it retained."
+        }
+      ],
+      "reader_warnings": [
+        "Uncorrected machine OCR is unreliable for Sanskrit spelling, accents, numerals, line order and marginal notes. Use the preserved scan images as the authority.",
+        "This is one scanned page, not one mantra or a normalized Sanskrit passage. Headers, colophons and recognition errors remain visible.",
+        "Source capture does not establish completed reading, independent review or verse-level completeness. No Sanskrit characters have been corrected or normalized."
+      ],
+      "reader_notes": [
+        "Selected Sanskrit body: OBJECTs 0–1 inclusive, 2 scan objects. Exact original OCR and PDF are preserved.",
+        "The text opens directly at OBJECT 0 with the work's title and invocation; there is no separate front matter.",
+        "The final body object carries the shared item-level garbled OCR footer at its end but retains readable Sanskrit above it; retained in the audit and body.",
+        "No terminal colophon is legible in this scan; the work's completion is not confirmed from the leaves.",
+        "The printed edition's editor, publisher and date are not stated on the scanned leaves; the edition is undated.",
+        "The uploader's Public Domain Mark is recorded. It is not used to claim ownership of the ancient text or global clearance of unrelated modern editions."
+      ],
+      "bibliographic_evidence": [
+        {
+          "url": "https://archive.org/details/shadvimsha_brahmana/page/n0/mode/1up",
+          "selector": "PDF page index 0",
+          "statement": "Body opening (OBJECT 0) identifies the Vaṃśa Brāhmaṇa (वजब्राह्यण, noisy OCR for वंशब्राह्मणम्) with an invocation and lineage (वंश) material."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/metadata.json",
+          "role": "exact_archive_metadata",
+          "bytes": 70721,
+          "sha256": "9b2af5d926feaa9604d218dc887f8bb0c68dd9e5f5fc70ccd7a8c79856c3b122",
+          "url": "https://archive.org/metadata/shadvimsha_brahmana"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/vamsha_djvu.xml",
+          "role": "exact_djvu_ocr_xml",
+          "bytes": 40407,
+          "sha256": "6ac1622994cc63fe77230a97cdddcf1668aa332fe7a4d2a3b0a9a13042e7b8a7",
+          "url": "https://archive.org/download/shadvimsha_brahmana/vamsha_brahmana_djvu.xml",
+          "upstream_filename": "vamsha_brahmana_djvu.xml",
+          "upstream_md5": "4e8275725e4137777da08eea229e40f6",
+          "upstream_sha1": "b807b9b8797b2d870bd108d196884f71b3aedcd6"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/vamsha_page_numbers.json",
+          "role": "exact_archive_page_number_predictions",
+          "bytes": 492,
+          "sha256": "83cc13e86ef29de934777815e8e62e8272790ed18bbd9a1159dc4f345e215493",
+          "url": "https://archive.org/download/shadvimsha_brahmana/vamsha_brahmana_page_numbers.json",
+          "upstream_filename": "vamsha_brahmana_page_numbers.json",
+          "upstream_md5": "c23f85e0df776439d20818ed76dddb53",
+          "upstream_sha1": "4a7bef36da4fd585418086ceccfb579f12470d39"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/vamsha_scandata.xml",
+          "role": "exact_scan_layout_metadata",
+          "bytes": 867,
+          "sha256": "7190ba96736991c18093e63d5c75af5cebb7c20d2c63e9948e345f9ea758b842",
+          "url": "https://archive.org/download/shadvimsha_brahmana/vamsha_brahmana_scandata.xml",
+          "upstream_filename": "vamsha_brahmana_scandata.xml",
+          "upstream_md5": "a5ba0495175c70401a30efe337f76426",
+          "upstream_sha1": "a41811e7390a8d613b0a1a377aa98f480b5ed1a9"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/vamsha.pdf",
+          "role": "exact_scan_pdf",
+          "bytes": 43084,
+          "sha256": "dca310c15837d370799486e97b88d63ac79e95a4d2b25c6a3acd1638a3dd3473",
+          "url": "https://archive.org/download/shadvimsha_brahmana/vamsha_brahmana.pdf",
+          "upstream_filename": "vamsha_brahmana.pdf",
+          "upstream_md5": "f5784911c44c490cc0c2a57ca59e4043",
+          "upstream_sha1": "5828ca1bd8d14804e3b4338e3525186bf2a8b538"
+        }
+      ],
+      "retrieved_at": "2026-12-23",
+      "archive_url": "https://archive.org/details/shadvimsha_brahmana",
+      "revision_policy": "Internet Archive supplies no immutable revision ID for this item. SHA-256 pins each exact acquired file and the metadata response.",
+      "inspected_blank_body_objects": []
+    },
+    {
+      "source_id": "ia-aitareya-brahmana-shadvimsha-2014",
+      "work_id": "aitareya-brahmana",
+      "archive_identifier": "shadvimsha_brahmana",
+      "view_id_stem": "aitareya-2014",
+      "short_title": "Aitareya Brāhmaṇa, undated print (extent uncertain)",
+      "label": "Aitareya Brāhmaṇa (Rigveda), historical print edition, scan and uncorrected OCR (extent uncertain)",
+      "publication_year": 2014,
+      "reader_enabled": true,
+      "counts_as_acquired_primary": true,
+      "expected_ocr_objects": 158,
+      "expected_pdf_pages": 158,
+      "body_object_ranges_inclusive": [
+        [
+          0,
+          157
+        ]
+      ],
+      "identity_status": "printed_aitareya_title_inspected_running_headers_no_terminal_colophon",
+      "edition_status": "historical_sanskrit_edition_scan_ocr_unverified",
+      "license": "Public Domain Mark 1.0 (archive uploader dedication). The Aitareya Brāhmaṇa is an ancient composition; no exclusive rights over the ancient text are asserted, and no global clearance of unrelated modern editions is claimed.",
+      "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "attribution": "Aitareya Brāhmaṇa (Rigveda). Historical print edition, editor and date not stated on the scanned leaves; scan uploaded to Internet Archive by shashank shekhar shulba, 2014. Attribution retained from the uploader record; the ancient text is not project-owned.",
+      "completeness": "partial_extent_uncertain_no_terminal_colophon",
+      "known_anomalies": [
+        {
+          "objects": [
+            157
+          ],
+          "description": "OBJECT 157 carries readable Sanskrit (eighth-pañjikā completion and a closing narrative) together with a garbled OCR footer; retained inside the body."
+        },
+        {
+          "objects": [],
+          "description": "No separate terminal colophon is legible; the scan ends with 'इत्यष्टमपञ्चिका समाप्त' (eighth pañjikā finished). The work's total extent is not confirmed from the leaves."
+        },
+        {
+          "objects": [],
+          "description": "The printed edition is undated and its editor is not stated on the scanned leaves."
+        }
+      ],
+      "inspected_pages": [
+        {
+          "object_index": 0,
+          "evidence": "Body opening: Aitareya Brāhmaṇa title (एतरे यब्राह्यणम् → ऐतरेय ब्राह्मणम्) with pañjikā 1 / aghāya 1 / khaṇḍa 1-6 headings."
+        },
+        {
+          "object_index": 156,
+          "evidence": "Running header 'एेतरेय ब्राह्मणम्' confirms the work's identity."
+        },
+        {
+          "object_index": 157,
+          "evidence": "Terminal object: 'इत्यष्टमपञ्चिका समाप्त' (eighth pañjikā finished) plus a closing narrative and a garbled OCR footer."
+        }
+      ],
+      "reader_warnings": [
+        "Uncorrected machine OCR is unreliable for Sanskrit spelling, accents, numerals, line order and marginal notes. Use the preserved scan images as the authority.",
+        "This is one scanned page, not one mantra or a normalized Sanskrit passage. Headers, colophons and recognition errors remain visible.",
+        "Source capture does not establish completed reading, independent review or verse-level completeness. No Sanskrit characters have been corrected or normalized.",
+        "Identity rests on the internal title at OBJECT 0 and running headers 'एेतरेय ब्राह्मणम्'; no separate terminal colophon is legible. The witness's total extent is uncertain.",
+        "The edition is undated and its editor is not stated on the scanned leaves; bibliographic identification rests on the internal title wording."
+      ],
+      "reader_notes": [
+        "Selected Sanskrit body: OBJECTs 0–157 inclusive, 158 scan objects. Exact original OCR and PDF are preserved.",
+        "The text opens directly at OBJECT 0 with the Aitareya Brāhmaṇa title (एतरे यब्राह्यणम् → ऐतरेय ब्राह्मणम्) and pañjikā/aghāya/khaṇḍa headings; there is no separate front matter.",
+        "Running headers 'एेतरेय ब्राह्मणम्' (Aitareya Brāhmaṇa) appear through the body, confirming the work's identity.",
+        "The scan ends with 'इत्यष्टमपञ्चिका समाप्त' (the eighth pañjikā is finished) followed by a garbled OCR footer within OBJECT 157. No separate terminal colophon is legible, so the work's total extent is not confirmed.",
+        "OBJECT 157 carries readable Sanskrit together with a garbled OCR footer and is retained inside the body. No blank body objects.",
+        "The printed edition's editor, publisher and date are not stated on the scanned leaves; the edition is undated.",
+        "The uploader's Public Domain Mark is recorded. It is not used to claim ownership of the ancient text or global clearance of unrelated modern editions."
+      ],
+      "bibliographic_evidence": [
+        {
+          "url": "https://archive.org/details/shadvimsha_brahmana/page/n0/mode/1up",
+          "selector": "PDF page index 0",
+          "statement": "Body opening identifies the Aitareya Brāhmaṇa title (एतरे यब्राह्यणम् → ऐतरेय ब्राह्मणम्)."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/metadata.json",
+          "role": "exact_archive_metadata",
+          "bytes": 70721,
+          "sha256": "9b2af5d926feaa9604d218dc887f8bb0c68dd9e5f5fc70ccd7a8c79856c3b122",
+          "url": "https://archive.org/metadata/shadvimsha_brahmana"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/aitareya_djvu.xml",
+          "role": "exact_djvu_ocr_xml",
+          "bytes": 3551858,
+          "sha256": "e79734a0a3799df1ddace12af774f1ba089aa142d11fd446c8b2886c55cd0d07",
+          "url": "https://archive.org/download/shadvimsha_brahmana/aitareya_brahmana_djvu.xml",
+          "upstream_filename": "aitareya_brahmana_djvu.xml",
+          "upstream_md5": "d4cb0f0a5c39df3686bfa78d54988087",
+          "upstream_sha1": "647e91d0903dd5d3d68e78168e6448550305dac8"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/aitareya_page_numbers.json",
+          "role": "exact_archive_page_number_predictions",
+          "bytes": 26494,
+          "sha256": "484e5d5d51e9b09247a63921d6c042199b9a4f1056ba5b564ca0306a307fd189",
+          "url": "https://archive.org/download/shadvimsha_brahmana/aitareya_brahmana_page_numbers.json",
+          "upstream_filename": "aitareya_brahmana_page_numbers.json",
+          "upstream_md5": "9298c51efe5f71f67bcdf057bdbea515",
+          "upstream_sha1": "9fb3fb3f55311d89858c9049f6cab784081081d7"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/aitareya_scandata.xml",
+          "role": "exact_scan_layout_metadata",
+          "bytes": 52952,
+          "sha256": "d44cf03aebcddabb925af6398587c98b72c296179fff9dcccdfd05f392093ced",
+          "url": "https://archive.org/download/shadvimsha_brahmana/aitareya_brahmana_scandata.xml",
+          "upstream_filename": "aitareya_brahmana_scandata.xml",
+          "upstream_md5": "226bd09f3909af137779ce736eea040e",
+          "upstream_sha1": "a9ee9b7c619228d9ec78eff911357018ea5be1c5"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/aitareya.pdf",
+          "role": "exact_scan_pdf",
+          "bytes": 699282,
+          "sha256": "3c9566b71719a7b6834f33b23f4281748ce1d97d564be53418c98b55e57cd535",
+          "url": "https://archive.org/download/shadvimsha_brahmana/aitareya_brahmana.pdf",
+          "upstream_filename": "aitareya_brahmana.pdf",
+          "upstream_md5": "28796e095625cee239ef891f9fb941d7",
+          "upstream_sha1": "08de6ba1709c6a90de47abb6e157a89a1db6e49d"
+        }
+      ],
+      "retrieved_at": "2026-12-23",
+      "archive_url": "https://archive.org/details/shadvimsha_brahmana",
+      "revision_policy": "Internet Archive supplies no immutable revision ID for this item. SHA-256 pins each exact acquired file and the metadata response.",
+      "inspected_blank_body_objects": []
+    },
+    {
+      "source_id": "ia-taittiriya-brahmana-shadvimsha-2014",
+      "work_id": "taittiriya-brahmana",
+      "archive_identifier": "shadvimsha_brahmana",
+      "view_id_stem": "taittiriya-2014",
+      "short_title": "Taittirīya Brāhmaṇa, undated print (extent uncertain)",
+      "label": "Taittirīya Brāhmaṇa (Kṛṣṇa Yajurveda), historical print edition, scan and uncorrected OCR (extent uncertain)",
+      "publication_year": 2014,
+      "reader_enabled": true,
+      "counts_as_acquired_primary": true,
+      "expected_ocr_objects": 330,
+      "expected_pdf_pages": 330,
+      "body_object_ranges_inclusive": [
+        [
+          0,
+          329
+        ]
+      ],
+      "identity_status": "printed_taittiriya_title_inspected_running_headers_no_terminal_colophon",
+      "edition_status": "historical_sanskrit_edition_scan_ocr_unverified",
+      "license": "Public Domain Mark 1.0 (archive uploader dedication). The Taittirīya Brāhmaṇa is an ancient composition; no exclusive rights over the ancient text are asserted, and no global clearance of unrelated modern editions is claimed.",
+      "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "attribution": "Taittirīya Brāhmaṇa (Kṛṣṇa Yajurveda). Historical print edition, editor and date not stated on the scanned leaves; scan uploaded to Internet Archive by shashank shekhar shulba, 2014. Attribution retained from the uploader record; the ancient text is not project-owned.",
+      "completeness": "partial_extent_uncertain_no_terminal_colophon",
+      "known_anomalies": [
+        {
+          "objects": [
+            329
+          ],
+          "description": "OBJECT 329 carries readable Sanskrit (closing narrative) together with a garbled OCR footer; retained inside the body."
+        },
+        {
+          "objects": [],
+          "description": "No terminal colophon ('समाप्त') is legible; the scan ends mid-sequence. The work's total extent is not confirmed from the leaves."
+        },
+        {
+          "objects": [
+            1
+          ],
+          "description": "OBJECT 1 has a garbled OCR header region above readable Sanskrit body text; the body content is legible."
+        },
+        {
+          "objects": [],
+          "description": "The printed edition is undated and its editor is not stated on the scanned leaves."
+        }
+      ],
+      "inspected_pages": [
+        {
+          "object_index": 0,
+          "evidence": "Body opening: Taittirīya Brāhmaṇa title (तेत्तिरीयब्राह्यण → तात्तिरीय ब्राह्मण) with the ब्रह्म संघत्तं invocation."
+        },
+        {
+          "object_index": 328,
+          "evidence": "Running header 'तैत्तिरीय ब्राह्मणम्' confirms the work's identity."
+        },
+        {
+          "object_index": 329,
+          "evidence": "Terminal object: closing narrative plus a garbled OCR footer; no colophon."
+        }
+      ],
+      "reader_warnings": [
+        "Uncorrected machine OCR is unreliable for Sanskrit spelling, accents, numerals, line order and marginal notes. Use the preserved scan images as the authority.",
+        "This is one scanned page, not one mantra or a normalized Sanskrit passage. Headers, colophons and recognition errors remain visible.",
+        "Source capture does not establish completed reading, independent review or verse-level completeness. No Sanskrit characters have been corrected or normalized.",
+        "Identity rests on the internal title at OBJECT 0 and running headers 'तैत्तिरीय ब्राह्मणम्'; no terminal colophon is legible. The witness's total extent is uncertain.",
+        "The edition is undated and its editor is not stated on the scanned leaves; bibliographic identification rests on the internal title wording."
+      ],
+      "reader_notes": [
+        "Selected Sanskrit body: OBJECTs 0–329 inclusive, 330 scan objects. Exact original OCR and PDF are preserved.",
+        "The text opens directly at OBJECT 0 with the Taittirīya Brāhmaṇa title (तेत्तिरीयब्राह्यण → तात्तिरीय ब्राह्मण) and the ब्रह्म संघत्तं invocation; there is no separate front matter.",
+        "Running headers 'तैत्तिरीय ब्राह्मणम्' (Taittirīya Brāhmaṇa) recur through the body, confirming the work's identity.",
+        "No terminal colophon is legible; the scan ends mid-sequence with a garbled OCR footer within OBJECT 329. The work's total extent is not confirmed.",
+        "OBJECT 329 carries readable Sanskrit together with a garbled OCR footer and is retained inside the body. No blank body objects.",
+        "The printed edition's editor, publisher and date are not stated on the scanned leaves; the edition is undated.",
+        "The uploader's Public Domain Mark is recorded. It is not used to claim ownership of the ancient text or global clearance of unrelated modern editions."
+      ],
+      "bibliographic_evidence": [
+        {
+          "url": "https://archive.org/details/shadvimsha_brahmana/page/n0/mode/1up",
+          "selector": "PDF page index 0",
+          "statement": "Body opening identifies the Taittirīya Brāhmaṇa title (तेत्तिरीयब्राह्यण → तात्तिरीय ब्राह्मण)."
+        }
+      ],
+      "local_files": [
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/metadata.json",
+          "role": "exact_archive_metadata",
+          "bytes": 70721,
+          "sha256": "9b2af5d926feaa9604d218dc887f8bb0c68dd9e5f5fc70ccd7a8c79856c3b122",
+          "url": "https://archive.org/metadata/shadvimsha_brahmana"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/taittiriya_djvu.xml",
+          "role": "exact_djvu_ocr_xml",
+          "bytes": 7195193,
+          "sha256": "a99683af8878fa2dc736f8fb84bc440a10157cf67a164b6f5b373e38c61f138a",
+          "url": "https://archive.org/download/shadvimsha_brahmana/taittiriya_brahmana_djvu.xml",
+          "upstream_filename": "taittiriya_brahmana_djvu.xml",
+          "upstream_md5": "42b0c01626d09957c767bd64da9ea8c2",
+          "upstream_sha1": "8617ac609c15f77bdc1149d62d5a6dcbc73373ad"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/taittiriya_page_numbers.json",
+          "role": "exact_archive_page_number_predictions",
+          "bytes": 55470,
+          "sha256": "ee9655bab09b0bfb6ce5ce53e7fa8982244c7a21d8c8b00044d6eb4c46d16b49",
+          "url": "https://archive.org/download/shadvimsha_brahmana/taittiriya_brahmana_page_numbers.json",
+          "upstream_filename": "taittiriya_brahmana_page_numbers.json",
+          "upstream_md5": "36456bcd77bf6da0a3c3cde9b0d67941",
+          "upstream_sha1": "1023fd9ca79b27e1870247a06fcb0bf9fb1305df"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/taittiriya_scandata.xml",
+          "role": "exact_scan_layout_metadata",
+          "bytes": 110605,
+          "sha256": "1267b5898c28f38765a0cae9f288a6e25e0c450a1c3cee4937c85f6bdf944983",
+          "url": "https://archive.org/download/shadvimsha_brahmana/taittiriya_brahmana_scandata.xml",
+          "upstream_filename": "taittiriya_brahmana_scandata.xml",
+          "upstream_md5": "a578d908da21be5566c6285451672a3f",
+          "upstream_sha1": "ce75c71464f5eb1017f7a6e0e770f0de9db87290"
+        },
+        {
+          "path": "corpus/vendor/internet-archive/shadvimsha_brahmana/taittiriya.pdf",
+          "role": "exact_scan_pdf",
+          "bytes": 1200169,
+          "sha256": "31b26064abd5a517eae92f8a1478c76681138b9e0c99e306e0bb21f09cfc8c09",
+          "url": "https://archive.org/download/shadvimsha_brahmana/taittiriya_brahmana.pdf",
+          "upstream_filename": "taittiriya_brahmana.pdf",
+          "upstream_md5": "681baf8006f3a9049df78538ba8c03d0",
+          "upstream_sha1": "239290114b30768411aa5568301450d28abaa7f7"
+        }
+      ],
+      "retrieved_at": "2026-12-23",
+      "archive_url": "https://archive.org/details/shadvimsha_brahmana",
+      "revision_policy": "Internet Archive supplies no immutable revision ID for this item. SHA-256 pins each exact acquired file and the metadata response.",
+      "inspected_blank_body_objects": []
     }
   ]
 }

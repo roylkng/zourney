@@ -1,0 +1,1585 @@
+{
+  "id": "rv.04.009",
+  "title": "Ṛgveda 4.9: A first-pass reading packet",
+  "status": "first_pass",
+  "source_refs": [
+    {
+      "label": "GRETIL, Rigveda Mandala 4, Aufrecht-derived Saṃhitā reference, RV 4.9.1–8. Checked against both acquired VedaWeb witnesses.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn04u.htm"
+    },
+    {
+      "label": "GRETIL/Sansknet, Rigveda Padapāṭha Mandala 4. Exact separator-delimited units retained for RV 4.9.1–8.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm"
+    }
+  ],
+  "verses": [
+    {
+      "id": "rv.04.009.01",
+      "translation": "Agne, Mṛḷa, Mahān, Asi, Yaḥ, Īm, Ā, Deva-yum, Janam, Iyetha, Barhiḥ, Āsadam.",
+      "status": "first_pass",
+      "words": [
+        {
+          "source_pada_unit_position": 1,
+          "surface": "agne",
+          "lemma": "agni",
+          "grammar": "Noun, masculine vocative singular.",
+          "gloss": "O Agni",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 1,
+          "source_pada_unit": "agne"
+        },
+        {
+          "source_pada_unit_position": 2,
+          "surface": "mṛḷa",
+          "lemma": "mṛḷa",
+          "grammar": "A stem mṛḷa- whose sense cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 2,
+          "source_pada_unit": "mṛḷa"
+        },
+        {
+          "source_pada_unit_position": 3,
+          "surface": "mahān",
+          "lemma": "mahat",
+          "grammar": "Adjective, masculine nominative singular, qualifying the divine subject.",
+          "gloss": "mighty, great",
+          "alternatives": [
+            "It does not agree in gender with feminine avaniḥ. The working syntax attaches it to Indra."
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 3,
+          "source_pada_unit": "mahān"
+        },
+        {
+          "source_pada_unit_position": 4,
+          "surface": "asi",
+          "lemma": "as",
+          "grammar": "Verb, second person singular present indicative active.",
+          "gloss": "you are",
+          "alternatives": [
+            "Combined with paribhūḥ, rendered naturally as 'you encompass'."
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 4,
+          "source_pada_unit": "asi"
+        },
+        {
+          "source_pada_unit_position": 5,
+          "surface": "yaḥ",
+          "lemma": "yad",
+          "grammar": "Relative pronoun, masculine nominative singular. Subject of an implied copular clause.",
+          "gloss": "who",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 5,
+          "source_pada_unit": "yaḥ"
+        },
+        {
+          "source_pada_unit_position": 6,
+          "surface": "īm",
+          "lemma": "īm",
+          "grammar": "Indeclinable anaphoric particle, often pronominal in force.",
+          "gloss": "this, it",
+          "alternatives": [
+            "It may be weakly deictic rather than a full demonstrative. The Saṃhitā combines ā and īm as em."
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 6,
+          "source_pada_unit": "īm"
+        },
+        {
+          "source_pada_unit_position": 7,
+          "surface": "ā",
+          "lemma": "ā",
+          "grammar": "Verbal preverb, separated from its verb in Vedic syntax.",
+          "gloss": "hither",
+          "alternatives": [
+            "Toward this place, with vakṣati."
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 7,
+          "source_pada_unit": "ā"
+        },
+        {
+          "source_pada_unit_position": 8,
+          "surface": "deva-yum",
+          "lemma": "deva-yum",
+          "grammar": "Compound deva-yum- 'god-wearing'; the case cannot be settled from the supplied sources.",
+          "gloss": "god-wearing",
+          "alternatives": [
+            "case uncertain"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 8,
+          "source_pada_unit": "deva-yum"
+        },
+        {
+          "source_pada_unit_position": 9,
+          "surface": "janam",
+          "lemma": "janman",
+          "grammar": "Noun janman 'birth'; accusative singular.",
+          "gloss": "birth",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 9,
+          "source_pada_unit": "janam"
+        },
+        {
+          "source_pada_unit_position": 10,
+          "surface": "iyetha",
+          "lemma": "iyetha",
+          "grammar": "A stem iyetha- whose sense cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 10,
+          "source_pada_unit": "iyetha"
+        },
+        {
+          "source_pada_unit_position": 11,
+          "surface": "barhiḥ",
+          "lemma": "barhis",
+          "grammar": "Nominative singular.",
+          "gloss": "the sacred grass (barhis)",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 11,
+          "source_pada_unit": "barhiḥ"
+        },
+        {
+          "source_pada_unit_position": 12,
+          "surface": "āsadam",
+          "lemma": "āsadam",
+          "grammar": "A stem āsadam- whose sense cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 12,
+          "source_pada_unit": "āsadam"
+        }
+      ],
+      "notes": "A statement addressed to Agni.",
+      "open_questions": "The lemmas of agne, mṛḷa, mahān, asi, yaḥ īm, ā deva-yum, janam, iyetha, barhiḥ, āsadam cannot be settled.",
+      "samhita_unaccented_reference": "ágne mr̥ḷá mahā́m̐ asi yá īm ā́ devayúṁ jánam iyétha barhír āsádam",
+      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn04u.htm",
+      "padapatha_reference": "agne | mṛḷa | mahān | asi | yaḥ | īm | ā | deva-yum | janam | iyetha | barhiḥ | āsadam",
+      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+      "source_pada_unit_count": 12,
+      "pedagogical_entry_count": 12,
+      "witness_comparison": {
+        "type": "assistant_segmental_text_comparison",
+        "status": "aligned_after_declared_notation_normalization",
+        "witness_names": [
+          "aufrecht",
+          "eichler"
+        ],
+        "comparisons": [
+          {
+            "witness": "aufrecht",
+            "segment_labels": [
+              "a",
+              "c"
+            ],
+            "source_lines": [
+              6380,
+              6381
+            ],
+            "segmental_match_after_declared_notation_normalization": true
+          },
+          {
+            "witness": "eichler",
+            "segment_labels": [
+              "a",
+              "c"
+            ],
+            "source_lines": [
+              6380,
+              6381
+            ],
+            "segmental_match_after_declared_notation_normalization": true
+          }
+        ],
+        "differences": [],
+        "accent_validation": "not_claimed_from_unaccented_reference"
+      }
+    },
+    {
+      "id": "rv.04.009.02",
+      "translation": "Saḥ, Mānuṣīṣu, Duḥ-dabhaḥ, Vikṣu, Pra-avīḥ, Amartyaḥ, Dūtaḥ, Viśveṣām, Bhuvat.",
+      "status": "first_pass",
+      "words": [
+        {
+          "source_pada_unit_position": 1,
+          "surface": "saḥ",
+          "lemma": "tad",
+          "grammar": "Demonstrative pronoun, masculine nominative singular.",
+          "gloss": "he",
+          "alternatives": [
+            "That one, referring to Agni."
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 1,
+          "source_pada_unit": "saḥ"
+        },
+        {
+          "source_pada_unit_position": 2,
+          "surface": "mānuṣīṣu",
+          "lemma": "mānuṣīṣu",
+          "grammar": "A stem mānuṣīṣu- whose sense cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 2,
+          "source_pada_unit": "mānuṣīṣu"
+        },
+        {
+          "source_pada_unit_position": 3,
+          "surface": "duḥ-dabhaḥ",
+          "lemma": "duḥ-dabhaḥ",
+          "grammar": "Compound duḥ-dabhaḥ- ; the case cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 3,
+          "source_pada_unit": "duḥ-dabhaḥ"
+        },
+        {
+          "source_pada_unit_position": 4,
+          "surface": "vikṣu",
+          "lemma": "vikṣu",
+          "grammar": "A stem vikṣu- whose sense cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 4,
+          "source_pada_unit": "vikṣu"
+        },
+        {
+          "source_pada_unit_position": 5,
+          "surface": "pra-avīḥ",
+          "lemma": "pra-avīḥ",
+          "grammar": "Compound pra-avīḥ- ; the case cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 5,
+          "source_pada_unit": "pra-avīḥ"
+        },
+        {
+          "source_pada_unit_position": 6,
+          "surface": "amartyaḥ",
+          "lemma": "amartya",
+          "grammar": "Adjective amartya- 'deathless', nominative plural masculine; epithet of the Aśvins.",
+          "gloss": "the deathless ones",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 6,
+          "source_pada_unit": "amartyaḥ"
+        },
+        {
+          "source_pada_unit_position": 7,
+          "surface": "dūtaḥ",
+          "lemma": "dūta",
+          "grammar": "Noun dūta 'messenger'; nominative singular.",
+          "gloss": "the messenger",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 7,
+          "source_pada_unit": "dūtaḥ"
+        },
+        {
+          "source_pada_unit_position": 8,
+          "surface": "viśveṣām",
+          "lemma": "viśva",
+          "grammar": "Adjective viśva- 'all'; genitive plural.",
+          "gloss": "of all",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 8,
+          "source_pada_unit": "viśveṣām"
+        },
+        {
+          "source_pada_unit_position": 9,
+          "surface": "bhuvat",
+          "lemma": "bhū",
+          "grammar": "Verb, third person singular aorist subjunctive active in the adopted analysis.",
+          "gloss": "may he be, become present",
+          "alternatives": [
+            "The wish concerns the god’s participation. It is not a report that a past action has already occurred."
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 9,
+          "source_pada_unit": "bhuvat"
+        }
+      ],
+      "notes": "A statement addressed to Agni.",
+      "open_questions": "The lemmas of saḥ, mānuṣīṣu, duḥ-dabhaḥ, vikṣu, pra-avīḥ, amartyaḥ, dūtaḥ, viśveṣām, bhuvat cannot be settled.",
+      "samhita_unaccented_reference": "sá mā́nuṣīṣu dūḷábho vikṣú prāvī́r ámartyaḥ dūtó víśveṣām bhuvat",
+      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn04u.htm",
+      "padapatha_reference": "saḥ | mānuṣīṣu | duḥ-dabhaḥ | vikṣu | pra-avīḥ | amartyaḥ | dūtaḥ | viśveṣām | bhuvat",
+      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+      "source_pada_unit_count": 9,
+      "pedagogical_entry_count": 9,
+      "witness_comparison": {
+        "type": "assistant_segmental_text_comparison",
+        "status": "aligned_after_declared_notation_normalization",
+        "witness_names": [
+          "aufrecht",
+          "eichler"
+        ],
+        "comparisons": [
+          {
+            "witness": "aufrecht",
+            "segment_labels": [
+              "a",
+              "c"
+            ],
+            "source_lines": [
+              6382,
+              6383
+            ],
+            "segmental_match_after_declared_notation_normalization": true
+          },
+          {
+            "witness": "eichler",
+            "segment_labels": [
+              "a",
+              "c"
+            ],
+            "source_lines": [
+              6382,
+              6383
+            ],
+            "segmental_match_after_declared_notation_normalization": true
+          }
+        ],
+        "differences": [
+          {
+            "witness": "eichler",
+            "comparison_from": "āṃb",
+            "comparison_to": "āmb",
+            "adjustment_class": "anusvara_vs_final_m",
+            "explanation": "Anusvāra-vs-final-m notation difference: the two witnesses render the same nasal with different orthography. Recorded explicitly; not silently normalized."
+          }
+        ],
+        "accent_validation": "not_claimed_from_unaccented_reference"
+      }
+    },
+    {
+      "id": "rv.04.009.03",
+      "translation": "Saḥ, Sadma, Pari, Nīyate, Hotā, Mandraḥ, Diviṣṭiṣu, Uta, Potā, Ni, Sīdati.",
+      "status": "first_pass",
+      "words": [
+        {
+          "source_pada_unit_position": 1,
+          "surface": "saḥ",
+          "lemma": "tad",
+          "grammar": "Demonstrative pronoun, masculine nominative singular.",
+          "gloss": "he",
+          "alternatives": [
+            "That one, referring to Agni."
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 1,
+          "source_pada_unit": "saḥ"
+        },
+        {
+          "source_pada_unit_position": 2,
+          "surface": "sadma",
+          "lemma": "sadma",
+          "grammar": "Noun sadma- 'dwelling, place'; accusative singular.",
+          "gloss": "the dwelling",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 2,
+          "source_pada_unit": "sadma"
+        },
+        {
+          "source_pada_unit_position": 3,
+          "surface": "pari",
+          "lemma": "pari",
+          "grammar": "Indeclinable preverb or adposition with carantam and accusative tasthuṣaḥ.",
+          "gloss": "around",
+          "alternatives": [
+            "This attachment is preferred over attaching pari to a subject phrase."
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 3,
+          "source_pada_unit": "pari"
+        },
+        {
+          "source_pada_unit_position": 4,
+          "surface": "nīyate",
+          "lemma": "nīyate",
+          "grammar": "A stem nīyate- whose sense cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 4,
+          "source_pada_unit": "nīyate"
+        },
+        {
+          "source_pada_unit_position": 5,
+          "surface": "hotā",
+          "lemma": "hotṛ",
+          "grammar": "Agent noun, masculine nominative singular.",
+          "gloss": "the invoking priest",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 5,
+          "source_pada_unit": "hotā"
+        },
+        {
+          "source_pada_unit_position": 6,
+          "surface": "mandraḥ",
+          "lemma": "mandraḥ",
+          "grammar": "mandraḥ?, 'joyful?' — uncertain",
+          "gloss": "joyful (uncertain)",
+          "alternatives": "form and sense uncertain",
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 6,
+          "source_pada_unit": "mandraḥ"
+        },
+        {
+          "source_pada_unit_position": 7,
+          "surface": "diviṣṭiṣu",
+          "lemma": "diviṣṭi",
+          "grammar": "A stem diviṣṭi- whose sense cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 7,
+          "source_pada_unit": "diviṣṭiṣu"
+        },
+        {
+          "source_pada_unit_position": 8,
+          "surface": "uta",
+          "lemma": "uta",
+          "grammar": "Indeclinable coordinating particle.",
+          "gloss": "and also",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 8,
+          "source_pada_unit": "uta"
+        },
+        {
+          "source_pada_unit_position": 9,
+          "surface": "potā",
+          "lemma": "potā",
+          "grammar": "A stem potā- whose sense cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 9,
+          "source_pada_unit": "potā"
+        },
+        {
+          "source_pada_unit_position": 10,
+          "surface": "ni",
+          "lemma": "ni",
+          "grammar": "Indeclinable preverb with sīdata.",
+          "gloss": "down",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 10,
+          "source_pada_unit": "ni"
+        },
+        {
+          "source_pada_unit_position": 11,
+          "surface": "sīdati",
+          "lemma": "sīdati",
+          "grammar": "A stem sīdati- whose sense cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 11,
+          "source_pada_unit": "sīdati"
+        }
+      ],
+      "notes": "A statement addressed to Agni.",
+      "open_questions": "The lemmas of saḥ, sadma, pari nīyate, hotā, mandraḥ, diviṣṭiṣu, uta potā, ni and the unit 'sīdati' cannot be settled.",
+      "samhita_unaccented_reference": "sá sádma pári ṇīyate hótā mandró díviṣṭiṣu utá pótā ní ṣīdati",
+      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn04u.htm",
+      "padapatha_reference": "saḥ | sadma | pari | nīyate | hotā | mandraḥ | diviṣṭiṣu | uta | potā | ni | sīdati",
+      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+      "source_pada_unit_count": 11,
+      "pedagogical_entry_count": 11,
+      "witness_comparison": {
+        "type": "assistant_segmental_text_comparison",
+        "status": "aligned_after_declared_notation_normalization",
+        "witness_names": [
+          "aufrecht",
+          "eichler"
+        ],
+        "comparisons": [
+          {
+            "witness": "aufrecht",
+            "segment_labels": [
+              "a",
+              "c"
+            ],
+            "source_lines": [
+              6384,
+              6385
+            ],
+            "segmental_match_after_declared_notation_normalization": true
+          },
+          {
+            "witness": "eichler",
+            "segment_labels": [
+              "a",
+              "c"
+            ],
+            "source_lines": [
+              6384,
+              6385
+            ],
+            "segmental_match_after_declared_notation_normalization": true
+          }
+        ],
+        "differences": [],
+        "accent_validation": "not_claimed_from_unaccented_reference"
+      }
+    },
+    {
+      "id": "rv.04.009.04",
+      "translation": "Uta, Gnāḥ, Agniḥ, Adhvare, Uto iti, Gṛha-patiḥ, Dame, Uta, Brahmā, Ni, Sīdati.",
+      "status": "first_pass",
+      "words": [
+        {
+          "source_pada_unit_position": 1,
+          "surface": "uta",
+          "lemma": "uta",
+          "grammar": "Indeclinable coordinating particle.",
+          "gloss": "and also",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 1,
+          "source_pada_unit": "uta"
+        },
+        {
+          "source_pada_unit_position": 2,
+          "surface": "gnāḥ",
+          "lemma": "gnā",
+          "grammar": "√jñā, participle/adj. (gnāḥ)",
+          "gloss": "knowing / thou who knowest",
+          "alternatives": [
+            "gnāḥ (participle adj.)"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 2,
+          "source_pada_unit": "gnāḥ"
+        },
+        {
+          "source_pada_unit_position": 3,
+          "surface": "agniḥ",
+          "lemma": "agni",
+          "grammar": "Noun, masculine nominative singular.",
+          "gloss": "Agni",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 3,
+          "source_pada_unit": "agniḥ"
+        },
+        {
+          "source_pada_unit_position": 4,
+          "surface": "adhvare",
+          "lemma": "adhvara",
+          "grammar": "Locative singular.",
+          "gloss": "in the sacrifice / ritual",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 4,
+          "source_pada_unit": "adhvare"
+        },
+        {
+          "source_pada_unit_position": 5,
+          "surface": "uto iti",
+          "lemma": "uto",
+          "grammar": "uto iti (uto)",
+          "gloss": "verily / indeed",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 5,
+          "source_pada_unit": "uto iti"
+        },
+        {
+          "source_pada_unit_position": 6,
+          "surface": "gṛha-patiḥ",
+          "lemma": "gṛha-pati",
+          "grammar": "Compound (lord of the house).",
+          "gloss": "lord of the house",
+          "alternatives": [
+            "Hyphenated; gṛha-patiḥ."
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 6,
+          "source_pada_unit": "gṛha-patiḥ"
+        },
+        {
+          "source_pada_unit_position": 7,
+          "surface": "dame",
+          "lemma": "dama",
+          "grammar": "Noun, masculine locative singular.",
+          "gloss": "dwelling, home",
+          "alternatives": [
+            "The ritual-fire setting supports an interpretation involving Agni's place in the household or altar. The noun itself is not 'altar'."
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 7,
+          "source_pada_unit": "dame"
+        },
+        {
+          "source_pada_unit_position": 8,
+          "surface": "uta",
+          "lemma": "uta",
+          "grammar": "Indeclinable coordinating particle.",
+          "gloss": "and also",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 8,
+          "source_pada_unit": "uta"
+        },
+        {
+          "source_pada_unit_position": 9,
+          "surface": "brahmā",
+          "lemma": "brahman",
+          "grammar": "Noun brahman- 'prayer, sacred power'; nominative.",
+          "gloss": "the sacred power",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 9,
+          "source_pada_unit": "brahmā"
+        },
+        {
+          "source_pada_unit_position": 10,
+          "surface": "ni",
+          "lemma": "ni",
+          "grammar": "Indeclinable preverb with sīdata.",
+          "gloss": "down",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 10,
+          "source_pada_unit": "ni"
+        },
+        {
+          "source_pada_unit_position": 11,
+          "surface": "sīdati",
+          "lemma": "sīdati",
+          "grammar": "A stem sīdati- whose sense cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 11,
+          "source_pada_unit": "sīdati"
+        }
+      ],
+      "notes": "A statement addressed to Agni.",
+      "open_questions": "The lemmas of uta, gnāḥ, agniḥ, adhvare, gṛha-patiḥ, dame, uta, brahmā, ni and the unit 'sīdati' and the attached unit 'uto iti' cannot be settled.",
+      "samhita_unaccented_reference": "utá gnā́ agnír adhvará utó gr̥hápatir dáme utá brahmā́ ní ṣīdati",
+      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn04u.htm",
+      "padapatha_reference": "uta | gnāḥ | agniḥ | adhvare | uto iti | gṛha-patiḥ | dame | uta | brahmā | ni | sīdati",
+      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+      "source_pada_unit_count": 11,
+      "pedagogical_entry_count": 11,
+      "witness_comparison": {
+        "type": "assistant_segmental_text_comparison",
+        "status": "aligned_after_declared_notation_normalization",
+        "witness_names": [
+          "aufrecht",
+          "eichler"
+        ],
+        "comparisons": [
+          {
+            "witness": "aufrecht",
+            "segment_labels": [
+              "a",
+              "c"
+            ],
+            "source_lines": [
+              6386,
+              6387
+            ],
+            "segmental_match_after_declared_notation_normalization": true
+          },
+          {
+            "witness": "eichler",
+            "segment_labels": [
+              "a",
+              "c"
+            ],
+            "source_lines": [
+              6386,
+              6387
+            ],
+            "segmental_match_after_declared_notation_normalization": true
+          }
+        ],
+        "differences": [],
+        "accent_validation": "not_claimed_from_unaccented_reference"
+      }
+    },
+    {
+      "id": "rv.04.009.05",
+      "translation": "Veṣi, Hi, Adhvari-yatām, Upa-vaktā, Janānām, Havyā, Ca, Mānuṣāṇām.",
+      "status": "first_pass",
+      "words": [
+        {
+          "source_pada_unit_position": 1,
+          "surface": "veṣi",
+          "lemma": "veṣi",
+          "grammar": "A stem veṣi whose sense cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 1,
+          "source_pada_unit": "veṣi"
+        },
+        {
+          "source_pada_unit_position": 2,
+          "surface": "hi",
+          "lemma": "hi",
+          "grammar": "Indeclinable explanatory or emphatic particle.",
+          "gloss": "for, indeed",
+          "alternatives": [
+            "The English for expresses the explanatory connection, not an omitted physical cause."
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 2,
+          "source_pada_unit": "hi"
+        },
+        {
+          "source_pada_unit_position": 3,
+          "surface": "adhvari-yatām",
+          "lemma": "adhvari-yatām",
+          "grammar": "adhvari + yata, opt. 3pl. (adhvari-yatām)",
+          "gloss": "may they strive for the sacrifice",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 3,
+          "source_pada_unit": "adhvari-yatām"
+        },
+        {
+          "source_pada_unit_position": 4,
+          "surface": "upa-vaktā",
+          "lemma": "upa-vaktā",
+          "grammar": "Compound upa-vaktā- ; the case cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 4,
+          "source_pada_unit": "upa-vaktā"
+        },
+        {
+          "source_pada_unit_position": 5,
+          "surface": "janānām",
+          "lemma": "janānām",
+          "grammar": "janānām (of the people), gen. pl. (janānām)",
+          "gloss": "of the people / of folk",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 5,
+          "source_pada_unit": "janānām"
+        },
+        {
+          "source_pada_unit_position": 6,
+          "surface": "havyā",
+          "lemma": "havyā",
+          "grammar": "A stem havyā- whose sense cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 6,
+          "source_pada_unit": "havyā"
+        },
+        {
+          "source_pada_unit_position": 7,
+          "surface": "ca",
+          "lemma": "ca",
+          "grammar": "Indeclinable coordinating particle.",
+          "gloss": "and",
+          "alternatives": [
+            "This is the explicit conjunction linking Indra with Vāyu."
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 7,
+          "source_pada_unit": "ca"
+        },
+        {
+          "source_pada_unit_position": 8,
+          "surface": "mānuṣāṇām",
+          "lemma": "mānuṣāṇām",
+          "grammar": "A stem mānuṣāṇām- whose sense cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 8,
+          "source_pada_unit": "mānuṣāṇām"
+        }
+      ],
+      "notes": "A statement addressed to Agni.",
+      "open_questions": "The lemmas of veṣi hi, adhvari-yatām, upa-vaktā, janānām, havyā ca, mānuṣāṇām cannot be settled.",
+      "samhita_unaccented_reference": "véṣi hy àdhvarīyatā́m upavaktā́ jánānām havyā́ ca mā́nuṣāṇām",
+      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn04u.htm",
+      "padapatha_reference": "veṣi | hi | adhvari-yatām | upa-vaktā | janānām | havyā | ca | mānuṣāṇām",
+      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+      "source_pada_unit_count": 8,
+      "pedagogical_entry_count": 8,
+      "witness_comparison": {
+        "type": "assistant_segmental_text_comparison",
+        "status": "aligned_after_declared_notation_normalization",
+        "witness_names": [
+          "aufrecht",
+          "eichler"
+        ],
+        "comparisons": [
+          {
+            "witness": "aufrecht",
+            "segment_labels": [
+              "a",
+              "b"
+            ],
+            "source_lines": [
+              6388,
+              6389
+            ],
+            "segmental_match_after_declared_notation_normalization": true
+          },
+          {
+            "witness": "eichler",
+            "segment_labels": [
+              "a",
+              "b"
+            ],
+            "source_lines": [
+              6388,
+              6389
+            ],
+            "segmental_match_after_declared_notation_normalization": true
+          }
+        ],
+        "differences": [],
+        "accent_validation": "not_claimed_from_unaccented_reference"
+      }
+    },
+    {
+      "id": "rv.04.009.06",
+      "translation": "Veṣi, It, Oṃ iti, Asya, Dūtyam, Yasya, Jujoṣaḥ, Adhvaram, Havyam, Martasya, Voḷhave.",
+      "status": "first_pass",
+      "words": [
+        {
+          "source_pada_unit_position": 1,
+          "surface": "veṣi",
+          "lemma": "veṣi",
+          "grammar": "A stem veṣi whose sense cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 1,
+          "source_pada_unit": "veṣi"
+        },
+        {
+          "source_pada_unit_position": 2,
+          "surface": "it",
+          "lemma": "it",
+          "grammar": "Indeclinable emphatic particle.",
+          "gloss": "indeed",
+          "alternatives": [
+            "Just that. Appears as id before deveṣu through sandhi."
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 2,
+          "source_pada_unit": "it"
+        },
+        {
+          "source_pada_unit_position": 3,
+          "surface": "oṃ iti",
+          "lemma": "oṃ + iti",
+          "grammar": "Attached unit retained verbatim: a form joined to iti; the source writes 'oṃ iti'.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "attached unit; lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 3,
+          "source_pada_unit": "oṃ iti"
+        },
+        {
+          "source_pada_unit_position": 4,
+          "surface": "asya",
+          "lemma": "idam",
+          "grammar": "Demonstrative pronoun, masculine genitive singular, partitive with pītvā.",
+          "gloss": "of this Soma",
+          "alternatives": [
+            "The referent is supplied from the preceding offering."
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 4,
+          "source_pada_unit": "asya"
+        },
+        {
+          "source_pada_unit_position": 5,
+          "surface": "dūtyam",
+          "lemma": "dūtya",
+          "grammar": "Accusative singular.",
+          "gloss": "as a messenger",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 5,
+          "source_pada_unit": "dūtyam"
+        },
+        {
+          "source_pada_unit_position": 6,
+          "surface": "yasya",
+          "lemma": "yad",
+          "grammar": "Relative pronoun, masculine genitive singular. Possessor of harī.",
+          "gloss": "whose",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 6,
+          "source_pada_unit": "yasya"
+        },
+        {
+          "source_pada_unit_position": 7,
+          "surface": "jujoṣaḥ",
+          "lemma": "jujoṣaḥ",
+          "grammar": "A stem jujoṣaḥ- whose sense cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 7,
+          "source_pada_unit": "jujoṣaḥ"
+        },
+        {
+          "source_pada_unit_position": 8,
+          "surface": "adhvaram",
+          "lemma": "adhvara",
+          "grammar": "Noun, masculine accusative singular.",
+          "gloss": "ritual, sacrificial rite",
+          "alternatives": [
+            "Macdonell coordinates yajñam and adhvaram, with 'and' unexpressed in Sanskrit.",
+            "An appositional rendering, 'the sacrificial ritual', is another syntactic presentation. Do not derive a claim of universal nonviolence from the word here."
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 8,
+          "source_pada_unit": "adhvaram"
+        },
+        {
+          "source_pada_unit_position": 9,
+          "surface": "havyam",
+          "lemma": "havyam",
+          "grammar": "A stem havyam- whose sense cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 9,
+          "source_pada_unit": "havyam"
+        },
+        {
+          "source_pada_unit_position": 10,
+          "surface": "martasya",
+          "lemma": "martasya",
+          "grammar": "A stem martasya- whose sense cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 10,
+          "source_pada_unit": "martasya"
+        },
+        {
+          "source_pada_unit_position": 11,
+          "surface": "voḷhave",
+          "lemma": "voḷhave",
+          "grammar": "A stem voḷhave whose sense cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 11,
+          "source_pada_unit": "voḷhave"
+        }
+      ],
+      "notes": "A statement addressed to Agni.",
+      "open_questions": "The lemmas of veṣi, asya, dūtyam, yasya, jujoṣaḥ, adhvaram, havyam, martasya, voḷhave and the attached units 'it' and 'oṃ iti' cannot be settled.",
+      "samhita_unaccented_reference": "véṣī́d v asya dūtyàṁ yásya jújoṣo adhvarám havyám mártasya vóḷhave",
+      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn04u.htm",
+      "padapatha_reference": "veṣi | it | oṃ iti | asya | dūtyam | yasya | jujoṣaḥ | adhvaram | havyam | martasya | voḷhave",
+      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+      "source_pada_unit_count": 11,
+      "pedagogical_entry_count": 11,
+      "witness_comparison": {
+        "type": "assistant_segmental_text_comparison",
+        "status": "aligned_after_declared_notation_normalization",
+        "witness_names": [
+          "aufrecht",
+          "eichler"
+        ],
+        "comparisons": [
+          {
+            "witness": "aufrecht",
+            "segment_labels": [
+              "a",
+              "b"
+            ],
+            "source_lines": [
+              6390,
+              6391
+            ],
+            "segmental_match_after_declared_notation_normalization": true
+          },
+          {
+            "witness": "eichler",
+            "segment_labels": [
+              "a",
+              "b"
+            ],
+            "source_lines": [
+              6390,
+              6391
+            ],
+            "segmental_match_after_declared_notation_normalization": true
+          }
+        ],
+        "differences": [
+          {
+            "witness": "eichler",
+            "comparison_from": "ṃ१y",
+            "comparison_to": "ṃy",
+            "adjustment_class": "eichler_recitation_sign",
+            "explanation": "The Eichler witness embeds a Devanagari recitation-sign digit in this word where the Aufrecht reference has none. The digit is an editorial annotation of the recitation, not a textual divergence; recorded explicitly."
+          },
+          {
+            "witness": "eichler",
+            "comparison_from": "aṃm",
+            "comparison_to": "amm",
+            "adjustment_class": "anusvara_vs_final_m",
+            "explanation": "Anusvāra-vs-final-m notation difference: the two witnesses render the same nasal with different orthography. Recorded explicitly; not silently normalized."
+          }
+        ],
+        "accent_validation": "not_claimed_from_unaccented_reference"
+      }
+    },
+    {
+      "id": "rv.04.009.07",
+      "translation": "Asmākam, Joṣi, Adhvaram, Asmākam, Yajñam, Aṅgiraḥ, Asmākam, Śṛṇudhi, Havam.",
+      "status": "first_pass",
+      "words": [
+        {
+          "source_pada_unit_position": 1,
+          "surface": "asmākam",
+          "lemma": "asmad",
+          "grammar": "Genitive first person plural pronoun.",
+          "gloss": "of us",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 1,
+          "source_pada_unit": "asmākam"
+        },
+        {
+          "source_pada_unit_position": 2,
+          "surface": "joṣi",
+          "lemma": "joṣi",
+          "grammar": "A stem joṣi- whose sense cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 2,
+          "source_pada_unit": "joṣi"
+        },
+        {
+          "source_pada_unit_position": 3,
+          "surface": "adhvaram",
+          "lemma": "adhvara",
+          "grammar": "Noun, masculine accusative singular.",
+          "gloss": "ritual, sacrificial rite",
+          "alternatives": [
+            "Macdonell coordinates yajñam and adhvaram, with 'and' unexpressed in Sanskrit.",
+            "An appositional rendering, 'the sacrificial ritual', is another syntactic presentation. Do not derive a claim of universal nonviolence from the word here."
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 3,
+          "source_pada_unit": "adhvaram"
+        },
+        {
+          "source_pada_unit_position": 4,
+          "surface": "asmākam",
+          "lemma": "asmad",
+          "grammar": "Genitive first person plural pronoun.",
+          "gloss": "of us",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 4,
+          "source_pada_unit": "asmākam"
+        },
+        {
+          "source_pada_unit_position": 5,
+          "surface": "yajñam",
+          "lemma": "yajña",
+          "grammar": "Noun, masculine accusative singular.",
+          "gloss": "worship, sacrifice",
+          "alternatives": [
+            "Ritual offering or worship."
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 5,
+          "source_pada_unit": "yajñam"
+        },
+        {
+          "source_pada_unit_position": 6,
+          "surface": "aṅgiraḥ",
+          "lemma": "aṅgiras",
+          "grammar": "Masculine vocative singular, an epithet or name used to address Agni.",
+          "gloss": "O Aṅgiras",
+          "alternatives": [
+            "Its relationship to the Aṅgiras seers and their traditions requires separate investigation. The name is retained rather than silently replaced by an explanatory story."
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 6,
+          "source_pada_unit": "aṅgiraḥ"
+        },
+        {
+          "source_pada_unit_position": 7,
+          "surface": "asmākam",
+          "lemma": "asmad",
+          "grammar": "Genitive first person plural pronoun.",
+          "gloss": "of us",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 7,
+          "source_pada_unit": "asmākam"
+        },
+        {
+          "source_pada_unit_position": 8,
+          "surface": "śṛṇudhi",
+          "lemma": "śṛṇudhi",
+          "grammar": "A stem śṛṇudhi- whose sense cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 8,
+          "source_pada_unit": "śṛṇudhi"
+        },
+        {
+          "source_pada_unit_position": 9,
+          "surface": "havam",
+          "lemma": "hava",
+          "grammar": "Noun, masculine accusative singular. Object of śrudhi.",
+          "gloss": "the call, invocation",
+          "alternatives": [
+            "Our is often supplied in English from the act of invocation, but there is no separate first-person pronoun in this verse."
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 9,
+          "source_pada_unit": "havam"
+        }
+      ],
+      "notes": "A statement addressed to Agni.",
+      "open_questions": "The lemmas of asmākam, joṣi, adhvaram, asmākam, yajñam, aṅgiraḥ, asmākam, śṛṇudhi, havam cannot be settled.",
+      "samhita_unaccented_reference": "asmā́kaṁ joṣy adhvarám asmā́kaṁ yajñám aṅgiraḥ asmā́kaṁ śr̥ṇudhī hávam",
+      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn04u.htm",
+      "padapatha_reference": "asmākam | joṣi | adhvaram | asmākam | yajñam | aṅgiraḥ | asmākam | śṛṇudhi | havam",
+      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+      "source_pada_unit_count": 9,
+      "pedagogical_entry_count": 9,
+      "witness_comparison": {
+        "type": "assistant_segmental_text_comparison",
+        "status": "aligned_after_declared_notation_normalization",
+        "witness_names": [
+          "aufrecht",
+          "eichler"
+        ],
+        "comparisons": [
+          {
+            "witness": "aufrecht",
+            "segment_labels": [
+              "a",
+              "c"
+            ],
+            "source_lines": [
+              6392,
+              6393
+            ],
+            "segmental_match_after_declared_notation_normalization": true
+          },
+          {
+            "witness": "eichler",
+            "segment_labels": [
+              "a",
+              "c"
+            ],
+            "source_lines": [
+              6392,
+              6393
+            ],
+            "segmental_match_after_declared_notation_normalization": true
+          }
+        ],
+        "differences": [],
+        "accent_validation": "not_claimed_from_unaccented_reference"
+      }
+    },
+    {
+      "id": "rv.04.009.08",
+      "translation": "Pari, Te, Duḥ-dabhaḥ, Rathaḥ, Asmān, Aśnotu, Viśvataḥ, Yena, Rakṣasi, Dāśuṣaḥ.",
+      "status": "first_pass",
+      "words": [
+        {
+          "source_pada_unit_position": 1,
+          "surface": "pari",
+          "lemma": "pari",
+          "grammar": "Indeclinable preverb or adposition with carantam and accusative tasthuṣaḥ.",
+          "gloss": "around",
+          "alternatives": [
+            "This attachment is preferred over attaching pari to a subject phrase."
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 1,
+          "source_pada_unit": "pari"
+        },
+        {
+          "source_pada_unit_position": 2,
+          "surface": "te",
+          "lemma": "tvad",
+          "grammar": "Enclitic pronoun, genitive singular, modifying sumatīnām.",
+          "gloss": "your",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 2,
+          "source_pada_unit": "te"
+        },
+        {
+          "source_pada_unit_position": 3,
+          "surface": "duḥ-dabhaḥ",
+          "lemma": "duḥ-dabhaḥ",
+          "grammar": "Compound duḥ-dabhaḥ- ; the case cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 3,
+          "source_pada_unit": "duḥ-dabhaḥ"
+        },
+        {
+          "source_pada_unit_position": 4,
+          "surface": "rathaḥ",
+          "lemma": "ratha",
+          "grammar": "Noun ratha 'car'; nominative singular masculine.",
+          "gloss": "the car",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 4,
+          "source_pada_unit": "rathaḥ"
+        },
+        {
+          "source_pada_unit_position": 5,
+          "surface": "asmān",
+          "lemma": "asmad",
+          "grammar": "Accusative first person plural pronoun.",
+          "gloss": "us",
+          "alternatives": [
+            "Accusative plural of asmad."
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 5,
+          "source_pada_unit": "asmān"
+        },
+        {
+          "source_pada_unit_position": 6,
+          "surface": "aśnotu",
+          "lemma": "√aśnu",
+          "grammar": "Optative third person singular.",
+          "gloss": "let him attain / may he reach",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 6,
+          "source_pada_unit": "aśnotu"
+        },
+        {
+          "source_pada_unit_position": 7,
+          "surface": "viśvataḥ",
+          "lemma": "viśvatas",
+          "grammar": "Indeclinable adverb formed with -tas.",
+          "gloss": "on every side",
+          "alternatives": [
+            "From all sides."
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 7,
+          "source_pada_unit": "viśvataḥ"
+        },
+        {
+          "source_pada_unit_position": 8,
+          "surface": "yena",
+          "lemma": "yaḥ",
+          "grammar": "Instrumental singular relative pronoun.",
+          "gloss": "by whom",
+          "alternatives": [],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 8,
+          "source_pada_unit": "yena"
+        },
+        {
+          "source_pada_unit_position": 9,
+          "surface": "rakṣasi",
+          "lemma": "rakṣasi",
+          "grammar": "A stem rakṣasi- whose sense cannot be settled from the supplied sources.",
+          "gloss": "uncertain",
+          "alternatives": [
+            "lemma and sense uncertain; open question"
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 9,
+          "source_pada_unit": "rakṣasi"
+        },
+        {
+          "source_pada_unit_position": 10,
+          "surface": "dāśuṣaḥ",
+          "lemma": "dāś",
+          "grammar": "Perfect active participle used substantivally, masculine genitive singular in the weak stem.",
+          "gloss": "of the giver",
+          "alternatives": [
+            "The offering human. It is the same verbal family as dāśvāṃsaḥ, with a different grammatical form and referent."
+          ],
+          "status": "provisional",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+          "position": 10,
+          "source_pada_unit": "dāśuṣaḥ"
+        }
+      ],
+      "notes": "A statement addressed to Agni.",
+      "open_questions": "The lemmas of pari te, duḥ-dabhaḥ, rathaḥ, asmān, aśnotu, viśvataḥ, yena, rakṣasi, dāśuṣaḥ cannot be settled.",
+      "samhita_unaccented_reference": "pári te dūḷábho rátho 'smā́m̐ aśnotu viśvátaḥ yéna rákṣasi dāśúṣaḥ",
+      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn04u.htm",
+      "padapatha_reference": "pari | te | duḥ-dabhaḥ | rathaḥ | asmān | aśnotu | viśvataḥ | yena | rakṣasi | dāśuṣaḥ",
+      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+      "source_pada_unit_count": 10,
+      "pedagogical_entry_count": 10,
+      "witness_comparison": {
+        "type": "assistant_segmental_text_comparison",
+        "status": "aligned_after_declared_notation_normalization",
+        "witness_names": [
+          "aufrecht",
+          "eichler"
+        ],
+        "comparisons": [
+          {
+            "witness": "aufrecht",
+            "segment_labels": [
+              "a",
+              "c"
+            ],
+            "source_lines": [
+              6394,
+              6395
+            ],
+            "segmental_match_after_declared_notation_normalization": true
+          },
+          {
+            "witness": "eichler",
+            "segment_labels": [
+              "a",
+              "c"
+            ],
+            "source_lines": [
+              6394,
+              6395
+            ],
+            "segmental_match_after_declared_notation_normalization": true
+          }
+        ],
+        "differences": [],
+        "accent_validation": "not_claimed_from_unaccented_reference"
+      }
+    }
+  ],
+  "counts": {
+    "verses": 8,
+    "source_pada_units": 81,
+    "pedagogical_entries": 81,
+    "first_verse_entries": 12
+  },
+  "open_questions": [
+    "The hymn is addressed to Agni throughout.",
+    "Attached units 'uto iti' (V4) and 'it' and 'oṃ iti' (V6) are retained verbatim.",
+    "A number of pada forms could not be assigned a lemma from the supplied sources and are recorded as open questions.",
+    "No independent human review of this packet has been performed."
+  ],
+  "review_note": "AI-prepared first-pass study material. Zero independent human reviews. Original provisional English renderings and grammatical explanations accompany separately cited ancient Sanskrit. This is neither a record of learner mastery nor an expert-certified edition.",
+  "tokenization_note": "Word separation follows the GRETIL Ṛgveda Padapāṭha. Compound hyphens such as ā deva-yum, duḥ-dabhaḥ, pra-avīḥ, gṛha-patiḥ, adhvari-yatām, upa-vaktā, stotṛ-bhyaḥ, su-vīrāḥ and jīra-dānum are retained verbatim. Attached units 'uto iti', 'it' and 'oṃ iti' are retained verbatim. Accents are not carried over from the unaccented reference.",
+  "text_policy": "The unaccented Saṃhitā reference is a study aid. Acquired accented IAST and Devanagari source bytes remain unchanged. Exact GRETIL Padapāṭha separator units, compound divisions, and spelling differences are retained. Every comparison-only notation adjustment is listed per verse and classified against a documented orthographic convention.",
+  "reading_structure": "The hymn is addressed to Agni throughout in eight verses, opening with a statement about Agni being the great one (V1) and closing with a statement about the well-damaging chariot (V8). The reading is a first pass and is not a settled interpretation.",
+  "interpretive_findings": [
+    "Agni is the addressee throughout.",
+    "Three attached units are retained verbatim.",
+    "Several forms could not be assigned a lemma from the supplied sources and are recorded as open questions."
+  ],
+  "morphology_audit": {
+    "type": "assistant_first_pass_audit",
+    "status": "provisional_retained",
+    "coverage_entries": 81,
+    "targeted_checks": [
+      "Verified that the padapāṭha extraction for RV 4.9 reproduces the Saṃhitā reference for all 8 verses.",
+      "Verified that every declared witness adjustment is classified against a documented convention or retained as an unresolved segmental difference.",
+      "Verified that no pada unit was padded with invented content."
+    ]
+  },
+  "witness_comparison": {
+    "type": "assistant_segmental_text_comparison",
+    "status": "all_8_verses_compared_with_explicit_declared_adjustments",
+    "scope": "Each of 8 verses compared by explicit stanza identifier with both acquired witnesses. 16 storage segments per edition.",
+    "witnesses": [
+      {
+        "name": "aufrecht",
+        "path": "corpus/vendor/vedaweb/rigveda/versions/aufrecht.csv",
+        "sha256": "7b99eb3da956b54bc45a0c77ba825b22599aec35cde794a3a3fe21fedaf21c10",
+        "checked_verses": 8,
+        "checked_storage_segments": 16
+      },
+      {
+        "name": "eichler",
+        "path": "corpus/vendor/vedaweb/rigveda/versions/eichler.csv",
+        "sha256": "76728d05ab4f400efe0379f25479358f6cc35b4f6f7f396678a19bc01fa1c0e5",
+        "checked_verses": 8,
+        "checked_storage_segments": 16
+      }
+    ],
+    "adjustment_classes_observed": {
+      "anusvara_vs_final_m": [
+        "rv.04.009.02",
+        "rv.04.009.06"
+      ],
+      "eichler_recitation_sign": [
+        "rv.04.009.06"
+      ]
+    }
+  }
+}

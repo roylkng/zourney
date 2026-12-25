@@ -1,2122 +1,2127 @@
 {
-  "id": "rv.01.004",
-  "title": "Rigveda 1.4: Indra, ritual reciprocity, and difficult voices",
-  "status": "first_pass",
-  "source_refs": [
-    {
-      "label": "GRETIL, Rigveda Mandala 1, Aufrecht-derived Saṃhitā reference, RV 1.4.1–10. Checked against both acquired VedaWeb witnesses.",
-      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm"
-    },
-    {
-      "label": "GRETIL/Sansknet, Rigveda Padapāṭha Mandala 1. Exact separator-delimited units retained for RV 1.4.1–10.",
-      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm"
-    },
-    {
-      "label": "Oliver Hellwig, Digital Corpus of Sanskrit, original CoNLL-U annotation for ṚV 1.4, pinned revision 8aeed5a1343d0e48b64eb32af8c00e8c6eb29359. Used as a critical morphology comparison, not an unquestioned base text.",
-      "url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu"
-    },
-    {
-      "label": "Ralph T. H. Griffith, The Hymns of the Rigveda, hymn 1.4. Public-domain historical translation compared, not copied as the project rendering.",
-      "url": "https://sacred-texts.com/hin/rigveda/rv01004.htm"
-    },
-    {
-      "label": "Monier-Williams 1899, varam. Explicitly cites sakhibhya ā varam, the comparative construction in RV 1.4.4.",
-      "url": "https://sanskrit.uohyd.ac.in/SKT/MW/228.html"
-    },
-    {
-      "label": "Monier-Williams 1899, vāja, vājin and vājaya. University of Hyderabad mirror of the Cologne lexicon.",
-      "url": "https://sanskrit.uohyd.ac.in/SKT/MW/232.html"
-    },
-    {
-      "label": "Monier-Williams 1899, avani. Samsaadhanii mirror of the Cologne lexicon.",
-      "url": "https://scl.samsaadhanii.in/SKT/MW/20.html"
-    },
-    {
-      "label": "Monier-Williams 1899, pat and patayati. The flight or speeding verbal family.",
-      "url": "https://sanskrit.uohyd.ac.in/SKT/MW/147.html"
-    },
-    {
-      "label": "Monier-Williams 1899, vigra, original printed page 957 in the Cologne scan.",
-      "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/MWScanpdf/mw0957-vigama.pdf"
-    },
-    {
-      "label": "Emily Barth, Deconstructing adverbial accent shift, AOS 228 handout (2018), §2.3 and note 8. Consulted for patayat and the alternative truncated compound. Named modern grammatical analysis, not a source of copied translation.",
-      "url": "https://www.academia.edu/36192948/Deconstructing_adverbial_accent_shift_AOS_228_handout_"
-    }
-  ],
-  "verses": [
-    {
-      "id": "rv.01.004.01",
-      "translation": "Day after day we call the maker of beautiful forms to help, as one calls a good milking cow for the milker.",
-      "status": "first_pass",
-      "words": [
-        {
-          "source_pada_unit_position": 1,
-          "surface": "surūpakṛtnum",
-          "lemma": "surūpakṛtnu",
-          "grammar": "Compound agent adjective, masculine accusative singular in the adopted syntax. Object of juhūmasi, referring to Indra.",
-          "gloss": "maker of beautiful forms",
-          "alternatives": [
-            "Fair deeds is Griffith’s less literal interpretation. The DCS component kṛtnum is tagged feminine, but this project treats the main object as masculine, with the feminine cow confined to the comparison."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 1,
-          "source_pada_unit": "surūpa-kṛtnum"
-        },
-        {
-          "source_pada_unit_position": 2,
-          "surface": "ūtaye",
-          "lemma": "ūti",
-          "grammar": "Noun, feminine dative singular, expressing purpose.",
-          "gloss": "for help",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 2,
-          "source_pada_unit": "ūtaye"
-        },
-        {
-          "source_pada_unit_position": 3,
-          "surface": "sudughām",
-          "lemma": "sudughā",
-          "grammar": "Adjective used substantivally, feminine accusative singular. su plus a milking formation of duh.",
-          "gloss": "a good milking cow",
-          "alternatives": [
-            "Cow is supplied from the feminine milking adjective and the following go-duh. The comparison presents dependable yielding rather than a literal identification of Indra with a cow."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 3,
-          "source_pada_unit": "sudughām-iva"
-        },
-        {
-          "source_pada_unit_position": 3,
-          "surface": "iva",
-          "lemma": "iva",
-          "grammar": "Indeclinable particle of comparison.",
-          "gloss": "as, like",
-          "alternatives": [
-            "Shares the source unit sudughām-iva with the preceding teaching entry."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 4,
-          "source_pada_unit": "sudughām-iva"
-        },
-        {
-          "source_pada_unit_position": 4,
-          "surface": "goduhe",
-          "lemma": "goduh",
-          "grammar": "Compound agent noun, masculine dative singular. go, cow, plus duh, milk.",
-          "gloss": "for the milker",
-          "alternatives": [
-            "The dative belongs inside the comparison. It does not make goduhe a second object of calling."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 5,
-          "source_pada_unit": "go--duhe"
-        },
-        {
-          "source_pada_unit_position": 5,
-          "surface": "juhūmasi",
-          "lemma": "hū / hvā",
-          "grammar": "Verb, first person plural present indicative active, reduplicated stem juhū-, with Vedic ending -masi.",
-          "gloss": "we call upon",
-          "alternatives": [
-            "The dictionaries organize these calling forms under hū or hvā. This is a finite present, not a perfect merely because it is reduplicated."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 6,
-          "source_pada_unit": "juhūmasi"
-        },
-        {
-          "source_pada_unit_position": 6,
-          "surface": "dyavi-dyavi",
-          "lemma": "div",
-          "grammar": "Repeated noun form, locative singular used distributively. Both occurrences have the same case.",
-          "gloss": "day after day",
-          "alternatives": [
-            "Two repeated forms are kept in one teaching entry because the source groups them as one distributive unit."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 7,
-          "source_pada_unit": "dyavi-dyavi"
-        }
-      ],
-      "notes": [
-        "The main clause has a first-person plural ritual speaker and an accusative divine object. The cow comparison introduces a separate feminine accusative and a dative beneficiary.",
-        "The noun rūpa concerns form or appearance. A full philosophical theory of manifestation is not established by this epithet."
-      ],
-      "open_questions": [
-        "Does surūpakṛtnu primarily emphasize shaping beautiful forms or performing splendid deeds in its wider Vedic usage?"
-      ],
-      "samhita_unaccented_reference": "surūpakṛtnum ūtaye sudughām iva goduhe | juhūmasi dyavi-dyavi ||",
-      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
-      "padapatha_reference": "surūpa-kṛtnum | ūtaye | sudughām-iva | go--duhe | juhūmasi | dyavi-dyavi",
-      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
-      "source_pada_unit_count": 6,
-      "pedagogical_entry_count": 7,
-      "witness_comparison": {
-        "type": "assistant_segmental_text_comparison",
-        "status": "aligned_after_declared_notation_normalization",
-        "witness_names": [
-          "aufrecht",
-          "eichler"
-        ],
-        "comparisons": [
-          {
-            "witness": "aufrecht",
-            "segment_labels": [
-              "a",
-              "c"
-            ],
-            "source_lines": [
-              61,
-              62
-            ],
-            "segmental_match_after_declared_notation_normalization": true
-          },
-          {
-            "witness": "eichler",
-            "segment_labels": [
-              "a",
-              "c"
-            ],
-            "source_lines": [
-              61,
-              62
-            ],
-            "segmental_match_after_declared_notation_normalization": true
-          }
-        ],
-        "differences": [],
-        "accent_validation": "not_claimed_from_unaccented_reference"
-      }
-    },
-    {
-      "id": "rv.01.004.02",
-      "translation": "Come near to our pressings. Soma-drinker, drink of Soma. The exhilaration of the wealthy one indeed gives cattle.",
-      "status": "first_pass",
-      "words": [
-        {
-          "source_pada_unit_position": 1,
-          "surface": "upa",
-          "lemma": "upa",
-          "grammar": "Indeclinable preverb with gahi.",
-          "gloss": "near, towards",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 1,
-          "source_pada_unit": "upa"
-        },
-        {
-          "source_pada_unit_position": 2,
-          "surface": "naḥ",
-          "lemma": "asmad",
-          "grammar": "Enclitic pronoun, genitive plural, qualifying savanā.",
-          "gloss": "our",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 2,
-          "source_pada_unit": "naḥ"
-        },
-        {
-          "source_pada_unit_position": 3,
-          "surface": "savanā",
-          "lemma": "savana",
-          "grammar": "Noun, neuter accusative plural, Vedic ending -ā. Goal of coming.",
-          "gloss": "Soma pressings",
-          "alternatives": [
-            "The source separates a following ā. Saṃhitā savanā + ā contracts, so a written long vowel does not justify dropping that preverb from the accounting."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 3,
-          "source_pada_unit": "savanā"
-        },
-        {
-          "source_pada_unit_position": 4,
-          "surface": "ā",
-          "lemma": "ā",
-          "grammar": "Indeclinable directional preverb.",
-          "gloss": "here",
-          "alternatives": [
-            "Explicit in the Padapāṭha although fused with the preceding final vowel in the Saṃhitā."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 4,
-          "source_pada_unit": "ā"
-        },
-        {
-          "source_pada_unit_position": 5,
-          "surface": "gahi",
-          "lemma": "gam",
-          "grammar": "Verb, second person singular root-aorist imperative active.",
-          "gloss": "come",
-          "alternatives": [
-            "Vedic imperative with loss of the root-final nasal before the ending."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 5,
-          "source_pada_unit": "gahi"
-        },
-        {
-          "source_pada_unit_position": 6,
-          "surface": "somasya",
-          "lemma": "soma",
-          "grammar": "Noun, masculine genitive singular, partitive with piba.",
-          "gloss": "of Soma",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 6,
-          "source_pada_unit": "somasya"
-        },
-        {
-          "source_pada_unit_position": 7,
-          "surface": "somapāḥ",
-          "lemma": "somapā",
-          "grammar": "Compound agent noun, masculine vocative singular. soma plus pā, drink.",
-          "gloss": "Soma-drinker",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 7,
-          "source_pada_unit": "soma-pāḥ"
-        },
-        {
-          "source_pada_unit_position": 8,
-          "surface": "piba",
-          "lemma": "pā (drink)",
-          "grammar": "Verb, second person singular present imperative active.",
-          "gloss": "drink",
-          "alternatives": [
-            "Contrast the root-aorist imperative pāhi in 1.2.1. Both are requests, with different verbal formations."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 8,
-          "source_pada_unit": "piba"
-        },
-        {
-          "source_pada_unit_position": 9,
-          "surface": "godāḥ",
-          "lemma": "godā",
-          "grammar": "Compound adjective, masculine nominative singular, predicated of madaḥ.",
-          "gloss": "giving cattle",
-          "alternatives": [
-            "The grammatical subject of cattle-giving is exhilaration in this clause, not a separately expressed finite action of Indra."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 9,
-          "source_pada_unit": "go--dāḥ"
-        },
-        {
-          "source_pada_unit_position": 10,
-          "surface": "it",
-          "lemma": "id",
-          "grammar": "Indeclinable emphatic particle.",
-          "gloss": "indeed",
-          "alternatives": [
-            "The final consonant is voiced in continuous id before revataḥ."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 10,
-          "source_pada_unit": "it"
-        },
-        {
-          "source_pada_unit_position": 11,
-          "surface": "revataḥ",
-          "lemma": "revat",
-          "grammar": "Possessive adjective used substantivally, masculine genitive singular.",
-          "gloss": "of the wealthy one",
-          "alternatives": [
-            "Indra is the likely referent in context. A possessive adjective is not an independent proper name here."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 11,
-          "source_pada_unit": "revataḥ"
-        },
-        {
-          "source_pada_unit_position": 12,
-          "surface": "madaḥ",
-          "lemma": "mada",
-          "grammar": "Noun, masculine nominative singular. Subject of an implied copula.",
-          "gloss": "exhilaration",
-          "alternatives": [
-            "Rapture or the enlivening effect of Soma. The word alone does not identify the plant or establish a modern pharmacological mechanism."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 12,
-          "source_pada_unit": "madaḥ"
-        }
-      ],
-      "notes": [
-        "The invitation to a pressing is followed by a compressed claim of reciprocal benefit. Soma-associated exhilaration is said to yield cattle.",
-        "The two genitives have different jobs: naḥ marks possession of the pressings, while somasya is partitive after drink."
-      ],
-      "open_questions": [
-        "How should mada balance pleasure, exhilaration and intoxication without assuming a botanical identification for Soma?"
-      ],
-      "samhita_unaccented_reference": "upa naḥ savanā gahi somasya somapāḥ piba | godā id revato madaḥ ||",
-      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
-      "padapatha_reference": "upa | naḥ | savanā | ā | gahi | somasya | soma-pāḥ | piba | go--dāḥ | it | revataḥ | madaḥ",
-      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
-      "source_pada_unit_count": 12,
-      "pedagogical_entry_count": 12,
-      "witness_comparison": {
-        "type": "assistant_segmental_text_comparison",
-        "status": "aligned_after_declared_notation_normalization",
-        "witness_names": [
-          "aufrecht",
-          "eichler"
-        ],
-        "comparisons": [
-          {
-            "witness": "aufrecht",
-            "segment_labels": [
-              "a",
-              "c"
-            ],
-            "source_lines": [
-              63,
-              64
-            ],
-            "segmental_match_after_declared_notation_normalization": true
-          },
-          {
-            "witness": "eichler",
-            "segment_labels": [
-              "a",
-              "c"
-            ],
-            "source_lines": [
-              63,
-              64
-            ],
-            "segmental_match_after_declared_notation_normalization": true
-          }
-        ],
-        "differences": [],
-        "accent_validation": "not_claimed_from_unaccented_reference"
-      }
-    },
-    {
-      "id": "rv.01.004.03",
-      "translation": "Then may we come to know your nearest favours. Do not look past us. Come here.",
-      "status": "first_pass",
-      "words": [
-        {
-          "source_pada_unit_position": 1,
-          "surface": "atha",
-          "lemma": "atha",
-          "grammar": "Indeclinable connective adverb.",
-          "gloss": "then",
-          "alternatives": [
-            "The Saṃhitā has lengthened athā. The separated source form is retained here."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 1,
-          "source_pada_unit": "atha"
-        },
-        {
-          "source_pada_unit_position": 2,
-          "surface": "te",
-          "lemma": "tvad",
-          "grammar": "Enclitic pronoun, genitive singular, modifying sumatīnām.",
-          "gloss": "your",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 2,
-          "source_pada_unit": "te"
-        },
-        {
-          "source_pada_unit_position": 3,
-          "surface": "antamānām",
-          "lemma": "antama",
-          "grammar": "Superlative adjective, feminine genitive plural, agreeing with sumatīnām.",
-          "gloss": "nearest, most intimate",
-          "alternatives": [
-            "Not the genitive of anta meaning end in this construction. The superlative describes the accessibility or closeness of favourable intentions."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 3,
-          "source_pada_unit": "antamānām"
-        },
-        {
-          "source_pada_unit_position": 4,
-          "surface": "vidyāma",
-          "lemma": "vid (know)",
-          "grammar": "Verb, first person plural present optative active.",
-          "gloss": "may we know, experience",
-          "alternatives": [
-            "The genitive complement is preserved. English come to know is a contextual rendering, not a separate Sanskrit motion verb."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 4,
-          "source_pada_unit": "vidyāma"
-        },
-        {
-          "source_pada_unit_position": 5,
-          "surface": "sumatīnām",
-          "lemma": "sumati",
-          "grammar": "Compound noun, feminine genitive plural. su plus mati. Complement of vidyāma.",
-          "gloss": "favourable thoughts, favours",
-          "alternatives": [
-            "The local relation is Indra’s favourable disposition towards the speakers. It is not automatically an instruction for the speakers to practise positive thinking."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 5,
-          "source_pada_unit": "su-matīnām"
-        },
-        {
-          "source_pada_unit_position": 6,
-          "surface": "mā",
-          "lemma": "mā",
-          "grammar": "Indeclinable prohibitive particle with khyaḥ.",
-          "gloss": "do not",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 6,
-          "source_pada_unit": "mā"
-        },
-        {
-          "source_pada_unit_position": 7,
-          "surface": "naḥ",
-          "lemma": "asmad",
-          "grammar": "Enclitic pronoun, accusative plural. Object of ati-khyaḥ.",
-          "gloss": "us",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 7,
-          "source_pada_unit": "naḥ"
-        },
-        {
-          "source_pada_unit_position": 8,
-          "surface": "ati",
-          "lemma": "ati",
-          "grammar": "Indeclinable preverb with khyaḥ.",
-          "gloss": "past, beyond",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 8,
-          "source_pada_unit": "ati"
-        },
-        {
-          "source_pada_unit_position": 9,
-          "surface": "khyaḥ",
-          "lemma": "khyā",
-          "grammar": "Verb, second person singular active aorist injunctive, without an augment, in a prohibition.",
-          "gloss": "look past, overlook",
-          "alternatives": [
-            "The final visarga is absent before ā in the continuous line. Neglect is the contextual force of ati plus the seeing verb."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 9,
-          "source_pada_unit": "khyaḥ"
-        },
-        {
-          "source_pada_unit_position": 10,
-          "surface": "ā",
-          "lemma": "ā",
-          "grammar": "Directional preverb with gahi.",
-          "gloss": "here",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 10,
-          "source_pada_unit": "ā"
-        },
-        {
-          "source_pada_unit_position": 11,
-          "surface": "gahi",
-          "lemma": "gam",
-          "grammar": "Verb, second person singular root-aorist imperative active.",
-          "gloss": "come",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 11,
-          "source_pada_unit": "gahi"
-        }
-      ],
-      "notes": [
-        "The prayer joins an optative wish to know favour, a prohibition against being overlooked, and a renewed invitation. These are three distinct verbal constructions."
-      ],
-      "open_questions": [
-        "Does antama emphasize intimacy, proximity, or being foremost among the god’s favourable dispositions?"
-      ],
-      "samhita_unaccented_reference": "athā te antamānāṃ vidyāma sumatīnām | mā no ati khya ā gahi ||",
-      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
-      "padapatha_reference": "atha | te | antamānām | vidyāma | su-matīnām | mā | naḥ | ati | khyaḥ | ā | gahi",
-      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
-      "source_pada_unit_count": 11,
-      "pedagogical_entry_count": 11,
-      "witness_comparison": {
-        "type": "assistant_segmental_text_comparison",
-        "status": "aligned_after_declared_notation_normalization",
-        "witness_names": [
-          "aufrecht",
-          "eichler"
-        ],
-        "comparisons": [
-          {
-            "witness": "aufrecht",
-            "segment_labels": [
-              "a",
-              "c"
-            ],
-            "source_lines": [
-              65,
-              66
-            ],
-            "segmental_match_after_declared_notation_normalization": true
-          },
-          {
-            "witness": "eichler",
-            "segment_labels": [
-              "a",
-              "c"
-            ],
-            "source_lines": [
-              65,
-              66
-            ],
-            "segmental_match_after_declared_notation_normalization": true
-          }
-        ],
-        "differences": [],
-        "accent_validation": "not_claimed_from_unaccented_reference"
-      }
-    },
-    {
-      "id": "rv.01.004.04",
-      "translation": "Go forth and ask discerning Indra, vigorous and unconquered, who is preferable to your companions.",
-      "status": "first_pass",
-      "words": [
-        {
-          "source_pada_unit_position": 1,
-          "surface": "parā",
-          "lemma": "parā",
-          "grammar": "Indeclinable directional preverb with ihi.",
-          "gloss": "forth, away",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 1,
-          "source_pada_unit": "parā"
-        },
-        {
-          "source_pada_unit_position": 2,
-          "surface": "ihi",
-          "lemma": "i (go)",
-          "grammar": "Verb, second person singular present imperative active.",
-          "gloss": "go",
-          "alternatives": [
-            "The source parā + ihi gives parehi. The person addressed is an unnamed participant, not explicitly Indra."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 2,
-          "source_pada_unit": "ihi"
-        },
-        {
-          "source_pada_unit_position": 3,
-          "surface": "vigram",
-          "lemma": "vigra",
-          "grammar": "Adjective, masculine accusative singular, qualifying indram.",
-          "gloss": "vigorous",
-          "alternatives": [
-            "Wise or alert is another historical interpretation. Monier-Williams marks the strong/vigorous sense as tentative and reports a traditional intelligent sense."
-          ],
-          "status": "provisional",
-          "source_url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/MWScanpdf/mw0957-vigama.pdf",
-          "position": 3,
-          "source_pada_unit": "vigram"
-        },
-        {
-          "source_pada_unit_position": 4,
-          "surface": "astṛtam",
-          "lemma": "astṛta",
-          "grammar": "Negative participial adjective, masculine accusative singular.",
-          "gloss": "unconquered",
-          "alternatives": [
-            "Not struck down or overthrown. The privative a- belongs to the word."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 4,
-          "source_pada_unit": "astṛtam"
-        },
-        {
-          "source_pada_unit_position": 5,
-          "surface": "indram",
-          "lemma": "indra",
-          "grammar": "Divine name, masculine accusative singular. Object of pṛccha.",
-          "gloss": "Indra",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 5,
-          "source_pada_unit": "indram"
-        },
-        {
-          "source_pada_unit_position": 6,
-          "surface": "pṛccha",
-          "lemma": "pracch",
-          "grammar": "Verb, second person singular present imperative active.",
-          "gloss": "ask",
-          "alternatives": [
-            "The Saṃhitā lengthens the ending to pṛcchā. Aufrecht writes pṛchā with one c, while Eichler and the GRETIL reference represent cch."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 6,
-          "source_pada_unit": "pṛccha"
-        },
-        {
-          "source_pada_unit_position": 7,
-          "surface": "vipaścitam",
-          "lemma": "vipaścit",
-          "grammar": "Compound adjective, masculine accusative singular, qualifying Indra.",
-          "gloss": "discerning",
-          "alternatives": [
-            "The source divides vipaḥ-citam. Skilled in inspired speech or knowledgeable are contextual possibilities, not proof of omniscience as a later doctrine."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 7,
-          "source_pada_unit": "vipaḥ-citam"
-        },
-        {
-          "source_pada_unit_position": 8,
-          "surface": "yaḥ",
-          "lemma": "yad",
-          "grammar": "Relative pronoun, masculine nominative singular. Subject of an implied copular clause.",
-          "gloss": "who",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 8,
-          "source_pada_unit": "yaḥ"
-        },
-        {
-          "source_pada_unit_position": 9,
-          "surface": "te",
-          "lemma": "tvad",
-          "grammar": "Enclitic pronoun, genitive singular, with sakhibhyaḥ.",
-          "gloss": "your",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 9,
-          "source_pada_unit": "te"
-        },
-        {
-          "source_pada_unit_position": 10,
-          "surface": "sakhibhyaḥ",
-          "lemma": "sakhi",
-          "grammar": "Noun, masculine ablative plural, standard of comparison with varam.",
-          "gloss": "than companions",
-          "alternatives": [
-            "The same ending can be dative elsewhere. The comparative construction makes the ablative reading preferable here."
-          ],
-          "status": "provisional",
-          "source_url": "https://sanskrit.uohyd.ac.in/SKT/MW/228.html",
-          "position": 10,
-          "source_pada_unit": "sakhi-bhyaḥ"
-        },
-        {
-          "source_pada_unit_position": 11,
-          "surface": "ā",
-          "lemma": "ā",
-          "grammar": "Indeclinable particle used after the ablative in a Vedic comparison.",
-          "gloss": "in comparison with",
-          "alternatives": [
-            "It is not a new command to come in this clause. MW cites this exact sakhibhya ā varam construction."
-          ],
-          "status": "provisional",
-          "source_url": "https://sanskrit.uohyd.ac.in/SKT/MW/228.html",
-          "position": 11,
-          "source_pada_unit": "ā"
-        },
-        {
-          "source_pada_unit_position": 12,
-          "surface": "varam",
-          "lemma": "vara",
-          "grammar": "Neuter singular form used adverbially and predicatively as an indeclinable comparative expression.",
-          "gloss": "preferable, better",
-          "alternatives": [
-            "It is not an ordinary masculine nominative adjective agreeing in form with yaḥ. A boon reading would require a different reconstruction of the elliptical clause."
-          ],
-          "status": "provisional",
-          "source_url": "https://sanskrit.uohyd.ac.in/SKT/MW/228.html",
-          "position": 12,
-          "source_pada_unit": "varam"
-        }
-      ],
-      "notes": [
-        "Monier-Williams explicitly cites the comparative use of sakhibhya ā varam. The main rendering therefore does not supply a missing verb meaning grant a boon.",
-        "The hymn shifts from speaking to Indra to instructing a singular participant to ask him. The identity of that participant is not stated."
-      ],
-      "open_questions": [
-        "Who is addressed by the singular imperatives ihi and pṛccha within the performed hymn?",
-        "How should vigra’s uncertain strength and intelligence senses be weighed against vipaścit nearby?"
-      ],
-      "samhita_unaccented_reference": "parehi vigram astṛtam indram pṛcchā vipaścitam | yas te sakhibhya ā varam ||",
-      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
-      "padapatha_reference": "parā | ihi | vigram | astṛtam | indram | pṛccha | vipaḥ-citam | yaḥ | te | sakhi-bhyaḥ | ā | varam",
-      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
-      "source_pada_unit_count": 12,
-      "pedagogical_entry_count": 12,
-      "witness_comparison": {
-        "type": "assistant_segmental_text_comparison",
-        "status": "aligned_after_declared_notation_normalization",
-        "witness_names": [
-          "aufrecht",
-          "eichler"
-        ],
-        "comparisons": [
-          {
-            "witness": "aufrecht",
-            "segment_labels": [
-              "a",
-              "c"
-            ],
-            "source_lines": [
-              67,
-              68
-            ],
-            "segmental_match_after_declared_notation_normalization": true
-          },
-          {
-            "witness": "eichler",
-            "segment_labels": [
-              "a",
-              "c"
-            ],
-            "source_lines": [
-              67,
-              68
-            ],
-            "segmental_match_after_declared_notation_normalization": true
-          }
-        ],
-        "differences": [
-          {
-            "witness": "aufrecht",
-            "comparison_from": "pṛchā",
-            "comparison_to": "pṛcchā",
-            "explanation": "Single-ch versus cch notation in the verb of asking. The original source spelling is preserved."
-          },
-          {
-            "witness": "eichler",
-            "comparison_from": "indraṃpṛcchā",
-            "comparison_to": "indrampṛcchā",
-            "explanation": "Anusvāra versus written final m before the following consonant. This is a local orthographic comparison, not a change to either text."
-          }
-        ],
-        "accent_validation": "not_claimed_from_unaccented_reference"
-      }
-    },
-    {
-      "id": "rv.01.004.05",
-      "translation": "Let our detractors say, “You have gone away even elsewhere, placing your service in Indra alone.”",
-      "status": "first_pass",
-      "words": [
-        {
-          "source_pada_unit_position": 1,
-          "surface": "uta",
-          "lemma": "uta",
-          "grammar": "Indeclinable connective particle.",
-          "gloss": "and, even",
-          "alternatives": [
-            "Links this possibility with the further speech in the next verse. Whether-or framing is supplied by some translators."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 1,
-          "source_pada_unit": "uta"
-        },
-        {
-          "source_pada_unit_position": 2,
-          "surface": "bruvantu",
-          "lemma": "brū",
-          "grammar": "Verb, third person plural present imperative active.",
-          "gloss": "let them say",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 2,
-          "source_pada_unit": "bruvantu"
-        },
-        {
-          "source_pada_unit_position": 3,
-          "surface": "naḥ",
-          "lemma": "asmad",
-          "grammar": "Enclitic pronoun, genitive plural in the adopted reading, qualifying nidaḥ.",
-          "gloss": "our",
-          "alternatives": [
-            "To us is a possible dative attachment to bruvantu. Both constructions keep the detractors as the speakers."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 3,
-          "source_pada_unit": "naḥ"
-        },
-        {
-          "source_pada_unit_position": 4,
-          "surface": "nidaḥ",
-          "lemma": "nid",
-          "grammar": "Noun, nominative plural. DCS assigns the lexeme feminine gender. Subject of bruvantu.",
-          "gloss": "detractors, scoffers",
-          "alternatives": [
-            "The grammatical gender label is not a statement about the sex of the people meant."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 4,
-          "source_pada_unit": "nidaḥ"
-        },
-        {
-          "source_pada_unit_position": 5,
-          "surface": "niḥ",
-          "lemma": "nis",
-          "grammar": "Indeclinable preverb with ārata.",
-          "gloss": "away, out",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 5,
-          "source_pada_unit": "niḥ"
-        },
-        {
-          "source_pada_unit_position": 6,
-          "surface": "anyataḥ",
-          "lemma": "anyatas",
-          "grammar": "Indeclinable pronominal adverb.",
-          "gloss": "elsewhere",
-          "alternatives": [
-            "Its directional contribution in combination with nis and ārata is interpretive."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 6,
-          "source_pada_unit": "anyataḥ"
-        },
-        {
-          "source_pada_unit_position": 7,
-          "surface": "cit",
-          "lemma": "cit",
-          "grammar": "Indeclinable focusing particle.",
-          "gloss": "even",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 7,
-          "source_pada_unit": "cit"
-        },
-        {
-          "source_pada_unit_position": 8,
-          "surface": "ārata",
-          "lemma": "ṛ / ṛcch",
-          "grammar": "Verb, second person plural active aorist indicative in the DCS analysis, from the family of going or reaching.",
-          "gloss": "you have gone",
-          "alternatives": [
-            "Griffith renders the clause as an order to depart. The working translation retains the aorist statement within quoted hostile speech. The modal force and precise aorist formation need specialist review."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 8,
-          "source_pada_unit": "ārata"
-        },
-        {
-          "source_pada_unit_position": 9,
-          "surface": "dadhānāḥ",
-          "lemma": "dhā",
-          "grammar": "Present middle participle, masculine nominative plural, referring to the implied you of ārata.",
-          "gloss": "placing, directing",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 9,
-          "source_pada_unit": "dadhānāḥ"
-        },
-        {
-          "source_pada_unit_position": 10,
-          "surface": "indre",
-          "lemma": "indra",
-          "grammar": "Divine name, masculine locative singular, with dadhānāḥ.",
-          "gloss": "in Indra",
-          "alternatives": [
-            "The vowel is represented as indra before id in the Saṃhitā, but the separated grammatical form is indre."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 10,
-          "source_pada_unit": "indre"
-        },
-        {
-          "source_pada_unit_position": 11,
-          "surface": "it",
-          "lemma": "id",
-          "grammar": "Indeclinable restrictive or emphatic particle.",
-          "gloss": "alone, indeed",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 11,
-          "source_pada_unit": "it"
-        },
-        {
-          "source_pada_unit_position": 12,
-          "surface": "duvaḥ",
-          "lemma": "duvas",
-          "grammar": "Noun, neuter accusative singular, object of dadhānāḥ.",
-          "gloss": "ritual service, homage",
-          "alternatives": [
-            "Not a second-person pronoun or an unparsed exclamation."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 12,
-          "source_pada_unit": "duvaḥ"
-        }
-      ],
-      "notes": [
-        "The quotation marks are an editorial interpretation of who says what. The text has no written quotation apparatus.",
-        "The translation makes the morphology of ārata visible, while Griffith’s command-like interpretation remains an alternative. The verse is genuinely difficult and is not marked resolved by a fluent rendering."
-      ],
-      "open_questions": [
-        "Does ārata function as a past assertion, an idiomatic dismissal, or a modal form in the opponents’ speech?",
-        "How are the two uta clauses in verses 5 and 6 related, and where should the implied quotation end?"
-      ],
-      "samhita_unaccented_reference": "uta bruvantu no nido nir anyataś cid ārata | dadhānā indra id duvaḥ ||",
-      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
-      "padapatha_reference": "uta | bruvantu | naḥ | nidaḥ | niḥ | anyataḥ | cit | ārata | dadhānāḥ | indre | it | duvaḥ",
-      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
-      "source_pada_unit_count": 12,
-      "pedagogical_entry_count": 12,
-      "witness_comparison": {
-        "type": "assistant_segmental_text_comparison",
-        "status": "aligned_after_declared_notation_normalization",
-        "witness_names": [
-          "aufrecht",
-          "eichler"
-        ],
-        "comparisons": [
-          {
-            "witness": "aufrecht",
-            "segment_labels": [
-              "a",
-              "c"
-            ],
-            "source_lines": [
-              69,
-              70
-            ],
-            "segmental_match_after_declared_notation_normalization": true
-          },
-          {
-            "witness": "eichler",
-            "segment_labels": [
-              "a",
-              "c"
-            ],
-            "source_lines": [
-              69,
-              70
-            ],
-            "segmental_match_after_declared_notation_normalization": true
-          }
-        ],
-        "differences": [],
-        "accent_validation": "not_claimed_from_unaccented_reference"
-      }
-    },
-    {
-      "id": "rv.01.004.06",
-      "translation": "And may the rival and the peoples call us fortunate, wonder-worker. May we indeed be within Indra’s shelter.",
-      "status": "first_pass",
-      "words": [
-        {
-          "source_pada_unit_position": 1,
-          "surface": "uta",
-          "lemma": "uta",
-          "grammar": "Indeclinable connective particle.",
-          "gloss": "and, even",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 1,
-          "source_pada_unit": "uta"
-        },
-        {
-          "source_pada_unit_position": 2,
-          "surface": "naḥ",
-          "lemma": "asmad",
-          "grammar": "Enclitic pronoun, accusative plural. Object of voceyuḥ.",
-          "gloss": "us",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 2,
-          "source_pada_unit": "naḥ"
-        },
-        {
-          "source_pada_unit_position": 3,
-          "surface": "subhagān",
-          "lemma": "subhaga",
-          "grammar": "Adjective, masculine accusative plural, predicative to naḥ.",
-          "gloss": "fortunate, favoured",
-          "alternatives": [
-            "The nasalized long vowel in the Saṃhitā reflects the final -n before the following vowel. The Padapāṭha restores subhagān."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 3,
-          "source_pada_unit": "subhagān"
-        },
-        {
-          "source_pada_unit_position": 4,
-          "surface": "ariḥ",
-          "lemma": "ari",
-          "grammar": "Noun or substantivized adjective, masculine nominative singular.",
-          "gloss": "the rival",
-          "alternatives": [
-            "Stranger, rival, enemy or a member of a social relation are debated senses of ari. The working rival is not an ethnic designation. The construction with plural kṛṣṭayaḥ is not fully transparent."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 4,
-          "source_pada_unit": "ariḥ"
-        },
-        {
-          "source_pada_unit_position": 5,
-          "surface": "voceyuḥ",
-          "lemma": "vac",
-          "grammar": "Verb, third person plural aorist optative active.",
-          "gloss": "may they call, declare",
-          "alternatives": [
-            "A past-system optative does not require past-time English. The plural has kṛṣṭayaḥ as an explicit subject."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 5,
-          "source_pada_unit": "voceyuḥ"
-        },
-        {
-          "source_pada_unit_position": 6,
-          "surface": "dasma",
-          "lemma": "dasma",
-          "grammar": "Divine epithet, masculine vocative singular, addressing Indra.",
-          "gloss": "wonder-worker",
-          "alternatives": [
-            "Effective or accomplishing one."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 6,
-          "source_pada_unit": "dasma"
-        },
-        {
-          "source_pada_unit_position": 7,
-          "surface": "kṛṣṭayaḥ",
-          "lemma": "kṛṣṭi",
-          "grammar": "Noun, feminine nominative plural.",
-          "gloss": "peoples, communities",
-          "alternatives": [
-            "The working English coordinates this plural with singular ariḥ. The Sanskrit has no explicit ca between them, so that relation remains a project interpretation."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 7,
-          "source_pada_unit": "kṛṣṭayaḥ"
-        },
-        {
-          "source_pada_unit_position": 8,
-          "surface": "syāma",
-          "lemma": "as (be)",
-          "grammar": "Verb, first person plural present optative active.",
-          "gloss": "may we be",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 8,
-          "source_pada_unit": "syāma"
-        },
-        {
-          "source_pada_unit_position": 9,
-          "surface": "it",
-          "lemma": "id",
-          "grammar": "Indeclinable emphatic particle.",
-          "gloss": "indeed",
-          "alternatives": [
-            "syāma + it gives syāmet and then syāmed before indrasya."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 9,
-          "source_pada_unit": "it"
-        },
-        {
-          "source_pada_unit_position": 10,
-          "surface": "indrasya",
-          "lemma": "indra",
-          "grammar": "Divine name, masculine genitive singular, with śarmaṇi.",
-          "gloss": "of Indra",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 10,
-          "source_pada_unit": "indrasya"
-        },
-        {
-          "source_pada_unit_position": 11,
-          "surface": "śarmaṇi",
-          "lemma": "śarman",
-          "grammar": "Noun, neuter locative singular.",
-          "gloss": "within shelter, protection",
-          "alternatives": [
-            "Comfort or security is included in the contextual range. This is not a claim of a technical state of liberation."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 11,
-          "source_pada_unit": "śarmaṇi"
-        }
-      ],
-      "notes": [
-        "The closing wish is clear even though the relation between ariḥ and kṛṣṭayaḥ is difficult. The packet retains singular and plural instead of silently turning ariḥ into a plural adjective.",
-        "A social meaning such as rival must be checked across occurrences. This line cannot by itself identify a historical ethnic enemy."
-      ],
-      "open_questions": [
-        "Does ariḥ name an additional subject, a particular rival speaker, or a different social relation here?"
-      ],
-      "samhita_unaccented_reference": "uta naḥ subhagāṃ arir voceyur dasma kṛṣṭayaḥ | syāmed indrasya śarmaṇi ||",
-      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
-      "padapatha_reference": "uta | naḥ | subhagān | ariḥ | voceyuḥ | dasma | kṛṣṭayaḥ | syāma | it | indrasya | śarmaṇi",
-      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
-      "source_pada_unit_count": 11,
-      "pedagogical_entry_count": 11,
-      "witness_comparison": {
-        "type": "assistant_segmental_text_comparison",
-        "status": "aligned_after_declared_notation_normalization",
-        "witness_names": [
-          "aufrecht",
-          "eichler"
-        ],
-        "comparisons": [
-          {
-            "witness": "aufrecht",
-            "segment_labels": [
-              "a",
-              "c"
-            ],
-            "source_lines": [
-              71,
-              72
-            ],
-            "segmental_match_after_declared_notation_normalization": true
-          },
-          {
-            "witness": "eichler",
-            "segment_labels": [
-              "a",
-              "c"
-            ],
-            "source_lines": [
-              71,
-              72
-            ],
-            "segmental_match_after_declared_notation_normalization": true
-          }
-        ],
-        "differences": [
-          {
-            "witness": "aufrecht",
-            "comparison_from": "subhagām̐",
-            "comparison_to": "subhagāṃ",
-            "explanation": "The two acquired witnesses use a candrabindu representation of the nasalized vowel. The unaccented GRETIL aid uses anusvāra. This comparison does not certify their recitational equivalence."
-          },
-          {
-            "witness": "eichler",
-            "comparison_from": "subhagām̐",
-            "comparison_to": "subhagāṃ",
-            "explanation": "The two acquired witnesses use a candrabindu representation of the nasalized vowel. The unaccented GRETIL aid uses anusvāra. This comparison does not certify their recitational equivalence."
-          }
-        ],
-        "accent_validation": "not_claimed_from_unaccented_reference"
-      }
-    },
-    {
-      "id": "rv.01.004.07",
-      "translation": "Bring this swift Soma to the swift one, the splendour of sacrifice, exhilarating men and gladdening its companion as it flies.",
-      "status": "first_pass",
-      "words": [
-        {
-          "source_pada_unit_position": 1,
-          "surface": "ā",
-          "lemma": "ā",
-          "grammar": "Indeclinable directional preverb with bhara.",
-          "gloss": "here",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 1,
-          "source_pada_unit": "ā"
-        },
-        {
-          "source_pada_unit_position": 2,
-          "surface": "īm",
-          "lemma": "īm",
-          "grammar": "Indeclinable anaphoric particle, often pronominal in force.",
-          "gloss": "this, it",
-          "alternatives": [
-            "It may be weakly deictic rather than a full demonstrative. The Saṃhitā combines ā and īm as em."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 2,
-          "source_pada_unit": "īm"
-        },
-        {
-          "source_pada_unit_position": 3,
-          "surface": "āśum",
-          "lemma": "āśu",
-          "grammar": "Adjective used substantivally, masculine accusative singular, object of bhara.",
-          "gloss": "the swift Soma",
-          "alternatives": [
-            "Soma is supplied from context. The Sanskrit word itself means swift."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 3,
-          "source_pada_unit": "āśum"
-        },
-        {
-          "source_pada_unit_position": 4,
-          "surface": "āśave",
-          "lemma": "āśu",
-          "grammar": "Adjective used substantivally, masculine dative singular, recipient of the offering.",
-          "gloss": "to the swift one",
-          "alternatives": [
-            "Indra is the contextual recipient. The repetition of āśu links offering and deity without making them grammatically identical."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 4,
-          "source_pada_unit": "āśave"
-        },
-        {
-          "source_pada_unit_position": 5,
-          "surface": "bhara",
-          "lemma": "bhṛ",
-          "grammar": "Verb, second person singular present imperative active.",
-          "gloss": "bring",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 5,
-          "source_pada_unit": "bhara"
-        },
-        {
-          "source_pada_unit_position": 6,
-          "surface": "yajñaśriyam",
-          "lemma": "yajñaśrī",
-          "grammar": "Compound noun, feminine accusative singular in apposition to the offering in the adopted reading.",
-          "gloss": "splendour of sacrifice",
-          "alternatives": [
-            "An adjectival interpretation, adorning or belonging to the sacrifice, is also possible. A feminine appositional noun need not change the gender of āśum."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 6,
-          "source_pada_unit": "yajña-śriyam"
-        },
-        {
-          "source_pada_unit_position": 7,
-          "surface": "nṛmādanam",
-          "lemma": "nṛmādana",
-          "grammar": "Compound adjective, masculine accusative singular, qualifying the offered Soma. nṛ plus mādana.",
-          "gloss": "exhilarating men",
-          "alternatives": [
-            "The human term can be used honorifically of divine figures in Vedic poetry. The local balance between human celebrants and gods should not be forced into one universal gloss."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 7,
-          "source_pada_unit": "nṛ-mādanam"
-        },
-        {
-          "source_pada_unit_position": 8,
-          "surface": "patayat",
-          "lemma": "patay- (from pat)",
-          "grammar": "In the adopted reading, a neuter accusative singular participial form used adverbially. Exact formation and accent are disputed.",
-          "gloss": "in flight, as it flies",
-          "alternatives": [
-            "Barth discusses this adverbial analysis and an alternative truncated compound with a shared sakha member. DCS instead parses the continuous patayan as masculine nominative singular. That tag is not adopted without qualification. The source Pada ends in -t, which becomes -n before m in continuous recitation."
-          ],
-          "status": "provisional",
-          "source_url": "https://www.academia.edu/36192948/Deconstructing_adverbial_accent_shift_AOS_228_handout_",
-          "position": 8,
-          "source_pada_unit": "patayat"
-        },
-        {
-          "source_pada_unit_position": 9,
-          "surface": "mandayatsakham",
-          "lemma": "mandayatsakha",
-          "grammar": "Compound adjective, masculine accusative singular, qualifying the Soma. mandayat, gladdening, plus sakha, companion.",
-          "gloss": "gladdening its companion",
-          "alternatives": [
-            "The companion is understood as Indra. Other interpretations alter the internal relation of the compound. The comparison with patayat-(sakha) remains open."
-          ],
-          "status": "provisional",
-          "source_url": "https://sanskrit.uohyd.ac.in/SKT/MW/147.html",
-          "position": 9,
-          "source_pada_unit": "mandayat-sakham"
-        }
-      ],
-      "notes": [
-        "The swift offering and swift recipient form a deliberate repetition with different cases. The word Soma is supplied and acknowledged.",
-        "The working adverbial account of patayat follows an explicitly discussed scholarly option. It does not silently replace the Padapāṭha form with a masculine nominative patayan. Griffith instead distributes flight and joy as parallel effects on the companion.",
-        "The description of exhilaration belongs to ritual praise. It does not by itself identify the Soma plant or quantify its effects."
-      ],
-      "open_questions": [
-        "How should the adverbial analysis of patayat be weighed against a truncated compound sharing sakha with the next word?",
-        "Does nṛmādana here focus on human drinkers, gods described as heroes, or both?"
-      ],
-      "samhita_unaccented_reference": "em āśum āśave bhara yajñaśriyaṃ nṛmādanam | patayan mandayatsakham ||",
-      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
-      "padapatha_reference": "ā | īm | āśum | āśave | bhara | yajña-śriyam | nṛ-mādanam | patayat | mandayat-sakham",
-      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
-      "source_pada_unit_count": 9,
-      "pedagogical_entry_count": 9,
-      "witness_comparison": {
-        "type": "assistant_segmental_text_comparison",
-        "status": "aligned_after_declared_notation_normalization",
-        "witness_names": [
-          "aufrecht",
-          "eichler"
-        ],
-        "comparisons": [
-          {
-            "witness": "aufrecht",
-            "segment_labels": [
-              "a",
-              "c"
-            ],
-            "source_lines": [
-              73,
-              74
-            ],
-            "segmental_match_after_declared_notation_normalization": true
-          },
-          {
-            "witness": "eichler",
-            "segment_labels": [
-              "a",
-              "c"
-            ],
-            "source_lines": [
-              73,
-              74
-            ],
-            "segmental_match_after_declared_notation_normalization": true
-          }
-        ],
-        "differences": [],
-        "accent_validation": "not_claimed_from_unaccented_reference"
-      }
-    },
-    {
-      "id": "rv.01.004.08",
-      "translation": "Having drunk of this, possessor of a hundred powers of resolve, you became the smasher of adversaries. You aided the contender in contests.",
-      "status": "first_pass",
-      "words": [
-        {
-          "source_pada_unit_position": 1,
-          "surface": "asya",
-          "lemma": "idam",
-          "grammar": "Demonstrative pronoun, masculine genitive singular, partitive with pītvā.",
-          "gloss": "of this Soma",
-          "alternatives": [
-            "The referent is supplied from the preceding offering."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 1,
-          "source_pada_unit": "asya"
-        },
-        {
-          "source_pada_unit_position": 2,
-          "surface": "pītvā",
-          "lemma": "pā (drink)",
-          "grammar": "Indeclinable absolutive or converb in -tvā.",
-          "gloss": "having drunk",
-          "alternatives": [
-            "Its subject is the same you as abhavaḥ."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 2,
-          "source_pada_unit": "pītvā"
-        },
-        {
-          "source_pada_unit_position": 3,
-          "surface": "śatakrato",
-          "lemma": "śatakratu",
-          "grammar": "Possessive compound epithet, masculine vocative singular. śata, hundred, plus kratu.",
-          "gloss": "possessor of a hundred powers of resolve",
-          "alternatives": [
-            "A hundred capacities, plans or effective undertakings are possible nuances. The epithet is not automatically a claim about one hundred later Aśvamedha rites. The source iti and repeated compound analysis are recitational apparatus."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 3,
-          "source_pada_unit": "śatakrato itiśata-krato"
-        },
-        {
-          "source_pada_unit_position": 4,
-          "surface": "ghanaḥ",
-          "lemma": "ghana",
-          "grammar": "Agent noun, masculine nominative singular, predicate with abhavaḥ.",
-          "gloss": "smasher, striker",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 4,
-          "source_pada_unit": "ghanaḥ"
-        },
-        {
-          "source_pada_unit_position": 5,
-          "surface": "vṛtrāṇām",
-          "lemma": "vṛtra",
-          "grammar": "Noun, masculine genitive plural. Complement of ghanaḥ.",
-          "gloss": "of adversaries, obstructions",
-          "alternatives": [
-            "The plural must remain visible. The named antagonist Vṛtra informs the mythic field, but this occurrence is not simply a singular proper name."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 5,
-          "source_pada_unit": "vṛtrāṇām"
-        },
-        {
-          "source_pada_unit_position": 6,
-          "surface": "abhavaḥ",
-          "lemma": "bhū",
-          "grammar": "Verb, second person singular imperfect indicative active.",
-          "gloss": "you became",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 6,
-          "source_pada_unit": "abhavaḥ"
-        },
-        {
-          "source_pada_unit_position": 7,
-          "surface": "pra",
-          "lemma": "pra",
-          "grammar": "Indeclinable preverb with āvaḥ.",
-          "gloss": "forth, in support",
-          "alternatives": [
-            "Its contribution is conveyed together with the assisting verb."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 7,
-          "source_pada_unit": "pra"
-        },
-        {
-          "source_pada_unit_position": 8,
-          "surface": "āvaḥ",
-          "lemma": "av",
-          "grammar": "Verb, second person singular imperfect indicative active.",
-          "gloss": "you aided",
-          "alternatives": [
-            "The augment and root vowel give ā-. This is not an imperative. pra + āvaḥ forms prāvaḥ, with prāvo before vājeṣu in the Saṃhitā."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 8,
-          "source_pada_unit": "āvaḥ"
-        },
-        {
-          "source_pada_unit_position": 9,
-          "surface": "vājeṣu",
-          "lemma": "vāja",
-          "grammar": "Noun, masculine locative plural.",
-          "gloss": "in contests for prizes",
-          "alternatives": [
-            "Battles, contests, or occasions of winning nourishment and wealth are contextual possibilities. No modern energy quantity is meant by default."
-          ],
-          "status": "provisional",
-          "source_url": "https://sanskrit.uohyd.ac.in/SKT/MW/232.html",
-          "position": 9,
-          "source_pada_unit": "vājeṣu"
-        },
-        {
-          "source_pada_unit_position": 10,
-          "surface": "vājinam",
-          "lemma": "vājin",
-          "grammar": "Possessive adjective or agent-like noun, masculine accusative singular. Object of āvaḥ.",
-          "gloss": "the contender",
-          "alternatives": [
-            "The vigorous one or prize-winner. A racehorse sense is possible in other contexts, but this rendering keeps the local beneficiary broad."
-          ],
-          "status": "provisional",
-          "source_url": "https://sanskrit.uohyd.ac.in/SKT/MW/232.html",
-          "position": 10,
-          "source_pada_unit": "vājinam"
-        }
-      ],
-      "notes": [
-        "The verse recalls a past action with two imperfects. It connects drinking Soma with Indra’s successful force and aid.",
-        "The repeated vāja family continues into the next verse. Contest, strength and desirable reward interact in that vocabulary, so a single mechanical gloss would obscure the wordplay."
-      ],
-      "open_questions": [
-        "Which parallels best determine the relation between plural vṛtras, the named Vṛtra, and other adversaries?",
-        "Is vājin here chiefly a human warrior, a competitive patron, or an image of a racing animal?"
-      ],
-      "samhita_unaccented_reference": "asya pītvā śatakrato ghano vṛtrāṇām abhavaḥ | prāvo vājeṣu vājinam ||",
-      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
-      "padapatha_reference": "asya | pītvā | śatakrato itiśata-krato | ghanaḥ | vṛtrāṇām | abhavaḥ | pra | āvaḥ | vājeṣu | vājinam",
-      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
-      "source_pada_unit_count": 10,
-      "pedagogical_entry_count": 10,
-      "witness_comparison": {
-        "type": "assistant_segmental_text_comparison",
-        "status": "aligned_after_declared_notation_normalization",
-        "witness_names": [
-          "aufrecht",
-          "eichler"
-        ],
-        "comparisons": [
-          {
-            "witness": "aufrecht",
-            "segment_labels": [
-              "a",
-              "c"
-            ],
-            "source_lines": [
-              75,
-              76
-            ],
-            "segmental_match_after_declared_notation_normalization": true
-          },
-          {
-            "witness": "eichler",
-            "segment_labels": [
-              "a",
-              "c"
-            ],
-            "source_lines": [
-              75,
-              76
-            ],
-            "segmental_match_after_declared_notation_normalization": true
-          }
-        ],
-        "differences": [],
-        "accent_validation": "not_claimed_from_unaccented_reference"
-      }
-    },
-    {
-      "id": "rv.01.004.09",
-      "translation": "Indra, possessor of a hundred powers of resolve, we spur you on as the mighty contender in contests, for the winning of wealth.",
-      "status": "first_pass",
-      "words": [
-        {
-          "source_pada_unit_position": 1,
-          "surface": "tam",
-          "lemma": "tad",
-          "grammar": "Demonstrative pronoun, masculine accusative singular, in apposition to tvā.",
-          "gloss": "that one, you just described",
-          "alternatives": [
-            "Refers back to the victorious helper in the preceding verse."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 1,
-          "source_pada_unit": "tam"
-        },
-        {
-          "source_pada_unit_position": 2,
-          "surface": "tvā",
-          "lemma": "tvad",
-          "grammar": "Enclitic pronoun, accusative singular. Object of vājayāmaḥ.",
-          "gloss": "you",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 2,
-          "source_pada_unit": "tvā"
-        },
-        {
-          "source_pada_unit_position": 3,
-          "surface": "vājeṣu",
-          "lemma": "vāja",
-          "grammar": "Noun, masculine locative plural.",
-          "gloss": "in contests",
-          "alternatives": [
-            "The plural continues the same vocabulary as 1.4.8."
-          ],
-          "status": "provisional",
-          "source_url": "https://sanskrit.uohyd.ac.in/SKT/MW/232.html",
-          "position": 3,
-          "source_pada_unit": "vājeṣu"
-        },
-        {
-          "source_pada_unit_position": 4,
-          "surface": "vājinam",
-          "lemma": "vājin",
-          "grammar": "Adjective or substantive, masculine accusative singular, qualifying tvā.",
-          "gloss": "mighty contender",
-          "alternatives": [
-            "Powerful, vigorous, or equipped to win the prize. It describes Indra here, not necessarily the same beneficiary as vājinam in 1.4.8."
-          ],
-          "status": "provisional",
-          "source_url": "https://sanskrit.uohyd.ac.in/SKT/MW/232.html",
-          "position": 4,
-          "source_pada_unit": "vājinam"
-        },
-        {
-          "source_pada_unit_position": 5,
-          "surface": "vājayāmaḥ",
-          "lemma": "vājay",
-          "grammar": "Verb, first person plural present indicative active, denominative formation related to vāja.",
-          "gloss": "we spur on, strengthen",
-          "alternatives": [
-            "Monier-Williams records urging or impelling alongside racing and contending senses. The ritual speakers claim to promote Indra through the offering and praise."
-          ],
-          "status": "provisional",
-          "source_url": "https://sanskrit.uohyd.ac.in/SKT/MW/232.html",
-          "position": 5,
-          "source_pada_unit": "vājayāmaḥ"
-        },
-        {
-          "source_pada_unit_position": 6,
-          "surface": "śatakrato",
-          "lemma": "śatakratu",
-          "grammar": "Compound divine epithet, masculine vocative singular.",
-          "gloss": "possessor of a hundred powers of resolve",
-          "alternatives": [
-            "The numerical and kratu components are retained without imposing later ritual mythology."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 6,
-          "source_pada_unit": "śatakrato itiśata-krato"
-        },
-        {
-          "source_pada_unit_position": 7,
-          "surface": "dhanānām",
-          "lemma": "dhana",
-          "grammar": "Noun, neuter genitive plural, dependent on sātaye.",
-          "gloss": "of wealth, possessions",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 7,
-          "source_pada_unit": "dhanānām"
-        },
-        {
-          "source_pada_unit_position": 8,
-          "surface": "indra",
-          "lemma": "indra",
-          "grammar": "Divine name, masculine vocative singular.",
-          "gloss": "O Indra",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 8,
-          "source_pada_unit": "indra"
-        },
-        {
-          "source_pada_unit_position": 9,
-          "surface": "sātaye",
-          "lemma": "sāti",
-          "grammar": "Action noun, feminine dative singular, expressing purpose.",
-          "gloss": "for winning, obtaining",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 9,
-          "source_pada_unit": "sātaye"
-        }
-      ],
-      "notes": [
-        "vājeṣu, vājinam and vājayāmaḥ repeat one lexical family in three grammatical forms. The English cannot preserve the exact sound pattern, so the table makes it explicit.",
-        "The speakers’ claim to strengthen a god belongs to the poem’s reciprocal ritual language. It does not entail a separately established metaphysical theory of divine dependence."
-      ],
-      "open_questions": [
-        "How should vājayāmaḥ balance praise, strengthening and urging to competition in this context?"
-      ],
-      "samhita_unaccented_reference": "taṃ tvā vājeṣu vājinaṃ vājayāmaḥ śatakrato | dhanānām indra sātaye ||",
-      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
-      "padapatha_reference": "tam | tvā | vājeṣu | vājinam | vājayāmaḥ | śatakrato itiśata-krato | dhanānām | indra | sātaye",
-      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
-      "source_pada_unit_count": 9,
-      "pedagogical_entry_count": 9,
-      "witness_comparison": {
-        "type": "assistant_segmental_text_comparison",
-        "status": "aligned_after_declared_notation_normalization",
-        "witness_names": [
-          "aufrecht",
-          "eichler"
-        ],
-        "comparisons": [
-          {
-            "witness": "aufrecht",
-            "segment_labels": [
-              "a",
-              "c"
-            ],
-            "source_lines": [
-              77,
-              78
-            ],
-            "segmental_match_after_declared_notation_normalization": true
-          },
-          {
-            "witness": "eichler",
-            "segment_labels": [
-              "a",
-              "c"
-            ],
-            "source_lines": [
-              77,
-              78
-            ],
-            "segmental_match_after_declared_notation_normalization": true
-          }
-        ],
-        "differences": [],
-        "accent_validation": "not_claimed_from_unaccented_reference"
-      }
-    },
-    {
-      "id": "rv.01.004.10",
-      "translation": "Sing to that Indra, the mighty one who is a stream of wealth, a sure helper across difficulties, a friend of the Soma presser.",
-      "status": "first_pass",
-      "words": [
-        {
-          "source_pada_unit_position": 1,
-          "surface": "yaḥ",
-          "lemma": "yad",
-          "grammar": "Relative pronoun, masculine nominative singular. Subject of the descriptive relative clause.",
-          "gloss": "who",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 1,
-          "source_pada_unit": "yaḥ"
-        },
-        {
-          "source_pada_unit_position": 2,
-          "surface": "rāyaḥ",
-          "lemma": "rai",
-          "grammar": "Noun, masculine genitive singular. Dependent on avaniḥ.",
-          "gloss": "of wealth",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 2,
-          "source_pada_unit": "rāyaḥ"
-        },
-        {
-          "source_pada_unit_position": 3,
-          "surface": "avaniḥ",
-          "lemma": "avani",
-          "grammar": "Noun, feminine nominative singular, used as a predicate or appositional image for Indra.",
-          "gloss": "a stream",
-          "alternatives": [
-            "Monier-Williams lists a river course or stream. Griffith adopts a wealth-stream image here. This feminine noun need not turn the masculine divine subject into a feminine referent."
-          ],
-          "status": "provisional",
-          "source_url": "https://scl.samsaadhanii.in/SKT/MW/20.html",
-          "position": 3,
-          "source_pada_unit": "avaniḥ"
-        },
-        {
-          "source_pada_unit_position": 4,
-          "surface": "mahān",
-          "lemma": "mahat",
-          "grammar": "Adjective, masculine nominative singular, qualifying the divine subject.",
-          "gloss": "mighty, great",
-          "alternatives": [
-            "It does not agree in gender with feminine avaniḥ. The working syntax attaches it to Indra."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 4,
-          "source_pada_unit": "mahān"
-        },
-        {
-          "source_pada_unit_position": 5,
-          "surface": "supāraḥ",
-          "lemma": "supāra",
-          "grammar": "Compound adjective, masculine nominative singular. su plus pāra, connected with crossing.",
-          "gloss": "a sure helper across",
-          "alternatives": [
-            "Easy to cross or bringing safely across are competing ways to develop the image. Difficulties is supplied in English, not an expressed noun."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 5,
-          "source_pada_unit": "su-pāraḥ"
-        },
-        {
-          "source_pada_unit_position": 6,
-          "surface": "sunvataḥ",
-          "lemma": "su (press)",
-          "grammar": "Present active participle used substantivally, masculine genitive singular.",
-          "gloss": "of the Soma presser",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 6,
-          "source_pada_unit": "sunvataḥ"
-        },
-        {
-          "source_pada_unit_position": 7,
-          "surface": "sakhā",
-          "lemma": "sakhi",
-          "grammar": "Noun, masculine nominative singular, predicated of Indra.",
-          "gloss": "friend",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 7,
-          "source_pada_unit": "sakhā"
-        },
-        {
-          "source_pada_unit_position": 8,
-          "surface": "tasmai",
-          "lemma": "tad",
-          "grammar": "Demonstrative pronoun, masculine dative singular, correlating with yaḥ.",
-          "gloss": "to that one",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 8,
-          "source_pada_unit": "tasmai"
-        },
-        {
-          "source_pada_unit_position": 9,
-          "surface": "indrāya",
-          "lemma": "indra",
-          "grammar": "Divine name, masculine dative singular, in apposition to tasmai.",
-          "gloss": "to Indra",
-          "alternatives": [],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 9,
-          "source_pada_unit": "indrāya"
-        },
-        {
-          "source_pada_unit_position": 10,
-          "surface": "gāyata",
-          "lemma": "gā (sing)",
-          "grammar": "Verb, second person plural present imperative active.",
-          "gloss": "sing",
-          "alternatives": [
-            "The final command addresses a plurality of human singers, unlike the singular command to bring in verse 7."
-          ],
-          "status": "provisional",
-          "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
-          "position": 10,
-          "source_pada_unit": "gāyata"
-        }
-      ],
-      "notes": [
-        "The relative-correlative pattern yaḥ ... tasmai organizes the verse. It changes from describing Indra to instructing the singers.",
-        "The watercourse image in avaniḥ describes a source or flow of wealth. Its lexical existence does not prove a hidden river identification for Indra.",
-        "The Eichler witness contains a numeric recitation sign and the inserted t of mahānt supāraḥ. Those features are preserved in the source and declared separately for comparison."
-      ],
-      "open_questions": [
-        "Does supāra focus on the ease of a crossing, the deity’s aid in crossing, or a more general successful passage?"
-      ],
-      "samhita_unaccented_reference": "yo rāyo 'vanir mahān supāraḥ sunvataḥ sakhā | tasmā indrāya gāyata ||",
-      "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
-      "padapatha_reference": "yaḥ | rāyaḥ | avaniḥ | mahān | su-pāraḥ | sunvataḥ | sakhā | tasmai | indrāya | gāyata",
-      "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
-      "source_pada_unit_count": 10,
-      "pedagogical_entry_count": 10,
-      "witness_comparison": {
-        "type": "assistant_segmental_text_comparison",
-        "status": "aligned_after_declared_notation_normalization",
-        "witness_names": [
-          "aufrecht",
-          "eichler"
-        ],
-        "comparisons": [
-          {
-            "witness": "aufrecht",
-            "segment_labels": [
-              "a",
-              "c"
-            ],
-            "source_lines": [
-              79,
-              80
-            ],
-            "segmental_match_after_declared_notation_normalization": true
-          },
-          {
-            "witness": "eichler",
-            "segment_labels": [
-              "a",
-              "c"
-            ],
-            "source_lines": [
-              79,
-              80
-            ],
-            "segmental_match_after_declared_notation_normalization": true
-          }
-        ],
-        "differences": [
-          {
-            "witness": "eichler",
-            "comparison_from": "३",
-            "comparison_to": "",
-            "explanation": "Numeric recitation sign retained in the acquired Devanagari source but omitted only for this segmental comparison. Its accentual significance is not certified here."
-          },
-          {
-            "witness": "eichler",
-            "comparison_from": "mahāntsupāraḥ",
-            "comparison_to": "mahānsupāraḥ",
-            "explanation": "Eichler writes the t introduced before s after final n. GRETIL and Aufrecht omit that t in their Roman notation. This is a declared sandhi-notation reconciliation."
-          }
-        ],
-        "accent_validation": "not_claimed_from_unaccented_reference"
-      }
-    }
-  ],
-  "counts": {
-    "verses": 10,
-    "source_pada_units": 102,
-    "pedagogical_entries": 103,
-    "first_verse_entries": 7
+ "id": "rv.01.004",
+ "title": "Rigveda 1.4: Indra, ritual reciprocity, and difficult voices",
+ "status": "first_pass",
+ "source_refs": [
+  {
+   "label": "GRETIL, Rigveda Mandala 1, Aufrecht-derived Saṃhitā reference, RV 1.4.1–10. Checked against both acquired VedaWeb witnesses.",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm"
   },
-  "open_questions": [
-    "Resolve the speaker shifts and the quoted speech in 1.4.4–7 using direct commentary and independently named scholarship.",
-    "Compare patayat with the scholarly discussion of adverbial forms and truncated compounds. This packet does not claim a settled morphological result.",
-    "Study ari across passages before assigning a fixed social or ethnic meaning.",
-    "Compare vāja, kratu and mada by occurrence before connecting them with later philosophical or scientific vocabularies.",
-    "All 103 teaching entries remain provisional. Zero independent human reviews are claimed."
-  ],
-  "review_note": "AI-prepared first-pass study material. Zero independent human reviews. Original provisional English renderings and grammatical explanations accompany separately cited ancient Sanskrit. This is neither a record of learner mastery nor an expert-certified edition. DCS tags are compared critically. A word source_url names the evidence used, not a claim that every supplied English explanation appears in that source. Empty alternatives arrays record no additional alternative in this pass, not certainty.",
-  "tokenization_note": "The ten verses contain 102 separator-delimited GRETIL Padapāṭha units and 103 teaching entries. sudughām-iva in 1.4.1 is split into two entries mapped to one source unit. The repeated dyavi-dyavi is analyzed as one distributive expression containing two locative forms. Technical iti explanations remain inside their source units. No compound or recitational marker is silently counted as an additional source word.",
-  "text_policy": "The unaccented Saṃhitā reference is a study aid. Acquired accented IAST and Devanagari source bytes remain unchanged. Exact GRETIL Padapāṭha separator units, technical iti markers, compound divisions, and spelling differences are retained. Every comparison-only notation adjustment is listed per verse. No modern copyrighted translation is copied. VedaWeb-derived Sanskrit and adaptations retain the source-specific CC BY-NC-SA 4.0 restrictions.",
-  "reading_structure": [
-    {
-      "verses": "1.4.1–3",
-      "focus": "Invocation and favour",
-      "observations": "Daily calling, the milk-cow comparison, Soma drinking, and the request not to be overlooked."
-    },
-    {
-      "verses": "1.4.4–7",
-      "focus": "Participants and other voices",
-      "observations": "A singular messenger or performer, detractors and communities, then the bringing of Soma."
-    },
-    {
-      "verses": "1.4.8–10",
-      "focus": "Victory and praise",
-      "observations": "Past aid, a repeated vāja word family, a wealth-stream image, and a plural command to sing."
-    }
-  ],
-  "interpretive_findings": [
-    "The hymn moves between addressing Indra, instructing a ritual participant, describing the god, and imagining what other people say. Keeping the changes in grammatical person visible is essential to its interpretation.",
-    "The invocation joins Soma, praise, cattle and wealth with Indra’s aid. Verse 9 explicitly says that the speakers spur or strengthen him. This is evidence for the hymn’s reciprocal ritual rhetoric, without settling a universal theory of Vedic sacrifice.",
-    "Verses 4–7 contain material uncertainties. The comparative ā varam has direct lexicographic support, while ārata, ariḥ with kṛṣṭayaḥ, and patayat require visible alternatives. The exact Padapāṭha prevents the continuous patayan from being assumed to be a nominative without argument.",
-    "The vāja family is repeated across verses 8–9. Strength, contest and reward belong to one semantic field here. Translating every occurrence as a modern technical concept would lose the local grammatical and poetic relations."
-  ],
-  "morphology_audit": {
-    "type": "assistant_first_pass_audit",
-    "status": "provisional_retained",
-    "coverage_entries": 103,
-    "targeted_checks": [
-      {
-        "forms": "surūpakṛtnum / sudughām / goduhe",
-        "result": "Masculine main object, feminine cow comparison, and dative milker remain distinct. The DCS feminine component tag for the first is not adopted."
-      },
-      {
-        "forms": "savanā / ā / gahi",
-        "result": "A separate preverb remains accounted for despite vowel contraction in the Saṃhitā."
-      },
-      {
-        "forms": "sakhibhyaḥ ā varam",
-        "result": "Ablative comparative with an indeclinable predicate, supported by MW’s exact example."
-      },
-      {
-        "forms": "ārata / dadhānāḥ / ariḥ / kṛṣṭayaḥ",
-        "result": "Aorist indicative and plural participle are retained in an explicitly provisional quotation. The singular-plus-plural subject relation in the following verse remains open."
-      },
-      {
-        "forms": "patayat / mandayatsakham",
-        "result": "Working adverbial neuter form, with truncated-compound and DCS nominative alternatives explicitly recorded."
-      },
-      {
-        "forms": "abhavaḥ / āvaḥ / vājayāmaḥ",
-        "result": "Two second-person imperfects followed by a first-person plural denominative present."
-      },
-      {
-        "forms": "avaniḥ / mahān / tasmai",
-        "result": "Feminine predicate image, masculine divine qualification, and dative correlative kept distinct."
-      }
-    ]
+  {
+   "label": "GRETIL/Sansknet, Rigveda Padapāṭha Mandala 1. Exact separator-delimited units retained for RV 1.4.1–10.",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm"
   },
-  "witness_comparison": {
-    "type": "assistant_segmental_text_comparison",
-    "status": "all_ten_verses_compared_with_explicit_notation_adjustments",
-    "scope": "Each of ten verses compared by explicit stanza identifier with both acquired witnesses. Twenty storage segments per edition.",
-    "witnesses": [
-      {
-        "name": "aufrecht",
-        "path": "corpus/vendor/vedaweb/rigveda/versions/aufrecht.csv",
-        "sha256": "7b99eb3da956b54bc45a0c77ba825b22599aec35cde794a3a3fe21fedaf21c10",
-        "checked_verses": 10,
-        "checked_storage_segments": 20
-      },
-      {
-        "name": "eichler",
-        "path": "corpus/vendor/vedaweb/rigveda/versions/eichler.csv",
-        "sha256": "76728d05ab4f400efe0379f25479358f6cc35b4f6f7f396678a19bc01fa1c0e5",
-        "checked_verses": 10,
-        "checked_storage_segments": 20
-      }
-    ],
-    "normalization_for_comparison_only": [
-      "Remove acute and grave pitch marks, preserving phonemic vowel length and consonant diacritics.",
-      "Equate r plus ring-below with ṛ and ṁ with ṃ.",
-      "Transliterate Devanagari after removing U+0951 and U+0952 pitch marks. Preserve other signs unless explicitly listed for that verse.",
-      "Ignore spacing, hyphens, and verse separators. Additional local notation differences are separately listed in each verse."
-    ],
-    "limitations": "This compares the segmental text after declared normalization. It does not validate pitch accent, recitation, manuscript independence, or all morphology. GRETIL and VedaWeb have related editorial histories.",
-    "source_text_changed": false
+  {
+   "label": "Oliver Hellwig, Digital Corpus of Sanskrit, original CoNLL-U annotation for ṚV 1.4, pinned revision 8aeed5a1343d0e48b64eb32af8c00e8c6eb29359. Used as a critical morphology comparison, not an unquestioned base text.",
+   "url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu"
+  },
+  {
+   "label": "Ralph T. H. Griffith, The Hymns of the Rigveda, hymn 1.4. Public-domain historical translation compared, not copied as the project rendering.",
+   "url": "https://sacred-texts.com/hin/rigveda/rv01004.htm"
+  },
+  {
+   "label": "Monier-Williams 1899, varam. Explicitly cites sakhibhya ā varam, the comparative construction in RV 1.4.4.",
+   "url": "https://sanskrit.uohyd.ac.in/SKT/MW/228.html"
+  },
+  {
+   "label": "Monier-Williams 1899, vāja, vājin and vājaya. University of Hyderabad mirror of the Cologne lexicon.",
+   "url": "https://sanskrit.uohyd.ac.in/SKT/MW/232.html"
+  },
+  {
+   "label": "Monier-Williams 1899, avani. Samsaadhanii mirror of the Cologne lexicon.",
+   "url": "https://scl.samsaadhanii.in/SKT/MW/20.html"
+  },
+  {
+   "label": "Monier-Williams 1899, pat and patayati. The flight or speeding verbal family.",
+   "url": "https://sanskrit.uohyd.ac.in/SKT/MW/147.html"
+  },
+  {
+   "label": "Monier-Williams 1899, vigra, original printed page 957 in the Cologne scan.",
+   "url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/MWScanpdf/mw0957-vigama.pdf"
+  },
+  {
+   "label": "Emily Barth, Deconstructing adverbial accent shift, AOS 228 handout (2018), §2.3 and note 8. Consulted for patayat and the alternative truncated compound. Named modern grammatical analysis, not a source of copied translation.",
+   "url": "https://www.academia.edu/36192948/Deconstructing_adverbial_accent_shift_AOS_228_handout_"
   }
+ ],
+ "verses": [
+  {
+   "id": "rv.01.004.01",
+   "translation": "Day after day we call the maker of beautiful forms to help, as one calls a good milking cow for the milker.",
+   "status": "first_pass",
+   "words": [
+    {
+     "source_pada_unit_position": 1,
+     "surface": "surūpakṛtnum",
+     "lemma": "surūpakṛtnu",
+     "grammar": "Compound agent adjective, masculine accusative singular in the adopted syntax. Object of juhūmasi, referring to Indra.",
+     "gloss": "maker of beautiful forms",
+     "alternatives": [
+      "Fair deeds is Griffith’s less literal interpretation. The DCS component kṛtnum is tagged feminine, but this project treats the main object as masculine, with the feminine cow confined to the comparison."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 1,
+     "source_pada_unit": "surūpa-kṛtnum"
+    },
+    {
+     "source_pada_unit_position": 2,
+     "surface": "ūtaye",
+     "lemma": "ūti",
+     "grammar": "Noun, feminine dative singular, expressing purpose.",
+     "gloss": "for help",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 2,
+     "source_pada_unit": "ūtaye"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "sudughām",
+     "lemma": "sudughā",
+     "grammar": "Adjective used substantivally, feminine accusative singular. su plus a milking formation of duh.",
+     "gloss": "a good milking cow",
+     "alternatives": [
+      "Cow is supplied from the feminine milking adjective and the following go-duh. The comparison presents dependable yielding rather than a literal identification of Indra with a cow."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 3,
+     "source_pada_unit": "sudughām-iva"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "iva",
+     "lemma": "iva",
+     "grammar": "Indeclinable particle of comparison.",
+     "gloss": "as, like",
+     "alternatives": [
+      "Shares the source unit sudughām-iva with the preceding teaching entry."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 4,
+     "source_pada_unit": "sudughām-iva"
+    },
+    {
+     "source_pada_unit_position": 4,
+     "surface": "goduhe",
+     "lemma": "goduh",
+     "grammar": "Compound agent noun, masculine dative singular. go, cow, plus duh, milk.",
+     "gloss": "for the milker",
+     "alternatives": [
+      "The dative belongs inside the comparison. It does not make goduhe a second object of calling."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 5,
+     "source_pada_unit": "go--duhe"
+    },
+    {
+     "source_pada_unit_position": 5,
+     "surface": "juhūmasi",
+     "lemma": "hū / hvā",
+     "grammar": "Verb, first person plural present indicative active, reduplicated stem juhū-, with Vedic ending -masi.",
+     "gloss": "we call upon",
+     "alternatives": [
+      "The dictionaries organize these calling forms under hū or hvā. This is a finite present, not a perfect merely because it is reduplicated."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 6,
+     "source_pada_unit": "juhūmasi"
+    },
+    {
+     "source_pada_unit_position": 6,
+     "surface": "dyavi-dyavi",
+     "lemma": "div",
+     "grammar": "Repeated noun form, locative singular used distributively. Both occurrences have the same case.",
+     "gloss": "day after day",
+     "alternatives": [
+      "Two repeated forms are kept in one teaching entry because the source groups them as one distributive unit."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 7,
+     "source_pada_unit": "dyavi-dyavi"
+    }
+   ],
+   "notes": [
+    "The main clause has a first-person plural ritual speaker and an accusative divine object. The cow comparison introduces a separate feminine accusative and a dative beneficiary.",
+    "The noun rūpa concerns form or appearance. A full philosophical theory of manifestation is not established by this epithet."
+   ],
+   "open_questions": [
+    "Does surūpakṛtnu primarily emphasize shaping beautiful forms or performing splendid deeds in its wider Vedic usage?"
+   ],
+   "samhita_unaccented_reference": "surūpakṛtnum ūtaye sudughām iva goduhe | juhūmasi dyavi-dyavi ||",
+   "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
+   "padapatha_reference": "surūpa-kṛtnum | ūtaye | sudughām-iva | go--duhe | juhūmasi | dyavi-dyavi",
+   "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
+   "source_pada_unit_count": 6,
+   "pedagogical_entry_count": 7,
+   "witness_comparison": {
+    "type": "assistant_segmental_text_comparison",
+    "status": "aligned_after_declared_notation_normalization",
+    "witness_names": [
+     "aufrecht",
+     "eichler"
+    ],
+    "comparisons": [
+     {
+      "witness": "aufrecht",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       61,
+       62
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     },
+     {
+      "witness": "eichler",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       61,
+       62
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     }
+    ],
+    "differences": [],
+    "accent_validation": "not_claimed_from_unaccented_reference"
+   },
+   "pada_unit_split_note": "The source writes the pada unit sudughām-iva; this packet records it as two annotated word entries sharing position 3.",
+   "pada_unit_split_positions": [
+    3
+   ],
+   "word_entries_exceed_pada_unit_count": true
+  },
+  {
+   "id": "rv.01.004.02",
+   "translation": "Come near to our pressings. Soma-drinker, drink of Soma. The exhilaration of the wealthy one indeed gives cattle.",
+   "status": "first_pass",
+   "words": [
+    {
+     "source_pada_unit_position": 1,
+     "surface": "upa",
+     "lemma": "upa",
+     "grammar": "Indeclinable preverb with gahi.",
+     "gloss": "near, towards",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 1,
+     "source_pada_unit": "upa"
+    },
+    {
+     "source_pada_unit_position": 2,
+     "surface": "naḥ",
+     "lemma": "asmad",
+     "grammar": "Enclitic pronoun, genitive plural, qualifying savanā.",
+     "gloss": "our",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 2,
+     "source_pada_unit": "naḥ"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "savanā",
+     "lemma": "savana",
+     "grammar": "Noun, neuter accusative plural, Vedic ending -ā. Goal of coming.",
+     "gloss": "Soma pressings",
+     "alternatives": [
+      "The source separates a following ā. Saṃhitā savanā + ā contracts, so a written long vowel does not justify dropping that preverb from the accounting."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 3,
+     "source_pada_unit": "savanā"
+    },
+    {
+     "source_pada_unit_position": 4,
+     "surface": "ā",
+     "lemma": "ā",
+     "grammar": "Indeclinable directional preverb.",
+     "gloss": "here",
+     "alternatives": [
+      "Explicit in the Padapāṭha although fused with the preceding final vowel in the Saṃhitā."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 4,
+     "source_pada_unit": "ā"
+    },
+    {
+     "source_pada_unit_position": 5,
+     "surface": "gahi",
+     "lemma": "gam",
+     "grammar": "Verb, second person singular root-aorist imperative active.",
+     "gloss": "come",
+     "alternatives": [
+      "Vedic imperative with loss of the root-final nasal before the ending."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 5,
+     "source_pada_unit": "gahi"
+    },
+    {
+     "source_pada_unit_position": 6,
+     "surface": "somasya",
+     "lemma": "soma",
+     "grammar": "Noun, masculine genitive singular, partitive with piba.",
+     "gloss": "of Soma",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 6,
+     "source_pada_unit": "somasya"
+    },
+    {
+     "source_pada_unit_position": 7,
+     "surface": "somapāḥ",
+     "lemma": "somapā",
+     "grammar": "Compound agent noun, masculine vocative singular. soma plus pā, drink.",
+     "gloss": "Soma-drinker",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 7,
+     "source_pada_unit": "soma-pāḥ"
+    },
+    {
+     "source_pada_unit_position": 8,
+     "surface": "piba",
+     "lemma": "pā (drink)",
+     "grammar": "Verb, second person singular present imperative active.",
+     "gloss": "drink",
+     "alternatives": [
+      "Contrast the root-aorist imperative pāhi in 1.2.1. Both are requests, with different verbal formations."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 8,
+     "source_pada_unit": "piba"
+    },
+    {
+     "source_pada_unit_position": 9,
+     "surface": "godāḥ",
+     "lemma": "godā",
+     "grammar": "Compound adjective, masculine nominative singular, predicated of madaḥ.",
+     "gloss": "giving cattle",
+     "alternatives": [
+      "The grammatical subject of cattle-giving is exhilaration in this clause, not a separately expressed finite action of Indra."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 9,
+     "source_pada_unit": "go--dāḥ"
+    },
+    {
+     "source_pada_unit_position": 10,
+     "surface": "it",
+     "lemma": "id",
+     "grammar": "Indeclinable emphatic particle.",
+     "gloss": "indeed",
+     "alternatives": [
+      "The final consonant is voiced in continuous id before revataḥ."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 10,
+     "source_pada_unit": "it"
+    },
+    {
+     "source_pada_unit_position": 11,
+     "surface": "revataḥ",
+     "lemma": "revat",
+     "grammar": "Possessive adjective used substantivally, masculine genitive singular.",
+     "gloss": "of the wealthy one",
+     "alternatives": [
+      "Indra is the likely referent in context. A possessive adjective is not an independent proper name here."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 11,
+     "source_pada_unit": "revataḥ"
+    },
+    {
+     "source_pada_unit_position": 12,
+     "surface": "madaḥ",
+     "lemma": "mada",
+     "grammar": "Noun, masculine nominative singular. Subject of an implied copula.",
+     "gloss": "exhilaration",
+     "alternatives": [
+      "Rapture or the enlivening effect of Soma. The word alone does not identify the plant or establish a modern pharmacological mechanism."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 12,
+     "source_pada_unit": "madaḥ"
+    }
+   ],
+   "notes": [
+    "The invitation to a pressing is followed by a compressed claim of reciprocal benefit. Soma-associated exhilaration is said to yield cattle.",
+    "The two genitives have different jobs: naḥ marks possession of the pressings, while somasya is partitive after drink."
+   ],
+   "open_questions": [
+    "How should mada balance pleasure, exhilaration and intoxication without assuming a botanical identification for Soma?"
+   ],
+   "samhita_unaccented_reference": "upa naḥ savanā gahi somasya somapāḥ piba | godā id revato madaḥ ||",
+   "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
+   "padapatha_reference": "upa | naḥ | savanā | ā | gahi | somasya | soma-pāḥ | piba | go--dāḥ | it | revataḥ | madaḥ",
+   "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
+   "source_pada_unit_count": 12,
+   "pedagogical_entry_count": 12,
+   "witness_comparison": {
+    "type": "assistant_segmental_text_comparison",
+    "status": "aligned_after_declared_notation_normalization",
+    "witness_names": [
+     "aufrecht",
+     "eichler"
+    ],
+    "comparisons": [
+     {
+      "witness": "aufrecht",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       63,
+       64
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     },
+     {
+      "witness": "eichler",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       63,
+       64
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     }
+    ],
+    "differences": [],
+    "accent_validation": "not_claimed_from_unaccented_reference"
+   }
+  },
+  {
+   "id": "rv.01.004.03",
+   "translation": "Then may we come to know your nearest favours. Do not look past us. Come here.",
+   "status": "first_pass",
+   "words": [
+    {
+     "source_pada_unit_position": 1,
+     "surface": "atha",
+     "lemma": "atha",
+     "grammar": "Indeclinable connective adverb.",
+     "gloss": "then",
+     "alternatives": [
+      "The Saṃhitā has lengthened athā. The separated source form is retained here."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 1,
+     "source_pada_unit": "atha"
+    },
+    {
+     "source_pada_unit_position": 2,
+     "surface": "te",
+     "lemma": "tvad",
+     "grammar": "Enclitic pronoun, genitive singular, modifying sumatīnām.",
+     "gloss": "your",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 2,
+     "source_pada_unit": "te"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "antamānām",
+     "lemma": "antama",
+     "grammar": "Superlative adjective, feminine genitive plural, agreeing with sumatīnām.",
+     "gloss": "nearest, most intimate",
+     "alternatives": [
+      "Not the genitive of anta meaning end in this construction. The superlative describes the accessibility or closeness of favourable intentions."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 3,
+     "source_pada_unit": "antamānām"
+    },
+    {
+     "source_pada_unit_position": 4,
+     "surface": "vidyāma",
+     "lemma": "vid (know)",
+     "grammar": "Verb, first person plural present optative active.",
+     "gloss": "may we know, experience",
+     "alternatives": [
+      "The genitive complement is preserved. English come to know is a contextual rendering, not a separate Sanskrit motion verb."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 4,
+     "source_pada_unit": "vidyāma"
+    },
+    {
+     "source_pada_unit_position": 5,
+     "surface": "sumatīnām",
+     "lemma": "sumati",
+     "grammar": "Compound noun, feminine genitive plural. su plus mati. Complement of vidyāma.",
+     "gloss": "favourable thoughts, favours",
+     "alternatives": [
+      "The local relation is Indra’s favourable disposition towards the speakers. It is not automatically an instruction for the speakers to practise positive thinking."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 5,
+     "source_pada_unit": "su-matīnām"
+    },
+    {
+     "source_pada_unit_position": 6,
+     "surface": "mā",
+     "lemma": "mā",
+     "grammar": "Indeclinable prohibitive particle with khyaḥ.",
+     "gloss": "do not",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 6,
+     "source_pada_unit": "mā"
+    },
+    {
+     "source_pada_unit_position": 7,
+     "surface": "naḥ",
+     "lemma": "asmad",
+     "grammar": "Enclitic pronoun, accusative plural. Object of ati-khyaḥ.",
+     "gloss": "us",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 7,
+     "source_pada_unit": "naḥ"
+    },
+    {
+     "source_pada_unit_position": 8,
+     "surface": "ati",
+     "lemma": "ati",
+     "grammar": "Indeclinable preverb with khyaḥ.",
+     "gloss": "past, beyond",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 8,
+     "source_pada_unit": "ati"
+    },
+    {
+     "source_pada_unit_position": 9,
+     "surface": "khyaḥ",
+     "lemma": "khyā",
+     "grammar": "Verb, second person singular active aorist injunctive, without an augment, in a prohibition.",
+     "gloss": "look past, overlook",
+     "alternatives": [
+      "The final visarga is absent before ā in the continuous line. Neglect is the contextual force of ati plus the seeing verb."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 9,
+     "source_pada_unit": "khyaḥ"
+    },
+    {
+     "source_pada_unit_position": 10,
+     "surface": "ā",
+     "lemma": "ā",
+     "grammar": "Directional preverb with gahi.",
+     "gloss": "here",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 10,
+     "source_pada_unit": "ā"
+    },
+    {
+     "source_pada_unit_position": 11,
+     "surface": "gahi",
+     "lemma": "gam",
+     "grammar": "Verb, second person singular root-aorist imperative active.",
+     "gloss": "come",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 11,
+     "source_pada_unit": "gahi"
+    }
+   ],
+   "notes": [
+    "The prayer joins an optative wish to know favour, a prohibition against being overlooked, and a renewed invitation. These are three distinct verbal constructions."
+   ],
+   "open_questions": [
+    "Does antama emphasize intimacy, proximity, or being foremost among the god’s favourable dispositions?"
+   ],
+   "samhita_unaccented_reference": "athā te antamānāṃ vidyāma sumatīnām | mā no ati khya ā gahi ||",
+   "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
+   "padapatha_reference": "atha | te | antamānām | vidyāma | su-matīnām | mā | naḥ | ati | khyaḥ | ā | gahi",
+   "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
+   "source_pada_unit_count": 11,
+   "pedagogical_entry_count": 11,
+   "witness_comparison": {
+    "type": "assistant_segmental_text_comparison",
+    "status": "aligned_after_declared_notation_normalization",
+    "witness_names": [
+     "aufrecht",
+     "eichler"
+    ],
+    "comparisons": [
+     {
+      "witness": "aufrecht",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       65,
+       66
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     },
+     {
+      "witness": "eichler",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       65,
+       66
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     }
+    ],
+    "differences": [],
+    "accent_validation": "not_claimed_from_unaccented_reference"
+   }
+  },
+  {
+   "id": "rv.01.004.04",
+   "translation": "Go forth and ask discerning Indra, vigorous and unconquered, who is preferable to your companions.",
+   "status": "first_pass",
+   "words": [
+    {
+     "source_pada_unit_position": 1,
+     "surface": "parā",
+     "lemma": "parā",
+     "grammar": "Indeclinable directional preverb with ihi.",
+     "gloss": "forth, away",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 1,
+     "source_pada_unit": "parā"
+    },
+    {
+     "source_pada_unit_position": 2,
+     "surface": "ihi",
+     "lemma": "i (go)",
+     "grammar": "Verb, second person singular present imperative active.",
+     "gloss": "go",
+     "alternatives": [
+      "The source parā + ihi gives parehi. The person addressed is an unnamed participant, not explicitly Indra."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 2,
+     "source_pada_unit": "ihi"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "vigram",
+     "lemma": "vigra",
+     "grammar": "Adjective, masculine accusative singular, qualifying indram.",
+     "gloss": "vigorous",
+     "alternatives": [
+      "Wise or alert is another historical interpretation. Monier-Williams marks the strong/vigorous sense as tentative and reports a traditional intelligent sense."
+     ],
+     "status": "provisional",
+     "source_url": "https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/MWScanpdf/mw0957-vigama.pdf",
+     "position": 3,
+     "source_pada_unit": "vigram"
+    },
+    {
+     "source_pada_unit_position": 4,
+     "surface": "astṛtam",
+     "lemma": "astṛta",
+     "grammar": "Negative participial adjective, masculine accusative singular.",
+     "gloss": "unconquered",
+     "alternatives": [
+      "Not struck down or overthrown. The privative a- belongs to the word."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 4,
+     "source_pada_unit": "astṛtam"
+    },
+    {
+     "source_pada_unit_position": 5,
+     "surface": "indram",
+     "lemma": "indra",
+     "grammar": "Divine name, masculine accusative singular. Object of pṛccha.",
+     "gloss": "Indra",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 5,
+     "source_pada_unit": "indram"
+    },
+    {
+     "source_pada_unit_position": 6,
+     "surface": "pṛccha",
+     "lemma": "pracch",
+     "grammar": "Verb, second person singular present imperative active.",
+     "gloss": "ask",
+     "alternatives": [
+      "The Saṃhitā lengthens the ending to pṛcchā. Aufrecht writes pṛchā with one c, while Eichler and the GRETIL reference represent cch."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 6,
+     "source_pada_unit": "pṛccha"
+    },
+    {
+     "source_pada_unit_position": 7,
+     "surface": "vipaścitam",
+     "lemma": "vipaścit",
+     "grammar": "Compound adjective, masculine accusative singular, qualifying Indra.",
+     "gloss": "discerning",
+     "alternatives": [
+      "The source divides vipaḥ-citam. Skilled in inspired speech or knowledgeable are contextual possibilities, not proof of omniscience as a later doctrine."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 7,
+     "source_pada_unit": "vipaḥ-citam"
+    },
+    {
+     "source_pada_unit_position": 8,
+     "surface": "yaḥ",
+     "lemma": "yad",
+     "grammar": "Relative pronoun, masculine nominative singular. Subject of an implied copular clause.",
+     "gloss": "who",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 8,
+     "source_pada_unit": "yaḥ"
+    },
+    {
+     "source_pada_unit_position": 9,
+     "surface": "te",
+     "lemma": "tvad",
+     "grammar": "Enclitic pronoun, genitive singular, with sakhibhyaḥ.",
+     "gloss": "your",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 9,
+     "source_pada_unit": "te"
+    },
+    {
+     "source_pada_unit_position": 10,
+     "surface": "sakhibhyaḥ",
+     "lemma": "sakhi",
+     "grammar": "Noun, masculine ablative plural, standard of comparison with varam.",
+     "gloss": "than companions",
+     "alternatives": [
+      "The same ending can be dative elsewhere. The comparative construction makes the ablative reading preferable here."
+     ],
+     "status": "provisional",
+     "source_url": "https://sanskrit.uohyd.ac.in/SKT/MW/228.html",
+     "position": 10,
+     "source_pada_unit": "sakhi-bhyaḥ"
+    },
+    {
+     "source_pada_unit_position": 11,
+     "surface": "ā",
+     "lemma": "ā",
+     "grammar": "Indeclinable particle used after the ablative in a Vedic comparison.",
+     "gloss": "in comparison with",
+     "alternatives": [
+      "It is not a new command to come in this clause. MW cites this exact sakhibhya ā varam construction."
+     ],
+     "status": "provisional",
+     "source_url": "https://sanskrit.uohyd.ac.in/SKT/MW/228.html",
+     "position": 11,
+     "source_pada_unit": "ā"
+    },
+    {
+     "source_pada_unit_position": 12,
+     "surface": "varam",
+     "lemma": "vara",
+     "grammar": "Neuter singular form used adverbially and predicatively as an indeclinable comparative expression.",
+     "gloss": "preferable, better",
+     "alternatives": [
+      "It is not an ordinary masculine nominative adjective agreeing in form with yaḥ. A boon reading would require a different reconstruction of the elliptical clause."
+     ],
+     "status": "provisional",
+     "source_url": "https://sanskrit.uohyd.ac.in/SKT/MW/228.html",
+     "position": 12,
+     "source_pada_unit": "varam"
+    }
+   ],
+   "notes": [
+    "Monier-Williams explicitly cites the comparative use of sakhibhya ā varam. The main rendering therefore does not supply a missing verb meaning grant a boon.",
+    "The hymn shifts from speaking to Indra to instructing a singular participant to ask him. The identity of that participant is not stated."
+   ],
+   "open_questions": [
+    "Who is addressed by the singular imperatives ihi and pṛccha within the performed hymn?",
+    "How should vigra’s uncertain strength and intelligence senses be weighed against vipaścit nearby?"
+   ],
+   "samhita_unaccented_reference": "parehi vigram astṛtam indram pṛcchā vipaścitam | yas te sakhibhya ā varam ||",
+   "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
+   "padapatha_reference": "parā | ihi | vigram | astṛtam | indram | pṛccha | vipaḥ-citam | yaḥ | te | sakhi-bhyaḥ | ā | varam",
+   "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
+   "source_pada_unit_count": 12,
+   "pedagogical_entry_count": 12,
+   "witness_comparison": {
+    "type": "assistant_segmental_text_comparison",
+    "status": "aligned_after_declared_notation_normalization",
+    "witness_names": [
+     "aufrecht",
+     "eichler"
+    ],
+    "comparisons": [
+     {
+      "witness": "aufrecht",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       67,
+       68
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     },
+     {
+      "witness": "eichler",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       67,
+       68
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     }
+    ],
+    "differences": [
+     {
+      "witness": "aufrecht",
+      "comparison_from": "pṛchā",
+      "comparison_to": "pṛcchā",
+      "explanation": "Single-ch versus cch notation in the verb of asking. The original source spelling is preserved."
+     },
+     {
+      "witness": "eichler",
+      "comparison_from": "indraṃpṛcchā",
+      "comparison_to": "indrampṛcchā",
+      "explanation": "Anusvāra versus written final m before the following consonant. This is a local orthographic comparison, not a change to either text."
+     }
+    ],
+    "accent_validation": "not_claimed_from_unaccented_reference"
+   }
+  },
+  {
+   "id": "rv.01.004.05",
+   "translation": "Let our detractors say, “You have gone away even elsewhere, placing your service in Indra alone.”",
+   "status": "first_pass",
+   "words": [
+    {
+     "source_pada_unit_position": 1,
+     "surface": "uta",
+     "lemma": "uta",
+     "grammar": "Indeclinable connective particle.",
+     "gloss": "and, even",
+     "alternatives": [
+      "Links this possibility with the further speech in the next verse. Whether-or framing is supplied by some translators."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 1,
+     "source_pada_unit": "uta"
+    },
+    {
+     "source_pada_unit_position": 2,
+     "surface": "bruvantu",
+     "lemma": "brū",
+     "grammar": "Verb, third person plural present imperative active.",
+     "gloss": "let them say",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 2,
+     "source_pada_unit": "bruvantu"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "naḥ",
+     "lemma": "asmad",
+     "grammar": "Enclitic pronoun, genitive plural in the adopted reading, qualifying nidaḥ.",
+     "gloss": "our",
+     "alternatives": [
+      "To us is a possible dative attachment to bruvantu. Both constructions keep the detractors as the speakers."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 3,
+     "source_pada_unit": "naḥ"
+    },
+    {
+     "source_pada_unit_position": 4,
+     "surface": "nidaḥ",
+     "lemma": "nid",
+     "grammar": "Noun, nominative plural. DCS assigns the lexeme feminine gender. Subject of bruvantu.",
+     "gloss": "detractors, scoffers",
+     "alternatives": [
+      "The grammatical gender label is not a statement about the sex of the people meant."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 4,
+     "source_pada_unit": "nidaḥ"
+    },
+    {
+     "source_pada_unit_position": 5,
+     "surface": "niḥ",
+     "lemma": "nis",
+     "grammar": "Indeclinable preverb with ārata.",
+     "gloss": "away, out",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 5,
+     "source_pada_unit": "niḥ"
+    },
+    {
+     "source_pada_unit_position": 6,
+     "surface": "anyataḥ",
+     "lemma": "anyatas",
+     "grammar": "Indeclinable pronominal adverb.",
+     "gloss": "elsewhere",
+     "alternatives": [
+      "Its directional contribution in combination with nis and ārata is interpretive."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 6,
+     "source_pada_unit": "anyataḥ"
+    },
+    {
+     "source_pada_unit_position": 7,
+     "surface": "cit",
+     "lemma": "cit",
+     "grammar": "Indeclinable focusing particle.",
+     "gloss": "even",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 7,
+     "source_pada_unit": "cit"
+    },
+    {
+     "source_pada_unit_position": 8,
+     "surface": "ārata",
+     "lemma": "ṛ / ṛcch",
+     "grammar": "Verb, second person plural active aorist indicative in the DCS analysis, from the family of going or reaching.",
+     "gloss": "you have gone",
+     "alternatives": [
+      "Griffith renders the clause as an order to depart. The working translation retains the aorist statement within quoted hostile speech. The modal force and precise aorist formation need specialist review."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 8,
+     "source_pada_unit": "ārata"
+    },
+    {
+     "source_pada_unit_position": 9,
+     "surface": "dadhānāḥ",
+     "lemma": "dhā",
+     "grammar": "Present middle participle, masculine nominative plural, referring to the implied you of ārata.",
+     "gloss": "placing, directing",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 9,
+     "source_pada_unit": "dadhānāḥ"
+    },
+    {
+     "source_pada_unit_position": 10,
+     "surface": "indre",
+     "lemma": "indra",
+     "grammar": "Divine name, masculine locative singular, with dadhānāḥ.",
+     "gloss": "in Indra",
+     "alternatives": [
+      "The vowel is represented as indra before id in the Saṃhitā, but the separated grammatical form is indre."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 10,
+     "source_pada_unit": "indre"
+    },
+    {
+     "source_pada_unit_position": 11,
+     "surface": "it",
+     "lemma": "id",
+     "grammar": "Indeclinable restrictive or emphatic particle.",
+     "gloss": "alone, indeed",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 11,
+     "source_pada_unit": "it"
+    },
+    {
+     "source_pada_unit_position": 12,
+     "surface": "duvaḥ",
+     "lemma": "duvas",
+     "grammar": "Noun, neuter accusative singular, object of dadhānāḥ.",
+     "gloss": "ritual service, homage",
+     "alternatives": [
+      "Not a second-person pronoun or an unparsed exclamation."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 12,
+     "source_pada_unit": "duvaḥ"
+    }
+   ],
+   "notes": [
+    "The quotation marks are an editorial interpretation of who says what. The text has no written quotation apparatus.",
+    "The translation makes the morphology of ārata visible, while Griffith’s command-like interpretation remains an alternative. The verse is genuinely difficult and is not marked resolved by a fluent rendering."
+   ],
+   "open_questions": [
+    "Does ārata function as a past assertion, an idiomatic dismissal, or a modal form in the opponents’ speech?",
+    "How are the two uta clauses in verses 5 and 6 related, and where should the implied quotation end?"
+   ],
+   "samhita_unaccented_reference": "uta bruvantu no nido nir anyataś cid ārata | dadhānā indra id duvaḥ ||",
+   "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
+   "padapatha_reference": "uta | bruvantu | naḥ | nidaḥ | niḥ | anyataḥ | cit | ārata | dadhānāḥ | indre | it | duvaḥ",
+   "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
+   "source_pada_unit_count": 12,
+   "pedagogical_entry_count": 12,
+   "witness_comparison": {
+    "type": "assistant_segmental_text_comparison",
+    "status": "aligned_after_declared_notation_normalization",
+    "witness_names": [
+     "aufrecht",
+     "eichler"
+    ],
+    "comparisons": [
+     {
+      "witness": "aufrecht",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       69,
+       70
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     },
+     {
+      "witness": "eichler",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       69,
+       70
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     }
+    ],
+    "differences": [],
+    "accent_validation": "not_claimed_from_unaccented_reference"
+   }
+  },
+  {
+   "id": "rv.01.004.06",
+   "translation": "And may the rival and the peoples call us fortunate, wonder-worker. May we indeed be within Indra’s shelter.",
+   "status": "first_pass",
+   "words": [
+    {
+     "source_pada_unit_position": 1,
+     "surface": "uta",
+     "lemma": "uta",
+     "grammar": "Indeclinable connective particle.",
+     "gloss": "and, even",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 1,
+     "source_pada_unit": "uta"
+    },
+    {
+     "source_pada_unit_position": 2,
+     "surface": "naḥ",
+     "lemma": "asmad",
+     "grammar": "Enclitic pronoun, accusative plural. Object of voceyuḥ.",
+     "gloss": "us",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 2,
+     "source_pada_unit": "naḥ"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "subhagān",
+     "lemma": "subhaga",
+     "grammar": "Adjective, masculine accusative plural, predicative to naḥ.",
+     "gloss": "fortunate, favoured",
+     "alternatives": [
+      "The nasalized long vowel in the Saṃhitā reflects the final -n before the following vowel. The Padapāṭha restores subhagān."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 3,
+     "source_pada_unit": "subhagān"
+    },
+    {
+     "source_pada_unit_position": 4,
+     "surface": "ariḥ",
+     "lemma": "ari",
+     "grammar": "Noun or substantivized adjective, masculine nominative singular.",
+     "gloss": "the rival",
+     "alternatives": [
+      "Stranger, rival, enemy or a member of a social relation are debated senses of ari. The working rival is not an ethnic designation. The construction with plural kṛṣṭayaḥ is not fully transparent."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 4,
+     "source_pada_unit": "ariḥ"
+    },
+    {
+     "source_pada_unit_position": 5,
+     "surface": "voceyuḥ",
+     "lemma": "vac",
+     "grammar": "Verb, third person plural aorist optative active.",
+     "gloss": "may they call, declare",
+     "alternatives": [
+      "A past-system optative does not require past-time English. The plural has kṛṣṭayaḥ as an explicit subject."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 5,
+     "source_pada_unit": "voceyuḥ"
+    },
+    {
+     "source_pada_unit_position": 6,
+     "surface": "dasma",
+     "lemma": "dasma",
+     "grammar": "Divine epithet, masculine vocative singular, addressing Indra.",
+     "gloss": "wonder-worker",
+     "alternatives": [
+      "Effective or accomplishing one."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 6,
+     "source_pada_unit": "dasma"
+    },
+    {
+     "source_pada_unit_position": 7,
+     "surface": "kṛṣṭayaḥ",
+     "lemma": "kṛṣṭi",
+     "grammar": "Noun, feminine nominative plural.",
+     "gloss": "peoples, communities",
+     "alternatives": [
+      "The working English coordinates this plural with singular ariḥ. The Sanskrit has no explicit ca between them, so that relation remains a project interpretation."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 7,
+     "source_pada_unit": "kṛṣṭayaḥ"
+    },
+    {
+     "source_pada_unit_position": 8,
+     "surface": "syāma",
+     "lemma": "as (be)",
+     "grammar": "Verb, first person plural present optative active.",
+     "gloss": "may we be",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 8,
+     "source_pada_unit": "syāma"
+    },
+    {
+     "source_pada_unit_position": 9,
+     "surface": "it",
+     "lemma": "id",
+     "grammar": "Indeclinable emphatic particle.",
+     "gloss": "indeed",
+     "alternatives": [
+      "syāma + it gives syāmet and then syāmed before indrasya."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 9,
+     "source_pada_unit": "it"
+    },
+    {
+     "source_pada_unit_position": 10,
+     "surface": "indrasya",
+     "lemma": "indra",
+     "grammar": "Divine name, masculine genitive singular, with śarmaṇi.",
+     "gloss": "of Indra",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 10,
+     "source_pada_unit": "indrasya"
+    },
+    {
+     "source_pada_unit_position": 11,
+     "surface": "śarmaṇi",
+     "lemma": "śarman",
+     "grammar": "Noun, neuter locative singular.",
+     "gloss": "within shelter, protection",
+     "alternatives": [
+      "Comfort or security is included in the contextual range. This is not a claim of a technical state of liberation."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 11,
+     "source_pada_unit": "śarmaṇi"
+    }
+   ],
+   "notes": [
+    "The closing wish is clear even though the relation between ariḥ and kṛṣṭayaḥ is difficult. The packet retains singular and plural instead of silently turning ariḥ into a plural adjective.",
+    "A social meaning such as rival must be checked across occurrences. This line cannot by itself identify a historical ethnic enemy."
+   ],
+   "open_questions": [
+    "Does ariḥ name an additional subject, a particular rival speaker, or a different social relation here?"
+   ],
+   "samhita_unaccented_reference": "uta naḥ subhagāṃ arir voceyur dasma kṛṣṭayaḥ | syāmed indrasya śarmaṇi ||",
+   "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
+   "padapatha_reference": "uta | naḥ | subhagān | ariḥ | voceyuḥ | dasma | kṛṣṭayaḥ | syāma | it | indrasya | śarmaṇi",
+   "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
+   "source_pada_unit_count": 11,
+   "pedagogical_entry_count": 11,
+   "witness_comparison": {
+    "type": "assistant_segmental_text_comparison",
+    "status": "aligned_after_declared_notation_normalization",
+    "witness_names": [
+     "aufrecht",
+     "eichler"
+    ],
+    "comparisons": [
+     {
+      "witness": "aufrecht",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       71,
+       72
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     },
+     {
+      "witness": "eichler",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       71,
+       72
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     }
+    ],
+    "differences": [
+     {
+      "witness": "aufrecht",
+      "comparison_from": "subhagām̐",
+      "comparison_to": "subhagāṃ",
+      "explanation": "The two acquired witnesses use a candrabindu representation of the nasalized vowel. The unaccented GRETIL aid uses anusvāra. This comparison does not certify their recitational equivalence."
+     },
+     {
+      "witness": "eichler",
+      "comparison_from": "subhagām̐",
+      "comparison_to": "subhagāṃ",
+      "explanation": "The two acquired witnesses use a candrabindu representation of the nasalized vowel. The unaccented GRETIL aid uses anusvāra. This comparison does not certify their recitational equivalence."
+     }
+    ],
+    "accent_validation": "not_claimed_from_unaccented_reference"
+   }
+  },
+  {
+   "id": "rv.01.004.07",
+   "translation": "Bring this swift Soma to the swift one, the splendour of sacrifice, exhilarating men and gladdening its companion as it flies.",
+   "status": "first_pass",
+   "words": [
+    {
+     "source_pada_unit_position": 1,
+     "surface": "ā",
+     "lemma": "ā",
+     "grammar": "Indeclinable directional preverb with bhara.",
+     "gloss": "here",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 1,
+     "source_pada_unit": "ā"
+    },
+    {
+     "source_pada_unit_position": 2,
+     "surface": "īm",
+     "lemma": "īm",
+     "grammar": "Indeclinable anaphoric particle, often pronominal in force.",
+     "gloss": "this, it",
+     "alternatives": [
+      "It may be weakly deictic rather than a full demonstrative. The Saṃhitā combines ā and īm as em."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 2,
+     "source_pada_unit": "īm"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "āśum",
+     "lemma": "āśu",
+     "grammar": "Adjective used substantivally, masculine accusative singular, object of bhara.",
+     "gloss": "the swift Soma",
+     "alternatives": [
+      "Soma is supplied from context. The Sanskrit word itself means swift."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 3,
+     "source_pada_unit": "āśum"
+    },
+    {
+     "source_pada_unit_position": 4,
+     "surface": "āśave",
+     "lemma": "āśu",
+     "grammar": "Adjective used substantivally, masculine dative singular, recipient of the offering.",
+     "gloss": "to the swift one",
+     "alternatives": [
+      "Indra is the contextual recipient. The repetition of āśu links offering and deity without making them grammatically identical."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 4,
+     "source_pada_unit": "āśave"
+    },
+    {
+     "source_pada_unit_position": 5,
+     "surface": "bhara",
+     "lemma": "bhṛ",
+     "grammar": "Verb, second person singular present imperative active.",
+     "gloss": "bring",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 5,
+     "source_pada_unit": "bhara"
+    },
+    {
+     "source_pada_unit_position": 6,
+     "surface": "yajñaśriyam",
+     "lemma": "yajñaśrī",
+     "grammar": "Compound noun, feminine accusative singular in apposition to the offering in the adopted reading.",
+     "gloss": "splendour of sacrifice",
+     "alternatives": [
+      "An adjectival interpretation, adorning or belonging to the sacrifice, is also possible. A feminine appositional noun need not change the gender of āśum."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 6,
+     "source_pada_unit": "yajña-śriyam"
+    },
+    {
+     "source_pada_unit_position": 7,
+     "surface": "nṛmādanam",
+     "lemma": "nṛmādana",
+     "grammar": "Compound adjective, masculine accusative singular, qualifying the offered Soma. nṛ plus mādana.",
+     "gloss": "exhilarating men",
+     "alternatives": [
+      "The human term can be used honorifically of divine figures in Vedic poetry. The local balance between human celebrants and gods should not be forced into one universal gloss."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 7,
+     "source_pada_unit": "nṛ-mādanam"
+    },
+    {
+     "source_pada_unit_position": 8,
+     "surface": "patayat",
+     "lemma": "patay- (from pat)",
+     "grammar": "In the adopted reading, a neuter accusative singular participial form used adverbially. Exact formation and accent are disputed.",
+     "gloss": "in flight, as it flies",
+     "alternatives": [
+      "Barth discusses this adverbial analysis and an alternative truncated compound with a shared sakha member. DCS instead parses the continuous patayan as masculine nominative singular. That tag is not adopted without qualification. The source Pada ends in -t, which becomes -n before m in continuous recitation."
+     ],
+     "status": "provisional",
+     "source_url": "https://www.academia.edu/36192948/Deconstructing_adverbial_accent_shift_AOS_228_handout_",
+     "position": 8,
+     "source_pada_unit": "patayat"
+    },
+    {
+     "source_pada_unit_position": 9,
+     "surface": "mandayatsakham",
+     "lemma": "mandayatsakha",
+     "grammar": "Compound adjective, masculine accusative singular, qualifying the Soma. mandayat, gladdening, plus sakha, companion.",
+     "gloss": "gladdening its companion",
+     "alternatives": [
+      "The companion is understood as Indra. Other interpretations alter the internal relation of the compound. The comparison with patayat-(sakha) remains open."
+     ],
+     "status": "provisional",
+     "source_url": "https://sanskrit.uohyd.ac.in/SKT/MW/147.html",
+     "position": 9,
+     "source_pada_unit": "mandayat-sakham"
+    }
+   ],
+   "notes": [
+    "The swift offering and swift recipient form a deliberate repetition with different cases. The word Soma is supplied and acknowledged.",
+    "The working adverbial account of patayat follows an explicitly discussed scholarly option. It does not silently replace the Padapāṭha form with a masculine nominative patayan. Griffith instead distributes flight and joy as parallel effects on the companion.",
+    "The description of exhilaration belongs to ritual praise. It does not by itself identify the Soma plant or quantify its effects."
+   ],
+   "open_questions": [
+    "How should the adverbial analysis of patayat be weighed against a truncated compound sharing sakha with the next word?",
+    "Does nṛmādana here focus on human drinkers, gods described as heroes, or both?"
+   ],
+   "samhita_unaccented_reference": "em āśum āśave bhara yajñaśriyaṃ nṛmādanam | patayan mandayatsakham ||",
+   "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
+   "padapatha_reference": "ā | īm | āśum | āśave | bhara | yajña-śriyam | nṛ-mādanam | patayat | mandayat-sakham",
+   "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
+   "source_pada_unit_count": 9,
+   "pedagogical_entry_count": 9,
+   "witness_comparison": {
+    "type": "assistant_segmental_text_comparison",
+    "status": "aligned_after_declared_notation_normalization",
+    "witness_names": [
+     "aufrecht",
+     "eichler"
+    ],
+    "comparisons": [
+     {
+      "witness": "aufrecht",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       73,
+       74
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     },
+     {
+      "witness": "eichler",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       73,
+       74
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     }
+    ],
+    "differences": [],
+    "accent_validation": "not_claimed_from_unaccented_reference"
+   }
+  },
+  {
+   "id": "rv.01.004.08",
+   "translation": "Having drunk of this, possessor of a hundred powers of resolve, you became the smasher of adversaries. You aided the contender in contests.",
+   "status": "first_pass",
+   "words": [
+    {
+     "source_pada_unit_position": 1,
+     "surface": "asya",
+     "lemma": "idam",
+     "grammar": "Demonstrative pronoun, masculine genitive singular, partitive with pītvā.",
+     "gloss": "of this Soma",
+     "alternatives": [
+      "The referent is supplied from the preceding offering."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 1,
+     "source_pada_unit": "asya"
+    },
+    {
+     "source_pada_unit_position": 2,
+     "surface": "pītvā",
+     "lemma": "pā (drink)",
+     "grammar": "Indeclinable absolutive or converb in -tvā.",
+     "gloss": "having drunk",
+     "alternatives": [
+      "Its subject is the same you as abhavaḥ."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 2,
+     "source_pada_unit": "pītvā"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "śatakrato",
+     "lemma": "śatakratu",
+     "grammar": "Possessive compound epithet, masculine vocative singular. śata, hundred, plus kratu.",
+     "gloss": "possessor of a hundred powers of resolve",
+     "alternatives": [
+      "A hundred capacities, plans or effective undertakings are possible nuances. The epithet is not automatically a claim about one hundred later Aśvamedha rites. The source iti and repeated compound analysis are recitational apparatus."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 3,
+     "source_pada_unit": "śatakrato itiśata-krato"
+    },
+    {
+     "source_pada_unit_position": 4,
+     "surface": "ghanaḥ",
+     "lemma": "ghana",
+     "grammar": "Agent noun, masculine nominative singular, predicate with abhavaḥ.",
+     "gloss": "smasher, striker",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 4,
+     "source_pada_unit": "ghanaḥ"
+    },
+    {
+     "source_pada_unit_position": 5,
+     "surface": "vṛtrāṇām",
+     "lemma": "vṛtra",
+     "grammar": "Noun, masculine genitive plural. Complement of ghanaḥ.",
+     "gloss": "of adversaries, obstructions",
+     "alternatives": [
+      "The plural must remain visible. The named antagonist Vṛtra informs the mythic field, but this occurrence is not simply a singular proper name."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 5,
+     "source_pada_unit": "vṛtrāṇām"
+    },
+    {
+     "source_pada_unit_position": 6,
+     "surface": "abhavaḥ",
+     "lemma": "bhū",
+     "grammar": "Verb, second person singular imperfect indicative active.",
+     "gloss": "you became",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 6,
+     "source_pada_unit": "abhavaḥ"
+    },
+    {
+     "source_pada_unit_position": 7,
+     "surface": "pra",
+     "lemma": "pra",
+     "grammar": "Indeclinable preverb with āvaḥ.",
+     "gloss": "forth, in support",
+     "alternatives": [
+      "Its contribution is conveyed together with the assisting verb."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 7,
+     "source_pada_unit": "pra"
+    },
+    {
+     "source_pada_unit_position": 8,
+     "surface": "āvaḥ",
+     "lemma": "av",
+     "grammar": "Verb, second person singular imperfect indicative active.",
+     "gloss": "you aided",
+     "alternatives": [
+      "The augment and root vowel give ā-. This is not an imperative. pra + āvaḥ forms prāvaḥ, with prāvo before vājeṣu in the Saṃhitā."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 8,
+     "source_pada_unit": "āvaḥ"
+    },
+    {
+     "source_pada_unit_position": 9,
+     "surface": "vājeṣu",
+     "lemma": "vāja",
+     "grammar": "Noun, masculine locative plural.",
+     "gloss": "in contests for prizes",
+     "alternatives": [
+      "Battles, contests, or occasions of winning nourishment and wealth are contextual possibilities. No modern energy quantity is meant by default."
+     ],
+     "status": "provisional",
+     "source_url": "https://sanskrit.uohyd.ac.in/SKT/MW/232.html",
+     "position": 9,
+     "source_pada_unit": "vājeṣu"
+    },
+    {
+     "source_pada_unit_position": 10,
+     "surface": "vājinam",
+     "lemma": "vājin",
+     "grammar": "Possessive adjective or agent-like noun, masculine accusative singular. Object of āvaḥ.",
+     "gloss": "the contender",
+     "alternatives": [
+      "The vigorous one or prize-winner. A racehorse sense is possible in other contexts, but this rendering keeps the local beneficiary broad."
+     ],
+     "status": "provisional",
+     "source_url": "https://sanskrit.uohyd.ac.in/SKT/MW/232.html",
+     "position": 10,
+     "source_pada_unit": "vājinam"
+    }
+   ],
+   "notes": [
+    "The verse recalls a past action with two imperfects. It connects drinking Soma with Indra’s successful force and aid.",
+    "The repeated vāja family continues into the next verse. Contest, strength and desirable reward interact in that vocabulary, so a single mechanical gloss would obscure the wordplay."
+   ],
+   "open_questions": [
+    "Which parallels best determine the relation between plural vṛtras, the named Vṛtra, and other adversaries?",
+    "Is vājin here chiefly a human warrior, a competitive patron, or an image of a racing animal?"
+   ],
+   "samhita_unaccented_reference": "asya pītvā śatakrato ghano vṛtrāṇām abhavaḥ | prāvo vājeṣu vājinam ||",
+   "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
+   "padapatha_reference": "asya | pītvā | śatakrato itiśata-krato | ghanaḥ | vṛtrāṇām | abhavaḥ | pra | āvaḥ | vājeṣu | vājinam",
+   "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
+   "source_pada_unit_count": 10,
+   "pedagogical_entry_count": 10,
+   "witness_comparison": {
+    "type": "assistant_segmental_text_comparison",
+    "status": "aligned_after_declared_notation_normalization",
+    "witness_names": [
+     "aufrecht",
+     "eichler"
+    ],
+    "comparisons": [
+     {
+      "witness": "aufrecht",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       75,
+       76
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     },
+     {
+      "witness": "eichler",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       75,
+       76
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     }
+    ],
+    "differences": [],
+    "accent_validation": "not_claimed_from_unaccented_reference"
+   }
+  },
+  {
+   "id": "rv.01.004.09",
+   "translation": "Indra, possessor of a hundred powers of resolve, we spur you on as the mighty contender in contests, for the winning of wealth.",
+   "status": "first_pass",
+   "words": [
+    {
+     "source_pada_unit_position": 1,
+     "surface": "tam",
+     "lemma": "tad",
+     "grammar": "Demonstrative pronoun, masculine accusative singular, in apposition to tvā.",
+     "gloss": "that one, you just described",
+     "alternatives": [
+      "Refers back to the victorious helper in the preceding verse."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 1,
+     "source_pada_unit": "tam"
+    },
+    {
+     "source_pada_unit_position": 2,
+     "surface": "tvā",
+     "lemma": "tvad",
+     "grammar": "Enclitic pronoun, accusative singular. Object of vājayāmaḥ.",
+     "gloss": "you",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 2,
+     "source_pada_unit": "tvā"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "vājeṣu",
+     "lemma": "vāja",
+     "grammar": "Noun, masculine locative plural.",
+     "gloss": "in contests",
+     "alternatives": [
+      "The plural continues the same vocabulary as 1.4.8."
+     ],
+     "status": "provisional",
+     "source_url": "https://sanskrit.uohyd.ac.in/SKT/MW/232.html",
+     "position": 3,
+     "source_pada_unit": "vājeṣu"
+    },
+    {
+     "source_pada_unit_position": 4,
+     "surface": "vājinam",
+     "lemma": "vājin",
+     "grammar": "Adjective or substantive, masculine accusative singular, qualifying tvā.",
+     "gloss": "mighty contender",
+     "alternatives": [
+      "Powerful, vigorous, or equipped to win the prize. It describes Indra here, not necessarily the same beneficiary as vājinam in 1.4.8."
+     ],
+     "status": "provisional",
+     "source_url": "https://sanskrit.uohyd.ac.in/SKT/MW/232.html",
+     "position": 4,
+     "source_pada_unit": "vājinam"
+    },
+    {
+     "source_pada_unit_position": 5,
+     "surface": "vājayāmaḥ",
+     "lemma": "vājay",
+     "grammar": "Verb, first person plural present indicative active, denominative formation related to vāja.",
+     "gloss": "we spur on, strengthen",
+     "alternatives": [
+      "Monier-Williams records urging or impelling alongside racing and contending senses. The ritual speakers claim to promote Indra through the offering and praise."
+     ],
+     "status": "provisional",
+     "source_url": "https://sanskrit.uohyd.ac.in/SKT/MW/232.html",
+     "position": 5,
+     "source_pada_unit": "vājayāmaḥ"
+    },
+    {
+     "source_pada_unit_position": 6,
+     "surface": "śatakrato",
+     "lemma": "śatakratu",
+     "grammar": "Compound divine epithet, masculine vocative singular.",
+     "gloss": "possessor of a hundred powers of resolve",
+     "alternatives": [
+      "The numerical and kratu components are retained without imposing later ritual mythology."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 6,
+     "source_pada_unit": "śatakrato itiśata-krato"
+    },
+    {
+     "source_pada_unit_position": 7,
+     "surface": "dhanānām",
+     "lemma": "dhana",
+     "grammar": "Noun, neuter genitive plural, dependent on sātaye.",
+     "gloss": "of wealth, possessions",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 7,
+     "source_pada_unit": "dhanānām"
+    },
+    {
+     "source_pada_unit_position": 8,
+     "surface": "indra",
+     "lemma": "indra",
+     "grammar": "Divine name, masculine vocative singular.",
+     "gloss": "O Indra",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 8,
+     "source_pada_unit": "indra"
+    },
+    {
+     "source_pada_unit_position": 9,
+     "surface": "sātaye",
+     "lemma": "sāti",
+     "grammar": "Action noun, feminine dative singular, expressing purpose.",
+     "gloss": "for winning, obtaining",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 9,
+     "source_pada_unit": "sātaye"
+    }
+   ],
+   "notes": [
+    "vājeṣu, vājinam and vājayāmaḥ repeat one lexical family in three grammatical forms. The English cannot preserve the exact sound pattern, so the table makes it explicit.",
+    "The speakers’ claim to strengthen a god belongs to the poem’s reciprocal ritual language. It does not entail a separately established metaphysical theory of divine dependence."
+   ],
+   "open_questions": [
+    "How should vājayāmaḥ balance praise, strengthening and urging to competition in this context?"
+   ],
+   "samhita_unaccented_reference": "taṃ tvā vājeṣu vājinaṃ vājayāmaḥ śatakrato | dhanānām indra sātaye ||",
+   "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
+   "padapatha_reference": "tam | tvā | vājeṣu | vājinam | vājayāmaḥ | śatakrato itiśata-krato | dhanānām | indra | sātaye",
+   "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
+   "source_pada_unit_count": 9,
+   "pedagogical_entry_count": 9,
+   "witness_comparison": {
+    "type": "assistant_segmental_text_comparison",
+    "status": "aligned_after_declared_notation_normalization",
+    "witness_names": [
+     "aufrecht",
+     "eichler"
+    ],
+    "comparisons": [
+     {
+      "witness": "aufrecht",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       77,
+       78
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     },
+     {
+      "witness": "eichler",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       77,
+       78
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     }
+    ],
+    "differences": [],
+    "accent_validation": "not_claimed_from_unaccented_reference"
+   }
+  },
+  {
+   "id": "rv.01.004.10",
+   "translation": "Sing to that Indra, the mighty one who is a stream of wealth, a sure helper across difficulties, a friend of the Soma presser.",
+   "status": "first_pass",
+   "words": [
+    {
+     "source_pada_unit_position": 1,
+     "surface": "yaḥ",
+     "lemma": "yad",
+     "grammar": "Relative pronoun, masculine nominative singular. Subject of the descriptive relative clause.",
+     "gloss": "who",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 1,
+     "source_pada_unit": "yaḥ"
+    },
+    {
+     "source_pada_unit_position": 2,
+     "surface": "rāyaḥ",
+     "lemma": "rai",
+     "grammar": "Noun, masculine genitive singular. Dependent on avaniḥ.",
+     "gloss": "of wealth",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 2,
+     "source_pada_unit": "rāyaḥ"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "avaniḥ",
+     "lemma": "avani",
+     "grammar": "Noun, feminine nominative singular, used as a predicate or appositional image for Indra.",
+     "gloss": "a stream",
+     "alternatives": [
+      "Monier-Williams lists a river course or stream. Griffith adopts a wealth-stream image here. This feminine noun need not turn the masculine divine subject into a feminine referent."
+     ],
+     "status": "provisional",
+     "source_url": "https://scl.samsaadhanii.in/SKT/MW/20.html",
+     "position": 3,
+     "source_pada_unit": "avaniḥ"
+    },
+    {
+     "source_pada_unit_position": 4,
+     "surface": "mahān",
+     "lemma": "mahat",
+     "grammar": "Adjective, masculine nominative singular, qualifying the divine subject.",
+     "gloss": "mighty, great",
+     "alternatives": [
+      "It does not agree in gender with feminine avaniḥ. The working syntax attaches it to Indra."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 4,
+     "source_pada_unit": "mahān"
+    },
+    {
+     "source_pada_unit_position": 5,
+     "surface": "supāraḥ",
+     "lemma": "supāra",
+     "grammar": "Compound adjective, masculine nominative singular. su plus pāra, connected with crossing.",
+     "gloss": "a sure helper across",
+     "alternatives": [
+      "Easy to cross or bringing safely across are competing ways to develop the image. Difficulties is supplied in English, not an expressed noun."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 5,
+     "source_pada_unit": "su-pāraḥ"
+    },
+    {
+     "source_pada_unit_position": 6,
+     "surface": "sunvataḥ",
+     "lemma": "su (press)",
+     "grammar": "Present active participle used substantivally, masculine genitive singular.",
+     "gloss": "of the Soma presser",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 6,
+     "source_pada_unit": "sunvataḥ"
+    },
+    {
+     "source_pada_unit_position": 7,
+     "surface": "sakhā",
+     "lemma": "sakhi",
+     "grammar": "Noun, masculine nominative singular, predicated of Indra.",
+     "gloss": "friend",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 7,
+     "source_pada_unit": "sakhā"
+    },
+    {
+     "source_pada_unit_position": 8,
+     "surface": "tasmai",
+     "lemma": "tad",
+     "grammar": "Demonstrative pronoun, masculine dative singular, correlating with yaḥ.",
+     "gloss": "to that one",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 8,
+     "source_pada_unit": "tasmai"
+    },
+    {
+     "source_pada_unit_position": 9,
+     "surface": "indrāya",
+     "lemma": "indra",
+     "grammar": "Divine name, masculine dative singular, in apposition to tasmai.",
+     "gloss": "to Indra",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 9,
+     "source_pada_unit": "indrāya"
+    },
+    {
+     "source_pada_unit_position": 10,
+     "surface": "gāyata",
+     "lemma": "gā (sing)",
+     "grammar": "Verb, second person plural present imperative active.",
+     "gloss": "sing",
+     "alternatives": [
+      "The final command addresses a plurality of human singers, unlike the singular command to bring in verse 7."
+     ],
+     "status": "provisional",
+     "source_url": "https://github.com/OliverHellwig/sanskrit/blob/8aeed5a1343d0e48b64eb32af8c00e8c6eb29359/dcs/data/conllu/files/Ṛgveda/Ṛgveda-0003-ṚV%2C%201%2C%204-9984.conllu",
+     "position": 10,
+     "source_pada_unit": "gāyata"
+    }
+   ],
+   "notes": [
+    "The relative-correlative pattern yaḥ ... tasmai organizes the verse. It changes from describing Indra to instructing the singers.",
+    "The watercourse image in avaniḥ describes a source or flow of wealth. Its lexical existence does not prove a hidden river identification for Indra.",
+    "The Eichler witness contains a numeric recitation sign and the inserted t of mahānt supāraḥ. Those features are preserved in the source and declared separately for comparison."
+   ],
+   "open_questions": [
+    "Does supāra focus on the ease of a crossing, the deity’s aid in crossing, or a more general successful passage?"
+   ],
+   "samhita_unaccented_reference": "yo rāyo 'vanir mahān supāraḥ sunvataḥ sakhā | tasmā indrāya gāyata ||",
+   "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
+   "padapatha_reference": "yaḥ | rāyaḥ | avaniḥ | mahān | su-pāraḥ | sunvataḥ | sakhā | tasmai | indrāya | gāyata",
+   "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
+   "source_pada_unit_count": 10,
+   "pedagogical_entry_count": 10,
+   "witness_comparison": {
+    "type": "assistant_segmental_text_comparison",
+    "status": "aligned_after_declared_notation_normalization",
+    "witness_names": [
+     "aufrecht",
+     "eichler"
+    ],
+    "comparisons": [
+     {
+      "witness": "aufrecht",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       79,
+       80
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     },
+     {
+      "witness": "eichler",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       79,
+       80
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     }
+    ],
+    "differences": [
+     {
+      "witness": "eichler",
+      "comparison_from": "३",
+      "comparison_to": "",
+      "explanation": "Numeric recitation sign retained in the acquired Devanagari source but omitted only for this segmental comparison. Its accentual significance is not certified here."
+     },
+     {
+      "witness": "eichler",
+      "comparison_from": "mahāntsupāraḥ",
+      "comparison_to": "mahānsupāraḥ",
+      "explanation": "Eichler writes the t introduced before s after final n. GRETIL and Aufrecht omit that t in their Roman notation. This is a declared sandhi-notation reconciliation."
+     }
+    ],
+    "accent_validation": "not_claimed_from_unaccented_reference"
+   }
+  }
+ ],
+ "counts": {
+  "verses": 10,
+  "source_pada_units": 102,
+  "pedagogical_entries": 103,
+  "first_verse_entries": 7
+ },
+ "open_questions": [
+  "Resolve the speaker shifts and the quoted speech in 1.4.4–7 using direct commentary and independently named scholarship.",
+  "Compare patayat with the scholarly discussion of adverbial forms and truncated compounds. This packet does not claim a settled morphological result.",
+  "Study ari across passages before assigning a fixed social or ethnic meaning.",
+  "Compare vāja, kratu and mada by occurrence before connecting them with later philosophical or scientific vocabularies.",
+  "All 103 teaching entries remain provisional. Zero independent human reviews are claimed."
+ ],
+ "review_note": "AI-prepared first-pass study material. Zero independent human reviews. Original provisional English renderings and grammatical explanations accompany separately cited ancient Sanskrit. This is neither a record of learner mastery nor an expert-certified edition. DCS tags are compared critically. A word source_url names the evidence used, not a claim that every supplied English explanation appears in that source. Empty alternatives arrays record no additional alternative in this pass, not certainty.",
+ "tokenization_note": "The ten verses contain 102 separator-delimited GRETIL Padapāṭha units and 103 teaching entries. sudughām-iva in 1.4.1 is split into two entries mapped to one source unit. The repeated dyavi-dyavi is analyzed as one distributive expression containing two locative forms. Technical iti explanations remain inside their source units. No compound or recitational marker is silently counted as an additional source word.",
+ "text_policy": "The unaccented Saṃhitā reference is a study aid. Acquired accented IAST and Devanagari source bytes remain unchanged. Exact GRETIL Padapāṭha separator units, technical iti markers, compound divisions, and spelling differences are retained. Every comparison-only notation adjustment is listed per verse. No modern copyrighted translation is copied. VedaWeb-derived Sanskrit and adaptations retain the source-specific CC BY-NC-SA 4.0 restrictions.",
+ "reading_structure": [
+  {
+   "verses": "1.4.1–3",
+   "focus": "Invocation and favour",
+   "observations": "Daily calling, the milk-cow comparison, Soma drinking, and the request not to be overlooked."
+  },
+  {
+   "verses": "1.4.4–7",
+   "focus": "Participants and other voices",
+   "observations": "A singular messenger or performer, detractors and communities, then the bringing of Soma."
+  },
+  {
+   "verses": "1.4.8–10",
+   "focus": "Victory and praise",
+   "observations": "Past aid, a repeated vāja word family, a wealth-stream image, and a plural command to sing."
+  }
+ ],
+ "interpretive_findings": [
+  "The hymn moves between addressing Indra, instructing a ritual participant, describing the god, and imagining what other people say. Keeping the changes in grammatical person visible is essential to its interpretation.",
+  "The invocation joins Soma, praise, cattle and wealth with Indra’s aid. Verse 9 explicitly says that the speakers spur or strengthen him. This is evidence for the hymn’s reciprocal ritual rhetoric, without settling a universal theory of Vedic sacrifice.",
+  "Verses 4–7 contain material uncertainties. The comparative ā varam has direct lexicographic support, while ārata, ariḥ with kṛṣṭayaḥ, and patayat require visible alternatives. The exact Padapāṭha prevents the continuous patayan from being assumed to be a nominative without argument.",
+  "The vāja family is repeated across verses 8–9. Strength, contest and reward belong to one semantic field here. Translating every occurrence as a modern technical concept would lose the local grammatical and poetic relations."
+ ],
+ "morphology_audit": {
+  "type": "assistant_first_pass_audit",
+  "status": "provisional_retained",
+  "coverage_entries": 103,
+  "targeted_checks": [
+   {
+    "forms": "surūpakṛtnum / sudughām / goduhe",
+    "result": "Masculine main object, feminine cow comparison, and dative milker remain distinct. The DCS feminine component tag for the first is not adopted."
+   },
+   {
+    "forms": "savanā / ā / gahi",
+    "result": "A separate preverb remains accounted for despite vowel contraction in the Saṃhitā."
+   },
+   {
+    "forms": "sakhibhyaḥ ā varam",
+    "result": "Ablative comparative with an indeclinable predicate, supported by MW’s exact example."
+   },
+   {
+    "forms": "ārata / dadhānāḥ / ariḥ / kṛṣṭayaḥ",
+    "result": "Aorist indicative and plural participle are retained in an explicitly provisional quotation. The singular-plus-plural subject relation in the following verse remains open."
+   },
+   {
+    "forms": "patayat / mandayatsakham",
+    "result": "Working adverbial neuter form, with truncated-compound and DCS nominative alternatives explicitly recorded."
+   },
+   {
+    "forms": "abhavaḥ / āvaḥ / vājayāmaḥ",
+    "result": "Two second-person imperfects followed by a first-person plural denominative present."
+   },
+   {
+    "forms": "avaniḥ / mahān / tasmai",
+    "result": "Feminine predicate image, masculine divine qualification, and dative correlative kept distinct."
+   }
+  ]
+ },
+ "witness_comparison": {
+  "type": "assistant_segmental_text_comparison",
+  "status": "all_ten_verses_compared_with_explicit_notation_adjustments",
+  "scope": "Each of ten verses compared by explicit stanza identifier with both acquired witnesses. Twenty storage segments per edition.",
+  "witnesses": [
+   {
+    "name": "aufrecht",
+    "path": "corpus/vendor/vedaweb/rigveda/versions/aufrecht.csv",
+    "sha256": "7b99eb3da956b54bc45a0c77ba825b22599aec35cde794a3a3fe21fedaf21c10",
+    "checked_verses": 10,
+    "checked_storage_segments": 20
+   },
+   {
+    "name": "eichler",
+    "path": "corpus/vendor/vedaweb/rigveda/versions/eichler.csv",
+    "sha256": "76728d05ab4f400efe0379f25479358f6cc35b4f6f7f396678a19bc01fa1c0e5",
+    "checked_verses": 10,
+    "checked_storage_segments": 20
+   }
+  ],
+  "normalization_for_comparison_only": [
+   "Remove acute and grave pitch marks, preserving phonemic vowel length and consonant diacritics.",
+   "Equate r plus ring-below with ṛ and ṁ with ṃ.",
+   "Transliterate Devanagari after removing U+0951 and U+0952 pitch marks. Preserve other signs unless explicitly listed for that verse.",
+   "Ignore spacing, hyphens, and verse separators. Additional local notation differences are separately listed in each verse."
+  ],
+  "limitations": "This compares the segmental text after declared normalization. It does not validate pitch accent, recitation, manuscript independence, or all morphology. GRETIL and VedaWeb have related editorial histories.",
+  "source_text_changed": false
+ }
 }

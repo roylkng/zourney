@@ -18,13 +18,13 @@ Generated from registered source bytes, normalized records and separate source v
 | Sāmaveda Saṃhitā, Jaiminīya | Acquisition pending | 0 | 0 |
 | Atharvaveda Saṃhitā, Śaunaka | Selected witness structured | 773 | 0 |
 | Atharvaveda Saṃhitā, Paippalāda | Selected witness structured | 7,828 | 0 |
-| Aitareya Brāhmaṇa | Source pages captured, extent unverified | 0 | 8 |
+| Aitareya Brāhmaṇa | Source pages captured, extent unverified | 0 | 166 |
 | Kauṣītaki Brāhmaṇa | Selected witness structured | 6,914 | 0 |
 | Śatapatha Brāhmaṇa, Mādhyandina | Selected witness structured | 7,194 | 29 |
 | Śatapatha Brāhmaṇa, Kāṇva | Source pages captured, extent unverified | 0 | 1 |
-| Taittirīya Brāhmaṇa | Source pages captured, extent unverified | 0 | 1 |
+| Taittirīya Brāhmaṇa | Source pages captured, extent unverified | 0 | 331 |
 | Tāṇḍya Brāhmaṇa | Selected witness structured | 3,564 | 0 |
-| Chāndogya Brāhmaṇa | Acquisition pending | 0 | 0 |
+| Chāndogya Brāhmaṇa | Source pages captured, extent unverified | 0 | 38 |
 | Jaiminīya Brāhmaṇa | Source pages captured, extent unverified | 0 | 121 |
 | Gopatha Brāhmaṇa | Selected witness structured | 5,242 | 0 |
 | Aitareya Āraṇyaka | Source pages captured, extent unverified | 0 | 1 |
@@ -33,14 +33,14 @@ Generated from registered source bytes, normalized records and separate source v
 | Jaiminīya Upaniṣad Brāhmaṇa | Selected witness structured | 42 | 0 |
 | Ṛgveda Khilāni | Selected witness structured | 604 | 0 |
 | Ṛgveda Saṃhitā, Āśvalāyana | Acquisition pending | 0 | 0 |
-| Ṣaḍviṃśa Brāhmaṇa | Acquisition pending | 0 | 0 |
+| Ṣaḍviṃśa Brāhmaṇa | Source pages captured, extent unverified | 0 | 225 |
 | Sāmavidhāna Brāhmaṇa | Acquisition pending | 0 | 0 |
-| Ārṣeya Brāhmaṇa, Kauthuma | Acquisition pending | 0 | 0 |
+| Ārṣeya Brāhmaṇa, Kauthuma | Source pages captured, extent unverified | 0 | 268 |
 | Devatādhyāya Brāhmaṇa | Acquisition pending | 0 | 0 |
 | Saṃhitopaniṣad Brāhmaṇa | Acquisition pending | 0 | 0 |
-| Vaṃśa Brāhmaṇa | Acquisition pending | 0 | 0 |
+| Vaṃśa Brāhmaṇa | Source pages captured, extent unverified | 0 | 2 |
 | Jaiminīya Ārṣeya Brāhmaṇa | Acquisition pending | 0 | 0 |
-| Kāṭhaka Brāhmaṇa, remnants | Acquisition pending | 0 | 0 |
+| Kāṭhaka Brāhmaṇa, remnants | Source pages captured, extent unverified | 0 | 10 |
 | Kāṭhaka Āraṇyaka | Acquisition pending | 0 | 0 |
 | Nārāyaṇa Sūkta | Embedded hymn captured | 0 | 1 |
 

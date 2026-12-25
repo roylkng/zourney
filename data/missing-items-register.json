@@ -1,0 +1,634 @@
+{
+ "schema_version": 1,
+ "as_of": "2026-12-23",
+ "purpose": "Consolidated register gathering every missing item across English Upaniṣads, Sanskrit prose, Saṃhitās and source defects, with evidence-based acquirability status. This gathers the gaps; it does not acquire or complete them.",
+ "counting_note": "Generic archive.org hit counts are a weak signal, not witness certification. Zero hits means no located witness. Rights-blocked and lost/fragmentary items cannot be completed by acquisition alone.",
+ "summary": {
+  "english_upanishads_missing": 47,
+  "english_zero_witness": 13,
+  "english_generic_hits": 34,
+  "sanskrit_prose_missing": 10,
+  "sanskrit_prose_witness_located": 2,
+  "samhita_missing": 2,
+  "source_defects": 9,
+  "sanskrit_prose_acquired": 5
+ },
+ "english_upanishads": [
+  {
+   "category": "english_upanishad",
+   "work_id": "aruneya-upanishad",
+   "title": "Āruṇeya Upaniṣad",
+   "muktika_no": 16,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 0,
+   "acquirability": "no_witness_located",
+   "note": "No archive.org witness located for this title."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "nrsimhatapani-upanishad",
+   "title": "Nṛsiṃhatāpanī Upaniṣad",
+   "muktika_no": 27,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 0,
+   "acquirability": "no_witness_located",
+   "note": "No archive.org witness located for this title."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "ksurika-upanishad",
+   "title": "Kṣurikā Upaniṣad",
+   "muktika_no": 31,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 0,
+   "acquirability": "no_witness_located",
+   "note": "No archive.org witness located for this title."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "sukarahasya-upanishad",
+   "title": "Śukarahasya Upaniṣad",
+   "muktika_no": 35,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 0,
+   "acquirability": "no_witness_located",
+   "note": "No archive.org witness located for this title."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "brahmavidya-upanishad",
+   "title": "Brahmavidyā Upaniṣad",
+   "muktika_no": 40,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 5,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "trisikhibrahmana-upanishad",
+   "title": "Triśikhi-brāhmaṇa Upaniṣad",
+   "muktika_no": 44,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 1,
+   "acquirability": "weak_single_hit",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "sita-upanishad",
+   "title": "Sītā Upaniṣad",
+   "muktika_no": 45,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 8,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "nirvana-upanishad",
+   "title": "Nirvāṇa Upaniṣad",
+   "muktika_no": 47,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 8,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "tripadvibhuti-mahanarayana-upanishad",
+   "title": "Tripādvibhūti-mahānārāyaṇa Upaniṣad",
+   "muktika_no": 52,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 8,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "advayataraka-upanishad",
+   "title": "Advayatāraka Upaniṣad",
+   "muktika_no": 53,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 2,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "ramarahasya-upanishad",
+   "title": "Rāmarahasya Upaniṣad",
+   "muktika_no": 54,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 0,
+   "acquirability": "no_witness_located",
+   "note": "No archive.org witness located for this title."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "ramatapani-upanishad",
+   "title": "Rāmatāpanī Upaniṣad",
+   "muktika_no": 55,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 3,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "mudgala-upanishad",
+   "title": "Mudgala Upaniṣad",
+   "muktika_no": 57,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 0,
+   "acquirability": "no_witness_located",
+   "note": "No archive.org witness located for this title."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "mahat-upanishad",
+   "title": "Mahat Upaniṣad",
+   "muktika_no": 61,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 0,
+   "acquirability": "no_witness_located",
+   "note": "No archive.org witness located for this title."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "yogasikha-upanishad",
+   "title": "Yogaśikhā Upaniṣad",
+   "muktika_no": 63,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 1,
+   "acquirability": "weak_single_hit",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "turiyatitavadhuta-upanishad",
+   "title": "Turīyātītāvadhūta Upaniṣad",
+   "muktika_no": 64,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 2,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "sannyasa-upanishad",
+   "title": "Saṃnyāsa Upaniṣad",
+   "muktika_no": 65,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 4,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "paramahamsaparivrajaka-upanishad",
+   "title": "Paramahaṃsaparivrājaka Upaniṣad",
+   "muktika_no": 66,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 1,
+   "acquirability": "weak_single_hit",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "aksamalika-upanishad",
+   "title": "Akṣamālikā Upaniṣad",
+   "muktika_no": 67,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 1,
+   "acquirability": "weak_single_hit",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "avyakta-upanishad",
+   "title": "Avyakta Upaniṣad",
+   "muktika_no": 68,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 1,
+   "acquirability": "weak_single_hit",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "ekaksara-upanishad",
+   "title": "Ekākṣara Upaniṣad",
+   "muktika_no": 69,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 0,
+   "acquirability": "no_witness_located",
+   "note": "No archive.org witness located for this title."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "annapurna-upanishad",
+   "title": "Annapūrṇā Upaniṣad",
+   "muktika_no": 70,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 2,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "surya-upanishad",
+   "title": "Sūrya Upaniṣad",
+   "muktika_no": 71,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 8,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "aksi-upanishad",
+   "title": "Akṣi Upaniṣad",
+   "muktika_no": 72,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 0,
+   "acquirability": "no_witness_located",
+   "note": "No archive.org witness located for this title."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "kundika-upanishad",
+   "title": "Kuṇḍikā Upaniṣad",
+   "muktika_no": 74,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 2,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "savitri-upanishad",
+   "title": "Sāvitrī Upaniṣad",
+   "muktika_no": 75,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 3,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "atma-upanishad",
+   "title": "Ātmā Upaniṣad",
+   "muktika_no": 76,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 8,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "pasupatabrahma-upanishad",
+   "title": "Pāśupatabrahma Upaniṣad",
+   "muktika_no": 77,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 0,
+   "acquirability": "no_witness_located",
+   "note": "No archive.org witness located for this title."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "parabrahma-upanishad",
+   "title": "Parabrahma Upaniṣad",
+   "muktika_no": 78,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 0,
+   "acquirability": "no_witness_located",
+   "note": "No archive.org witness located for this title."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "avadhuta-upanishad",
+   "title": "Avadhūta Upaniṣad",
+   "muktika_no": 79,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 8,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "tripuratapini-upanishad",
+   "title": "Tripurātāpinī Upaniṣad",
+   "muktika_no": 80,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 2,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "devi-upanishad",
+   "title": "Devī Upaniṣad",
+   "muktika_no": 81,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 8,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "tripura-upanishad",
+   "title": "Tripurā Upaniṣad",
+   "muktika_no": 82,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 8,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "katharudra-upanishad",
+   "title": "Kaṭharudra Upaniṣad",
+   "muktika_no": 83,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 1,
+   "acquirability": "weak_single_hit",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "bhavana-upanishad",
+   "title": "Bhāvanā Upaniṣad",
+   "muktika_no": 84,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 5,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "ganapati-upanishad",
+   "title": "Gaṇapati Upaniṣad",
+   "muktika_no": 89,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 8,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "darsana-upanishad",
+   "title": "Darśana Upaniṣad",
+   "muktika_no": 90,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 7,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "mahavakya-upanishad",
+   "title": "Mahāvākya Upaniṣad",
+   "muktika_no": 92,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 8,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "pranagnihotra-upanishad",
+   "title": "Prāṇāgnihotra Upaniṣad",
+   "muktika_no": 94,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 1,
+   "acquirability": "weak_single_hit",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "yajnavalkya-upanishad",
+   "title": "Yājñavalkya Upaniṣad",
+   "muktika_no": 97,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 8,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "satyayani-upanishad",
+   "title": "Śāṭyāyanī Upaniṣad",
+   "muktika_no": 99,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 0,
+   "acquirability": "no_witness_located",
+   "note": "No archive.org witness located for this title."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "hayagriva-upanishad",
+   "title": "Hayagrīva Upaniṣad",
+   "muktika_no": 100,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 3,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "dattatreya-upanishad",
+   "title": "Dattātreya Upaniṣad",
+   "muktika_no": 101,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 8,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "garuda-upanishad",
+   "title": "Gāruḍa Upaniṣad",
+   "muktika_no": 102,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 6,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "saubhagyalaksmi-upanishad",
+   "title": "Saubhāgyalakṣmī Upaniṣad",
+   "muktika_no": 105,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 4,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "sarasvatirahasya-upanishad",
+   "title": "Sarasvatīrahasya Upaniṣad",
+   "muktika_no": 106,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 6,
+   "acquirability": "generic_hits_need_verification",
+   "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+  },
+  {
+   "category": "english_upanishad",
+   "work_id": "bahvrca-upanishad",
+   "title": "Bahvṛca Upaniṣad",
+   "muktika_no": 107,
+   "traditional_veda": null,
+   "archive_org_generic_hits": 0,
+   "acquirability": "no_witness_located",
+   "note": "No archive.org witness located for this title."
+  }
+ ],
+ "sanskrit_prose": [
+  {
+   "category": "sanskrit_prose",
+   "work_id": "chandogya-brahmana",
+   "witness": "ACQUIRED 2026-12-23: archive.org item shadvimsha_brahmana (PD Mark 1.0), Chāndogya Brāhmaṇa (Samaveda), historical print (undated), 38 source views. Partial extent; no legible colophon; identity from internal title only.",
+   "acquirability": "acquired_partial_extent_uncertain",
+   "action": "Extent uncertain (scan far shorter than catalog ten-chapter description). Verify against a printed edition; Wikisource transcription remains an alternative partial witness for collation."
+  },
+  {
+   "category": "sanskrit_prose",
+   "work_id": "arseya-brahmana-kauthuma",
+   "witness": "ACQUIRED 2026-12-22: archive.org Tirupati 1967 edition (ed. Bellikoth Ramachandra Sharma, with Sayana's Vedarthaprakasha), CC0-marked. 5 exact files preserved (scan PDF 246MB, djvu.xml, scandata, page predictions, metadata), all checksums verified. Body OBJECTs 24-291 captured as 268 whole-source views. Commentary intermixed with primary wording; OCR uncorrected; extent unverified against printed edition.",
+   "acquirability": "acquired_source_view_extent_unverified",
+   "action": "Acquired as source views. Not normalized to structured passages. Reading unstarted. Extent unverified."
+  },
+  {
+   "category": "sanskrit_prose",
+   "work_id": "sadvimsa-brahmana",
+   "witness": "ACQUIRED 2026-12-22: archive.org item 'shadvimsha_brahmana' (Public Domain Mark 1.0), Ṣaḍviṃśa Brāhmaṇa (Samaveda) with Śāyaṇa's Vedaprakāśa, historical print edition (undated), 225 source views, uncorrected OCR.",
+   "acquirability": "acquired_source_view_extent_unverified",
+   "action": "Extent unverified against a printed edition; OCR uncorrected; edition undated and editor unstated. Verify bibliographic identification and completeness before treating as a complete witness."
+  },
+  {
+   "category": "sanskrit_prose",
+   "work_id": "samavidhana-brahmana",
+   "witness": "4 generic archive.org hits; no direct Wikisource witness",
+   "acquirability": "weak_needs_verification",
+   "action": "Verify hit content; Ranade edition may exist."
+  },
+  {
+   "category": "sanskrit_prose",
+   "work_id": "devatadhyaya-brahmana",
+   "witness": "1 weak archive.org hit",
+   "acquirability": "weak_single_hit",
+   "action": "Likely lost/fragmentary; verify the single hit."
+  },
+  {
+   "category": "sanskrit_prose",
+   "work_id": "vamsa-brahmana",
+   "witness": "ACQUIRED 2026-12-23: archive.org item shadvimsha_brahmana (PD Mark 1.0), Vaṃśa Brāhmaṇa (Kauthuma Samaveda), 2 source views. Tiny fragment; identity from noisy internal title; no colophon.",
+   "acquirability": "acquired_fragment_uncertain",
+   "action": "Verify against printed editions; lineage content consistent with वंश."
+  },
+  {
+   "category": "sanskrit_prose",
+   "work_id": "jaiminiya-arseya-brahmana",
+   "witness": "4 generic archive.org hits",
+   "acquirability": "weak_needs_verification",
+   "action": "Verify; likely fragmentary."
+  },
+  {
+   "category": "sanskrit_prose",
+   "work_id": "kathaka-brahmana-remnants",
+   "witness": "ACQUIRED 2026-12-23: archive.org item shadvimsha_brahmana (PD Mark 1.0), Kāṭhaka Brāhmaṇa remnants, 10 source views. Fragmentary; identity from noisy internal title; no colophon.",
+   "acquirability": "acquired_fragmentary_uncertain",
+   "action": "Verify against printed editions; opening matches Kāṭhaka tradition. Second title on obj 0 uninterpretable."
+  },
+  {
+   "category": "sanskrit_prose",
+   "work_id": "samhitopanishad-brahmana",
+   "witness": "no archive.org or Wikisource witness",
+   "acquirability": "no_witness_located",
+   "action": "No witness located."
+  },
+  {
+   "category": "sanskrit_prose",
+   "work_id": "kathaka-aranyaka",
+   "witness": "no archive.org or Wikisource witness",
+   "acquirability": "no_witness_located",
+   "action": "No witness located; likely lost."
+  }
+ ],
+ "samhitas": [
+  {
+   "category": "samhita",
+   "work_id": "samaveda-samhita-jaiminiya",
+   "title": "Sāmaveda Saṃhitā, Jaiminīya",
+   "acquirability": "rights_blocked_and_defective_ocr",
+   "action": "Do not acquire as-is: degraded OCR yields no usable text. Caland 1907 remains the acquired abbreviated reference. A source-specific grant plus a clean scan/manuscript would be needed.",
+   "witness": "Raghu Vira DLI scan in.ernet.dli.2015.485991 (153 images, 11.3MB PDF, no licenseurl). OCR examined 2026-12-23: 252,632 chars, 68% Devanagari, opening unreadable garbage, heavily fragmented; only 24 'जैमिनी' markers, 0 'सामवेद', 2 'समाप्त'. Severely degraded."
+  },
+  {
+   "category": "samhita",
+   "work_id": "kapisthala-katha-samhita",
+   "title": "Kapiṣṭhala-Ka᭺ha Saṃhitā",
+   "acquirability": "rights_blocked_fragmentary",
+   "action": "TITUS electronic text (Raghu Vira 1968) has actual Sanskrit but no bulk-redistribution grant. Surviving fragmentary tradition; acquire as fragments if clearance obtained."
+  }
+ ],
+ "source_defects": [
+  {
+   "category": "source_defect",
+   "id": "keith-ii-tsvii419",
+   "description": "Keith Part II severe OCR corruption; unresolved text loss around TS vii.4.19 (object 333 ends at subpart c, 334 begins at l).",
+   "action": "Compare actual scan images; do not assert passages present."
+  },
+  {
+   "category": "source_defect",
+   "id": "atharvaveda-i-pagination",
+   "description": "Atharvaveda I pagination limits; some passages only in Latin or referrals.",
+   "action": "Capture alternative wording with scan-linked correspondence."
+  },
+  {
+   "category": "source_defect",
+   "id": "samaveda-page-order",
+   "description": "Sāmaveda page-order anomaly; OBJECT 221 unresolved printed-page label retained as null.",
+   "action": "Resolve via images; do not infer from fixed offset."
+  },
+  {
+   "category": "source_defect",
+   "id": "rigveda-i-scans",
+   "description": "Defective Rigveda I scans; 1.179 notice lacks translation in Griffith (Wilson supplement covers 1.179 and 1.126.6-7).",
+   "action": "Repair scans via images."
+  },
+  {
+   "category": "source_defect",
+   "id": "taittiriya-glyphs",
+   "description": "Taittirīya font-specific glyphs limit reliable reading.",
+   "action": "Resolve glyph mapping via images/independent witnesses."
+  },
+  {
+   "category": "source_defect",
+   "id": "griffith-yajurvi-omission",
+   "description": "Griffith's White Yajurveda omits 23.20-31.",
+   "action": "Capture alternative edition wording."
+  },
+  {
+   "category": "source_defect",
+   "id": "vedaweb-aufrecht-orphan-pitch",
+   "description": "The VedaWeb Aufrecht Rigveda witness (corpus/vendor/vedaweb/rigveda/versions/aufrecht.csv) contains 28 rows in which a combining pitch mark (U+0300 or U+0301) follows whitespace with no base letter to attach to. All 28 fall in RV 1.36. Once the comparison string is made continuous the orphan re-attaches to the preceding vowel, so the Eichler reading is recovered exactly by deleting the pitch marks from the Aufrecht side. This is a vendor-encoding defect, not a textual divergence.",
+   "evidence": "28 rows verified at the codepoint level; 0 equivalent rows in the Eichler witness (21035 rows checked). Affected passages include 01.036.01, 01.036.02 (x2), 01.036.03, 01.036.04 (x2), 01.036.05, 01.036.06 (x2), 01.036.07, 01.036.08 (x2), 01.036.10 (x2), 01.036.11, 01.036.12 (x2), 01.036.13, 01.036.14 (x2), 01.036.15, 01.036.16 (x2), 01.036.17, 01.036.18 (x3), 01.036.19, 01.036.20.",
+   "action": "Vendor bytes preserved unmodified. Declared as the class aufrecht_orphan_pitch_mark in every affected reading packet and recorded here. Do not silently normalize."
+  },
+  {
+   "category": "source_defect",
+   "id": "gretil-rvpp-merged-pada-units",
+   "description": "The GRETIL Rgveda Padapatha presents some verses as a single merged token in which the pada units are joined by 'hh' (double visarga, U+0325 U+0325) separators instead of the ' | ' unit separator used everywhere else. Confirmed against the raw source at the character level in four places: RV 3.7.9 (rvpp_03u.htm), RV 3.39.2 (two forms 'vidathe' and 'sasyamana' merged, no 'hh' separator), RV 3.47.4 (seven forms merged with 'hh' separators) and RV 4.38.10 (rvpp_04u.htm; the token 'jyotiṥapaḥḥtatānaḥsahasra-sāḥśata-sāḥśvājīḥarvāḥpṛṇaktuḥmadhvāḥsamḥimāḥvacăṣsi' merges the units that the Saṃhitā (rv_hn04u.htm) shows in two segments, 'jyotiṣāpas tatāna' in segment a and 'sahasrasāḥ śatasā vājy arvā pṛṇaktu madhvā sam imā vacăṣsi' in segment c. Each token is preserved verbatim in the reading packet and is not split, because splitting would be a transcription correction rather than a source reading.",
+   "action": "Preserve verbatim; do not re-segment. Continue checking each Mandala for the same defect before relying on per-verse unit counts, since a merged token collapses many units into one word entry."
+  },
+  {
+   "category": "source_defect",
+   "id": "gretil-rvpp-multiline-verse-extraction",
+   "description": "The GRETIL Rgveda Padapatha splits some verses across two or more source lines, and only the LAST of those lines carries the '// RV_M,N.V //' marker. An extraction recipe that takes only the marked line silently drops the padapatha units on the earlier line(s). A scan of Mandalas 1-4 found 20 affected verses across 18 hymns: RV 1.34.6, 1.61.6, 1.63.3, 1.84.3, 1.95.5, 1.105.7, 1.105.8, 1.110.8, 1.112.18, 1.130.7, 1.144.6, 1.164.48, 1.185.4, 1.185.5, 1.191.2, 4.42.3, 4.46.1, 4.55.6, 4.56.2 and 4.57.4. The extraction recipe in /tmp/zrun/pipeline.py has been fixed to accumulate unmarked padapatha lines onto the verse marked on the following line, and all 20 verses have been rebuilt from the complete reading. Each repaired verse carries 'padapatha_repair_note' and 'padapatha_recovered_units'. The unaccented Samhita reference confirms the recovered readings. This defect also explains the nine Mandala-1 verses previously reported as DIVERGENT and attributed to attached iti-units; after the repair only RV 1.70.3 remains divergent, and that one is explained by Samhita sandhi joining (garbha h ca -> garbhas ca) against separate padapatha units.",
+   "action": "Fixed in the extraction recipe and all 20 verses rebuilt. Every Mandala must be scanned for the same defect before its per-verse unit counts are relied on, because a split verse silently loses units without tripping the internal count gate."
+  }
+ ]
+}
