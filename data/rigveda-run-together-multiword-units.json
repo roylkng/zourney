@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "purpose": "Every Rigveda padapāṭha pada unit that carries three or more space-separated tokens and does NOT attach an iti-family gloss. These are cases where the witness holds several words in one pada unit. Separating them would be a transcription correction, not a reading, so the source integrity rules require them to be preserved verbatim.",
+  "method": "Full scan of all ten mandalas through scripts/audit_gretil_rigveda_witnesses.py read_padapatha(). A unit is counted when it contains >=3 whitespace-separated tokens. Units whose tokens include 'iti', 'it', 'ity' or 'iva' are classified separately as the 'X iti Y' gloss pattern and are not listed here.",
+  "limits": "This measures the witness as written. It does not certify what the pada separation was in the transmitted text, nor that any particular separation is correct. Token counts are a lower bound: a run could hold a phrase whose word count is higher than the space-separated token count.",
+  "counts": {
+    "mandalas_scanned": 10,
+    "units_with_3_or_more_tokens_total": 83,
+    "non_gloss_multiword_runs": 19,
+    "worst_token_count": 8
+  },
+  "severity_note": "The two most severe are RV 5.42.14 (eight tokens and six tokens in one verse) and RV 121.10 (eight tokens and six tokens in one verse). Both hold entire verse halves in a single unit. RV 5.42.14 is already registered as gretil-rvpp-verse-half-pada-separation-lost.",
+  "already_registered": [
+    "gretil-rvpp-verse-half-pada-separation-lost (RV 5.42.14)"
+  ],
+  "special_cases": {
+    "rv.052.12 and rv.129.02": "the source itself brackets the gloss as '[svar iti] svaḥ', so the brackets are part of the witness",
+    "rv.023.03": "the source writes 'ūm ṃm iti[?]', carrying its own question mark",
+    "rv.164.49": "the source writes 'stanaḥ ḥ' with a split accent mark"
+  },
+  "runs": [
+    {
+      "passage": "rv.042.14",
+      "token_count": 8,
+      "unit_as_written": "suṣṭutiḥ stanayantaṃ ruvantam iḷas patiñ jaritar nūnam aśyāḥ"
+    },
+    {
+      "passage": "rv.121.10",
+      "token_count": 8,
+      "unit_as_written": "yatkāmās te juhumas tan noastu vayaṃ syāmapatayo rayīṇām"
+    },
+    {
+      "passage": "rv.042.14",
+      "token_count": 6,
+      "unit_as_written": "yo abdimāṃm iyartipra vidyutā rodasī ukṣamāṇaḥ"
+    },
+    {
+      "passage": "rv.061.10",
+      "token_count": 6,
+      "unit_as_written": "vasūyavo vasupatiṃ śatakratum stomair indram havāmahe"
+    },
+    {
+      "passage": "rv.121.10",
+      "token_count": 6,
+      "unit_as_written": "prajāpatena tvad etāny anyo viśvājatāniparitā babhūva"
+    },
+    {
+      "passage": "rv.073.09",
+      "token_count": 5,
+      "unit_as_written": "nṝn vīrair vīrān vanuyāmā tvotāḥ"
+    },
+    {
+      "passage": "rv.097.08",
+      "token_count": 5,
+      "unit_as_written": "dakṣatā sakhāyahk karad brahmaṇe sutarāsugādhā"
+    },
+    {
+      "passage": "rv.093.16",
+      "token_count": 4,
+      "unit_as_written": "vṛtrahan-tamam pra śardhañ carṣaṇīnām"
+    },
+    {
+      "passage": "rv.177.01",
+      "token_count": 4,
+      "unit_as_written": "marīcīnām padam icchanti vedhasaḥ"
+    },
+    {
+      "passage": "rv.184.03",
+      "token_count": 4,
+      "unit_as_written": "havāmahe daśame māsi sūtave"
+    },
+    {
+      "passage": "rv.003.05",
+      "token_count": 3,
+      "unit_as_written": "kathā dive garhase"
+    },
+    {
+      "passage": "rv.023.03",
+      "token_count": 3,
+      "unit_as_written": "ūm ṃm iti[?]"
+    },
+    {
+      "passage": "rv.039.04",
+      "token_count": 3,
+      "unit_as_written": "upadhī ivety upadhī-iva"
+    },
+    {
+      "passage": "rv.039.04",
+      "token_count": 3,
+      "unit_as_written": "pradhī ivety pradhī-iva"
+    },
+    {
+      "passage": "rv.052.12",
+      "token_count": 3,
+      "unit_as_written": "[svar iti] svaḥ"
+    },
+    {
+      "passage": "rv.056.13",
+      "token_count": 3,
+      "unit_as_written": "svadhām āyudhair yacchamānāḥ"
+    },
+    {
+      "passage": "rv.093.16",
+      "token_count": 3,
+      "unit_as_written": "ā śuṣerādhase mahe"
+    },
+    {
+      "passage": "rv.129.02",
+      "token_count": 3,
+      "unit_as_written": "[svar iti] svaḥ"
+    },
+    {
+      "passage": "rv.164.49",
+      "token_count": 3,
+      "unit_as_written": "stanaḥ ḥ śaśayaḥ"
+    }
+  ]
+}

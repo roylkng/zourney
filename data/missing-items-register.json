@@ -10,7 +10,7 @@
     "sanskrit_prose_missing": 10,
     "sanskrit_prose_witness_located": 2,
     "samhita_missing": 2,
-    "source_defects": 16,
+    "source_defects": 17,
     "sanskrit_prose_acquired": 5
   },
   "english_upanishads": [
@@ -692,6 +692,15 @@
       "source": "gretil-rigveda-padapatha rvpp_05u.htm",
       "detail": "RV 5.42.14 is the only verse in Mandala 5 whose pada separation was lost entirely. The witness yields three pada units: 'pra' (1 token), 'suṣṭutiḥ stanayantaṃ ruvantam iḷas patiñ jaritar nūnam aśyāḥ' (8 tokens) and 'yo abdimāṃm iyartipra vidyutā rodasī ukṣamāṇaḥ' (6 tokens). The middle unit also writes 'suṣṭutiḥ' where an expected form differs, and 'iḷas' with a final s; the third unit runs 'iyartipra' together. Separating these would be a transcription correction, not a reading, so all three units are preserved verbatim and the verse is recorded with exactly three word entries.",
       "scan_scope": "Mandala 5 scanned in full: 9 units carry >=3 space-separated tokens. Seven of the nine are the well-understood 'X iti Y' gloss pattern. RV 5.42.14 is the only case where pada separation was lost.",
+      "counts_as_acquired_primary": false
+    },
+    {
+      "id": "gretil-rvpp-non-gloss-multiword-runs",
+      "title": "19 padapāṭha units hold three or more words without an iti gloss",
+      "status": "recorded_not_repaired",
+      "source": "gretil-rigveda-padapatha rvpp_01u.htm through rvpp_10u.htm",
+      "detail": "A full ten-mandala scan found 83 units carrying three or more space-separated tokens. 64 of these attach an iti-family gloss and follow the well-understood 'X iti Y' pattern. The remaining 19 do not, and hold several words in a single pada unit. The two most severe are RV 5.42.14 (eight and six tokens) and RV 121.10 (eight and six tokens), each holding entire verse halves. Separation would be a transcription correction, so every one is preserved verbatim. Full per-passage detail is in data/rigveda-run-together-multiword-units.json.",
+      "scan_scope": "All ten mandalas, 10,552 verses. Three units are special cases where the source itself supplies brackets, a question mark or a split accent mark.",
       "counts_as_acquired_primary": false
     }
   ]
