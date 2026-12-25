@@ -10,6 +10,13 @@ __pycache__/
 /docs/collection.html
 
 # Oversized vendor scan PDFs that exceed the GitHub 100 MB per-file limit.
-# Bytes are preserved locally and their provenance (URL, bytes, sha256) is
-# recorded in data/source-register.json, so they remain re-acquirable.
+#
+# The unsplit original is not tracked. Its exact bytes are versioned instead as
+# a lossless split bundle: fixed-size byte-range parts that concatenate in
+# manifest order to reproduce the original byte-for-byte, verified against the
+# sha256 recorded in data/source-register.json. Create or check the bundle with:
+#   python3 scripts/split_vendor_blob.py split  --source <pdf> --parts 23
+#   python3 scripts/split_vendor_blob.py verify --dir  <parts-dir>
+# The original also stays re-acquirable from the archive.org URL on the
+# exact_scan_pdf register entry.
 corpus/vendor/internet-archive/cWMF_arseya-brahmana-with-vedartha-prakasha-edited-by-rama-chandra-sharma-1967-tirupa/source.pdf
