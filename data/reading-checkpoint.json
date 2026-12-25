@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.06.009.01",
+  "next_passage": "rv.06.010.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4438,7 +4438,14 @@
     "rv.06.008.04",
     "rv.06.008.05",
     "rv.06.008.06",
-    "rv.06.008.07"
+    "rv.06.008.07",
+    "rv.06.009.01",
+    "rv.06.009.02",
+    "rv.06.009.03",
+    "rv.06.009.04",
+    "rv.06.009.05",
+    "rv.06.009.06",
+    "rv.06.009.07"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -22888,6 +22895,34 @@
     {
       "passage_id": "rv.06.008.07",
       "questions": "Seven source artifacts occur in this verse, tied with the highest count in this hymn: the unit adabdhebhiḥ, which recurs from RV 6.7.7 in a related form; the unit gopābhiḥ; the unit tri-sadastha; the unit daduṣām; the unit śardhaḥ; the unit tārīḥ; and the unit stavānaḥ. The unit ca occurs twice. The unit pra occurs once with ca. The reading of tri-sadastha as 'the three-sitting' is provisional."
+    },
+    {
+      "passage_id": "rv.06.009.01",
+      "questions": "Six source artifacts occur in this verse, the highest count in this hymn: TWO attached iti glosses in consecutive positions — varteteiti and rajasī iti; the compound vedyābhiḥ; and the unit atirat. The expected count for each glossed unit would be two pada units; the source holds one. The reading of rajasī iti as 'in the dark night' is provisional."
+    },
+    {
+      "passage_id": "rv.06.009.02",
+      "questions": "Five source artifacts occur in this verse: the unit tantum, which recurs from RV 6.9.3; the unit otum; the compound sam-are; the unit atamānāḥ; and the unit vaktvāni, which recurs from RV 6.9.3. The unit ca occurs twice. The reading of vaktvāni as 'the to-be-said' is provisional."
+    },
+    {
+      "passage_id": "rv.06.009.03",
+      "questions": "Six source artifacts occur in this verse: the bare enclitic it standing between saḥ and tantum; the unit ṛtu-thā, which carries a compound hyphen; the unit ciketat; the unit caran; the unit gopāḥ, which recurs from RV 6.7.7; and the unit anyena. The unit saḥ occurs twice and tantum recurs from RV 6.9.2. The reading of ṛtu-thā as 'the Order-standing' is provisional."
+    },
+    {
+      "passage_id": "rv.06.009.04",
+      "questions": "Five source artifacts occur in this verse: the unit jajñe; the unit ni-sattaḥ, which carries a compound hyphen; the unit amartyaḥ, which recurs from RV 5.74.9 and RV 6.3.6; the unit tanvā; and the unit vardhamānaḥ. The unit ayam occurs twice and imam once. The reading of dhruvaḥ as 'the firm' is provisional."
+    },
+    {
+      "passage_id": "rv.06.009.05",
+      "questions": "Six source artifacts occur in this verse: the unit ni-hitam; the compound patayat-su; the ATTACHED GLOSS antariti, which recurs from RV 6.4.4; the compound sa-manasaḥ; the compound sa-ketāḥ; and the unit sādhu. The unit vi occurs twice. The reading of patayat-su as 'the leading-away' is provisional."
+    },
+    {
+      "passage_id": "rv.06.009.06",
+      "questions": "Seven source artifacts occur in this verse: the DOUBLED-HYPHEN unit dūre--ādhīḥ; the ATTACHED GLOSS oṃ iti, which recurs from RV 5.73.4, .8, .9, RV 6.1.10, RV 6.4.1 and RV 6.7.6; the unit karṇā; the unit hṛdaye; the unit āhitam; and the unit maniṣye. The unit vi occurs four times in one verse. The unit kim occurs twice. The reading of dūre--ādhīḥ as 'far-thinking' is provisional."
+    },
+    {
+      "passage_id": "rv.06.009.07",
+      "questions": "Six source artifacts occur in this verse: the unit anamasyan; the unit bhiyānāḥ; the unit tasthi-vāṃsam, which carries a compound hyphen and recurs from RV 5.78.2 in a related form; the unit ūtaye; the unit amartyaḥ, which recurs from RV 6.9.4; and the repetition of avatu ūtaye naḥ, which closes the verse twice. The reading of anamasyan as 'sighed' is provisional."
     }
   ],
   "hymn_open_questions": [
@@ -27650,6 +27685,19 @@
         "V2's vi-omani recurs from RV 5.87.9, tying Mandala 6 back across ninety hymns.",
         "The unit-count gate caught one error in this hymn: my first pass of V2 split vra-pāḥ into vra plus vra-pāḥ, inventing a pada unit the source does not hold. Corrected before write.",
         "aratim, vidathyam, pavyāiva, anāmi, śatinam, sahasriṇam, maghavat-su, ṛgmiyam, agṛbhṇata, parāvataḥ, vra, adabdhebhiḥ, gopābhiḥ, tri-sadastha, daduṣām, tārīḥ, stavānaḥ (V1-V7) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.06.009",
+      "questions": [
+        "Nineteen source artifacts are preserved verbatim across the seven verses: FOUR attached iti glosses — varteteiti and rajasī iti in consecutive positions at V1, antariti at V5 (which recurs from RV 6.4.4), and oṃ iti at V6; the DOUBLED-HYPHEN unit dūre--ādhīḥ (V6); the bare enclitic it (V3); and the compound hyphens sam-are (V2), ṛtu-thā (V3), ni-sattaḥ (V4), ni-hitam, patayat-su, sa-manasaḥ, sa-ketāḥ (V5), tasthi-vāṃsam (V7).",
+        "V1 carries TWO attached iti glosses in consecutive positions — varteteiti and rajasī iti. V6's oṃ iti reaches its SEVENTH occurrence, after RV 5.73.4, .8, .9, RV 6.1.10, RV 6.4.1 and RV 6.7.6.",
+        "V6's vi occurs FOUR times in one verse. V6's kim occurs twice. Both are preserved.",
+        "V7 closes with a repeated couplet: avatu ūtaye naḥ appears twice, at positions 10-12 and 14-16. Both occurrences are preserved.",
+        "V2 and V3 are a matched pair sharing tantum, otum, vaktvāni and paraḥ; V2 negates each ('I know not to say') where V3 affirms ('he knows to say'). The parallel is declared, not collapsed.",
+        "dūre--ādhīḥ (V6) joins the doubled-hyphen family and pairs with dūre--dṛśā at RV 6.10.4 — the same dūre- prefix doubled in consecutive hymns.",
+        "atirat, tantum, otum, vaktvāni, sam-are, atamānāḥ, ṛtu-thā, ciketat, caran, jajñe, dhruvaḥ, tanvā, vardhamānaḥ, ni-hitam, patayat-su, anamasyan, bhiyānāḥ, tamasi, ūtaye (V1-V7) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
