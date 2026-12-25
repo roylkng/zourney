@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.05.010.01",
+  "next_passage": "rv.05.011.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -3735,7 +3735,14 @@
     "rv.05.009.04",
     "rv.05.009.05",
     "rv.05.009.06",
-    "rv.05.009.07"
+    "rv.05.009.07",
+    "rv.05.010.01",
+    "rv.05.010.02",
+    "rv.05.010.03",
+    "rv.05.010.04",
+    "rv.05.010.05",
+    "rv.05.010.06",
+    "rv.05.010.07"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -19373,6 +19380,34 @@
     {
       "passage_id": "rv.05.009.07",
       "questions": "The verse is a chain ofhortative and imperative forms: bhara, kṣepayat, poṣayat, bhuvat, edhi. The imperative edhi governs vṛdhe, 'the grower', whose sense is not settled. The relation of vājasya sātaye to the preceding causatives is not explicit."
+    },
+    {
+      "passage_id": "rv.05.010.01",
+      "questions": "The padapāṭha unit adhrigo ity adhri-go is a run-together unit joining an attached gloss with a repeated form and is retained verbatim. ojiṣṭham is a superlative of ojas. parīṇasā is a hard formation read as 'satisfied with'. The chain of datives and the panthām at the end have no explicit relation in the source."
+    },
+    {
+      "passage_id": "rv.05.010.02",
+      "questions": "The padapāṭha unit tve iti is an attached gloss unit retained verbatim. maṃhanā is a hard formation. asuryam is read as 'the not-giving' or 'the miserliness'. The final mitraḥ na yajñiyaḥ is a negative statement about Mitra whose sense is not settled from the supplied sources."
+    },
+    {
+      "passage_id": "rv.05.010.03",
+      "questions": "eṣām is a genitive or a dem. base; the reading as 'these songs' is provisional. maghāni is a superlative formation meaning 'the mighty deeds'. ānaśuḥ is read as 'quickly'. The clause ye stomebhiḥ pra sūrayaḥ naraḥ is read as a separate statement."
+    },
+    {
+      "passage_id": "rv.05.010.04",
+      "questions": "candra is a vocative addressing Agni. The padapāṭha unit aśva-rādhasaḥ is read as 'horse-resource-possessing'. The repetition of śuṣmebhiḥ and śuṣmiṇaḥ is retained as written. The clause yeṣām bṛhat su-kīrtiḥ bodhati tmanā is a relative clause whose subject tmanā is an instrumental 'by himself'."
+    },
+    {
+      "passage_id": "rv.05.010.05",
+      "questions": "The padapāṭha unit dhṛṣṇu-yā is a hard compound read as 'the bold-going ones'. pari-jmānaḥ is a compound with a doubled-hyphen-free form read as 'being bent asunder'. The two negative clauses na vidyutaḥ svānaḥ and na vājayuḥ are read as contrasts; their syntactic grip on the preceding nouns is not explicit."
+    },
+    {
+      "passage_id": "rv.05.010.06",
+      "questions": "The padapāṭha unit vi śvāḥ carries an internal space and is retained verbatim; it reads as viśvāḥ or vi-śvāḥ, and the intended form is not settled. sa-bādhasaḥ is read as 'with partner, with helper'. asmākāsaḥ is a hard formation. tarīṣaṇi is a superlative formation read as 'more desiring'. The verse has no finite verb."
+    },
+    {
+      "passage_id": "rv.05.010.07",
+      "questions": "Aṅgiraḥ is named as a proper name and gotra designation, as in RV 5.8.4. The padapāṭha unit pṛt-su is a hard compound. The verse ends with two imperatives, edhi and the vocative vṛdhe, and the relation of pṛt-su naḥ is not explicit. vibhva-saham is a compound of two verbal roots whose sense is not settled."
     }
   ],
   "hymn_open_questions": [
@@ -23087,6 +23122,17 @@
         "Verse 5 is syntactically dense. The chain dhūminaḥ, dhamati, śiśīte and dhmātari is retained as written; the milking simile is not expanded and its referents are not asserted.",
         "Verse 7 is a chain of five imperative or hortative forms with no explicit subject for most of them.",
         "haviṣmantaḥ, martāsaḥ, dāsvataḥ, vṛkta-barhiṣaḥ, yajñāsaḥ, vājāsaḥ, śravasyavaḥ, duḥ-gṛbhīyase, hvāryāṇām, vanā, yavase, dhūminaḥ, dhamati, dhmātā-iva, dhmātari, turyāma, sātaye, sahasvaḥ and vṛdhe could not be assigned a settled lemma or sense from the supplied sources.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.05.010",
+      "questions": [
+        "Aṅgiras is named in V7, as in RV 5.8.4, fixing this hymn in the same gotra context the source does not gloss.",
+        "Four source artifacts are preserved verbatim: the run-together unit adhrigo ity adhri-go (V1), the attached gloss unit tve iti (V2), the internal space in vi śvāḥ (V6), and the compound pṛt-su (V7).",
+        "Verse 6 carries no finite verb at all, and its unit vi śvāḥ could not be resolved: the source writes an internal space and the intended form is not settled between viśvāḥ and vi-śvāḥ.",
+        "The repetition of śuṣmebhiḥ and śuṣmiṇaḥ in V4 is preserved as written and not collapsed.",
+        "ojiṣṭham, adhrīgo, parīṇasā, ratsi, panthām, maṃhanā, asuryam, yajñiyaḥ, eṣām, gayam, ānaśuḥ, śuṣmebhiḥ, śuṣmiṇaḥ, dhṛṣṇu-yā, pari-jmānaḥ, svānaḥ, vājayuḥ, sa-bādhasaḥ, asmākāsaḥ, vi śvāḥ, tarīṣaṇi, vibhva-saham, pṛt-su and vṛdhe could not be assigned a settled lemma or sense from the supplied sources.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }

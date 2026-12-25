@@ -141,9 +141,10 @@ Recorded in `data/readings-schema-normalization-audit.json`.
 | RV 5.7 | 10 | 145 | 3719 |
 | RV 5.8 | 7 | 116 | 3726 |
 | RV 5.9 | 7 | 102 | 3733 |
+| RV 5.10 | 7 | 108 | 3740 |
 
-`next_passage` = `rv.05.010.01`. **363 of 1,028 hymns, 3,733 of 10,552 verses (35.4%).**
-Nine of Mandala 5's eighty-seven hymns are done.
+`next_passage` = `rv.05.011.01`. **364 of 1,028 hymns, 3,740 of 10,552 verses (35.4%).**
+Ten of Mandala 5's eighty-seven hymns are done.
 
 **A fifth defect was found while building RV 5.5.** Verse 5.5.8 writes `asri dhah` as one pada unit
 carrying an internal space where the pipe separator normally divides units. That looked like a one-off,
