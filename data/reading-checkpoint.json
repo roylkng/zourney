@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.05.085.01",
+  "next_passage": "rv.05.086.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4347,7 +4347,15 @@
     "rv.05.083.10",
     "rv.05.084.01",
     "rv.05.084.02",
-    "rv.05.084.03"
+    "rv.05.084.03",
+    "rv.05.085.01",
+    "rv.05.085.02",
+    "rv.05.085.03",
+    "rv.05.085.04",
+    "rv.05.085.05",
+    "rv.05.085.06",
+    "rv.05.085.07",
+    "rv.05.085.08"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -22433,6 +22441,38 @@
     {
       "passage_id": "rv.05.084.03",
       "questions": "Three source artifacts occur in this verse: the unit dṛḷhā, which carries an irregular glyph form; the compound kṣmayā; and the compound vi-dyutaḥ, which recurs from RV 5.83.4. The unit cit recurs from RV 5.42.4 and RV 5.84.1's verse-neighbours. The unit abhrasya recurs from RV 5.61.10 in a related form. The unit varṣanti is 'they pour'. The reading of dṛḷhā as 'the firm' is provisional — the source glyph differs from dṛḍhā."
+    },
+    {
+      "passage_id": "rv.05.085.01",
+      "questions": "Five source artifacts occur in this verse: the compound sam-rāje; the unit śrutāya; the unit śamitāiva, which carries the enclitic iva attached; the compound upa-stire; and the unit gabhīram. The sequence pra sam-rāje reads across two pada units. The reading of śamitāiva as 'the peacemaker thus' is provisional."
+    },
+    {
+      "passage_id": "rv.05.085.02",
+      "questions": "Six source artifacts occur in this verse: the four -su compounds arvat-su, hṛt-su, ap-su and usriyāsu, which all carry the same locative suffix pattern; the unit vaneṣu; the unit tatāna; and the unit adadhāt. The unit vi occurs twice. The unit vājam recurs from RV 5.43.6, .60.4, .61.3 and RV 5.84.2. The reading of usriyāsu as 'in the good-gifts' is provisional."
+    },
+    {
+      "passage_id": "rv.05.085.03",
+      "questions": "Five source artifacts occur in this verse: the compound nīcīna-bāram; the unit kavandham; the ATTACHED GLOSS rodasī iti, which holds a word and an iti gloss run together; the unit unatti, which recurs from RV 5.85.4; and the unit bhūma, which is the truncated form of bhūmim across the verse boundary. The expected count for the glossed unit would be two pada units; the source holds one."
+    },
+    {
+      "passage_id": "rv.05.085.04",
+      "questions": "Six source artifacts occur in this verse: the unit vaṣṭi, an enclitic marker; the unit āt; the bare enclitic it standing between āt and sam; the compound taviṣī-yantaḥ; the unit dugdham; and the unit parvatāsaḥ. The unit unatti recurs from RV 5.85.3 and the two verses are linked across the boundary. The reading of vaṣṭi as 'the disposer' is provisional."
+    },
+    {
+      "passage_id": "rv.05.085.05",
+      "questions": "Six source artifacts occur in this verse: the ATTACHED GLOSS oṃ iti, which also occurs at V6; the compound mānena-iva, which carries a compound hyphen AND an attached iva; the compound tasthi-vān; the unit vocam; the unit āsurasya; and the unit mahīm. The formula imām oṃ iti opens both V5 and V6. The reading of vocam as 'I speak' is provisional."
+    },
+    {
+      "passage_id": "rv.05.085.06",
+      "questions": "Five source artifacts occur in this verse: the ATTACHED GLOSS oṃ iti, which recurs from RV 5.85.5; the compound kavi-tamasya; the unit udnā; the unit āsiñcantīḥ; and the unit avanayaḥ. The formula imām oṃ iti opens both V5 and V6 and is preserved at each place. The reading of avanayaḥ as 'the bowing' is provisional."
+    },
+    {
+      "passage_id": "rv.05.085.07",
+      "questions": "Five source artifacts occur in this verse: the unit aryamyam; the bare enclitic it standing between sadam and bhrātaram; the unit sakhāyam; the unit mitryam; and the unit śiśrathaḥ. The disjunctive vā occurs SIX times in one verse and all six are preserved. The verse also calls Varuṇa twice by name. The reading of aryamyam as 'the friend' is provisional."
+    },
+    {
+      "passage_id": "rv.05.085.08",
+      "questions": "Six source artifacts occur in this verse: the unit kitavāsaḥ; the unit gha; the bare sequence vi sya; the unit śithirāiva, which carries the enclitic iva attached; the unit adha; and the unit syāma. The unit vā recurs from RV 5.85.7. The unit yat occurs three times in one verse. The reading of śithirāiva as 'the steadfast thus' is provisional."
     }
   ],
   "hymn_open_questions": [
@@ -27042,6 +27082,21 @@
         "The compound hyphens vi-cāriṇi, aktu-bhiḥ (V2) and vi-dyutaḥ (V3) are retained; vi-dyutaḥ recurs from RV 5.83.4.",
         "tvā recurs from RV 5.79.4, .9, .10; divaḥ from RV 5.74.1 through RV 5.83.6. Both are recorded.",
         "baṭ, itthā, khidram, pravatvati, mahini, mahini, heṣantam, perum, dṛḷhā, kṣmayā, dardharṣi, vṛṣṭayaḥ (V1-V3) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.05.085",
+      "questions": [
+        "Twenty-two source artifacts are preserved verbatim across the eight verses: the compound hyphens sam-rāje (V1), upa-stire (V1), arvat-su, hṛt-su, ap-su (V2), nīcīna-bāram (V3), taviṣī-yantaḥ (V4), mānena-iva, tasthi-vān (V5), kavi-tamasya (V6); the ATTACHED GLOSSES rodasī iti (V3), oṃ iti (V5 and V6); the enclitic-attached units śamitāiva (V1), mānena-iva (V5), śithirāiva (V8); the bare enclitics it at V4 and V7; and the truncated bhūma at V3.",
+        "V7 carries the disjunctive vā SIX times in one verse, naming Varuṇa twice by name. All six are preserved.",
+        "V5 and V6 both open with the identical formula imām oṃ iti. Both occurrences are preserved and the parallel is declared, not collapsed.",
+        "V3's bhūma and V4's bhūmim are the same word in truncated and full form across a verse boundary, and unatti occurs at the V3/V4 boundary. Both verses are linked across the boundary rather than read separately.",
+        "V8's yat occurs three times in one verse; V7's vā six times; both are preserved in full.",
+        "The four -su compounds arvat-su, hṛt-su, ap-su and usriyāsu at V2 all carry the same locative suffix pattern and are recorded as four separate units.",
+        "The compound hyphens, the three enclitic-attached units and the two bare enclitics are all retained rather than repaired.",
+        "pra sam-rāje (V1), pra unatti (V3/V4), pra vocam (V5) read across two pada units; each is preserved.",
+        "arca, gabhīram, śrutāya, śamitāiva, carma, vaneṣu, usriyāsu, payaḥ, kavandham, vaṣṭi, āt, dugdham, vocam, āsurasya, udnā, avanayaḥ, aryamyam, sakhāyam, mitryam, sīm, veśam, nityam, araṇam, śiśrathaḥ, kitavāsaḥ, gha, sya, śithirāiva, adha, priyāsaḥ (V1-V8) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
