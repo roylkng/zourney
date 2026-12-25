@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.05.006.01",
+  "next_passage": "rv.05.007.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -3701,7 +3701,17 @@
     "rv.05.005.08",
     "rv.05.005.09",
     "rv.05.005.10",
-    "rv.05.005.11"
+    "rv.05.005.11",
+    "rv.05.006.01",
+    "rv.05.006.02",
+    "rv.05.006.03",
+    "rv.05.006.04",
+    "rv.05.006.05",
+    "rv.05.006.06",
+    "rv.05.006.07",
+    "rv.05.006.08",
+    "rv.05.006.09",
+    "rv.05.006.10"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -19203,6 +19213,46 @@
     {
       "passage_id": "rv.05.005.11",
       "questions": "svāhā is an oblation formula and its grip on the dative is idiomatic. The final haviḥ stands without an explicit verb; whether it belongs forward to the preceding svāhā or stands as a separate unit is not settled."
+    },
+    {
+      "passage_id": "rv.05.006.01",
+      "questions": "The verse is a chain of relative clauses built on yaḥ and yam. The referent of agnim tam manye is Agni understood as the goal-seeking agent; the syntax is not explicit. astam is 'the goal, the resting-place' and its object is not named in the source."
+    },
+    {
+      "passage_id": "rv.05.006.02",
+      "questions": "gṛṇe is read as 'I praise'. raghu-druvaḥ is a determinative compound whose sense is not settled. The repeated sam prefixes are retained verbatim as written in the padapāṭha."
+    },
+    {
+      "passage_id": "rv.05.006.03",
+      "questions": "viśe is a dative or locative of viś, 'to the people'. viśva-carṣaṇiḥ is a hard compound. vāryam is 'the to-be-avoided'; the sense of yāti vāryam is not settled from the supplied sources."
+    },
+    {
+      "passage_id": "rv.05.006.04",
+      "questions": "dyu-mantam is 'heaven-possessing'. The conditional yat ha syā is a formulaic construction. The padapāṭha unit sam-it is a hard formation read here with dīdayati. The relation of panīyasī to the clause is not explicit."
+    },
+    {
+      "passage_id": "rv.05.006.05",
+      "questions": "The padapāṭha unit śociṣaḥ pate is read as 'of the lord of the white-shining'; śociṣaḥ is a hard formation. dasma is an exclamation whose sense is not settled. viśpate is read as 'lord of the people'. havya-vāṭ recurs from RV 5.4.2 and is retained as written."
+    },
+    {
+      "passage_id": "rv.05.006.06",
+      "questions": "The padapāṭha unit pro iti is an attached gloss unit retained verbatim. ānuṣak is a hard formation read as 'for us'. The three consecutive verbs invire, invire and iṣaṇyanti are retained as written; the repetition is not collapsed."
+    },
+    {
+      "passage_id": "rv.05.006.07",
+      "questions": "vrādhanta is a middle participle read as 'are great, grow'. patva-bhiḥ is a hard instrumental plural. śaphānām vrajā is read as 'in paths, the sheaths'; the relation between the two units is not explicit. bhuranta is a middle participle of √bṛh, 'abound'."
+    },
+    {
+      "passage_id": "rv.05.006.08",
+      "questions": "The padapāṭha unit dame--dame carries a doubled hyphen and is retained verbatim; the Saṃhitā reference writes dame-dame. navāḥ is read as 'new ones'. su-kṣitīḥ is a hard formation. tvādūtāsaḥ is a negative possessive compound. The refrain appears twice in this verse and both occurrences are preserved."
+    },
+    {
+      "passage_id": "rv.05.006.09",
+      "questions": "The padapāṭha units darvī iti and uto iti are attached gloss units retained verbatim. sarpiṣaḥ is read as 'the juicy, the oily ones', a Soma-pressing term. The relation of darvī iti to śrīṇīṣe is not explicit. pupūryāḥ is a reduplicated perfect. ukthyeṣu is a locative plural of a verbal derivative."
+    },
+    {
+      "passage_id": "rv.05.006.10",
+      "questions": "ajuryamuḥ is a negative compound read as 'without old age'. gīḥ-bhiḥ is an instrumental plural of gī, 'song'. The padapāṭha unit asme iti is an attached gloss unit retained verbatim. āśu-aśvyam is read as 'swift-horsed'. tyat is a hard demonstrative."
     }
   ],
   "hymn_open_questions": [
@@ -22876,6 +22926,16 @@
         "śociṣe (V1), juhotana (V1), narā-śaṃsaḥ, adābhyaḥ and susūdati (V2), su-khaiḥ (V3), anūṣata and sātaye (V4), asri and dhah (V8), patman (V7) and manuṣaḥ (V7) could not be assigned a settled lemma or sense from the supplied sources.",
         "This is a first pass. No verse in this hymn has been independently reviewed.",
         "RV 5.5.8 writes 'asri dhah' as a single pada unit with an internal space, fusing two words. It is preserved verbatim and recorded here rather than split."
+      ]
+    },
+    {
+      "id": "rv.05.006",
+      "questions": [
+        "The refrain iṣam stotṛ-bhyaḥ ā bhara closes all ten verses except V8, where it appears a second time alongside the opening clause. Every occurrence is preserved as written and the refrain is not collapsed.",
+        "Four source artifacts are preserved verbatim: the attached gloss units pro iti (V6), darvī iti and uto iti (V9) and asme iti (V10), and the doubled hyphen in dame--dame (V8).",
+        "The core word of the refrain, iṣam, could not be assigned a settled lemma; the padapāṭha form does not resolve cleanly against the supplied sources. stotṛ-bhyaḥ is likewise read provisionally.",
+        "The unaccented Saṃhitā reference and the Padapāṭha differ orthographically throughout; every difference is declared by position and verified rather than normalized.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
   ],
