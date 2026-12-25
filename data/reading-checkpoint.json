@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.05.076.01",
+  "next_passage": "rv.05.077.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4285,7 +4285,12 @@
     "rv.05.075.06",
     "rv.05.075.07",
     "rv.05.075.08",
-    "rv.05.075.09"
+    "rv.05.075.09",
+    "rv.05.076.01",
+    "rv.05.076.02",
+    "rv.05.076.03",
+    "rv.05.076.04",
+    "rv.05.076.05"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -22123,6 +22128,26 @@
     {
       "passage_id": "rv.05.075.09",
       "questions": "Four source artifacts occur in this verse: the run-together attached gloss vṛṣaṇvasūit ivṛṣaṇ-vasū, which recurs from RV 5.74.1 and RV 5.75.4 but here carries an internal space in the glossed form rather than a clean repeat; the compound ruśat-paśuḥ; the unit ṛtviyaḥ; and the unit amartyaḥ. The expected count for the glossed unit would be three pada units."
+    },
+    {
+      "passage_id": "rv.05.076.01",
+      "questions": "Four source artifacts occur in this verse: the compound deva-yāḥ; the compound pīpi-vāṃsam; the unit arvāñcā; and the compound deva-yāḥ recurring in RV 5.77.2. The unit rathyā recurs from RV 5.75.5. The reading of asthuḥ as 'they are' is provisional. The compound pīpi-vāṃsam recurs from RV 5.58.7 in a related form."
+    },
+    {
+      "passage_id": "rv.05.076.02",
+      "questions": "Three source artifacts occur in this verse: the compound upa-stutā; the compound abhi-pitve; and the compound śam-bhaviṣṭhā, which recurs from RV 5.42.7 in a related form. The unit gamiṣṭhā is 'the going-most'. The unit āgamiṣṭhā is 'the came-most'. The reading of saṃskṛtam as 'the prepared' is provisional."
+    },
+    {
+      "passage_id": "rv.05.076.03",
+      "questions": "Three source artifacts occur in this verse: the compound sam-gave; the unit ut-itā, which recurs from RV 5.67.2 and RV 5.74.9; and the compound śam-tamena, which recurs from RV 5.42.1 in a related form. The unit ahnaḥ is 'the day'. The unit pītiḥ is 'the drinking'. The reading of madhyandine as 'at midday' is provisional and recurs from RV 5.73.3."
+    },
+    {
+      "passage_id": "rv.05.076.04",
+      "questions": "The unit pra-divi recurs from RV 5.60.8 and RV 5.64.4. The unit okaḥ is 'the dwelling'. The unit duroṇam is 'the hard-to-carry'. The compound-hyphen unit at-bhyaḥ recurs from RV 5.31.9. The unit bṛhataḥ recurs from RV 5.43.11. The reading of gṛhāḥ as 'the houses' is provisional."
+    },
+    {
+      "passage_id": "rv.05.076.05",
+      "questions": "This verse is textually identical to RV 5.42.18, RV 5.43.17 and RV 5.77.5 — four positions in all — and all four are recorded in full. The register data/rigveda-recurring-verses.json groups the four. mayaḥ-bhuvā recurs from RV 5.42.1, .2, .18, .43.1, .8, .17, .58.2 and RV 5.73.9."
     }
   ],
   "hymn_open_questions": [
@@ -26611,6 +26636,18 @@
         "The compound hyphens priya-tamam, vasu-vāhanam (V1), ati-āyātam, hiraṇya-vartanī, sindhu-vāhasā (V2), su-stubhaḥ (V4), bodhit-manasā, havana-śrutā (V5), manaḥ-yujaḥ, pruṣita-psavaḥ (V6), aryā-yā (V7), ruśat-paśuḥ (V9) are all retained.",
         "ratham recurs from RV 5.63.1 through RV 5.74.8 at RV 5.75.1 and RV 5.75.9 — its eighth and ninth occurrences.",
         "sanā, vāṇīcī, cyavānam, advayāvinam, venatam, avasyum, adhāyi, ṛtviyaḥ, amartyaḥ, dasrau (V2-V9) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.05.076",
+      "questions": [
+        "Eight source artifacts are preserved verbatim: the compound hyphens deva-yāḥ (V1), arvāñcā, pīpi-vāṃsam (V1), upa-stutā, abhi-pitve, śam-bhaviṣṭhā (V2), sam-gave, śam-tamena (V3) and pra-divi (V4); the recurring compound-hyphen unit at-bhyaḥ (V4); and the unit ut-itā (V3) recurring from RV 5.67.2 and RV 5.74.9.",
+        "RV 5.76.5 is the third of four positions sharing one text. The register data/rigveda-recurring-verses.json groups RV 5.42.18, RV 5.43.17, RV 5.76.5 and RV 5.77.5. All four are recorded in full and none is merged.",
+        "accha reaches its tenth occurrence at RV 5.76.1, after RV 5.41.14, RV 5.42.15, RV 5.43.8, RV 5.45.5, .9, RV 5.47.6, RV 5.52.14, .15, RV 5.55.10 and RV 5.74.3.",
+        "nūnam occurs twice in this hymn and recurs from RV 5.42.1 through RV 5.70.1.",
+        "iṣam recurs from RV 5.38.2, .42.18, .57.6 and RV 5.70.2 at RV 5.76.4 — its fifth occurrence.",
+        "asthuḥ, gamiṣṭhā, āgamiṣṭhā, avartim, ahnaḥ, pītiḥ, okaḥ, duroṇam, ūrjam, at-bhyaḥ (V1-V4) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
