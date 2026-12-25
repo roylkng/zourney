@@ -111,9 +111,21 @@ Recorded in `data/readings-schema-normalization-audit.json`.
 | RV 5.2 | 12 | 233 | 3665 |
 | RV 5.3 | 12 | 224 | 3677 |
 | RV 5.4 | 11 | 188 | 3688 |
+| RV 5.5 | 11 | 105 | 3699 |
 
-`next_passage` = `rv.05.005.01`. **358 of 1,028 hymns, 3,688 of 10,552 verses (35.0%).**
-Four of Mandala 5's eighty-seven hymns are done; the source for all ten mandalas is already
+`next_passage` = `rv.05.006.01`. **359 of 1,028 hymns, 3,699 of 10,552 verses (35.1%).**
+
+**A fifth defect was found while building RV 5.5.** Verse 5.5.8 writes `asri dhah` as one pada unit
+carrying an internal space where the pipe separator normally divides units. That looked like a one-off,
+so the audit was extended. It now counts **3,355 internal-space units across the ten mandalas**: 2,680
+carry an attached `iti` gloss and are normal padapāṭha practice, while **675 destroy a unit boundary**
+— 165 likely two-fused-words cases such as `yajñam naḥ` (RV 1.13.8) and 510 likely space-inside-one-word
+cases such as `naki ḥ` (RV 1.48.6). The sub-class split is a declared heuristic on the presence of a
+compound hyphen, not a determination. Every such unit is preserved verbatim and never split, because
+splitting would be a transcription correction rather than a source reading. The defect is recorded as
+`gretil-rvpp-internal-space-units`; there are now **14** open source defects.
+
+Five of Mandala 5's eighty-seven hymns are done; the source for all ten mandalas is already
 acquired and the extraction for all ten is already gated, so what remains in Mandala 5 is purely
 authored analysis.
 

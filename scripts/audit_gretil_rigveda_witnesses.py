@@ -220,6 +220,7 @@ def scan(mandala, pinned):
 
     anomalies = {"attached_iti_units": [], "run_together_units": [],
                  "doubled_hyphen_units": [], "empty_units": [],
+                 "internal_space_units": [],
                  "verse_split_over_multiple_source_lines": []}
     unit_total = 0
     for verse, units in pada.items():
@@ -232,7 +233,28 @@ def scan(mandala, pinned):
             locator = f"rv.{mandala:02d}.{verse}"
             if not unit:
                 anomalies["empty_units"].append(locator)
-            elif "iti" in unit:
+                continue
+            if " " in unit:
+                # An internal space inside one pada unit. Three cases exist and
+                # they must not be conflated:
+                #   * an attached gloss such as 'vāyo iti', which the source
+                #     itself writes with a space;
+                #   * a unit that fuses two words without a pipe separator, such
+                #     as 'yajñam naḥ' at RV 1.13.8;
+                #   * a spurious space inside a single word, such as 'naki ḥ'
+                #     at RV 1.48.6.
+                # The last two both destroy a unit boundary. They are kept
+                # verbatim, because splitting them would be a transcription
+                # correction rather than a source reading. The sub-class below is
+                # a declared heuristic on the presence of a compound hyphen, not
+                # a determination.
+                anomalies["internal_space_units"].append(
+                    {"passage": locator, "unit": unit, "source_line": entry["source_line"],
+                     "carries_attached_gloss": bool(ITI.search(unit)),
+                     "sub_class_heuristic": (
+                         "likely_two_fused_words" if "-" in unit else
+                         "likely_space_inside_one_word")})
+            if "iti" in unit:
                 anomalies["attached_iti_units"].append({"passage": locator, "unit": unit,
                                                         "source_line": entry["source_line"]})
                 remainder = unit.split("iti", 1)[1]
@@ -243,7 +265,6 @@ def scan(mandala, pinned):
             if "--" in unit:
                 anomalies["doubled_hyphen_units"].append({"passage": locator, "unit": unit,
                                                           "source_line": entry["source_line"]})
-
     # Cross-witness residual. Only verses present in both files can be compared.
     # The two GRETIL files are different editions of the same text, so most
     # verses differ orthographically. Sequence comparison, not positional
@@ -321,6 +342,14 @@ def main():
             "cross_witness_comparisons": sum(m["cross_witness"]["verses_compared"] for m in mandalas),
             "cross_witness_residual": sum(m["cross_witness"]["residual_present"] for m in mandalas),
             "run_together_units": sum(len(m["anomalies"]["run_together_units"]) for m in mandalas),
+            "internal_space_units": sum(len(m["anomalies"]["internal_space_units"]) for m in mandalas),
+            "internal_space_units_without_gloss": sum(
+                1 for m in mandalas for r in m["anomalies"]["internal_space_units"]
+                if not r["carries_attached_gloss"]),
+            "internal_space_sub_classes": dict(
+                Counter(r["sub_class_heuristic"]
+                        for m in mandalas for r in m["anomalies"]["internal_space_units"]
+                        if not r["carries_attached_gloss"])),
             "doubled_hyphen_units": sum(len(m["anomalies"]["doubled_hyphen_units"]) for m in mandalas),
         },
     }

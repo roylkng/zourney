@@ -10,7 +10,7 @@
   "sanskrit_prose_missing": 10,
   "sanskrit_prose_witness_located": 2,
   "samhita_missing": 2,
-  "source_defects": 13,
+  "source_defects": 14,
   "sanskrit_prose_acquired": 5
  },
  "english_upanishads": [
@@ -666,6 +666,15 @@
    "action": "Preserve verbatim in every packet and record the affected verse in its open questions. The pre-existing defect gretil-rvpp-merged-pada-units stays open: this is a wider class than the four instances it recorded.",
    "status": "found_and_measured",
    "discovered_by": "scripts/audit_gretil_rigveda_witnesses.py"
+  },
+  {
+   "category": "source_defect",
+   "id": "gretil-rvpp-internal-space-units",
+   "description": "A pada unit in the preserved GRETIL Padapatha may carry an internal space instead of the pipe separator that normally divides units. This destroys a unit boundary. It was found while building RV 5.5.8, where the source writes 'asri dhah' as one unit with an internal space, and it turns out to be far wider than the previously recorded merged-pada class.",
+   "evidence": "The ten-mandala audit counts 3,355 internal-space units in total, of which 2,680 carry an attached iti gloss and are normal padapatha practice. 675 carry no gloss and destroy a unit boundary. A declared heuristic on the presence of a compound hyphen splits those 675 into 165 likely two-fused-words cases such as 'yajñam naḥ' at RV 1.13.8, and 510 likely space-inside-one-word cases such as 'naki ḥ' at RV 1.48.6. The heuristic is a review aid, not a determination.",
+   "action": "Preserve every such unit verbatim and never split it, because splitting would be a transcription correction rather than a source reading. Record the affected verse in the packet's open questions. The unit count drives the per-verse consistency gate, so a fused unit collapses two words into one word entry; that is recorded, not reconciled.",
+   "status": "found_and_measured",
+   "discovered_by": "scripts/audit_gretil_rigveda_witnesses.py, extended while building RV 5.5.8"
   }
  ]
 }
