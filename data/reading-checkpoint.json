@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.05.086.01",
+  "next_passage": "rv.05.087.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4355,7 +4355,13 @@
     "rv.05.085.05",
     "rv.05.085.06",
     "rv.05.085.07",
-    "rv.05.085.08"
+    "rv.05.085.08",
+    "rv.05.086.01",
+    "rv.05.086.02",
+    "rv.05.086.03",
+    "rv.05.086.04",
+    "rv.05.086.05",
+    "rv.05.086.06"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -22473,6 +22479,30 @@
     {
       "passage_id": "rv.05.085.08",
       "questions": "Six source artifacts occur in this verse: the unit kitavāsaḥ; the unit gha; the bare sequence vi sya; the unit śithirāiva, which carries the enclitic iva attached; the unit adha; and the unit syāma. The unit vā recurs from RV 5.85.7. The unit yat occurs three times in one verse. The reading of śithirāiva as 'the steadfast thus' is provisional."
+    },
+    {
+      "passage_id": "rv.05.086.01",
+      "questions": "Five source artifacts occur in this verse: the ATTACHED GLOSS indrāgnī iti, which recurs from RV 5.86.2 and RV 5.86.4; the glyph-variant unit dṛḷhā, which recurs from RV 5.84.3; the compound vāṇīḥ-iva, which carries a compound hyphen AND an attached iva; the unit avathaḥ; and the unit dyumnā. The reading of vāṇīḥ-iva as 'like a speech' is provisional."
+    },
+    {
+      "passage_id": "rv.05.086.02",
+      "questions": "Three source artifacts occur in this verse: the ATTACHED GLOSS indrāgnī iti, which recurs from RV 5.86.1 and RV 5.86.4; the unit śravāyyā; and the unit dustarā. The relative pronoun yā occurs three times in one verse and all three are preserved. The reading of śravāyyā as 'the fame-hearing' is provisional."
+    },
+    {
+      "passage_id": "rv.05.086.03",
+      "questions": "Six source artifacts occur in this verse: the bare enclitic it standing between tayoḥ and ama-vat; the compound ama-vat; the unit druṇā; the compound gabhastyoḥ; the compound vṛtra-ghne; and the unit maghonoḥ. The unit śavaḥ is 'the powers'. The reading of didyut as 'the glaring' is provisional."
+    },
+    {
+      "passage_id": "rv.05.086.04",
+      "questions": "Four source artifacts occur in this verse: the ATTACHED GLOSS indrāgnī iti, which recurs from RV 5.86.1 and RV 5.86.2 — its THIRD occurrence; the ATTACHED GLOSS patī iti, which recurs from RV 5.75.8; the compound girvaṇaḥ-tamā; and the unit eṣe. The unit rathānām recurs from RV 5.52.9, .53.10, .66.3 and RV 5.74.3. This is the shortest verse in the hymn at eleven pada units."
+    },
+    {
+      "passage_id": "rv.05.086.05",
+      "questions": "Four source artifacts occur in this verse: the unit aṃśāiva, which carries the enclitic iva attached; the unit adabhā; the unit arhantā; and the unit vṛdhantau. The unit devau occurs twice in one verse and both are preserved. The unit dyūn is 'the gaming'. The reading of adabhā as 'the not-shining' is provisional."
+    },
+    {
+      "passage_id": "rv.05.086.06",
+      "questions": "Six source artifacts occur in this verse, the highest count in this hymn: the compound indrāgni-bhyām; the compound adri-bhiḥ; the compound gṛṇat-su, which occurs TWICE in one verse; the compound didhṛtam, which also occurs TWICE; and the unit ahāvi. The pair gṛṇat-su didhṛtam repeats at positions 15-16 and again at 18-19; both occurrences are preserved. The unit iṣam recurs from RV 5.38.2, .42.18, .57.6, .70.2 and RV 5.76.4."
     }
   ],
   "hymn_open_questions": [
@@ -27097,6 +27127,21 @@
         "The compound hyphens, the three enclitic-attached units and the two bare enclitics are all retained rather than repaired.",
         "pra sam-rāje (V1), pra unatti (V3/V4), pra vocam (V5) read across two pada units; each is preserved.",
         "arca, gabhīram, śrutāya, śamitāiva, carma, vaneṣu, usriyāsu, payaḥ, kavandham, vaṣṭi, āt, dugdham, vocam, āsurasya, udnā, avanayaḥ, aryamyam, sakhāyam, mitryam, sīm, veśam, nityam, araṇam, śiśrathaḥ, kitavāsaḥ, gha, sya, śithirāiva, adha, priyāsaḥ (V1-V8) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.05.086",
+      "questions": [
+        "Fourteen source artifacts are preserved verbatim across the six verses: THREE attached iti glosses of indrāgnī iti (V1, V2, V4); the attached gloss patī iti (V4), which recurs from RV 5.75.8; the glyph-variant unit dṛḷhā (V1), which recurs from RV 5.84.3; the compound vāṇīḥ-iva (V1); the bare enclitic it (V3); the compound ama-vat, vṛtra-ghne (V3); the compound girvaṇaḥ-tamā (V4); the enclitic-attached unit aṃśāiva (V5); and the compounds indrāgni-bhyām, adri-bhiḥ, gṛṇat-su, didhṛtam (V6).",
+        "indrāgnī iti occurs at V1, V2 and V4 — three times in one hymn — and each occurrence is recorded as the attached gloss the source holds it.",
+        "V6 repeats the whole pair gṛṇat-su didhṛtam at positions 15-16 and again at 18-19. Both occurrences are preserved; neither is collapsed.",
+        "V2's relative pronoun yā occurs three times in one verse and V5's devau twice; both repetitions are preserved.",
+        "dṛḷhā recurs from RV 5.84.3 — the second glyph-variant occurrence in this stretch, and the same ḷ-for-ḍ difference.",
+        "iṣam recurs from RV 5.38.2, .42.18, .57.6, .70.2 and RV 5.76.4 at RV 5.86.6 — its sixth occurrence.",
+        "V4 is the shortest verse in the hymn at eleven pada units; V6 is the longest at nineteen.",
+        "indra, agni as a pair — Indrāgnī — is named as a single attached-gloss formula rather than two separate names. This is recorded rather than resolved into two deities.",
+        "avathaḥ, martyam, dyumnā, śravāyyā, dustarā, carṣaṇīḥ, druṇā, gabhastyoḥ, maghonoḥ, eṣe, adabhā, arhantā, vṛdhantau, ahāvi, pūtam, śravaḥ, gṛṇat-su, didhṛtam (V1-V6) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
