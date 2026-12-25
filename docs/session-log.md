@@ -109,8 +109,13 @@ Recorded in `data/readings-schema-normalization-audit.json`.
 |---|---|---|---|
 | RV 5.1 | 12 | 215 | 3653 |
 | RV 5.2 | 12 | 233 | 3665 |
+| RV 5.3 | 12 | 224 | 3677 |
+| RV 5.4 | 11 | 188 | 3688 |
 
-`next_passage` = `rv.05.003.01`. **356 of 1,028 hymns, 3,665 of 10,552 verses (34.7%).**
+`next_passage` = `rv.05.005.01`. **358 of 1,028 hymns, 3,688 of 10,552 verses (35.0%).**
+Four of Mandala 5's eighty-seven hymns are done; the source for all ten mandalas is already
+acquired and the extraction for all ten is already gated, so what remains in Mandala 5 is purely
+authored analysis.
 
 ### What is still true and must not be forgotten
 
