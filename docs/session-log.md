@@ -174,9 +174,10 @@ Recorded in `data/readings-schema-normalization-audit.json`.
 | RV 5.40 | 9 | 134 | 3988 |
 | RV 5.41 | 20 | 363 | 4008 |
 | RV 5.42 | 18 | 290 | 4026 |
+| RV 5.43 | 17 | 284 | 4043 |
 
-`next_passage` = `rv.05.043.01`. **396 of 1,028 hymns, 4,026 of 10,552 verses (38.2%).**
-Forty-two of Mandala 5's eighty-seven hymns are done.
+`next_passage` = `rv.05.044.01`. **397 of 1,028 hymns, 4,043 of 10,552 verses (38.3%).**
+Forty-three of Mandala 5's eighty-seven hymns are done.
 
 **A wrong claim I made and corrected.** My first draft of the RV 5.26 packet asserted that its
 V7 and V8 parallel "RV 5.22.7 and RV 5.22.8". Those verses do not exist — RV 5.22 has four
