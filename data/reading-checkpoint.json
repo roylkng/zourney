@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.05.070.01",
+  "next_passage": "rv.05.073.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4246,7 +4246,17 @@
     "rv.05.069.01",
     "rv.05.069.02",
     "rv.05.069.03",
-    "rv.05.069.04"
+    "rv.05.069.04",
+    "rv.05.070.01",
+    "rv.05.070.02",
+    "rv.05.070.03",
+    "rv.05.070.04",
+    "rv.05.071.01",
+    "rv.05.071.02",
+    "rv.05.071.03",
+    "rv.05.072.01",
+    "rv.05.072.02",
+    "rv.05.072.03"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -21928,6 +21938,46 @@
     {
       "passage_id": "rv.05.069.04",
       "questions": "The unit dhartārā recurs from RV 5.67.2. The unit rocanasya is 'of the shining'. The unit minanti recurs from RV 5.61.5. The unit vratāni is 'the vows'. The unit dhruvāṇi is 'the firm'. The reading of amṛtāḥ as 'the immortal' is provisional."
+    },
+    {
+      "passage_id": "rv.05.070.01",
+      "questions": "The compound puru-uruṇā carries a compound hyphen and is retained verbatim. The unit avaḥ is 'down'. The unit vaṃsi is 'the flute'. The compound su-matim carries a compound hyphen and is retained verbatim. The reading of asti as 'is' is provisional."
+    },
+    {
+      "passage_id": "rv.05.070.02",
+      "questions": "The unit samyak recurs from RV 5.66.2. The unit adruhvāṇā recurs from RV 5.68.4 in a variant form. The unit dhāyase is 'the place-making'. The reading of aśyāma as 'we saw' is provisional and recurs from RV 5.42.18. The unit rudrā is 'Rudra'."
+    },
+    {
+      "passage_id": "rv.05.070.03",
+      "questions": "The compound pāyu-bhiḥ carries a compound hyphen and is retained verbatim. The unit trāyethām is 'you two protect'. The unit su-trātrā is 'the well-protecting'. The unit turyāma is 'we have speeded'. The compound tanū-bhiḥ carries a compound hyphen and is retained verbatim. The reading of pātam as 'the fall' is provisional."
+    },
+    {
+      "passage_id": "rv.05.070.04",
+      "questions": "The padapāṭha unit adbhutakratūity adbhuta-kratū is a run-together unit holding a word, an attached iti gloss and its repeat, with a compound hyphen in the glossed form. The expected count is three pada units; the source holds one. The unit yakṣam is 'we may obtain'. The unit śeṣasā is 'with the remainder'. The unit tanasā is 'with the body'. The verse has three negations."
+    },
+    {
+      "passage_id": "rv.05.071.01",
+      "questions": "The unit gantam recurs from RV 5.43.8 and RV 5.46.10. The unit riśādasā recurs from RV 5.66.1 and RV 5.67.2. The unit barhaṇā is 'with the barhi-sitting'. The unit cārum is 'the pleasing'. The reading of upa imam as 'up, this' is provisional."
+    },
+    {
+      "passage_id": "rv.05.071.02",
+      "questions": "The compound pra-cetasā carries a compound hyphen and is retained verbatim. The unit īśānā is 'the ruling'. The unit pipyatam is 'you two may long for'. The reading of rājathaḥ as 'you two rule' is provisional and recurs from RV 5.63.2 and RV 5.67.7."
+    },
+    {
+      "passage_id": "rv.05.071.03",
+      "questions": "The unit dāśuṣaḥ recurs from RV 5.47.3 and RV 5.57.3 in the same uncertain sense. The unit pītaye is 'for the drinking'. The unit gataḥ is 'they came'. The reading of upa naḥ as 'up, to us' is provisional. The verse has ā gataḥ as its main verb."
+    },
+    {
+      "passage_id": "rv.05.072.01",
+      "questions": "The padapāṭha unit gīḥ-bhiḥ carries an irregular hyphen and is retained verbatim; it reads as gībhiḥ, 'with songs', and is the second occurrence of this formation after RV 5.36.2. The compound atri-vat is 'like Atri'. The refrain ni barhiṣi sadatam soma-pītaye closes this verse and recurs in V2 and V3; it is recorded in all three and never merged."
+    },
+    {
+      "passage_id": "rv.05.072.02",
+      "questions": "The refrain recurs verbatim from RV 5.72.1. The unit dhruva-kṣemā carries a compound hyphen and is retained verbatim. The unit dharmaṇā recurs from RV 5.67.7. The unit yātayat-janā carries a compound hyphen and is retained verbatim. The reading of vratena as 'by the vow' is provisional."
+    },
+    {
+      "passage_id": "rv.05.072.03",
+      "questions": "The refrain recurs verbatim from RV 5.72.1 and RV 5.72.2. The unit juṣetām is 'they may favour'. The unit iṣṭaye recurs from RV 5.44.4 and RV 5.52.5. The verse closes the hymn with the same refrain it opened."
     }
   ],
   "hymn_open_questions": [
@@ -26341,6 +26391,42 @@
         "mitrāvaruṇā recurs from RV 5.41.1 through RV 5.69.4; sindhavaḥ from RV 5.49.4, .52.7, .53.7, .64.4 and RV 5.69.2.",
         "dhenavaḥ recurs from RV 5.43.1, .47.7 and RV 5.55.5; irāvatīḥ from RV 5.65.3; dhartārā from RV 5.67.2; minanti from RV 5.61.5.",
         "vipā (RV 5.68), dyūn, ajuryam, irāvatīḥ, trayaḥ, vṛṣabhāsaḥ, tisṝṇām, dhiṣaṇānām, reta-dhāḥ, dyu-mantaḥ, johavīmi, sarva-tātā, dhruvāṇi (V1-V4) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.05.070",
+      "questions": [
+        "Four source artifacts are preserved verbatim: the compound hyphens puru-uruṇā and su-matim (V1), su-trātrā and tanū-bhiḥ (V3); and the run-together attached-gloss unit adbhutakratūity adbhuta-kratū (V4).",
+        "V4's adbhutakratūity adbhuta-kratū is a collapsed attached-gloss unit with a compound hyphen in the glossed form; three expected pada units are held as one.",
+        "V4 carries three negations — mā...mā...mā — and their scope is not resolved.",
+        "V3's pāyu-bhiḥ recurs from RV 5.41.15; dasyūn from RV 5.31.1.",
+        "nūnam recurs from RV 5.42.1, .51.12, .55.5, .56.5, .61.14 and RV 5.64.3 at RV 5.70.1 — its seventh occurrence.",
+        "samyak recurs from RV 5.66.2; adruhvāṇā from RV 5.68.4; aśyāma and iṣam from RV 5.42.18.",
+        "vaṃsi, avaḥ, dhāyase, rudrā, pātam, trāyethām, turyāma, yakṣam, śeṣasā, tanasā (V1-V4) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.05.071",
+      "questions": [
+        "Two source artifacts are preserved verbatim: the compound hyphen pra-cetasā (V2); and the internal-space unit juhumaḥ, written with a leading space in RV 5.72.1 rather than here.",
+        "This hymn has only three verses and no attached glosses at all — the cleanest artifact profile in this stretch.",
+        "riśādasā recurs from RV 5.66.1 and RV 5.67.2 at RV 5.71.1; dāśuṣaḥ from RV 5.47.3 and RV 5.57.3; pītaye from RV 5.51.1; rājathaḥ from RV 5.63.2 and RV 5.67.7.",
+        "All three verses address Varuṇa and Mitra together by name, a three-for-three run.",
+        "barhaṇā, īśānā, pipyatam, gantam, cārum (V1-V3) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.05.072",
+      "questions": [
+        "Four source artifacts are preserved verbatim: the irregular hyphen in gīḥ-bhiḥ (V1); the compound hyphens dhruva-kṣemā and yātayat-janā (V2); and the compound-hyphen refrain unit soma-pītaye, which closes all three verses.",
+        "The refrain ni barhiṣi sadatam soma-pītaye closes V1, V2 and V3 — the only three-verse refrain recorded in this stretch, and it frames the hymn completely.",
+        "V1's gīḥ-bhiḥ is the second occurrence of that irregular hyphen, after RV 5.36.2.",
+        "V1's juhumaḥ is written with a leading space in the source pada unit; the unit is preserved as written.",
+        "atri-vat recurs from RV 5.51.8, .9 and .10; dharmaṇā from RV 5.67.7; yajñam from RV 5.42.4, .52.4, .5, .54.10.",
+        "vratena, dhruva-kṣemā, yātayat-janā, juṣetām, iṣṭaye (V1-V3) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
