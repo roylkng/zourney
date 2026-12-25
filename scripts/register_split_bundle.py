@@ -49,9 +49,38 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--source-id", required=True)
     ap.add_argument("--parts-dir", required=True)
-    ap.add_argument("--reassembles-to", required=True)
+    ap.add_argument("--reassembles-to")
+    ap.add_argument("--remove", action="store_true",
+                    help="strip split entries from the register instead of adding them")
     ap.add_argument("--apply", action="store_true")
     args = ap.parse_args()
+
+    reg = json.loads(REGISTER.read_text(encoding="utf-8"))
+    src = None
+    for s in reg["sources"]:
+        if s.get("id") == args.source_id:
+            src = s
+            break
+    if src is None:
+        print(f"error: no source with id {args.source_id}", file=sys.stderr)
+        return 2
+
+    if args.remove:
+        kept = [lf for lf in src.get("local_files", [])
+                if lf.get("role") not in SPLIT_ROLES]
+        removed = len(src.get("local_files", [])) - len(kept)
+        src["local_files"] = kept
+        print(f"removed {removed} split entries")
+        if args.apply:
+            REGISTER.write_text(
+                json.dumps(reg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"
+            )
+            print(f"applied to {REGISTER}")
+        return 0
+
+    if not args.reassembles_to:
+        print("error: --reassembles-to is required unless --remove", file=sys.stderr)
+        return 2
 
     parts_dir = Path(args.parts_dir)
     manifest_path = parts_dir / "manifest.json"
@@ -126,16 +155,6 @@ def main() -> int:
             "The unsplit source.pdf remains gitignored and re-acquirable from the archive.org URL recorded on the exact_scan_pdf entry.",
         ],
     })
-
-    reg = json.loads(REGISTER.read_text(encoding="utf-8"))
-    src = None
-    for s in reg["sources"]:
-        if s.get("id") == args.source_id:
-            src = s
-            break
-    if src is None:
-        print(f"error: no source with id {args.source_id}", file=sys.stderr)
-        return 2
 
     kept = [lf for lf in src.get("local_files", [])
             if lf.get("role") not in SPLIT_ROLES]

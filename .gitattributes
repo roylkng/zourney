@@ -1,0 +1,11 @@
+# Git LFS tracking for oversized vendor source bytes.
+#
+# The exact Arṣeya Brāhmaṇa scan PDF is 246,697,263 bytes and exceeds the GitHub
+# 100 MB per-file limit, so it is stored in LFS rather than as a plain blob.
+# LFS keeps the repository itself small while preserving the exact acquired
+# bytes, which validate.py checksum-verifies against data/source-register.json.
+#
+# A fresh clone must have LFS installed and must run `git lfs pull`, otherwise
+# these paths appear as ~130-byte pointer files and the checksum gate fails.
+
+corpus/vendor/internet-archive/cWMF_arseya-brahmana-with-vedartha-prakasha-edited-by-rama-chandra-sharma-1967-tirupa/source.pdf filter=lfs diff=lfs merge=lfs -text

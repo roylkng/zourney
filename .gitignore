@@ -11,12 +11,11 @@ __pycache__/
 
 # Oversized vendor scan PDFs that exceed the GitHub 100 MB per-file limit.
 #
-# The unsplit original is not tracked. Its exact bytes are versioned instead as
-# a lossless split bundle: fixed-size byte-range parts that concatenate in
-# manifest order to reproduce the original byte-for-byte, verified against the
-# sha256 recorded in data/source-register.json. Create or check the bundle with:
+# The Arṣeya Brāhmaṇa scan is NOT ignored: it is tracked through Git LFS via
+# .gitattributes, so its exact bytes are versioned without hitting the per-file
+# limit. A fresh clone needs LFS installed and `git lfs pull` run, or the path
+# resolves to a ~130-byte pointer and validate.py's checksum gate fails.
+#
+# Lossless splitting remains available as a no-LFS fallback:
 #   python3 scripts/split_vendor_blob.py split  --source <pdf> --parts 23
 #   python3 scripts/split_vendor_blob.py verify --dir  <parts-dir>
-# The original also stays re-acquirable from the archive.org URL on the
-# exact_scan_pdf register entry.
-corpus/vendor/internet-archive/cWMF_arseya-brahmana-with-vedartha-prakasha-edited-by-rama-chandra-sharma-1967-tirupa/source.pdf
