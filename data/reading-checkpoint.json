@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.05.058.01",
+  "next_passage": "rv.05.059.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4154,7 +4154,15 @@
     "rv.05.057.05",
     "rv.05.057.06",
     "rv.05.057.07",
-    "rv.05.057.08"
+    "rv.05.057.08",
+    "rv.05.058.01",
+    "rv.05.058.02",
+    "rv.05.058.03",
+    "rv.05.058.04",
+    "rv.05.058.05",
+    "rv.05.058.06",
+    "rv.05.058.07",
+    "rv.05.058.08"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -21468,6 +21476,38 @@
     {
       "passage_id": "rv.05.057.08",
       "questions": "V8 carries three compound hyphens: tuvi-maghāsaḥ, ṛta-jñāḥ, satya-śrutaḥ, plus bṛhat-girayaḥ, four in all. All are retained verbatim. ṛta-jñāḥ recurs from RV 5.43.6. The unit haye is 'O horse'. The unit tuvi-maghāsaḥ recurs from RV 5.33.9 in a variant form. The reading of yuvānaḥ as 'the young' is provisional."
+    },
+    {
+      "passage_id": "rv.05.058.01",
+      "questions": "Three source artifacts occur in this verse: the padapāṭha unit oṃ iti, an attached gloss unit retained verbatim; the compound hyphen in taviṣī-mantam; and the compound hyphen in āśu-aśvāḥ. The unit ama-vat carries a compound hyphen and is retained verbatim. The compound sva-rājaḥ is 'the own-ruling'. The reading of vahante as 'they carry' is provisional."
+    },
+    {
+      "passage_id": "rv.05.058.02",
+      "questions": "Five source artifacts occur in this verse: the compound hyphens in khādi-hastam, dhuni-vratam, dāti-vāram, tuvi-rādhasaḥ and mahi-tvā, plus mayaḥ-bhuvaḥ which is itself a compound. The unit tave sam is 'of you two'. The reading of vandasva as 'you revere' is provisional. The verse has no finite verb until vandasva."
+    },
+    {
+      "passage_id": "rv.05.058.03",
+      "questions": "The unit uda-vāhāsaḥ carries a compound hyphen and is retained verbatim. The unit junanti is 'they stir'. The compound sam-iddhaḥ carries a compound hyphen and is retained verbatim. The reading of etam juṣadhvam as 'this, you enjoy' is provisional. The unit yuvānaḥ recurs from RV 5.57.8."
+    },
+    {
+      "passage_id": "rv.05.058.04",
+      "questions": "Three compound hyphens occur in this verse: vibhva-taṣṭam, muṣṭi-hā and bāhu-jūtaḥ, plus sat-aśvaḥ. All are retained verbatim. The unit iryam is 'he moves'. The unit janayatha is 'he becomes'. The reading of vibhva-taṣṭam as 'the all-supporting' is provisional."
+    },
+    {
+      "passage_id": "rv.05.058.05",
+      "questions": "Four source artifacts occur in this verse: the compound hyphen in arāḥ-iva; the enclitic attached in ahāiva; the iterated particle pra-pra; and the internal-space unit mahaḥ-bhi ḥ, which the source writes where maha-bhiḥ would be expected. The verse also holds sam mi mikṣuḥ across two pada units, an odd split that is preserved. The reading of rabhiṣṭhāḥ as 'the most-desiring' is provisional."
+    },
+    {
+      "passage_id": "rv.05.058.06",
+      "questions": "Two source artifacts occur in this verse: the compound hyphen in vīḷupavi-bhiḥ and the unit ava usriyaḥ read across two pada units. The unit kṣodante is 'they cleanse'. The unit usriyaḥ is 'the far-off'. The reading of krandatu as 'let him cry' is provisional. The verse has kṣodante, riṇate and krandatu."
+    },
+    {
+      "passage_id": "rv.05.058.07",
+      "questions": "Four source artifacts occur in this verse: the enclitic attached in bhartāiva; the bare attached particle it (V7 twice); and the pronoun svam. The unit prathiṣṭa is 'the spread'. The unit dhuḥ is 'he shakes'. The compound āyuyujre is 'they yoked together'. The reading of svedam as 'the sweat' is provisional."
+    },
+    {
+      "passage_id": "rv.05.058.08",
+      "questions": "This verse is textually identical to RV 5.57.8 and both are recorded in full. The register data/rigveda-recurring-verses.json groups the two as a pair. Three compound hyphens — satya-śrutaḥ, bṛhat-girayaḥ — plus ṛta-jñāḥ and tuvi-maghāsaḥ are retained verbatim. The unit haye is 'O horse'. The reading of ukṣamāṇāḥ as 'the sprinkling' is provisional."
     }
   ],
   "hymn_open_questions": [
@@ -25727,6 +25767,20 @@
         "pṛśni-mātaraḥ recurs from RV 5.57.2 to RV 5.57.3; pṛṣatīḥ and ayugdhvam from RV 5.55.6; vāta-tviṣaḥ from RV 5.54.3; ṛta-jñāḥ from RV 5.43.6.",
         "rudrāsaḥ and rudriyāsaḥ are the same formation in two shapes; both are recorded with their sense declared uncertain.",
         "manīṣiṇaḥ, niṣaṅgiṇaḥ, pṛśni-mātaraḥ, yāthana, jihate, kopayatha, varṣa-nirnijaḥ, su-sadṛśaḥ, pra-tvakṣasaḥ, puru-drapsāḥ, tveṣa-sandṛśaḥ, anavabhra-rādhasaḥ, aṃsayoḥ, bāhvoḥ, āyudhā, tanūṣu, pipiśe, bhakṣīya, avasaḥ, daivyasya, bhakṣīya, haye, yuvānaḥ, bṛhat-girayaḥ, ukṣamāṇāḥ, utsāḥ, udanyave (V1-V8) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.05.058",
+      "questions": [
+        "Fourteen compound hyphens are preserved verbatim: taviṣī-mantam, āśu-aśvāḥ, ama-vat (V1); khādi-hastam, dhuni-vratam, dāti-vāram, tuvi-rādhasaḥ (V2); uda-vāhāsaḥ, sam-iddhaḥ (V3); vibhva-taṣṭam, muṣṭi-hā, bāhu-jūtaḥ, sat-aśvaḥ (V4); arāḥ-iva (V5); vīḷupavi-bhiḥ (V6).",
+        "RV 5.58.8 is textually identical to RV 5.57.8. Both are recorded in full and the register data/rigveda-recurring-verses.json groups them as a pair.",
+        "V5 carries four artifacts in one verse: the compound hyphen arāḥ-iva, the enclitic attached in ahāiva, the iterated particle pra-pra, and the internal-space unit mahaḥ-bhi ḥ. It also holds sam mi mikṣuḥ across two pada units, an odd split that is preserved.",
+        "mahaḥ-bhi ḥ is written where maha-bhiḥ would be expected; the internal space is preserved and the expected form is noted as an alternative.",
+        "mayaḥ-bhuvaḥ reaches eight occurrences across RV 5.42 and RV 5.43 and RV 5.58.2, the most widely spread compound in this stretch.",
+        "adya reaches six occurrences across RV 5.45, .49, .51, .53, .56 and RV 5.58.3.",
+        "arāḥ-iva, ahāiva, bhartāiva are three enclitic-attached units in three consecutive verses, a run not found elsewhere in this stretch.",
+        "tave sam, akavāḥ, pṛśneḥ, upa-māsaḥ, rabhiṣṭhāḥ, mi mikṣuḥ, pṛṣatībhiḥ, vīḷupavi-bhiḥ, usriyaḥ, prathiṣṭa, dhuḥ, āyuyujre, svedam (V2-V7) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
