@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.05.081.01",
+  "next_passage": "rv.05.082.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4320,7 +4320,12 @@
     "rv.05.080.03",
     "rv.05.080.04",
     "rv.05.080.05",
-    "rv.05.080.06"
+    "rv.05.080.06",
+    "rv.05.081.01",
+    "rv.05.081.02",
+    "rv.05.081.03",
+    "rv.05.081.04",
+    "rv.05.081.05"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -22298,6 +22303,26 @@
     {
       "passage_id": "rv.05.080.06",
       "questions": "Four source artifacts occur in this verse: the run-together attached gloss akar ity akaḥ, which holds a word, an ity-gloss and a further word run together with internal spaces; the unit yoṣāiva, which carries the enclitic iva attached; the compound vi-ūrṇvatī; and the compound pūrva-thā. The expected count for the glossed unit would be three pada units; the source holds one. The unit vāryāṇi is 'the hidden'."
+    },
+    {
+      "passage_id": "rv.05.081.01",
+      "questions": "Four source artifacts occur in this verse: the compound vipaḥ-citaḥ; the compound vayuna-vit; the compound pari-stutiḥ; and the bare enclitic it standing between ekaḥ and mahī. The unit manaḥ and dhiyaḥ are yoked in parallel and both are preserved. The reading of mahī as 'the greatness' is provisional."
+    },
+    {
+      "passage_id": "rv.05.081.02",
+      "questions": "Five source artifacts occur in this verse: the compound dvi-pade; the compound catuḥ-pade; the compound pra-yānam, which recurs from RV 5.81.3 in the form pra-yāmam; and the units vareṇyaḥ and akhyat. The unit vi occurs twice. The reading of nākam as 'the approach' is provisional and recurs from RV 5.43.5 in a related form."
+    },
+    {
+      "passage_id": "rv.05.081.03",
+      "questions": "Four source artifacts occur in this verse: the compound pra-yāmam, which recurs from RV 5.81.2 in the form pra-yānam; the unit vi-mame; the compound mahi-tvanā; and the bare enclitic it standing between anye and yayuḥ. The unit etaśaḥ is 'the lying-downward'. The reading of rajāṃsi as 'the quarters' is provisional."
+    },
+    {
+      "passage_id": "rv.05.081.04",
+      "questions": "Five source artifacts occur in this verse, tied with the highest count in this hymn: the attached gloss savitariti, which occurs twice in this verse and again at RV 5.81.5; the unit raśmi-bhiḥ, which recurs from RV 5.79.8; the unit dharma-bhiḥ; and the unit ucyas i, which carries an INTERNAL SPACE between ucyas and i. The unit rocanā is 'the shining'. The reading of ubhayataḥ as 'from both sides' is provisional."
+    },
+    {
+      "passage_id": "rv.05.081.05",
+      "questions": "Five source artifacts occur in this verse, tied with the highest count in this hymn: the compound pra-savasya; the bare enclitic it standing between ekaḥ and uta; the compound yāma-bhiḥ; the compound śyāva-aśvaḥ; and the attached gloss savitariti, which recurs from RV 5.81.4. The unit īśiṣe is 'you rule'. The unit ānaśe is 'he extends'. The unit bhuvanam recurs from RV 5.61.13 in a related form."
     }
   ],
   "hymn_open_questions": [
@@ -26851,6 +26876,20 @@
         "tanvam (V4) and tanvaḥ (V5) are the same word in different case forms; both are recorded separately.",
         "jyotiḥ occurs at RV 5.80.2 and again at RV 5.80.6; uṣāḥ at RV 5.80.2 and RV 5.80.5; duhitā at RV 5.80.5 and RV 5.80.6. Each pair is recorded.",
         "dveṣaḥ, panthām, mināti, śubhrā, asredhantī, pratīcī, vāryāṇi, yuvatiḥ (V4-V6) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.05.081",
+      "questions": [
+        "Sixteen source artifacts are preserved verbatim across the five verses: the compound hyphens vipaḥ-citaḥ, vayuna-vit, pari-stutiḥ (V1), dvi-pade, catuḥ-pade, pra-yānam (V2), pra-yāmam, vi-mame, mahi-tvanā (V3), raśmi-bhiḥ, dharma-bhiḥ (V4), pra-savasya, yāma-bhiḥ, śyāva-aśvaḥ (V5); the attached gloss savitariti (V4 twice, V5 once); the internal-space unit ucyas i (V4); and the bare enclitics it at V1, V3 and V5.",
+        "V4 and V5 each carry the savitariti gloss and three or more other artifacts — five source artifacts in each verse, the highest count in this hymn.",
+        "V4's ucyas i carries an internal space between ucyas and i. The source holds one unit; the expected reading would be two. Recorded verbatim rather than repaired.",
+        "The bare enclitic it stands as its own pada unit at V1, V3 and V5 — three occurrences in one hymn, and each is recorded rather than attached to a neighbour.",
+        "pra-yānam (V2) and pra-yāmam (V3) are the same compound in two case forms; both are recorded.",
+        "savitā occurs at RV 5.81.2 and RV 5.81.3; bhavasi at RV 5.81.4 and RV 5.81.5; deva at RV 5.81.4 and RV 5.81.5; ekaḥ at RV 5.81.1 and RV 5.81.5. Each pair is recorded.",
+        "uta occurs four times in V4 and three times in V5; both runs are preserved in full.",
+        "mahī, asāvīt, vareṇyaḥ, akhyat, nākam, etaśaḥ, ucyas i, īśiṣe, ānaśe (V1-V5) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
