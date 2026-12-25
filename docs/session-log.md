@@ -229,8 +229,9 @@ Recorded in `data/readings-schema-normalization-audit.json`.
 | RV 6.8 | 7 | 122 | 4440 |
 | RV 6.9 | 7 | 138 | 4448 |
 | RV 6.10 | 7 | 119 | 4454 |
+| RV 6.11 | 6 | 110 | 4459 |
 
-`next_passage` = `rv.06.011.01`. **451 of 1,028 hymns, 4,454 of 10,552 verses (42.2%).**
+`next_passage` = `rv.06.012.01`. **452 of 1,028 hymns, 4,459 of 10,552 verses (42.3%).**
 
 **Mandala 5 is COMPLETE: 87 of 87 hymns, 727 verses, from `rv.05.001` to `rv.05.087.09`.**
 

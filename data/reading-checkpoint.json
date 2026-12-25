@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.06.011.01",
+  "next_passage": "rv.06.012.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4452,7 +4452,13 @@
     "rv.06.010.04",
     "rv.06.010.05",
     "rv.06.010.06",
-    "rv.06.010.07"
+    "rv.06.010.07",
+    "rv.06.011.01",
+    "rv.06.011.02",
+    "rv.06.011.03",
+    "rv.06.011.04",
+    "rv.06.011.05",
+    "rv.06.011.06"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -22958,6 +22964,30 @@
     {
       "passage_id": "rv.06.010.07",
       "questions": "Three source artifacts occur in this verse: the unit iḷām, which recurs from RV 6.1.2 in the form iḷaḥ; the compound śata-himāḥ, which recurs from RV 6.4.8; and the compound su-vīrāḥ, which recurs from RV 6.4.8. This is the shortest verse in the hymn at eight pada units. The reading of iḷām as the object of Ilā is provisional."
+    },
+    {
+      "passage_id": "rv.06.011.01",
+      "questions": "Six source artifacts occur in this verse: the ATTACHED GLOSS pṛthivī iti; the compound mitrāvaruṇā, naming two gods as a compound; the unit pra-yukti; the unit yajīyān, which recurs from RV 6.1.2; and the unit vavṛtyāḥ. The unit ā occurs twice. The reading of pra-yukti as 'the not-yoked' is provisional."
+    },
+    {
+      "passage_id": "rv.06.011.02",
+      "questions": "Five source artifacts occur in this verse: the compound mandra-tamaḥ; the unit adhruk, which recurs from RV 6.5.1; the unit vidathā, which recurs from RV 6.8.1; and the unit āsā. The unit pāvakayā is 'with the purifier'. The unit vahniḥ is 'the fire'. The reading of āsā as 'the inclining' is provisional."
+    },
+    {
+      "passage_id": "rv.06.011.03",
+      "questions": "Seven source artifacts occur in this verse, tied with the highest count in this hymn: the ATTACHED GLOSS tve iti, which recurs from RV 6.1.3 and RV 6.1.13; the unit dhiṣaṇā; the unit vaṣṭi, which occurs as an enclitic marker at RV 6.1.4 and RV 6.2.5 in related forms; the unit vepiṣṭhaḥ; the unit rebhaḥ; and the unit yajadhyai. The bare enclitic ha stands between yat and vipraḥ. The reading of dhiṣaṇā as 'the seat' is provisional."
+    },
+    {
+      "passage_id": "rv.06.011.04",
+      "questions": "Eight source artifacts occur in this verse, the highest count in this hymn: TWO consecutive ATTACHED ITI GLOSSES — rodasī iti, which recurs from RV 5.75.3, RV 5.83.8, RV 6.1.11, RV 6.3.7, RV 6.4.6 and RV 6.8.3, and urūcī iti; a LONE SEPARATOR unit '/' standing as its own pada unit; the compound vi-bhāvā; the compound rāta-havyāḥ; the compound su-prayasam; and the unit āyum. The lone '/' is a parser separator that reached the pada text; it is preserved verbatim, not removed."
+    },
+    {
+      "passage_id": "rv.06.011.05",
+      "questions": "Seven source artifacts occur in this verse: the compound ghṛta-vatī; the compound su-vṛktiḥ, which recurs from RV 6.10.1 in the form su-vṛktim; the unit amyakṣi; the unit aśrāyi; the unit sadma; the unit sadane; and the unit vṛñje. The unit barhiḥ recurs from RV 5.42.9 in a related form. The reading of amyakṣi as 'I did not eat' is provisional."
+    },
+    {
+      "passage_id": "rv.06.011.06",
+      "questions": "Six source artifacts occur in this verse: the compound puru-aṇīka, which recurs from RV 6.5.2 and RV 6.10.2; the compound agni-bhiḥ, which recurs from RV 6.10.2; the ATTACHED GLOSS sūno iti, which reaches its FIFTH occurrence; the unit vavasānāḥ; the unit vṛjanam; and the unit ati. The unit sūno iti also occurs at RV 6.1.10, RV 6.4.1, RV 6.4.4 and RV 6.5.5. The reading of vṛjanam as 'the relief' is provisional."
     }
   ],
   "hymn_open_questions": [
@@ -27747,6 +27777,20 @@
         "rayim reaches its tenth occurrence at RV 6.10.5, after RV 5.42.18 through RV 6.8.5.",
         "V7 is the shortest verse in the hymn at eight pada units; V5 is the longest at twenty-one.",
         "puraḥ, dadhidhvam, kārati, idhānaḥ, śūṣam, pīpāya, vrajasya, sātā, paprau, ūrmyāyāḥ, ati, avīḥ, gadhyasya, sātau, inuhi, iḷām (V1-V7) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.06.011",
+      "questions": [
+        "Sixteen source artifacts are preserved verbatim across the six verses: THREE attached iti glosses — pṛthivī iti (V1), tve iti (V3), and TWO consecutive glosses at V4 (rodasī iti and urūcī iti) plus sūno iti (V6); a LONE SEPARATOR unit '/' standing as its own pada unit at V4; the compound hyphens mitrāvaruṇā (V1), pra-yukti (V1), mandra-tamaḥ (V2), vi-bhāvā, rāta-havyāḥ, su-prayasam (V4), ghṛta-vatī, su-vṛktiḥ (V5), puru-aṇīka, agni-bhiḥ (V6).",
+        "V4's '/' is a LONE SEPARATOR that reached the pada text and stands as its own unit. PADA_SEPARATORS includes '/', so this is a separator surviving into the unit list. It is preserved verbatim rather than removed, because removing it would be a transcription correction.",
+        "V4 carries TWO consecutive attached iti glosses — rodasī iti and urūcī iti — plus the lone separator, giving eight source artifacts in one verse. This is the highest count in this hymn.",
+        "rodasī iti reaches its SEVENTH occurrence, after RV 5.75.3, RV 5.83.8, RV 6.1.11, RV 6.3.7, RV 6.4.6 and RV 6.8.3.",
+        "sūno iti reaches its FIFTH occurrence, after RV 6.1.10, RV 6.4.1, RV 6.4.4 and RV 6.5.5.",
+        "V1's mitrāvaruṇā names TWO gods as one compound, Mitra and Varuṇa. Recorded as the compound the source holds.",
+        "V5's na and V6's na are negative particles standing beside verbal forms that are themselves negative (amyakṣi, aśrāyi); the double negation is recorded as the source holds it.",
+        "adidyutat, apākaḥ, āyum, vepiṣṭhaḥ, rebhaḥ, iṣṭau, vṛñje, sruk, amyakṣi, aśrāyi, vavasānāḥ, vṛjanam (V1-V6) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
