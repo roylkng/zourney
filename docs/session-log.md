@@ -114,8 +114,9 @@ Recorded in `data/readings-schema-normalization-audit.json`.
 | RV 5.5 | 11 | 105 | 3699 |
 | RV 5.6 | 10 | 178 | 3709 |
 | RV 5.7 | 10 | 145 | 3719 |
+| RV 5.8 | 7 | 116 | 3726 |
 
-`next_passage` = `rv.05.008.01`. **361 of 1,028 hymns, 3,719 of 10,552 verses (35.2%).**
+`next_passage` = `rv.05.009.01`. **362 of 1,028 hymns, 3,726 of 10,552 verses (35.3%).**
 
 **A fifth defect was found while building RV 5.5.** Verse 5.5.8 writes `asri dhah` as one pada unit
 carrying an internal space where the pipe separator normally divides units. That looked like a one-off,
@@ -127,7 +128,7 @@ compound hyphen, not a determination. Every such unit is preserved verbatim and 
 splitting would be a transcription correction rather than a source reading. The defect is recorded as
 `gretil-rvpp-internal-space-units`; there are now **14** open source defects.
 
-Seven of Mandala 5's eighty-seven hymns are done; the source for all ten mandalas is already
+Eight of Mandala 5's eighty-seven hymns are done; the source for all ten mandalas is already
 acquired and the extraction for all ten is already gated, so what remains in Mandala 5 is purely
 authored analysis.
 

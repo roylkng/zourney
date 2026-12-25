@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.05.008.01",
+  "next_passage": "rv.05.009.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -3721,7 +3721,14 @@
     "rv.05.007.07",
     "rv.05.007.08",
     "rv.05.007.09",
-    "rv.05.007.10"
+    "rv.05.007.10",
+    "rv.05.008.01",
+    "rv.05.008.02",
+    "rv.05.008.03",
+    "rv.05.008.04",
+    "rv.05.008.05",
+    "rv.05.008.06",
+    "rv.05.008.07"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -19303,6 +19310,34 @@
     {
       "passage_id": "rv.05.007.10",
       "questions": "The padapāṭha unit iti cit is an attached particle unit retained verbatim. adhrijaḥ is read as 'the unshaken, immovable'. tvādātam is a hard formation. The verse repeats sasahyāt twice with different objects and the repetition is preserved as written. The source writes agne mid-verse after a dative, making the address position unclear."
+    },
+    {
+      "passage_id": "rv.05.008.01",
+      "questions": "The verse is a chain of epithets with no finite verb; sam īdhire is the only verb and its object chain runs to the end of the verse. ṛta-yavaḥ is read as 'truth-following'. The compounds sahaḥ-kṛta and vareṇyam are hard formations whose sense is not settled."
+    },
+    {
+      "passage_id": "rv.05.008.02",
+      "questions": "pūrvyam is read as 'the ancient, the former'. śociḥ-keśam is 'bright-haired'. jarat-viṣam is a hard compound read as 'the medicine of the aged' or 'the remover of old age'; the sense is not settled. The verse again has no explicit subject for ni sedire."
+    },
+    {
+      "passage_id": "rv.05.008.03",
+      "questions": "The padapāṭha unit ghṛta-śr iyam carries an internal space inside the word and is retained verbatim; it reads as ghṛta-śriyam. hotrāvidam and vivicim are hard formations. ratna-dhātamam is a superlative of a possessive compound. The verse has no finite verb."
+    },
+    {
+      "passage_id": "rv.05.008.04",
+      "questions": "dharṇasim is read as 'the supporter'. The padapāṭha splits viśva-dhā across the line; viśva-dhā is retained as written. The aorist/imperfect upa sedima is 1st pl. Aṅgiraḥ is a proper name and a gotra designation. The instrumental sudīti-bhiḥ is a hard plural formation."
+    },
+    {
+      "passage_id": "rv.05.008.05",
+      "questions": "The padapāṭha unit viśe--viśe carries a doubled hyphen and is retained verbatim. The reading of vayaḥ as 'yourselves' is uncertain. tviṣiḥ is 'appetite, vigour'. The final clause sā te titviṣāṇasya na ādhṛṣe is read as 'of it we do not hold'; the syntax is loose in the source."
+    },
+    {
+      "passage_id": "rv.05.008.06",
+      "questions": "yaviṣṭhya is a superlative of yuvan, 'youngest'. havya-vāhanam is 'the offering-bearer'. uru-jrayasam is a hard compound. The clause cakṣuḥ dadhire is read as 'they laid the eye'. codayat-mati is a compound with mati whose sense is not settled."
+    },
+    {
+      "passage_id": "rv.05.008.07",
+      "questions": "pra-divaḥ is read as 'before heaven'. sumna-yavaḥ is a hard compound. oṣadhī-bhiḥ and ukṣitaḥ describe the watering. abhi jrayāṃsi pārthivā is a hard phrase whose sense is not settled. The source carries the final verbal form as two units, 'vi' and 't iṣṭhase', the second with an internal space; both are preserved verbatim and the split is not reconciled with the Saṃhitā reference."
     }
   ],
   "hymn_open_questions": [
@@ -22997,6 +23032,17 @@
         "The verse boundaries in V4 are unclear in the source: saḥ sma and pra sma bracket the verse and ajaraḥ stands detached. The reading is marked provisional.",
         "sakhāyaḥ (V1), samyañcam (V1), sam-ṛtau, raṇvāḥ and jantavaḥ (V2), raśmim (V3), veṣaṇe (V5), svādanam and asta-tātim (V6), dhanva, ākṣitam and anibhṛṣṭa-taviṣiḥ (V7), su-sūḥ (V8), eṣu (V9) and manyum, tvādātam (V10) could not be assigned a settled lemma or sense from the supplied sources.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.05.008",
+      "questions": [
+        "Aṅgiras is named in V4 as a proper name and gotra designation. The hymn's speaker is not asserted beyond the source.",
+        "Two source artifacts destroy or obscure a unit boundary and are preserved verbatim: the internal space in ghṛta-śr iyam (V3), the doubled hyphen in viśe--viśe (V5), and the split unit vi t iṣṭhase (V7).",
+        "Verses 1, 2 and 3 are chains of epithets with at most one finite verb. Their syntactic relations are marked provisional rather than resolved.",
+        "ṛta-yavaḥ, sahaḥ-kṛta, viśva-dhāyasam, jarat-viṣam, hotrāvidam, vivicim, viśaḥ, dharṇasim, sudīti-bhiḥ, viśva-dhā, vayaḥ, pratna-thā, purustuta, purūṇi, titviṣāṇasya, tveṣam, uru-jrayasam, codayat-mati, sumna-yavaḥ, jrayāṃsi and pra-divaḥ could not be assigned a settled lemma or sense from the supplied sources.",
+        "This is a first pass. No verse in this hymn has been independently reviewed.",
+        "RV 5.8.7 carries the final verbal form as two units, 'vi' and 't iṣṭhase', the second with an internal space inside the word. Both are preserved verbatim."
       ]
     }
   ],
