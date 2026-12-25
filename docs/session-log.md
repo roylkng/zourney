@@ -1,3 +1,124 @@
+## 2026-12-25 — WITNESS PRESERVATION, A DURABLE AUDIT, AND MANDALA 5 BEGINS
+
+**Scope decision.** The open scope question in the TODO asked for Depth or Breadth. **Depth was
+taken**: finish the Rigveda, then move on. Everything below serves that.
+
+### The gates could not run at all
+
+`scripts/build.py` and `scripts/validate.py` both failed on this working copy:
+`corpus/vendor/internet-archive/cWMF_arseya-…/source.pdf` was absent. That 246,697,263-byte
+scan exceeds GitHub's per-file limit, so only a labelled lossy derivative is tracked. The exact
+bytes were re-acquired from Internet Archive and **verified against the recorded sha256
+`d78a49694275307c…`** before any other work continued. Both gates pass again.
+
+**The Git LFS decision is still open.** A fresh clone still cannot verify that source.
+
+### The two cited GRETIL witnesses had never been preserved
+
+Every reading packet cites `rvpp_NNu.htm` and `rv_hnNNu.htm`. Neither family was in the vendor
+corpus. The packets cited bare URLs, so **the project's own word studies rested on unpinned,
+unpreserved upstream bytes.**
+
+Worse: **the live `rv_hn` URL now answers 404.** Those ten files exist only as Internet Archive
+snapshots. They are captured with the exact snapshot timestamp, the pinned retrieval URL, the
+full snapshot history considered, and the transfer coding. Snapshots range from 2018 to 2026.
+
+Twenty files are now registered as `gretil-rigveda-padapatha` and
+`gretil-rigveda-samhita-reference`, with per-file provenance in
+`data/gretil-rigveda-capture-log.json`. Neither is normalized; they add no Sanskrit passage
+counts and are marked `counts_as_acquired_primary: false`.
+
+The Saṃhitā reference header names its basis: **Aufrecht, *Die Hymnen des Rig Veda*, 2nd ed.,
+Bonn 1877**, digitized by Van Nooten and Holland, revised by Detlef Eichler. Neither file carries
+a machine-readable licence, so the register records
+`source_specific_notice_without_explicit_machine_readable_licence` instead of asserting the CC
+BY-NC-SA 4.0 used elsewhere for GRETIL TEI.
+
+Acquisition acceptance is not trust. Internet Archive's "Temporarily Offline" error pages were
+rejected mid-run and would have been registered as witnesses under a weaker check. **Identity and
+completeness are treated as separate questions**: a genuine but incomplete capture is accepted
+and the shortfall is declared, because discarding the only surviving bytes is worse.
+
+### A durable audit replaced a `/tmp` script
+
+The prior extraction recipe lived in `/tmp/zrun/pipeline.py`. It is now
+`scripts/audit_gretil_rigveda_witnesses.py`, scanning all ten mandalas into
+`data/gretil-rigveda-witness-audit.json`. Four new defects are recorded.
+
+**1. Wrapped verses (49).** A wrapped verse body puts its marker on the *last* line, so reading
+only the marked line silently shortens the verse — without tripping the count gate, since the
+unit count and the word list come from the same incomplete extraction. The earlier M1–M4 repair
+pass recorded 20 wrapped verses. The durable audit reproduces all 20 **and finds RV 1.9.8, which
+that pass missed.**
+
+RV 1.9.8 had been extracted with 10 units; `asme` stands alone on unmarked source line 251, so
+the corrected extraction has **11**. The verse is repaired with `padapatha_repair_note` and
+`padapatha_recovered_units`. **All 3,665 packets now match the corrected extraction exactly.**
+
+**The audit tool had the same bug.** An early filter discarded RV 4.57.4's continuation line
+because it ends in a lone `/`. That is the exact failure class the audit exists to catch, found
+in the detector. Stray punctuation is now tolerated, and the audit **classifies every unmarked
+non-verse line it refuses** and reports **zero unclassified lines**: 2,024 vārga headers, 1,027
+hymn headers, 10 document boundaries. Nothing is silently dropped.
+
+**2. RV 9.97 is mislabelled.** `rvpp_09u.htm` has 1,108 markers but 1,107 distinct identifiers:
+two verses are both labelled `RV_9,97.36` and none carries `RV_9,97.35`. The Saṃhitā witness
+settles which side is defective. **RV 9.97 must never be aligned by line number or label alone.**
+
+**3. The Saṃhitā reference is incomplete.** M1 is missing 61 verses; M7 is missing 29 — the whole
+of RV 7.17, plus RV 7.32.3 and RV 7.34.1–21. The other eight mandalas match exactly.
+
+**4. Unit artifacts are wider than recorded.** The register listed four merged-pada instances.
+The audit counts **703 run-together units** and **421 doubled-hyphen units**. All preserved
+verbatim, never split.
+
+A cross-witness check flags **31 verses** where the two GRETIL files disagree below 0.80
+similarity, as a review trigger. Sequence comparison is used rather than positional comparison,
+because one inserted character otherwise shifts a whole verse into apparent disagreement.
+
+### The packet pipeline is now split, and refuses to invent
+
+`scripts/rigveda_packet_scaffold.py` emits the mechanical layer.
+`scripts/assemble_rigveda_packet.py` merges authored analysis from `work/authored/` and **refuses
+to write a packet if any padapāṭha unit lacks an analysis.** It caught a missing `jāyate` during
+the first assembly.
+
+### Witness differences are now verified by position
+
+New packets declare every witness difference with its position and the exact characters on both
+sides; the gate re-derives the difference set and fails if the declaration does not match. This
+replaces replay-by-string-substitution, which is unsafe here: Eichler writes final anusvāra where
+the GRETIL reference writes final m, and one verse can hold several such sites plus an inserted
+consonant. An empty `from` side had already been observed corrupting a comparison string by
+splicing a character between every glyph. **The 354 pre-existing packets are untouched and still
+pass the original path.**
+
+### TODO §4 repairs, completed
+
+- `bᛝhataḥ` → `bṛhataḥ`. U+16DD, a Runic letter, in `interpretive_findings` of `rv-01-025.json`.
+  Exactly one occurrence; the word entry itself was already correct.
+- **738** `alternatives` fields held a bare string instead of a list, across **229** files. Each
+  was wrapped in a one-element list. No text added, removed or reworded; each file kept its own
+  original indentation, so the diff stays reviewable at 2,215 insertions.
+
+Recorded in `data/readings-schema-normalization-audit.json`.
+
+### Reading progress
+
+| Hymn | Verses | Units | Checkpoint after |
+|---|---|---|---|
+| RV 5.1 | 12 | 215 | 3653 |
+| RV 5.2 | 12 | 233 | 3665 |
+
+`next_passage` = `rv.05.003.01`. **356 of 1,028 hymns, 3,665 of 10,552 verses (34.7%).**
+
+### What is still true and must not be forgotten
+
+- **Independent human reviews remain 0.**
+- The Rigveda is **not** complete and will not be in one session: 672 hymns, 6,887 verses and
+  roughly 103,400 padapāṭha units remain.
+- Source preservation is not understanding. None of the above marks a passage read.
+
 ## 2026-12-23 — MANDALA 4 COMPLETE (58 hymns, 589 verses)
 
 **Mandala 4 is complete.** 58 reading packets in `data/readings/rv-04-*.json`, **589 verses, 9,654 padapāṭha units**. No hymns missing (1–58 all present). No count mismatches. `next_passage` = `rv.05.001.01`; `completed_first_pass` = **3,641**.

@@ -1,6 +1,6 @@
 # Active TODO
 
-**Last updated:** 2026-12-23 · **Checkpoint:** `rv.05.001.01` · **First-pass passages:** 3,641
+**Last updated:** 2026-12-25 · **Checkpoint:** `rv.05.003.01` · **First-pass passages:** 3,665
 
 This page is the live work list. It is kept current as work lands; completed items are
 struck through rather than deleted, so the history of what was actually done stays visible.
@@ -19,18 +19,26 @@ the Aufrecht and Eichler witnesses.
 | 2 | 43 | 429 | ✅ complete |
 | 3 | 62 | 617 | ✅ complete |
 | 4 | 58 | 589 | ✅ complete |
-| 5 | 87 | 727 | ⬜ **next** |
+| 5 | 87 | 727 | 🔶 **2 of 87 done** (`rv.05.001`, `rv.05.002`); **next** |
 | 6 | 75 | 765 | ⬜ pending |
 | 7 | 104 | 841 | ⬜ pending |
 | 8 | 103 | 1,716 | ⬜ pending |
 | 9 | 114 | 1,108 | ⬜ pending |
 | 10 | 191 | 1,754 | ⬜ pending |
-| **Total** | **1,028** | **10,552** | **354 done / 674 remaining (34.5%)** |
+| **Total** | **1,028** | **10,552** | **356 done / 672 remaining (34.7%)** |
 
 ### Next actions
 
-- [ ] **Mandala 5** — acquire `rvpp_05u.htm` and `rv_hn05u.htm`, then build 87 packets starting at `rv.05.001.01`.
-- [ ] **Scan Mandala 5 for the multi-line verse defect before trusting any per-verse unit count.** The extraction recipe is fixed, but the register requires each mandala to be scanned.
+- [ ] **Mandala 5** — continue from `rv.05.003.01`. The source is already acquired and the
+      extraction is already gated, so the remaining work is purely authored analysis.
+- [x] ~~**Scan Mandala 5 for the multi-line verse defect.**~~ Done for **all ten mandalas**
+      by `scripts/audit_gretil_rigveda_witnesses.py`. Mandala 5 has **4** wrapped verses and
+      **52** run-together units. Per-verse unit counts are now trustworthy everywhere.
+- [ ] **RV 9.97 is mislabelled in the source.** Two verses carry the label `RV_9,97.36` and
+      none carries `RV_9,97.35`. Resolve by explicit passage identifier, never by line number.
+- [ ] **RV 7.17, RV 7.32.3 and RV 7.34.1–21 have no Saṃhitā comparison line.** The
+      unaccented reference is missing 29 verses in Mandala 7 and 61 in Mandala 1. Packets for
+      those verses must state that no comparison line exists.
 - [ ] Mandala 6 → 10, in order.
 - [ ] Mandala-5 milestone audit + session-log entry when RV 5.87 lands.
 
@@ -42,16 +50,34 @@ the Aufrecht and Eichler witnesses.
 - Independent-review count stays **0** unless a real review has happened.
 - Record uncertain grammar, alternative senses and recension differences as open questions.
 
+### The packet pipeline now in the repository
+
+The previous extraction recipe lived in `/tmp/zrun/pipeline.py`, an ephemeral path. The
+pipeline is now durable and split so that mechanical derivation cannot invent analysis:
+
+| Script | Role |
+|---|---|
+| `scripts/acquire_gretil_rigveda.py` | Capture and register both GRETIL witness families |
+| `scripts/audit_gretil_rigveda_witnesses.py` | Mandala-level integrity scan, all ten mandalas |
+| `scripts/rigveda_packet_scaffold.py` | Emit the mechanical layer only |
+| `scripts/assemble_rigveda_packet.py` | Merge authored analysis with the mechanical layer; **refuses to write** if any unit lacks an analysis |
+
+Authored content lives outside the packet in `work/authored/rv-MM-NNN.authored.json`.
+
 ---
 
-## 2. Source defects (9 open)
+## 2. Source defects (13 open)
 
 Recorded in `data/missing-items-register.json` and `docs/missing-items-register.md`.
 
 | Defect | Status |
 |---|---|
-| `gretil-rvpp-multiline-verse-extraction` | ✅ **found + fixed**; 20 verses rebuilt across M1 and M4. **Still must be scanned per new mandala.** |
-| `gretil-rvpp-merged-pada-units` | ⚠️ 4 confirmed instances (RV 3.7.9, 3.39.2, 3.47.4, 4.38.10). Preserved verbatim, never split. |
+| `gretil-rvpp-multiline-verse-extraction` | ✅ **found + fixed** for M1–M4. Now **superseded**: the durable audit finds 49 wrapped verses in all ten mandalas, including **RV 1.9.8, which the earlier pass missed** and which is now repaired. |
+| `gretil-rvpp-multiline-verse-label-orphan` | 🆕 **found, measured, gated.** 49 wrapped verses. Zero unclassified rejected lines, so nothing is silently dropped. |
+| `gretil-rvpp-verse-9-97-mislabel` | 🆕 **found + measured.** 1,108 markers, 1,107 distinct identifiers. |
+| `gretil-rv-hn-samhita-reference-incomplete` | 🆕 **found + measured.** M1 missing 61 verses, M7 missing 29. |
+| `gretil-rvpp-run-together-and-doubled-hyphen-units` | 🆕 **found + measured.** 703 run-together and 421 doubled-hyphen units. |
+| `gretil-rvpp-merged-pada-units` | ⚠️ 4 confirmed instances (RV 3.7.9, 3.39.2, 3.47.4, 4.38.10). Preserved verbatim, never split. The wider class above now supersedes its scope. |
 | `vedaweb-aufrecht-orphan-pitch` | ⚠️ 28 CSV rows, all in RV 1.36. Documented. |
 | `samaveda-page-order` | 🔒 **blocked** — needs visual scan comparison |
 | `keith-ii-tsvii419` | 🔒 **blocked** — needs visual scan comparison |
@@ -62,12 +88,28 @@ Recorded in `data/missing-items-register.json` and `docs/missing-items-register.
 
 ### Next actions
 
-- [ ] The four image-based defects need OCR or a vision-capable model. Neither `tesseract` nor `ocrmypdf` is installed, and the current model rejects image input. **Blocked until tooling changes.**
-- [ ] Keep scanning every new mandala for merged tokens (word entries > 40 chars) and multi-line verses.
+- [x] ~~Keep scanning every new mandala for merged tokens and multi-line verses.~~ Now a
+      single command over all ten mandalas rather than a per-mandala manual scan.
+- [ ] The four image-based defects need OCR or a vision-capable model. **Still blocked** until
+      tooling changes.
+- [ ] **Decide whether the 31 low-similarity cross-witness verses need review before their
+      packets are built.** The list is in `data/gretil-rigveda-witness-audit.json`.
 
 ---
 
 ## 3. Acquisition gaps
+
+### Rigveda witnesses — closed this session
+
+- [x] ~~Preserve the GRETIL Padapāṭha and Saṃhitā reference bytes the packets cite.~~
+      **20 files acquired and registered** with per-file provenance. See
+      [the witness report](gretil-rigveda-witnesses.md).
+- [x] ~~Re-acquire the exact 246 MB Ārṣeya scan PDF.~~ **Done**, sha256 verified
+      `d78a49694275307c…`. The build and validation gates run again.
+- [ ] **The live `rv_hn` URL is dead.** The Saṃhitā reference now exists only through
+      Internet Archive snapshots. If those snapshots lapse, the comparison line for every
+      existing packet becomes unreproducible from the live web. **This is worth a second
+      witness.**
 
 ### Sanskrit prose — 10 missing, 5 acquired, 2 witnesses located
 
@@ -92,33 +134,50 @@ Recorded in `data/missing-items-register.json` and `docs/missing-items-register.
 ## 4. Repo and tooling
 
 - [x] ~~Push to `roylkng/zourney` main~~ — **done**, `a65df8a`.
-- [x] ~~Compress and push the 235 MB Arseya Brāhmaṇa PDF~~ — **done** as a labelled derivative (94 MB, ~186 DPI). See the caveat below.
-- [ ] **Decide on Git LFS.** `git-lfs` is installed. The exact 246 MB scan PDF is *not* in git; only a lossy derivative is. If the exact bytes should be versioned, LFS is the route. **This is an infrastructure decision that needs your call.**
-- [ ] **Spot-check hand-authored word analyses** in `rv-01-025.json` … `rv-01-029.json`: several entries pass a **string** as the 4th tuple element instead of a **list**; `interpretive_findings` in `rv-01-025.json` has a corrupted codepoint (`bᛝhataḥ`, should be `bṛhataḥ`).
-- [ ] **Pin down the `source_lines` off-by-one** between the work JSON (`sl[1]`) and a fresh `read_versions()` lookup. Collate still passes; the convention should be fixed.
+- [x] ~~Compress and push the 235 MB Arseya Brāhmaṇa PDF~~ — **done** as a labelled derivative.
+- [x] ~~Spot-check hand-authored word analyses in `rv-01-025.json` … `rv-01-029.json`.~~
+      **Done and repaired.** Two mechanical repairs are recorded in
+      `data/readings-schema-normalization-audit.json`:
+      - the corrupted codepoint `bᛝhataḥ` (U+16DD, a Runic letter) is now `bṛhataḥ` (U+1E5B).
+        Exactly one occurrence, in `interpretive_findings`. The word entry itself was already correct.
+      - **738** `alternatives` fields held a bare string instead of a list, across **229** files.
+        Each string was wrapped in a one-element list. No text was added, removed or reworded, and
+        each file kept its own original indentation so the diff stays reviewable.
+- [ ] **Decide on Git LFS.** The exact 246 MB scan PDF is now back on this working copy but is
+      *still* not in git; only the lossy derivative is. **A fresh clone still cannot verify
+      that source.** This is an infrastructure decision that needs your call.
+- [ ] **Pin down the `source_lines` off-by-one** between the work JSON (`sl[1]`) and a fresh
+      `read_versions()` lookup. Collate still passes; the convention should be fixed.
 - [ ] **Confirm the Citron truncation fix** in a live session after reselecting `/model` + `/thinking`.
-- [ ] Extend `collate_reading_sources.py` beyond the Rigveda — it only globs `data/readings/rv-*.json`, and `shatapatha-brahmana-madhyandina` has 19 sources.
+- [ ] Extend `collate_reading_sources.py` beyond the Rigveda — it only globs `data/readings/rv-*.json`.
 
-### Caveat on the compressed PDF
+### New gate behaviour worth knowing
 
-The exact scan PDF (`source.pdf`, 246,697,263 bytes) **exceeds GitHub's 100 MB per-file limit** and is therefore **not tracked in git**. What is tracked is `source_compressed.pdf` (94 MB), a **lossy derivative** at ~186 DPI, registered with role `derived_compressed_scan_pdf` and its own sha256.
-
-- Page count and geometry are unchanged (380 pages, 484.88 × 740.577 pt).
-- The exact bytes remain on the local working copy and are re-acquirable from the recorded URL.
-- **A fresh clone will not contain the exact scan.** Do not treat the derivative as the vendor source.
+`scripts/collate_reading_sources.py` now verifies **declared differences by position**. New
+packets declare every witness difference with its position and the exact characters on both
+sides, and the gate re-derives the difference set and fails if the declaration does not
+match. This replaces replay-by-string-substitution for new packets, because blind
+replacement is unsafe here: the Eichler witness writes final anusvāra where the GRETIL
+reference writes final m, and one verse can contain several such sites plus an inserted
+consonant. **The 354 pre-existing packets are untouched and still pass the original path.**
 
 ---
 
-## 5. Scope question — needs your decision
+## 5. Scope question — answered
 
-The Rigveda is **one of four Vedas**. Reading packets exist *only* for the Rigveda. The Sāmaveda, Yajurveda and Atharvaveda are catalogued and acquired as sources but have **zero** reading packets, as do the Upaniṣads and Brāhmaṇas (159 catalogue works, 135 acquired as sources, none read at packet level).
+The Rigveda is **one of four Vedas**. Reading packets exist *only* for the Rigveda.
 
-Two very different plans follow from this:
+**Decision taken 2026-12-25: Depth.** Finish the Rigveda, then move to the next Veda.
+This session proceeded on that basis.
 
-- **Depth** — finish the Rigveda (674 more hymns), then move to the next Veda.
-- **Breadth** — start reading packets in the other Vedas and Upaniṣads now, leaving the Rigveda incomplete.
+### Honest size of what remains
 
-**Not assumed.** Tell me which you want before the next mandala starts.
+672 hymns and **6,887 verses** remain, carrying roughly **103,400 padapāṭha units** that each
+need a lemma, a grammatical identification and a gloss. At the observed rate of about one
+hymn per substantial work block, **the Rigveda will not be completed in a single session** —
+it is a multi-session track. The infrastructure is now the bottleneck-remover: source bytes
+are preserved, extraction is gated for all ten mandalas, and the assembler refuses to write
+a packet with any invented content.
 
 ---
 
@@ -129,8 +188,10 @@ python3 scripts/build.py
 python3 scripts/validate.py
 python3 scripts/validate_historical_sanskrit_scans.py
 python3 scripts/collate_reading_sources.py
+python3 scripts/audit_gretil_rigveda_witnesses.py
 python3 scripts/serve.py          # reader at 127.0.0.1:8000
 ```
 
-All five currently pass. Collation: **7,282 comparisons, unresolved 0**. Integrity audit:
-**3,641 verses checked, 1 divergent** (`rv.01.070.03`, explained by Saṃhitā sandhi joining).
+Collation: **7,330 comparisons, unresolved 0**. The witness audit reports **zero
+unclassified rejected lines** across all ten mandalas. All 3,665 packets match the
+corrected padapāṭha extraction exactly. Independent human reviews: **0**.

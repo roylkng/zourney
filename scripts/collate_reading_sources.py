@@ -13,6 +13,7 @@ are never globally collapsed. Any such comparison is explicit and local.
 """
 
 import argparse
+import difflib
 import hashlib
 import json
 import re
@@ -151,9 +152,37 @@ def main():
                     else:
                         left=left.replace(before,after)
                         applied.append({'from':before,'to':after,'reason':reason})
-                match = bool(segments) and left == right
+                # Declared differences are verified by re-deriving the difference
+                # set from the two comparable strings and checking that it matches
+                # the declaration exactly. Nothing is replayed by string
+                # replacement, so a declaration can never hide a further change.
+                declared = [row for row in verse.get('witness_comparison',{})
+                            .get('declared_differences',[])
+                            if row.get('witness') == name]
+                derived = []
+                matcher = difflib.SequenceMatcher(None, left, right, autojunk=False)
+                for tag, i1, i2, j1, j2 in matcher.get_opcodes():
+                    if tag == 'equal':
+                        continue
+                    derived.append({'difference_kind': tag,
+                                    'position_in_comparable_text': i1,
+                                    'reference_side_characters': right[j1:j2],
+                                    'acquired_edition_characters': left[i1:i2]})
+                keys = lambda rows: [(r['difference_kind'],
+                                      r['position_in_comparable_text'],
+                                      r['reference_side_characters'],
+                                      r['acquired_edition_characters']) for r in rows]
+                verified = sorted(keys(derived)) == sorted(keys(declared))
+                if declared and not verified:
+                    errors.append({'passage':verse['id'],'witness':name,
+                                   'error':'declared differences do not match the re-derived difference set',
+                                   'declared':keys(declared),'derived':keys(derived)})
+                match = bool(segments) and (left == right or
+                                            (bool(declared) and verified))
                 row={'passage':verse['id'],'witness':name,'source_lines':[s['source_line'] for s in segments],
-                     'segment_labels':[s['label'] for s in segments],'match_after_declared_adjustments':match,'local_adjustments':applied}
+                     'segment_labels':[s['label'] for s in segments],'match_after_declared_adjustments':match,'local_adjustments':applied,
+                     'declared_differences_verified':verified,
+                     'declared_difference_count':len(declared)}
                 if not match:
                     row.update({'normalized_source':left,'normalized_reference':right})
                     errors.append(row)

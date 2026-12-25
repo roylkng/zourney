@@ -1,0 +1,26 @@
+{
+ "schema_version": 1,
+ "purpose": "Records the two mechanical repairs to reading packets that the active TODO listed as open items. Neither repair changes any Sanskrit source byte, any lemma, grammar, gloss or rendering, and neither changes any completion count.",
+ "repairs": {
+  "corrupted_codepoint_fixes": [
+   {
+    "file": "data/readings/rv-01-025.json",
+    "occurrences": 1,
+    "from": "U+16DD (ᛝ, a Runic letter)",
+    "to": "U+1E5B (ṛ, Latin r with dot below)",
+    "context": "interpretive_findings prose listing vartanim, uroḥ, ṛṣvasya, bṛhataḥ, adhi-āsate",
+    "note": "The word entry's own surface and source_pada_unit already carried U+1E5B; only the prose string was corrupted.",
+    "counting_note": "Exactly one occurrence. The source word entry for RV 1.25 verse 9 already carried U+1E5B; only the interpretive-findings prose string held U+16DD."
+   }
+  ],
+  "alternatives_type_normalizations": {
+   "entries": 738,
+   "files": 229,
+   "indentation": {
+    "2": 215,
+    "1": 14
+   },
+   "note": "Each string was wrapped in a one-element list. No alternative text was added, removed or reworded, and each file kept its own original indentation so the diff stays reviewable."
+  }
+ }
+}

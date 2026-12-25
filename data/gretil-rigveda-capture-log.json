@@ -1,0 +1,640 @@
+{
+ "schema_version": 1,
+ "captured_at": "2026-12-25T05:48:23Z",
+ "purpose": "Provenance for the two GRETIL Rigveda witness families cited by data/readings/rv-*.json. Records live versus archived retrieval, snapshot history, content validation and byte hashes.",
+ "witnesses": [
+  {
+   "source_id": "gretil-rigveda-padapatha",
+   "filename": "rvpp_01u.htm",
+   "family": "rvpp",
+   "mandala": 1,
+   "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
+   "retrieval_kind": "live_http_get",
+   "http_status": 200,
+   "wayback_snapshot": null,
+   "transfer_coding_gzip": false,
+   "findings": {},
+   "content_validation": "2006 pada verse identifiers of 2006 in the pinned witness",
+   "bytes": 401856,
+   "sha256": "af84f6a2d51c33b7876c46741673352e5d70b36e7fb77dad1c70d797c4bd638b",
+   "vendor_path": "corpus/vendor/gretil/rigveda/rvpp_01u.htm"
+  },
+  {
+   "source_id": "gretil-rigveda-padapatha",
+   "filename": "rvpp_02u.htm",
+   "family": "rvpp",
+   "mandala": 2,
+   "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_02u.htm",
+   "retrieval_kind": "live_http_get",
+   "http_status": 200,
+   "wayback_snapshot": null,
+   "transfer_coding_gzip": false,
+   "findings": {},
+   "content_validation": "429 pada verse identifiers of 429 in the pinned witness",
+   "bytes": 97467,
+   "sha256": "c85cb147bdb7cab8046bea47e09e2156da973f12a155e7103ed52d9f6015ac7a",
+   "vendor_path": "corpus/vendor/gretil/rigveda/rvpp_02u.htm"
+  },
+  {
+   "source_id": "gretil-rigveda-padapatha",
+   "filename": "rvpp_03u.htm",
+   "family": "rvpp",
+   "mandala": 3,
+   "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_03u.htm",
+   "retrieval_kind": "live_http_get",
+   "http_status": 200,
+   "wayback_snapshot": null,
+   "transfer_coding_gzip": false,
+   "findings": {},
+   "content_validation": "617 pada verse identifiers of 617 in the pinned witness",
+   "bytes": 128261,
+   "sha256": "09ac03074dc2f347bbcbfc38149b895980ce0c8062e663d9591f5e573dd9fe10",
+   "vendor_path": "corpus/vendor/gretil/rigveda/rvpp_03u.htm"
+  },
+  {
+   "source_id": "gretil-rigveda-padapatha",
+   "filename": "rvpp_04u.htm",
+   "family": "rvpp",
+   "mandala": 4,
+   "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_04u.htm",
+   "retrieval_kind": "live_http_get",
+   "http_status": 200,
+   "wayback_snapshot": null,
+   "transfer_coding_gzip": false,
+   "findings": {},
+   "content_validation": "589 pada verse identifiers of 589 in the pinned witness",
+   "bytes": 122454,
+   "sha256": "ea13d43b68e0605527a2e956233f099a095daf5a22e450fcf72031589b34387d",
+   "vendor_path": "corpus/vendor/gretil/rigveda/rvpp_04u.htm"
+  },
+  {
+   "source_id": "gretil-rigveda-padapatha",
+   "filename": "rvpp_05u.htm",
+   "family": "rvpp",
+   "mandala": 5,
+   "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_05u.htm",
+   "retrieval_kind": "live_http_get",
+   "http_status": 200,
+   "wayback_snapshot": null,
+   "transfer_coding_gzip": false,
+   "findings": {},
+   "content_validation": "727 pada verse identifiers of 727 in the pinned witness",
+   "bytes": 146547,
+   "sha256": "ef6530e9083d728f14ca56c8de7f3de0f00ad169242c4857bcdf4b400eaaed3b",
+   "vendor_path": "corpus/vendor/gretil/rigveda/rvpp_05u.htm"
+  },
+  {
+   "source_id": "gretil-rigveda-padapatha",
+   "filename": "rvpp_06u.htm",
+   "family": "rvpp",
+   "mandala": 6,
+   "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+   "retrieval_kind": "live_http_get",
+   "http_status": 200,
+   "wayback_snapshot": null,
+   "transfer_coding_gzip": false,
+   "findings": {},
+   "content_validation": "765 pada verse identifiers of 765 in the pinned witness",
+   "bytes": 157171,
+   "sha256": "634cd678d0aff58c7cf21ec7071db034aa9e5d2c16b8847dae759a640e735843",
+   "vendor_path": "corpus/vendor/gretil/rigveda/rvpp_06u.htm"
+  },
+  {
+   "source_id": "gretil-rigveda-padapatha",
+   "filename": "rvpp_07u.htm",
+   "family": "rvpp",
+   "mandala": 7,
+   "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+   "retrieval_kind": "live_http_get",
+   "http_status": 200,
+   "wayback_snapshot": null,
+   "transfer_coding_gzip": false,
+   "findings": {},
+   "content_validation": "841 pada verse identifiers of 841 in the pinned witness",
+   "bytes": 177623,
+   "sha256": "d9924ea7791ce430654d40c612b3d7b5375c9fb49b4672c1656f7b8418e63b1b",
+   "vendor_path": "corpus/vendor/gretil/rigveda/rvpp_07u.htm"
+  },
+  {
+   "source_id": "gretil-rigveda-padapatha",
+   "filename": "rvpp_08u.htm",
+   "family": "rvpp",
+   "mandala": 8,
+   "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_08u.htm",
+   "retrieval_kind": "live_http_get",
+   "http_status": 200,
+   "wayback_snapshot": null,
+   "transfer_coding_gzip": false,
+   "findings": {},
+   "content_validation": "1716 pada verse identifiers of 1716 in the pinned witness",
+   "bytes": 277834,
+   "sha256": "ff8bf3b47f2db1fd92a8319585bdf5d7054e4c11cb1e2b60bc7fb254dfeceb8a",
+   "vendor_path": "corpus/vendor/gretil/rigveda/rvpp_08u.htm"
+  },
+  {
+   "source_id": "gretil-rigveda-padapatha",
+   "filename": "rvpp_09u.htm",
+   "family": "rvpp",
+   "mandala": 9,
+   "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_09u.htm",
+   "retrieval_kind": "live_http_get",
+   "http_status": 200,
+   "wayback_snapshot": null,
+   "transfer_coding_gzip": false,
+   "findings": {
+    "missing_against_pinned_witness": [
+     "097.35"
+    ],
+    "repeated_verse_identifier": [
+     "097.36"
+    ]
+   },
+   "content_validation": "1107 pada verse identifiers of 1108 in the pinned witness; 1 absent; 1 identifier repeated",
+   "bytes": 184375,
+   "sha256": "5af1d81301db27c8d47859b26c2dcaa2a524bacecc0c4e477e084fa567fa9fb1",
+   "vendor_path": "corpus/vendor/gretil/rigveda/rvpp_09u.htm"
+  },
+  {
+   "source_id": "gretil-rigveda-padapatha",
+   "filename": "rvpp_10u.htm",
+   "family": "rvpp",
+   "mandala": 10,
+   "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_10u.htm",
+   "retrieval_kind": "live_http_get",
+   "http_status": 200,
+   "wayback_snapshot": null,
+   "transfer_coding_gzip": false,
+   "findings": {},
+   "content_validation": "1754 pada verse identifiers of 1754 in the pinned witness",
+   "bytes": 370099,
+   "sha256": "d5a1daca61ced6ce75be8091a324c82226becfab89f646c91bce557cbe826de6",
+   "vendor_path": "corpus/vendor/gretil/rigveda/rvpp_10u.htm"
+  },
+  {
+   "source_id": "gretil-rigveda-samhita-reference",
+   "filename": "rv_hn01u.htm",
+   "family": "rv_hn",
+   "mandala": 1,
+   "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
+   "wayback_snapshot_history": [
+    "20260223095702",
+    "20260207232417",
+    "20250714141043",
+    "20240522024515",
+    "20231208210749",
+    "20160712035654",
+    "20140219063159"
+   ],
+   "retrieval_kind": "wayback_pinned_snapshot",
+   "http_status": 200,
+   "wayback_snapshot": "20260223095702",
+   "retrieval_url": "https://web.archive.org/web/20260223095702id_/https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
+   "transfer_coding_gzip": true,
+   "findings": {
+    "missing_against_pinned_witness": [
+     "065.01",
+     "065.02",
+     "065.03",
+     "065.04",
+     "065.05",
+     "065.06",
+     "065.07",
+     "065.08",
+     "065.09",
+     "065.10",
+     "066.01",
+     "066.02",
+     "066.03",
+     "066.04",
+     "066.05",
+     "066.06",
+     "066.07",
+     "066.08",
+     "066.09",
+     "066.10",
+     "067.01",
+     "067.02",
+     "067.03",
+     "067.04",
+     "067.05",
+     "067.06",
+     "067.07",
+     "067.08",
+     "067.09",
+     "067.10",
+     "068.01",
+     "068.02",
+     "068.03",
+     "068.04",
+     "068.05",
+     "068.06",
+     "068.07",
+     "068.08",
+     "068.09",
+     "068.10",
+     "069.01",
+     "069.02",
+     "069.03",
+     "069.04",
+     "069.05",
+     "069.06",
+     "069.07",
+     "069.08",
+     "069.09",
+     "069.10",
+     "070.01",
+     "070.02",
+     "070.03",
+     "070.04",
+     "070.05",
+     "070.06",
+     "070.07",
+     "070.08",
+     "070.09",
+     "070.10",
+     "070.11"
+    ],
+    "line_label_sequence_counts": {
+     "a->-->>->b": 1,
+     "a->-->>->c": 1853,
+     "a->-->>->d": 2,
+     "a->-->>->d->-->>->f": 89
+    }
+   },
+   "content_validation": "1945 distinct labelled verses of 2006 in the pinned witness; 61 absent",
+   "bytes": 341324,
+   "sha256": "d1e3b555b006d196ddb4f1010c5f82f2408d8578f925c9b499dd5db3e60e5c64",
+   "vendor_path": "corpus/vendor/gretil/rigveda/rv_hn01u.htm"
+  },
+  {
+   "source_id": "gretil-rigveda-samhita-reference",
+   "filename": "rv_hn02u.htm",
+   "family": "rv_hn",
+   "mandala": 2,
+   "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn02u.htm",
+   "wayback_snapshot_history": [
+    "20180622023223",
+    "20140219054653"
+   ],
+   "retrieval_kind": "wayback_pinned_snapshot",
+   "http_status": 200,
+   "wayback_snapshot": "20180622023223",
+   "retrieval_url": "https://web.archive.org/web/20180622023223id_/https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn02u.htm",
+   "transfer_coding_gzip": false,
+   "findings": {
+    "line_label_sequence_counts": {
+     "a->-->>->c": 425,
+     "a->-->>->c->-->>->e": 1,
+     "a->-->>->e": 3
+    }
+   },
+   "content_validation": "429 distinct labelled verses of 429 in the pinned witness",
+   "bytes": 82486,
+   "sha256": "7ced77d2cae290b8da9f3dc6f4b62dc5f6609747d79e1462439260270b4b295f",
+   "vendor_path": "corpus/vendor/gretil/rigveda/rv_hn02u.htm"
+  },
+  {
+   "source_id": "gretil-rigveda-samhita-reference",
+   "filename": "rv_hn03u.htm",
+   "family": "rv_hn",
+   "mandala": 3,
+   "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn03u.htm",
+   "wayback_snapshot_history": [
+    "20250714141116",
+    "20180622023229",
+    "20140204042022"
+   ],
+   "retrieval_kind": "wayback_pinned_snapshot",
+   "http_status": 200,
+   "wayback_snapshot": "20250714141116",
+   "retrieval_url": "https://web.archive.org/web/20250714141116id_/https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn03u.htm",
+   "transfer_coding_gzip": true,
+   "findings": {
+    "line_label_sequence_counts": {
+     "a->-->>->c": 617
+    }
+   },
+   "content_validation": "617 distinct labelled verses of 617 in the pinned witness",
+   "bytes": 109798,
+   "sha256": "607ebc70d839159b3fc58ec37fe95630522816c79f22cd48dc4bd2d0014aba6c",
+   "vendor_path": "corpus/vendor/gretil/rigveda/rv_hn03u.htm"
+  },
+  {
+   "source_id": "gretil-rigveda-samhita-reference",
+   "filename": "rv_hn04u.htm",
+   "family": "rv_hn",
+   "mandala": 4,
+   "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn04u.htm",
+   "wayback_snapshot_history": [
+    "20180622022445",
+    "20140219045851"
+   ],
+   "retrieval_kind": "wayback_pinned_snapshot",
+   "http_status": 200,
+   "wayback_snapshot": "20180622022445",
+   "retrieval_url": "https://web.archive.org/web/20180622022445id_/https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn04u.htm",
+   "transfer_coding_gzip": false,
+   "findings": {
+    "line_label_sequence_counts": {
+     "a": 1,
+     "a->-->>->b": 4,
+     "a->-->>->c": 583,
+     "a->-->>->c->-->>->d": 1
+    },
+    "verses_written_on_a_single_line": [
+     "017.15"
+    ]
+   },
+   "content_validation": "589 distinct labelled verses of 589 in the pinned witness",
+   "bytes": 104667,
+   "sha256": "0d1842104eccfcb9c7ee9a24813ca00444f1116801d0a371df2f6c8c7fc3597f",
+   "vendor_path": "corpus/vendor/gretil/rigveda/rv_hn04u.htm"
+  },
+  {
+   "source_id": "gretil-rigveda-samhita-reference",
+   "filename": "rv_hn05u.htm",
+   "family": "rv_hn",
+   "mandala": 5,
+   "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn05u.htm",
+   "wayback_snapshot_history": [
+    "20260207232548",
+    "20251218061850",
+    "20180622022756",
+    "20140204051131"
+   ],
+   "retrieval_kind": "wayback_pinned_snapshot",
+   "http_status": 200,
+   "wayback_snapshot": "20260207232548",
+   "retrieval_url": "https://web.archive.org/web/20260207232548id_/https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn05u.htm",
+   "transfer_coding_gzip": false,
+   "findings": {
+    "line_label_sequence_counts": {
+     "a": 7,
+     "a->-->>->b": 16,
+     "a->-->>->c": 704
+    },
+    "verses_written_on_a_single_line": [
+     "024.01",
+     "024.02",
+     "024.03",
+     "024.04",
+     "041.20",
+     "042.17",
+     "043.16"
+    ]
+   },
+   "content_validation": "727 distinct labelled verses of 727 in the pinned witness",
+   "bytes": 125186,
+   "sha256": "3e6595f16ef87b3df860e3cef8dc573cad4b2698c454b48fa6988df2cc6b5b4c",
+   "vendor_path": "corpus/vendor/gretil/rigveda/rv_hn05u.htm"
+  },
+  {
+   "source_id": "gretil-rigveda-samhita-reference",
+   "filename": "rv_hn06u.htm",
+   "family": "rv_hn",
+   "mandala": 6,
+   "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn06u.htm",
+   "wayback_snapshot_history": [
+    "20251214222923",
+    "20180622023234",
+    "20140204054308"
+   ],
+   "retrieval_kind": "wayback_pinned_snapshot",
+   "http_status": 200,
+   "wayback_snapshot": "20251214222923",
+   "retrieval_url": "https://web.archive.org/web/20251214222923id_/https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn06u.htm",
+   "transfer_coding_gzip": true,
+   "findings": {
+    "line_label_sequence_counts": {
+     "a": 4,
+     "a->-->>->b": 2,
+     "a->-->>->c": 759
+    },
+    "verses_written_on_a_single_line": [
+     "010.07",
+     "017.15",
+     "047.25",
+     "063.11"
+    ]
+   },
+   "content_validation": "765 distinct labelled verses of 765 in the pinned witness",
+   "bytes": 133264,
+   "sha256": "56bb00f4c1ab2f4370ce6d80a1b12ef4da8acadd9124a51a1aade78105628028",
+   "vendor_path": "corpus/vendor/gretil/rigveda/rv_hn06u.htm"
+  },
+  {
+   "source_id": "gretil-rigveda-samhita-reference",
+   "filename": "rv_hn07u.htm",
+   "family": "rv_hn",
+   "mandala": 7,
+   "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn07u.htm",
+   "wayback_snapshot_history": [
+    "20260113034148",
+    "20251219000737",
+    "20170315011835",
+    "20140219044522"
+   ],
+   "retrieval_kind": "wayback_pinned_snapshot",
+   "http_status": 200,
+   "wayback_snapshot": "20260113034148",
+   "retrieval_url": "https://web.archive.org/web/20260113034148id_/https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn07u.htm",
+   "transfer_coding_gzip": false,
+   "findings": {
+    "missing_against_pinned_witness": [
+     "017.01",
+     "017.02",
+     "017.03",
+     "017.04",
+     "017.05",
+     "017.06",
+     "017.07",
+     "032.03",
+     "034.01",
+     "034.02",
+     "034.03",
+     "034.04",
+     "034.05",
+     "034.06",
+     "034.07",
+     "034.08",
+     "034.09",
+     "034.10",
+     "034.11",
+     "034.12",
+     "034.13",
+     "034.14",
+     "034.15",
+     "034.16",
+     "034.17",
+     "034.18",
+     "034.19",
+     "034.20",
+     "034.21"
+    ],
+    "line_label_sequence_counts": {
+     "a": 11,
+     "a->-->>->b": 1,
+     "a->-->>->c": 800
+    },
+    "verses_written_on_a_single_line": [
+     "056.01",
+     "056.02",
+     "056.03",
+     "056.04",
+     "056.05",
+     "056.06",
+     "056.07",
+     "056.08",
+     "056.09",
+     "056.10",
+     "056.11"
+    ]
+   },
+   "content_validation": "812 distinct labelled verses of 841 in the pinned witness; 29 absent",
+   "bytes": 149186,
+   "sha256": "63c89a403f90be04f98d4e33982c0b855f346787bd10b6ff7977a4433824939f",
+   "vendor_path": "corpus/vendor/gretil/rigveda/rv_hn07u.htm"
+  },
+  {
+   "source_id": "gretil-rigveda-samhita-reference",
+   "filename": "rv_hn08u.htm",
+   "family": "rv_hn",
+   "mandala": 8,
+   "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn08u.htm",
+   "wayback_snapshot_history": [
+    "20180622022802",
+    "20140219085019"
+   ],
+   "retrieval_kind": "wayback_pinned_snapshot",
+   "http_status": 200,
+   "wayback_snapshot": "20180622022802",
+   "retrieval_url": "https://web.archive.org/web/20180622022802id_/https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn08u.htm",
+   "transfer_coding_gzip": false,
+   "findings": {
+    "line_label_sequence_counts": {
+     "a": 13,
+     "a->-->>->c": 1689,
+     "a->-->>->d": 14
+    },
+    "verses_written_on_a_single_line": [
+     "019.27",
+     "029.01",
+     "029.02",
+     "029.03",
+     "029.04",
+     "029.05",
+     "029.06",
+     "029.07",
+     "029.08",
+     "029.09",
+     "029.10",
+     "046.13",
+     "046.30"
+    ]
+   },
+   "content_validation": "1716 distinct labelled verses of 1716 in the pinned witness",
+   "bytes": 242653,
+   "sha256": "e7b40d2e885b8c12fc78888a7dd106eb7d1750da13d60d21c9e59101f77d14bf",
+   "vendor_path": "corpus/vendor/gretil/rigveda/rv_hn08u.htm"
+  },
+  {
+   "source_id": "gretil-rigveda-samhita-reference",
+   "filename": "rv_hn09u.htm",
+   "family": "rv_hn",
+   "mandala": 9,
+   "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn09u.htm",
+   "wayback_snapshot_history": [
+    "20251220205446",
+    "20180622022807",
+    "20140218204743"
+   ],
+   "retrieval_kind": "wayback_pinned_snapshot",
+   "http_status": 200,
+   "wayback_snapshot": "20251220205446",
+   "retrieval_url": "https://web.archive.org/web/20251220205446id_/https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn09u.htm",
+   "transfer_coding_gzip": true,
+   "findings": {
+    "line_label_sequence_counts": {
+     "a": 27,
+     "a->-->>->c": 1078,
+     "a->-->>->d->-->>->f": 3
+    },
+    "verses_written_on_a_single_line": [
+     "067.16",
+     "067.17",
+     "067.18",
+     "107.03",
+     "107.16",
+     "109.01",
+     "109.02",
+     "109.03",
+     "109.04",
+     "109.05",
+     "109.06",
+     "109.07",
+     "109.08",
+     "109.09",
+     "109.10",
+     "109.11",
+     "109.12",
+     "109.13",
+     "109.14",
+     "109.15",
+     "109.16",
+     "109.17",
+     "109.18",
+     "109.19",
+     "109.20",
+     "109.21",
+     "109.22"
+    ]
+   },
+   "content_validation": "1108 distinct labelled verses of 1108 in the pinned witness",
+   "bytes": 160897,
+   "sha256": "f7d1d320ce9aa03869c6c7733dc35f09214edc1b9a55402cc17efa1e6e882b7e",
+   "vendor_path": "corpus/vendor/gretil/rigveda/rv_hn09u.htm"
+  },
+  {
+   "source_id": "gretil-rigveda-samhita-reference",
+   "filename": "rv_hn10u.htm",
+   "family": "rv_hn",
+   "mandala": 10,
+   "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn10u.htm",
+   "wayback_snapshot_history": [
+    "20260516200018",
+    "20250714141103",
+    "20170430212700",
+    "20140219111430"
+   ],
+   "retrieval_kind": "wayback_pinned_snapshot",
+   "http_status": 200,
+   "wayback_snapshot": "20260516200018",
+   "retrieval_url": "https://web.archive.org/web/20260516200018id_/https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn10u.htm",
+   "transfer_coding_gzip": false,
+   "findings": {
+    "line_label_sequence_counts": {
+     "a": 10,
+     "a->-->>->b": 1,
+     "a->-->>->c": 1742,
+     "a->-->>->d": 1
+    },
+    "verses_written_on_a_single_line": [
+     "020.01",
+     "157.01",
+     "157.02",
+     "157.03",
+     "157.04",
+     "157.05",
+     "172.01",
+     "172.02",
+     "172.03",
+     "172.04"
+    ]
+   },
+   "content_validation": "1754 distinct labelled verses of 1754 in the pinned witness",
+   "bytes": 314192,
+   "sha256": "f437b3181f03626fe3c46131a4203e9d6158b2c891914edd29b7ec3cfe80f251",
+   "vendor_path": "corpus/vendor/gretil/rigveda/rv_hn10u.htm"
+  }
+ ]
+}

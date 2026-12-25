@@ -10,7 +10,8 @@ A source-accountable study of the Vedas and Upaniṣads. Preserve the Sanskrit, 
 - **Rigveda word studies:** [1.1](notes/rigveda/01.001.md), [1.2](notes/rigveda/01.002.md), [1.3](notes/rigveda/01.003.md), [1.4](notes/rigveda/01.004.md), [1.5](notes/rigveda/01.005.md), [1.6](notes/rigveda/01.006.md). Sixty mantras, 583 teaching entries and 579 exact source Padapāṭha units.
 - **[Vedic and Upaniṣadic coverage](docs/study-coverage.md)** and **[current measurements](docs/coverage.md)**. Acquisition, source segmentation, narrative study, word analysis and review have separate states.
 - **[Textual map and chronology](docs/textual-map-and-chronology.md)**. How the Vedas, recensions and Upaniṣads relate.
-- **[Active TODO](docs/TODO.md)** — the live work list: Rigveda reading-packet progress (Mandalas 1–4 complete, 354 of 1,028 hymns), the nine open source defects, acquisition gaps, repo and tooling items, and the open scope question. Completed items are struck through rather than deleted.
+- **[Active TODO](docs/TODO.md)** — the live work list: Rigveda reading-packet progress (Mandalas 1–4 complete, Mandala 5 begun, 356 of 1,028 hymns), the thirteen open source defects, acquisition gaps and repo/tooling items. The scope question is answered: **depth** — finish the Rigveda first. Completed items are struck through rather than deleted.
+- **[The two cited GRETIL Rigveda witnesses](docs/gretil-rigveda-witnesses.md)** — the Padapāṭha and unaccented Saṃhitā reference bytes that every reading packet cites, now preserved with per-file provenance, together with the ten-mandala integrity audit and the four defects it exposed.
 
 ## Current priority
 
@@ -137,4 +138,4 @@ See [sources and rights](docs/sources-and-rights.md) and the per-witness acquisi
 
 ## Continuity
 
-The [session log](docs/session-log.md), [checkpoint](data/reading-checkpoint.json), [acquisition continuation](docs/acquisition-continuation.md) and [contributor instructions](AGENTS.md) preserve the work. The next received-order hymn is **Rigveda 1.7**. Māṇḍūkya's narrative and source-token work retain separate measurements and unresolved source comparisons. See the [evidence architecture](docs/knowledge-architecture.md) for the cumulative claim model and the [coverage-gap audit](docs/vedic-survival-and-gaps.md) for surviving witnesses still to acquire.
+The [session log](docs/session-log.md), [checkpoint](data/reading-checkpoint.json), [acquisition continuation](docs/acquisition-continuation.md) and [contributor instructions](AGENTS.md) preserve the work. The next received-order hymn is **Rigveda 5.3**. Māṇḍūkya's narrative and source-token work retain separate measurements and unresolved source comparisons. See the [evidence architecture](docs/knowledge-architecture.md) for the cumulative claim model and the [coverage-gap audit](docs/vedic-survival-and-gaps.md) for surviving witnesses still to acquire.

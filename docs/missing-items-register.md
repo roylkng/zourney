@@ -16,7 +16,7 @@ Gathered 22 December 2026. This register collects **every missing item** across 
 | English Upaniṣads | 47 | 0 certified | 34 have generic hits needing verification; 13 have zero located witness |
 | Sanskrit prose (Brāhmaṇa/Āraṇyaka) | 10 | 2 (5 now acquired) | Ārṣeya, Ṣaḍviṃśa, Chāndogya, Kāṭhaka remnants, Vaṃśa **acquired 2026-12-22/23** as source views |
 | Saṃhitā | 2 | 0 | Both rights-blocked per project review |
-| Source defects | 8 | — | Bounded repair work via images |
+| Source defects | 13 | — | Bounded repair work via images; four added 2026-12-25 by the durable GRETIL audit |
 
 ## A. English Upaniṣads (47 missing)
 
@@ -50,7 +50,7 @@ Both are already decided candidate-only in [`docs/remaining-samhita-source-revie
 - **Jaiminīya Sāmaveda Saṃhitā** — Raghu Vira DLI scan located; no redistribution license. Caland 1907 is an abbreviated concordance, not primary.
 - **Kapiṣṭhala-Kaṭha Saṃhitā** — TITUS electronic text (Raghu Vira 1968) has actual Sanskrit but no bulk-redistribution grant. Fragmentary surviving tradition.
 
-## D. Source defects (8) — bounded repair work
+## D. Source defects (13) — bounded repair work
 
 These are resolved through scan images and independent witnesses, not new acquisition:
 
@@ -99,6 +99,16 @@ These are resolved through scan images and independent witnesses, not new acquis
     **This defect also explains the nine Mandala-1 verses previously reported as DIVERGENT** and attributed to attached `iti`-units. After the repair only **RV 1.70.3** remains divergent, and that one is explained by Saṃhitā sandhi joining (`garbhaḥ ca` → `garbhaś ca`) against separate padapāṭha units — a notation difference, not a lost reading.
 
     The danger here is that a split verse silently loses units **without tripping the internal count gate**, because both `source_pada_unit_count` and `len(words)` are computed from the same incomplete extraction. Every Mandala must be scanned for the same defect before its per-verse unit counts are relied on.
+
+    **Update 2026-12-25 — superseded by a durable audit.** The extraction recipe above lived in `/tmp/zrun/pipeline.py`, an ephemeral path. It is now `scripts/audit_gretil_rigveda_witnesses.py`, which scans all ten mandalas and writes `data/gretil-rigveda-witness-audit.json`. It finds **49 wrapped verses** (M1 16, M4 5, M5 4, M6 5, M7 6, M8 8, M9 1, M10 4), reproduces all 20 previously recorded instances **and finds RV 1.9.8, which the earlier pass missed.** That verse had been extracted with 10 units; `asme` stands alone on unmarked source line 251, so the corrected extraction has 11. It is repaired and now carries `padapatha_repair_note` and `padapatha_recovered_units`. **All 3,665 packets match the corrected extraction exactly.** The audit also classifies every unmarked non-verse line it refuses to accept and reports **zero unclassified lines** — 2,024 vārga headers, 1,027 hymn headers, 10 document boundaries — so nothing is silently dropped.
+
+10. **GRETIL Padapāṭha RV 9.97 mislabelled** — `rvpp_09u.htm` carries 1,108 verse markers but only 1,107 distinct identifiers. Two different verses are both labelled `RV_9,97.36` and none carries `RV_9,97.35`. The unaccented Saṃhitā reference settles which side is defective: it places `somaṃ gāvo dhenavo vāvaśānāḥ …` at 9.97.35 and `evā naḥ soma pariṣicyamāna …` at 9.97.36. **RV 9.97 must never be aligned by line number or by label alone.** Vendor bytes are preserved unmodified.
+
+11. **GRETIL unaccented Saṃhitā reference incomplete** — the family cited by every existing packet is missing **61 verses in Mandala 1** (1,945 labelled verses against the pinned witness's 2,006) and **29 in Mandala 7** (812 against 841), the latter being the whole of RV 7.17 plus RV 7.32.3 and RV 7.34.1–21. The eight remaining mandalas match exactly. The reference is a study aid, not an authoritative recension, and packets for the absent verses must state that no comparison line exists.
+
+12. **GRETIL Padapāṭha run-together and doubled-hyphen units** — the earlier merged-pada entry (item 8) recorded four instances. The durable audit counts **703 run-together units**, where an attached `iti` gloss is fused with a following pada word (for example `virūpeitivi-rūpe` at RV 5.1.4), and **421 doubled-hyphen units** where a single compound hyphen is expected (for example `go--bhiḥ` at RV 5.1.3, `dame--dame` at RV 5.1.5). All are preserved verbatim and never split, because splitting would be a transcription correction rather than a source reading.
+
+**Also closed on 2026-12-25:** the exact 246 MB Ārṣeya scan PDF was re-acquired from Internet Archive and verified against its recorded sha256 `d78a49694275307c…`. The build and validation gates run again. The Git LFS decision remains open: a fresh clone still cannot verify that source.
 
 ## What this means for completion
 

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-23",
+ "as_of": "2026-12-25",
  "purpose": "Consolidated register gathering every missing item across English Upaniṣads, Sanskrit prose, Saṃhitās and source defects, with evidence-based acquirability status. This gathers the gaps; it does not acquire or complete them.",
  "counting_note": "Generic archive.org hit counts are a weak signal, not witness certification. Zero hits means no located witness. Rights-blocked and lost/fragmentary items cannot be completed by acquisition alone.",
  "summary": {
@@ -10,7 +10,7 @@
   "sanskrit_prose_missing": 10,
   "sanskrit_prose_witness_located": 2,
   "samhita_missing": 2,
-  "source_defects": 9,
+  "source_defects": 13,
   "sanskrit_prose_acquired": 5
  },
  "english_upanishads": [
@@ -629,6 +629,43 @@
    "id": "gretil-rvpp-multiline-verse-extraction",
    "description": "The GRETIL Rgveda Padapatha splits some verses across two or more source lines, and only the LAST of those lines carries the '// RV_M,N.V //' marker. An extraction recipe that takes only the marked line silently drops the padapatha units on the earlier line(s). A scan of Mandalas 1-4 found 20 affected verses across 18 hymns: RV 1.34.6, 1.61.6, 1.63.3, 1.84.3, 1.95.5, 1.105.7, 1.105.8, 1.110.8, 1.112.18, 1.130.7, 1.144.6, 1.164.48, 1.185.4, 1.185.5, 1.191.2, 4.42.3, 4.46.1, 4.55.6, 4.56.2 and 4.57.4. The extraction recipe in /tmp/zrun/pipeline.py has been fixed to accumulate unmarked padapatha lines onto the verse marked on the following line, and all 20 verses have been rebuilt from the complete reading. Each repaired verse carries 'padapatha_repair_note' and 'padapatha_recovered_units'. The unaccented Samhita reference confirms the recovered readings. This defect also explains the nine Mandala-1 verses previously reported as DIVERGENT and attributed to attached iti-units; after the repair only RV 1.70.3 remains divergent, and that one is explained by Samhita sandhi joining (garbha h ca -> garbhas ca) against separate padapatha units.",
    "action": "Fixed in the extraction recipe and all 20 verses rebuilt. Every Mandala must be scanned for the same defect before its per-verse unit counts are relied on, because a split verse silently loses units without tripping the internal count gate."
+  },
+  {
+   "category": "source_defect",
+   "id": "gretil-rvpp-multiline-verse-label-orphan",
+   "description": "In the preserved GRETIL Padapatha files a verse body that wraps onto a second source line places its trailing // RV_m,h.v // marker on the LAST line. Reading only the marker's own line therefore orphans the earlier body line and silently shortens the verse. The defect is real in the source bytes and is not a parsing choice.",
+   "evidence": "scripts/audit_gretil_rigveda_witnesses.py accumulates unmarked lines onto the verse whose marker closes them. 49 verses across the ten mandalas span more than one source line (M1 16, M4 5, M5 4, M6 5, M7 5, M8 8, M9 2, M10 4). per-mandala counts: {'1': 16, '2': 0, '3': 0, '4': 5, '5': 4, '6': 5, '7': 6, '8': 8, '9': 1, '10': 4}, total 49. The audit also classifies every unmarked non-verse line it refuses to accept, and reports zero unclassified lines across all ten files: 2,024 vārga headers, 1,027 hymn headers and 10 document boundaries. Nothing is silently dropped.",
+   "action": "Vendor bytes preserved unmodified. Every packet must record the source lines of a wrapped verse. Never trust a per-verse unit count in a mandala the audit has not scanned.",
+   "status": "found_repaired_and_gated",
+   "discovered_by": "scripts/audit_gretil_rigveda_witnesses.py",
+   "cross_check": "The earlier Mandala 1-4 repair pass recorded 20 wrapped verses. The durable audit reproduces all 20 in Mandalas 1 and 4 and additionally finds RV 1.9.8, which that pass missed. RV 1.9.8 had been extracted with 10 padapatha units; the corrected extraction has 11, because 'asme' stands alone on unmarked source line 251. That verse has been repaired and now carries padapatha_repair_note and padapatha_recovered_units. All 3,665 packets in data/readings now match the corrected extraction exactly."
+  },
+  {
+   "category": "source_defect",
+   "id": "gretil-rvpp-verse-9-97-mislabel",
+   "description": "The preserved GRETIL Padapatha file for Mandala 9 labels two different verses both as RV_9,97.36 and carries no label RV_9,97.35 at all. The first of the two lines ('somam gāvaḥ dhenavaḥ vāvaśānāḥ ...') carries the wording that the Saṃhitā witness places at RV 9.97.35.",
+   "evidence": "rvpp_09u.htm has 1108 verse markers but only 1107 distinct identifiers; the repeated identifier is 097.36 and the absent one is 097.35. The pinned normalized witness has both 9.97.35 and 9.97.36. The Saṃhitā reference (rv_hn09u.htm) labels 097.35 'somaṃ gāvo dhenavo vāvaśānāḥ ...' and 097.36 'evā naḥ soma pariṣicyamāna ...', which confirms the Padapatha label as the defective side.",
+   "action": "Do not align RV 9.97 by line number or by label alone. When Mandala 9 is read, the verse must be resolved by explicit passage identifier with the divergence declared. Vendor bytes are not corrected.",
+   "status": "found_and_measured",
+   "discovered_by": "scripts/audit_gretil_rigveda_witnesses.py"
+  },
+  {
+   "category": "source_defect",
+   "id": "gretil-rv-hn-samhita-reference-incomplete",
+   "description": "The unaccented Saṃhitā reference family cited by every existing reading packet is incomplete in two mandalas. Mandala 1 is missing 61 verses and Mandala 7 is missing 29: the whole of RV 7.17 (7 verses), RV 7.32.3, and RV 7.34.1-21.",
+   "evidence": "rv_hn01u.htm carries 1945 distinct labelled verses against the pinned witness's 2006. rv_hn07u.htm carries 812 against 841. The comparison against corpus/normalized/rigveda.jsonl lists the exact absent identifiers; the eight remaining mandalas match exactly.",
+   "action": "The reference is a study aid, not an authoritative recension, and it is now recorded as such in the source register. Packets for RV 1.x and RV 7.17/7.32/7.34 must state that no Saṃhitā comparison line exists for the absent verses.",
+   "status": "found_and_measured",
+   "discovered_by": "scripts/acquire_gretil_rigveda.py and scripts/audit_gretil_rigveda_witnesses.py"
+  },
+  {
+   "category": "source_defect",
+   "id": "gretil-rvpp-run-together-and-doubled-hyphen-units",
+   "description": "Two Padapatha unit-level artifact classes are present throughout the preserved files. A run-together unit joins an attached 'iti' gloss with a following pada word without a separator (for example virūpeitivi-rūpe at RV 5.1.4). A doubled hyphen appears where a single compound hyphen is expected (for example go--bhiḥ at RV 5.1.3, dame--dame at RV 5.1.5). Both are retained verbatim and are never split or repaired.",
+   "evidence": "The witness audit counts 703 run-together units and 421 doubled-hyphen units across the ten mandalas, with a per-mandala breakdown in data/gretil-rigveda-witness-audit.json.",
+   "action": "Preserve verbatim in every packet and record the affected verse in its open questions. The pre-existing defect gretil-rvpp-merged-pada-units stays open: this is a wider class than the four instances it recorded.",
+   "status": "found_and_measured",
+   "discovered_by": "scripts/audit_gretil_rigveda_witnesses.py"
   }
  ]
 }
