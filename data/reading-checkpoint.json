@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.05.084.01",
+  "next_passage": "rv.05.085.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4344,7 +4344,10 @@
     "rv.05.083.07",
     "rv.05.083.08",
     "rv.05.083.09",
-    "rv.05.083.10"
+    "rv.05.083.10",
+    "rv.05.084.01",
+    "rv.05.084.02",
+    "rv.05.084.03"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -22418,6 +22421,18 @@
     {
       "passage_id": "rv.05.083.10",
       "questions": "Six source artifacts occur in this verse, tied with the highest count in this hymn: the sequence ut oṃ iti, in which oṃ and iti stand as TWO SEPARATE pada units; the ATTACHED GLOSS oṃ iti, which holds them run together; the compound ati-etavai; the compound pra-jābhyaḥ; and the unit avarṣīḥ. This verse holds BOTH the split and the collapsed form of oṃ iti in one verse."
+    },
+    {
+      "passage_id": "rv.05.084.01",
+      "questions": "Five source artifacts occur in this verse: the unit baṭ, an interjection standing as its own pada unit; the unit itthā, a gloss form; the unit khidram; the unit pravatvati; and the unit mahini. The unit pra yā reads across two pada units. The reading of baṭ itthā as an interjection plus a gloss is provisional and is NOT resolved here. The unit jinoṣi is 'you two conquer'."
+    },
+    {
+      "passage_id": "rv.05.084.02",
+      "questions": "Five source artifacts occur in this verse: the unit stomāsaḥ; the compound vi-cāriṇi; the compound aktu-bhiḥ; the unit perum; and the unit heṣantam. The unit pra yā recurs from RV 5.84.1. The unit asyasi is 'you are'. The reading of perum as 'the strong' is provisional and recurs from RV 5.34.5 in a related form."
+    },
+    {
+      "passage_id": "rv.05.084.03",
+      "questions": "Three source artifacts occur in this verse: the unit dṛḷhā, which carries an irregular glyph form; the compound kṣmayā; and the compound vi-dyutaḥ, which recurs from RV 5.83.4. The unit cit recurs from RV 5.42.4 and RV 5.84.1's verse-neighbours. The unit abhrasya recurs from RV 5.61.10 in a related form. The unit varṣanti is 'they pour'. The reading of dṛḷhā as 'the firm' is provisional — the source glyph differs from dṛḍhā."
     }
   ],
   "hymn_open_questions": [
@@ -27013,6 +27028,20 @@
         "The compound hyphens jīra-dānuḥ (V1), mahāvadhāt, vṛṣṇya-vataḥ, duḥ-kṛtaḥ (V2), rathī-iva, abhi-kṣipan (V3), vi-dyutaḥ (V4), śapha-vat, viśva-rūpāḥ (V5), ni-siñcan (V6), udan-vatā, vi-sitam, ut-vataḥ, ni-pādāḥ (V7), vi-sitāḥ, su-prapānam (V8), ati-etavai, pra-jābhyaḥ (V10) are all retained.",
         "stanayan recurs at RV 5.83.2 and RV 5.83.9; kanikradat at RV 5.83.1 and RV 5.83.9; garbham at RV 5.83.1 and RV 5.83.7. Each is recorded.",
         "tavasam, ābhiḥ, kanikradat, kaśayā, āviḥ, stanathāḥ, nabhaḥ, irā, avati, mahi, śarma, p itā, asuraḥ, stanayitnunā, nyañcam, samāḥ, aghnyābhyaḥ, avarṣīḥ, manīṣām (V1-V10) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.05.084",
+      "questions": [
+        "Twelve source artifacts are preserved verbatim across the three verses: the interjection baṭ and the gloss form itthā (V1); the compound vi-cāriṇi, aktu-bhiḥ (V2); the compound kṣmayā, vi-dyutaḥ (V3); and the glyph-variant unit dṛḷhā (V3).",
+        "V1 opens with the bare interjection baṭ followed by the gloss form itthā. Neither is resolved here; both stand as the source holds them.",
+        "V3's dṛḷhā carries the glyph ḷ where the expected form would be ḍ. This is a glyph-level difference rather than a segmentation artifact, and it is preserved verbatim.",
+        "pra yā occurs at both V1 and V2, reading across two pada units in each. Both are preserved.",
+        "yā occurs at all three verses in two different forms: the verbal 'you go' at V1 and V2, and the relative pronoun 'she who' at V3. All three are recorded.",
+        "The compound hyphens vi-cāriṇi, aktu-bhiḥ (V2) and vi-dyutaḥ (V3) are retained; vi-dyutaḥ recurs from RV 5.83.4.",
+        "tvā recurs from RV 5.79.4, .9, .10; divaḥ from RV 5.74.1 through RV 5.83.6. Both are recorded.",
+        "baṭ, itthā, khidram, pravatvati, mahini, mahini, heṣantam, perum, dṛḷhā, kṣmayā, dardharṣi, vṛṣṭayaḥ (V1-V3) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
