@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.05.040.01",
+  "next_passage": "rv.05.041.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -3944,7 +3944,16 @@
     "rv.05.039.02",
     "rv.05.039.03",
     "rv.05.039.04",
-    "rv.05.039.05"
+    "rv.05.039.05",
+    "rv.05.040.01",
+    "rv.05.040.02",
+    "rv.05.040.03",
+    "rv.05.040.04",
+    "rv.05.040.05",
+    "rv.05.040.06",
+    "rv.05.040.07",
+    "rv.05.040.08",
+    "rv.05.040.09"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -20418,6 +20427,42 @@
     {
       "passage_id": "rv.05.039.05",
       "questions": "The padapāṭha unit it is an attached particle retained verbatim. The padapāṭha unit oṃ iti is an attached gloss unit retained verbatim. The name atrayaḥ is a clan name that occurs twice and is preserved twice; the source does not gloss it. The reading of śumbhanti as 'they consolidate' is provisional."
+    },
+    {
+      "passage_id": "rv.05.040.01",
+      "questions": "The padapāṭha unit vṛṣa-bhi ḥ carries an internal space and is retained verbatim; it reads as vṛṣa-bhiḥ. The compound vṛtrahan-tama recurs from RV 5.36.6. The reading of vṛṣan as 'the bull-giving' is provisional. The verse has yāhi and piba as its two imperatives."
+    },
+    {
+      "passage_id": "rv.05.040.02",
+      "questions": "vṛṣā occurs three times in this verse and is preserved three times. The unit madaḥ is 'the intoxication'. The unit ayam sutaḥ is read as 'this, the pressed'. The closing formula vṛṣan indra vṛṣa-bhiḥ vṛtrahan-tama recurs and is recorded."
+    },
+    {
+      "passage_id": "rv.05.040.03",
+      "questions": "The compound citrābhiḥ is 'with the wonderful'. The unit vṛṣaṇam recurs from RV 5.36.5. The padapāṭha unit vṛṣa-bhi ḥ carries an internal space again and is retained verbatim; it reads as vṛṣa-bhiḥ."
+    },
+    {
+      "passage_id": "rv.05.040.04",
+      "questions": "The unit turāṣāṭ is read as 'the swift-desiring'. The unit sama-pāvā is 'the equal-purifying'. The reading of matsat as 'the fish' is provisional and is the one striking image in this verse; it is retained as written. The verse has yāsat as its main verb."
+    },
+    {
+      "passage_id": "rv.05.040.05",
+      "questions": "The compound svaḥ-bhānuḥ is 'the heaven-shining' and recurs three times across RV 5.40. The unit akṣetra-vit is 'the not-knowing-the-field'. The reading of adīdhayuḥ as 'they possessed' is provisional. V5 and V9 share their opening and are recorded separately."
+    },
+    {
+      "passage_id": "rv.05.040.06",
+      "questions": "The source holds māyā and avaḥ as two separate pada units; they were first merged and then corrected. The pada unit atrī ḥ carries an internal space and is written 'atri ḥ' in the source. The name atrī ḥ is Atri. The reading of apa-vratena as 'with the going-away' and turīyeṇa as 'with the fourth' is provisional."
+    },
+    {
+      "passage_id": "rv.05.040.07",
+      "questions": "The unit atre is the locative of Atri. The unit irasyā is read as 'the jealous'. The compound satya-rādhāḥ is 'the truth-rewarded'. The reading of ni gārīt as 'has praised' or 'has blamed' is not settled; both senses are recorded. The verse names Varuṇa."
+    },
+    {
+      "passage_id": "rv.05.040.08",
+      "questions": "The unit yuyujānaḥ is read as 'striving to reach'. The unit kīriṇā is 'with the peak'. The reading of upa-śikṣan as 'teaching' is provisional. The unit adhukṣat is 'he pushed down'. The verse has three verbs, the main one being ā adhāt."
+    },
+    {
+      "passage_id": "rv.05.040.09",
+      "questions": "V9 shares its opening seven units with V5 and diverges from the eighth onward; the two are recorded separately and not merged. The padapāṭha unit atrayaḥ recurs from RV 5.39.5 in a different formation and sense. The reading of avindan as 'they found' is provisional. The unit aśaknuvan is 'they were able'."
     }
   ],
   "hymn_open_questions": [
@@ -24450,6 +24495,20 @@
         "giraḥ and atrayaḥ each occur twice in V5 and are preserved twice; the source does not gloss atrayaḥ.",
         "vareṇyam recurs from RV 5.35.3; mehanā from RV 5.38.3.",
         "ātam's sense, ubhayāhasti (V1); dyukṣam, akūpārasya, dāvane (V2); dṛḷhā, darṣi, sātaye (V3); maṃhiṣṭham, maghonām, rājānam, carṣaṇīnām, pra-śastaye (V4); kāvyam, uktham, śaṃsyam, śumbhanti (V5) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.05.040",
+      "questions": [
+        "Two source artifacts are preserved verbatim: the internal-space units vṛṣa-bhi ḥ (V1, V3) and atrī ḥ, written 'atri ḥ' in the source (V6).",
+        "V6's māyā and avaḥ and V7's drugdhaḥ were both mis-set — the first merged against the source, the second dropped — and both were caught by the unit-count check before write.",
+        "V5 and V9 share their opening seven units and diverge from the eighth. Both are recorded in full and neither is merged with the other.",
+        "svaḥ-bhānuḥ occurs three times — V5, V6 and V9 — and is recorded at every occurrence. So do avidhyat and āsuraḥ, which also span V5 and V9.",
+        "atrī ḥ (V6, nominative) and atrayaḥ (V9, plural) are the same seer's family in two formations; the source does not gloss either.",
+        "gārīt (V7) is recorded with both senses, 'has praised' and 'has blamed', because the supplied sources do not settle it.",
+        "matsat (V4) is read as 'the fish'; the image is striking and is retained as written rather than read as an epithet.",
+        "turāṣāṭ, sama-pāvā, akṣetra-vit, adīdhayuḥ (V4-V5); irasyā, drugdhaḥ, avatam, satya-rādhāḥ (V7); yuyujānaḥ, saparyan, kīriṇā, adhukṣat (V8); aśaknuvan (V9) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
