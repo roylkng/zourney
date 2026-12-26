@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.07.046.01",
+  "next_passage": "rv.07.047.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -5547,7 +5547,11 @@
     "rv.07.045.01",
     "rv.07.045.02",
     "rv.07.045.03",
-    "rv.07.045.04"
+    "rv.07.045.04",
+    "rv.07.046.01",
+    "rv.07.046.02",
+    "rv.07.046.03",
+    "rv.07.046.04"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -28433,6 +28437,22 @@
     {
       "passage_id": "rv.07.045.04",
       "questions": "Six source artifacts occur in this verse: the ATTACHED GLOSS asme iti; and FOUR compound hyphens — su-jihvam, pūrṇa-gabhastim, su-pāṇim, svasti-bhiḥ. The unit asme iti holds a word and its iti gloss ('to us' thus); recurs from RV 7.20.5, .7.21.3, .7.22.2, .7.24.4, .7.29.5, .7.34.21, .7.42.6. The compound su-jihvam holds a compound hyphen. The compound pūrṇa-gabhastim holds a compound hyphen. The compound su-pāṇim holds a compound hyphen. The compound svasti-bhiḥ holds a compound hyphen; recurs from RV 7.1.20/.25 onward. This verse has seventeen pada units."
+    },
+    {
+      "passage_id": "rv.07.046.01",
+      "questions": "Six source artifacts occur in this verse: the ḷ GLYPH VARIANT aṣāḷhāya; and THREE compound hyphens — sthira-dhanvane, kṣipra-save, tigma-āyudhāya; and the unit sahamānāya. The unit aṣāḷhāya carries the ḷ glyph (U+1E37); sense uncertain. The compound sthira-dhanvane holds a compound hyphen. The compound kṣipra-save holds a compound hyphen. The compound tigma-āyudhāya holds a compound hyphen. This verse has fourteen pada units."
+    },
+    {
+      "passage_id": "rv.07.046.02",
+      "questions": "Six source artifacts occur in this verse: the compound sām-rājyena; and the units avan, avantīḥ, anamīvaḥ. The compound sām-rājyena holds a compound hyphen. The unit avan is 'he protects'. The unit avantīḥ is 'the protecting'. The unit anamīvaḥ is 'the not-envious'. The unit kṣamyasya is 'of the forgiveness'. This verse has nineteen pada units."
+    },
+    {
+      "passage_id": "rv.07.046.03",
+      "questions": "Six source artifacts occur in this verse: TWO compound hyphens — ava-sṛṣṭā, su-apivāta; and the units didyut, bheṣajā, tokeṣu, tanayeṣu, ririṣaḥ. The compound ava-sṛṣṭā holds a compound hyphen. The compound su-apivāta holds a compound hyphen. The unit didyut is 'the shining'. The unit bheṣajā is 'the medicine'. The unit tokeṣu is 'in the offspring'. The unit tanayeṣu is 'in the offspring'. The unit ririṣaḥ is 'desire'. This verse has twenty-one pada units."
+    },
+    {
+      "passage_id": "rv.07.046.04",
+      "questions": "Six source artifacts occur in this verse: the ḷ GLYPH VARIANT hīḷitasya; and THREE compound hyphens — pra-sitau, jīva-śaṃse, svasti-bhiḥ; and the unit vadhīḥ. The unit hīḷitasya carries the ḷ glyph (U+1E37); sense uncertain. The compound pra-sitau holds a compound hyphen. The compound jīva-śaṃse holds a compound hyphen. The compound svasti-bhiḥ holds a compound hyphen; recurs from RV 7.1.20/.25 onward. The unit vadhīḥ is 'the slayer'. This verse has twenty-two pada units."
     }
   ],
   "hymn_open_questions": [
@@ -34609,6 +34629,15 @@
         "Source artifacts preserved verbatim across the four verses: 12 compound hyphens; 2 attached-gloss occurrences (bāhū iti V2, asme iti V4); no collapsed glosses, no doubled hyphens, no internal spaces, no glyph variants.",
         "marta-bhojanam (V3) recurs from RV 7.38.2; asme iti (V4) from RV 7.20.5, .7.21.3, .7.22.2, .7.24.4, .7.29.5, .7.34.21, .7.42.6; svasti-bhiḥ (V4) from RV 7.1.20/.25 onward.",
         "savitāram, antarikṣa-prāḥ, saha-vā, vi-śrayamāṇaḥ, urūcīm, śithirā, bṛhantā, hiraṇyayā, anaṣṭām, paniṣṭa, apasyām, savitāram, īḷate, citram, vayaḥ (V1-V4) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.07.046",
+      "questions": [
+        "Source artifacts preserved verbatim across the four verses: 9 compound hyphens; 2 ḷ glyph variants (aṣāḷhāya V1, hīḷitasya V4); no attached glosses, no collapsed glosses, no doubled hyphens, no internal spaces.",
+        "svasti-bhiḥ (V4) recurs from RV 7.1.20/.25 onward through .7.45.4.",
+        "aṣāḷhāya, sahamānāya, vedhase, kṣayeṇa, kṣamyasya, sām-rājyena, avan, avantīḥ, anamīvaḥ, jāsu, didyut, bheṣajā, tokeṣu, tanayeṣu, ririṣaḥ, pra-sitau, hīḷitasya, vadhīḥ, bhūma (V1-V4) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
