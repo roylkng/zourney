@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.07.025.01",
+  "next_passage": "rv.07.026.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -5357,7 +5357,13 @@
     "rv.07.024.03",
     "rv.07.024.04",
     "rv.07.024.05",
-    "rv.07.024.06"
+    "rv.07.024.06",
+    "rv.07.025.01",
+    "rv.07.025.02",
+    "rv.07.025.03",
+    "rv.07.025.04",
+    "rv.07.025.05",
+    "rv.07.025.06"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -27483,6 +27489,30 @@
     {
       "passage_id": "rv.07.024.06",
       "questions": "Six source artifacts occur in this verse: FOUR compound hyphens — su-matim, maghavat-bhyaḥ, su-vīrām, svasti-bhiḥ; and the unit vāryasya. Each holds a compound hyphen. The compound su-matim holds a compound hyphen; recurs from RV 7.5.9, .7.6.6. The compound maghavat-bhyaḥ holds a compound hyphen; recurs from RV 7.18.9. The compound su-vīrām holds a compound hyphen. The compound svasti-bhiḥ holds a compound hyphen; recurs widely. This verse has nineteen pada units."
+    },
+    {
+      "passage_id": "rv.07.025.01",
+      "questions": "Six source artifacts occur in this verse: TWO compound hyphens — sa-manyavaḥ, sam-aranta; and the unit viṣvadryak. Each holds a compound hyphen. The compound sa-manyavaḥ holds a compound hyphen. The compound sam-aranta holds a compound hyphen. The unit viṣvadryak is 'the all-tree'. The unit patāti is 'he rules'. This verse has twenty pada units."
+    },
+    {
+      "passage_id": "rv.07.025.02",
+      "questions": "Six source artifacts occur in this verse: TWO compound hyphens — duḥ-ge, sam-bharaṇam; and the unit ninitsoḥ. Each holds a compound hyphen. The compound duḥ-ge holds a compound hyphen. The compound sam-bharaṇam holds a compound hyphen. The unit ninitsoḥ is 'the leading-away'. The unit śnathihi is 'you two stick to'. This verse has twenty pada units."
+    },
+    {
+      "passage_id": "rv.07.025.03",
+      "questions": "Six source artifacts occur in this verse: the ATTACHED GLOSS asme iti; and the compound su-dāse. The unit asme iti holds a word and its iti gloss ('to us' thus), recurs from RV 7.21.8, .7.22.9, .7.24.4. The compound su-dāse holds a compound hyphen; recurs widely from RV 7.5 onward. The unit dyumnam is 'the heaven'. The unit śaṃsāḥ is 'the protectings'. This verse has twenty pada units."
+    },
+    {
+      "passage_id": "rv.07.025.04",
+      "questions": "Six source artifacts occur in this verse: TWO compound hyphens — taviṣī-vaḥ, hari-vaḥ; and the unit mardhīḥ. Each holds a compound hyphen. The compound taviṣī-vaḥ holds a compound hyphen. The compound hari-vaḥ holds a compound hyphen; recurs from RV 7.19.7. The unit mardhīḥ is 'the crushing'. The unit okaḥ is 'the abode'. This verse has nineteen pada units."
+    },
+    {
+      "passage_id": "rv.07.025.05",
+      "questions": "Six source artifacts occur in this verse: THREE compound hyphens — haryi-aśvāya, deva-jūtam, su-hanā; and the unit tarutrāḥ. Each holds a compound hyphen. The compound haryi-aśvāya holds a compound hyphen (note haryi for hari). The compound deva-jūtam holds a compound hyphen. The compound su-hanā holds a compound hyphen. The unit tarutrāḥ is 'elsewhere'. Kutsa is named in one pada unit. This verse has seventeen pada units."
+    },
+    {
+      "passage_id": "rv.07.025.06",
+      "questions": "VERBATIM REPEAT: RV 7.25.6 is identical to RV 7.24.6, unit by unit (19 units each, verified). It is recorded in full at this position, not merged. Source artifacts: FOUR compound hyphens — su-matim, maghavat-bhyaḥ, su-vīrām, svasti-bhiḥ. Each holds a compound hyphen. su-matim recurs from RV 7.5.9, .7.6.6, .7.24.6; maghavat-bhyaḥ from RV 7.18.9, .7.24.6; svasti-bhiḥ widely. This verse has nineteen pada units."
     }
   ],
   "hymn_open_questions": [
@@ -33422,6 +33452,18 @@
         "V4 carries ūti-bhiḥ (recurs from RV 7.19.3), sa-joṣāḥ (recurs widely), hari-aśva (recurs from RV 7.21.1, .7.22.1).",
         "V6 carries su-matim (recurs from RV 7.5.9, .7.6.6), maghavat-bhyaḥ (recurs from RV 7.18.9), svasti-bhiḥ (recurs widely).",
         "yoniḥ, ṛjīṣin, madryañcam, āṅgūṣam, varīvṛjat, vasāūnām, śromatam, vāryasya (V1-V6) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.07.025",
+      "questions": [
+        "Source artifacts preserved verbatim across the six verses: 14 compound hyphens; 1 attached-gloss occurrence (asme iti V3); no doubled hyphens, no internal spaces.",
+        "V6 is a VERBATIM REPEAT of RV 7.24.6 (19 units each, verified identical); recorded in full at this position, not merged.",
+        "V3 carries the attached gloss asme iti ('to us' thus), recurs from RV 7.21.8, .7.22.9, .7.24.4.",
+        "V5 names Kutsa; carries haryi-aśvāya (note haryi for hari), deva-jūtam, su-hanā.",
+        "su-dāse recurs widely; su-matim from RV 7.5.9, .7.6.6, .7.24.6; maghavat-bhyaḥ from RV 7.18.9, .7.24.6; hari-vaḥ from RV 7.19.7; tvāvataḥ from RV 7.23.8; svasti-bhiḥ widely.",
+        "viṣvadryak, ninitsoḥ, śaṃsāḥ, rātiḥ, dyumnam, martyasys, taviṣī-vaḥ, okaḥ, mardhīḥ, tarutrāḥ (V1-V6) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
