@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.06.055.01",
+  "next_passage": "rv.06.056.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4956,7 +4956,13 @@
     "rv.06.054.07",
     "rv.06.054.08",
     "rv.06.054.09",
-    "rv.06.054.10"
+    "rv.06.054.10",
+    "rv.06.055.01",
+    "rv.06.055.02",
+    "rv.06.055.03",
+    "rv.06.055.04",
+    "rv.06.055.05",
+    "rv.06.055.06"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -25478,6 +25484,30 @@
     {
       "passage_id": "rv.06.054.10",
       "questions": "Five source artifacts occur in this verse: the unit parastāt; and the unit dakṣiṇam. The unit parastāt is 'on the back'. The unit dakṣiṇam is 'the right'. The unit ajatu is 'may he bring'. This verse has ten pada units."
+    },
+    {
+      "passage_id": "rv.06.055.01",
+      "questions": "Five source artifacts occur in this verse: the compound rathīḥ; and the unit sacāvahai. The unit napāt recurs from RV 6.52.14 in a related form. The unit sacāvahai is 'you two become yoked'. The unit rathīḥ is 'the chariot-rider'. This verse has eleven pada units."
+    },
+    {
+      "passage_id": "rv.06.055.02",
+      "questions": "Six source artifacts occur in this verse: the compound rathi-tamam; and the unit sakhāyam. The unit kapardinam is 'the hair-locked'. The unit īśānam is 'the ruler'. The compound rathi-tamam holds a compound hyphen. The unit sakhāyam is 'of friendship'. The unit rādhasaḥ recurs from RV 6.50.13 in a related form."
+    },
+    {
+      "passage_id": "rv.06.055.03",
+      "questions": "Six source artifacts occur in this verse: the unit aja-aśva, which carries a compound hyphen and recurs from RV 6.55.4; and the DOUBLE reduplicative dhīvataḥ-dhīvataḥ. The unit dhārā is 'the support'. The unit rāśiḥ is 'the heap'. The unit aja-aśva holds a compound hyphen. The unit dhīvataḥ-dhīvataḥ is reduplicated in one unit."
+    },
+    {
+      "passage_id": "rv.06.055.04",
+      "questions": "Six source artifacts occur in this verse: the unit aja-aśvam, which recurs from RV 6.55.3; and the unit jāraḥ. The unit aja-aśvam holds a compound hyphen. The unit vājinam is 'the wealth-given'. The unit svasuḥ is 'the self-loving'. The unit jāraḥ is 'the spouse'. The unit ucyate is 'he is called'."
+    },
+    {
+      "passage_id": "rv.06.055.05",
+      "questions": "Six source artifacts occur in this verse: the unit didhiṣum; and the unit mātuḥ. The unit mātuḥ is 'the mother's'. The unit bhrātā recurs from RV 6.21.5, .22.5, .47.13 and RV 6.50.11. The unit sakhā recurs from RV 6.55.3 in a related form. The unit jāraḥ recurs from RV 6.55.4."
+    },
+    {
+      "passage_id": "rv.06.055.06",
+      "questions": "Six source artifacts occur in this verse: the compound ni-śṛmbhāḥ; and the compound jana-śriyam. The unit ājāsaḥ is 'the goat-coloured'. The unit ājāsaḥ is 'the goat-coloured', an epithet of Pūṣan. The compound ni-śṛmbhāḥ holds a compound hyphen. The compound jana-śriyam holds a compound hyphen."
     }
   ],
   "hymn_open_questions": [
@@ -30858,6 +30888,17 @@
         "V3's koaḥ is a glyph variant for kaścit or similar, preserved rather than corrected.",
         "Pūṣan and its vocatives recur in V1, .54.2, .54.6, .54.8, .54.9 — the hymn's dominant address.",
         "viduṣā, koaḥ, mṛṣyate, sanotu, sunvataḥ, neśam, iryam, parastāt, naṣṭam (V1-V10) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.06.055",
+      "questions": [
+        "Ten source artifacts are preserved verbatim across the six verses: the compound hyphens vi-mucaḥ, rathi-tamam, aja-aśva (.55.3, .55.4), ni-śṛmbhāḥ, jana-śriyam; and the DOUBLE REDUPLICATIVE dhīvataḥ-dhīvataḥ at V3.",
+        "V3's dhīvataḥ-dhīvataḥ is reduplicated in one unit — 'thought by thought, thought by thought'.",
+        "V4 and V5 share the epithet svasuḥ jāraḥ, 'the self-loving spouse', in consecutive verses.",
+        "The compound aja-aśva, 'the one-horse', occurs at both V3 and V4, describing Pūṣan's one-horse chariot.",
+        "kapardinam, dhārā, rāśiḥ, didhiṣum, ājāsaḥ, ni-śṛmbhāḥ (V1-V6) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
