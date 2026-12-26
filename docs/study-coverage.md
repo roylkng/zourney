@@ -8,7 +8,7 @@ The current priority is thorough Vedic and Upaniṣadic study before expanding i
 
 | Witness | Source captured | Structured source units | Separate source views | First-pass passages |
 |---|---:|---:|---:|---:|
-| Ṛgveda Saṃhitā, Śākala | Yes | 10,552 | 0 | 4684 |
+| Ṛgveda Saṃhitā, Śākala | Yes | 10,552 | 0 | 4689 |
 | Vājasaneyi Saṃhitā, Mādhyandina | Yes | 1,975 | 0 | 0 |
 | Vājasaneyi Saṃhitā, Kāṇva | Yes | 0 | 369 | 0 |
 | Taittirīya Saṃhitā | Yes | 2,198 | 0 | 0 |

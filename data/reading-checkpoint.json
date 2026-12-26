@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.06.031.01",
+  "next_passage": "rv.06.032.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4686,7 +4686,12 @@
     "rv.06.030.02",
     "rv.06.030.03",
     "rv.06.030.04",
-    "rv.06.030.05"
+    "rv.06.030.05",
+    "rv.06.031.01",
+    "rv.06.031.02",
+    "rv.06.031.03",
+    "rv.06.031.04",
+    "rv.06.031.05"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -24128,6 +24133,26 @@
     {
       "passage_id": "rv.06.030.05",
       "questions": "Six source artifacts occur in this verse: the unit viṣūcīḥ, which recurs from RV 6.25.2; the unit dṛḷham, which carries the GLYPH VARIANT ḷ; the unit arujaḥ; the unit carṣaṇīnām, which recurs from RV 6.1.8, .18.1 and RV 6.22.1; and the unit sākam. The unit janayan is 'you two produce'. The glyph-variant family now spans eleven units across both mandalas."
+    },
+    {
+      "passage_id": "rv.06.031.01",
+      "questions": "Six source artifacts occur in this verse: the unit abhūḥ; the compound rayi-pate; the unit adhithāḥ; the unit kṛṣṭīḥ, which recurs from RV 6.18.2 and .18.3; the compound ap-su, which recurs from RV 6.19.12, .25.4, .25.6 and RV 6.29.5; and the unit carṣaṇayaḥ, which recurs from RV 6.27.7. The unit vivācaḥ is 'they spoke'. The reading of rayi-pate as 'to the treasure-lord' is provisional."
+    },
+    {
+      "passage_id": "rv.06.031.02",
+      "questions": "Six source artifacts occur in this verse: the unit bhiyā; the unit acyutā; the unit cyavayante; the compound dyāvākṣāmā; the unit parvatāsaḥ; and the unit dṛḷham, which carries the GLYPH VARIANT ḷ. The unit acyutā recurs from RV 6.22.6. The compound dyāvākṣāmā collapses the sky-and-earth compound into one pada unit. The glyph-variant family now spans twelve units across both mandalas."
+    },
+    {
+      "passage_id": "rv.06.031.03",
+      "questions": "Six source artifacts occur in this verse: the unit kutsena; the unit kuyavam; the unit gaviṣṭau; the compound pra-pitve; the unit muṣāyaḥ; and the unit rapāṃsi. The unit śuṣṇam recurs from RV 6.20.10 and RV 6.26.3. The unit aśuṣam recurs from RV 6.20.4 in a related form. The compound pra-pitve holds a compound hyphen."
+    },
+    {
+      "passage_id": "rv.06.031.04",
+      "questions": "Seven source artifacts occur in this verse: the unit jaghantha; the unit apratīni; the unit aśikṣaḥ; the compound śacī-vaḥ, which recurs from RV 6.24.4 in a related form; the compound divaḥ-dāsāya, which recurs from RV 6.26.5 in a related form; the compound suta-kre; and the compound bharat-vājāya, which recurs from RV 6.15.3 and RV 6.16.33 in related forms. The unit śacyā recurs from RV 6.26.6. The reading of suta-kre as 'the pressing-bearing' is provisional."
+    },
+    {
+      "passage_id": "rv.06.031.05",
+      "questions": "Six source artifacts occur in this verse: the compound satya-satvan; the unit tuvi-nṛmṇa; the unit pra-pathin; the compound carṣaṇi-bhyaḥ, which recurs from RV 6.19.12 and RV 6.22.1 in related forms; and the unit madrik. The unit avasā recurs from RV 6.21.10 and RV 6.25.9. The unit śruta is 'the heard'. The reading of satya-satvan as 'the truth of truth' is provisional."
     }
   ],
   "hymn_open_questions": [
@@ -29191,6 +29216,18 @@
         "acchān reaches its SEVENTEENTH occurrence at RV 6.30.4.",
         "The unit-count gate found no error in this hymn.",
         "bhūyaḥ, dayate, vasūni, mināti, aradaḥ, seduḥ, rajāṃsi, arujaḥ (V1-V5) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.06.031",
+      "questions": [
+        "Seventeen source artifacts are preserved verbatim across the five verses: the COLLAPSED COMPOUND dyāvākṣāmā (V2), which holds the sky-and-earth compound in one pada unit without a gloss; the glyph-variant unit dṛḷham (V2); and the compound hyphens rayi-pate, ap-su (three times), pra-pitve, śacī-vaḥ, divaḥ-dāsāya, suta-kre, bharat-vājāya, satya-satvan, tuvi-nṛmṇa, pra-pathin, carṣaṇi-bhyaḥ.",
+        "V2's dyāvākṣāmā collapses the sky-and-earth compound into one pada unit WITHOUT a gloss — distinct from dyāvāpṛthivī iti at RV 5.87.8 and RV 6.18.15, which collapse a similar compound WITH a gloss.",
+        "V2's dṛḷham carries the glyph variant ḷ; the family now spans twelve units across both mandalas.",
+        "ap-su reaches its FOURTH occurrence in this stretch (RV 6.19.12, .25.4, .25.6, .29.5, .31.1).",
+        "The unit-count gate found no error in this hymn.",
+        "abhūḥ, adhithāḥ, cyavayante, parvatāsaḥ, ajman, kuyavam, gaviṣṭau, muṣāyaḥ, rapāṃsi, apratīni, aśikṣaḥ, suta-kre, madrik (V1-V5) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
