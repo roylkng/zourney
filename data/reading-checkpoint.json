@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.06.037.01",
+  "next_passage": "rv.06.038.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4716,7 +4716,12 @@
     "rv.06.036.02",
     "rv.06.036.03",
     "rv.06.036.04",
-    "rv.06.036.05"
+    "rv.06.036.05",
+    "rv.06.037.01",
+    "rv.06.037.02",
+    "rv.06.037.03",
+    "rv.06.037.04",
+    "rv.06.037.05"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -24278,6 +24283,26 @@
     {
       "passage_id": "rv.06.036.05",
       "questions": "Six source artifacts occur in this verse: the unit duvaḥ-yuḥ, which carries a compound hyphen; the unit bhūma, which recurs from RV 6.18.1 and RV 6.24.1; the reduplicative unit yuge--yuge, which carries a DOUBLED HYPHEN; and the unit cekitānaḥ. The unit dyauḥ recurs from RV 6.16.24 and RV 6.30.1. The unit cakānaḥ recurs from RV 6.29.1 in a related form. The unit śrutyā recurs from RV 6.21.6. The reading of duvaḥ-yuḥ as 'the two-yoked' is provisional."
+    },
+    {
+      "passage_id": "rv.06.037.01",
+      "questions": "Seven source artifacts occur in this verse: the compound viśva-vāram; the unit kīriḥ; the compound svaḥ-vān, which recurs from RV 6.22.3; the compound sadha-mādaḥ, which recurs from RV 6.26.7 in a related form; and the unit ṛdhīmahi. The unit arvāk recurs from RV 6.17.11. The unit cit recurs from RV 6.19.5. The reading of viśva-vāram as 'the all-sheltering' is provisional."
+    },
+    {
+      "passage_id": "rv.06.037.02",
+      "questions": "Seven source artifacts occur in this verse: the ATTACHED GLOSS pro iti; the unit droṇe; the unit punānāsaḥ; the unit ṛjyantaḥ, which recurs from RV 6.37.3; the unit pāpīyāt; the compound dyukṣaḥ, which recurs from RV 6.24.1; and the unit madasya. The compound dyukṣaḥ carries a compound sense with the root dyu. The reading of pāpīyāt as 'the not-to-be-told' is provisional."
+    },
+    {
+      "passage_id": "rv.06.037.03",
+      "questions": "Seven source artifacts occur in this verse: the unit āsasrāṇāsaḥ; the unit śavasānam; the compound su-cakre; the unit rathyāsaḥ; the unit ṛjyantaḥ, which recurs from RV 6.37.2; the unit vaheyuḥ; and the unit dasyet. The unit accha reaches its NINETEENTH occurrence. The unit amṛtam recurs from RV 5.87.7 in a related form. The reading of āsasrāṇāsaḥ as 'the yearning' is provisional."
+    },
+    {
+      "passage_id": "rv.06.037.04",
+      "questions": "Seven source artifacts occur in this verse: the unit variṣṭhaḥ; the compound tuvikūrmi-tamaḥ; the compound vajri-vaḥ; the unit aṃhaḥ; the ATTACHED GLOSS dhṛṣṇo iti, which recurs from RV 6.17.1 and RV 6.21.7; and the compound pari-yāsi. The unit maghonām recurs from RV 6.21.4 in a related form. The compound tuvikūrmi-tamaḥ joins tuvi-kūrmim at RV 6.22.5 in the tuvi-compound class. The reading of aṃhaḥ as 'the honesty' is provisional."
+    },
+    {
+      "passage_id": "rv.06.037.05",
+      "questions": "Six source artifacts occur in this verse: the irregular-hyphen unit gīḥ-bhiḥ, which reaches its TWELFTH occurrence; the compound vṛddha-mahāḥ, which recurs from RV 6.20.3; the unit haniṣṭhaḥ; and the unit tūtujānaḥ, which recurs from RV 6.29.5. The unit astu recurs from RV 5.73.7 through RV 6.33.5. The unit satvā recurs from RV 6.18.2, .22.1, .29.6 and RV 6.34.2. The reading of haniṣṭhaḥ as 'the to-be-slain' is provisional."
     }
   ],
   "hymn_open_questions": [
@@ -29417,6 +29442,19 @@
         "vṛtra-hatye reaches its FIFTH occurrence in this stretch (RV 6.18.9, .23.2, .25.1, .25.8, .26.1, .36.2).",
         "The unit-count gate found no error in this hymn.",
         "madāsaḥ, vi-bhaktā, yeje, syūma-gṛbhe, sadhrīcīḥ, paiṃsyāni, puru-candrasya, asamaḥ, duvaḥ-yuḥ, cekitānaḥ (V1-V5) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.06.037",
+      "questions": [
+        "Twenty-one source artifacts are preserved verbatim across the five verses: TWO attached iti glosses — pro iti (V2), a ritual utterance glossed with iti and the only such instance found in this reading, and dhṛṣṇo iti (V4), which recurs from RV 6.17.1 and .21.7; the irregular-hyphen unit gīḥ-bhiḥ (V5), which reaches its TWELFTH occurrence; and the compound hyphens viśva-vāram, svaḥ-vān, sadha-mādaḥ, su-cakre, tuvikūrmi-tamaḥ, vajri-vaḥ, pari-yāsi, vṛddha-mahāḥ.",
+        "V2's pro iti is a ritual utterance glossed with iti — a new attached-gloss type distinct from the oṃ, sūno, rodasī and asme glosses.",
+        "V4's tuvikūrmi-tamaḥ joins tuvi-kūrmim at RV 6.22.5 in the tuvi-compound class.",
+        "gīḥ-bhiḥ reaches its TWELFTH occurrence at RV 6.37.5.",
+        "acchān reaches its NINETEENTH occurrence at RV 6.37.3.",
+        "The unit-count gate caught one error: I invented a vā unit in V3 that the source does not hold. Removed before write.",
+        "kīriḥ, ṛdhīmahi, droṇe, punānāsaḥ, pāpīyāt, āsasrāṇāsaḥ, śavasānam, rathyāsaḥ, variṣṭhaḥ, aṃhaḥ, haniṣṭhaḥ, pari-yāsi (V1-V5) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
