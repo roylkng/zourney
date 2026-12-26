@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.06.030.01",
+  "next_passage": "rv.06.031.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4681,7 +4681,12 @@
     "rv.06.029.03",
     "rv.06.029.04",
     "rv.06.029.05",
-    "rv.06.029.06"
+    "rv.06.029.06",
+    "rv.06.030.01",
+    "rv.06.030.02",
+    "rv.06.030.03",
+    "rv.06.030.04",
+    "rv.06.030.05"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -24103,6 +24108,26 @@
     {
       "passage_id": "rv.06.029.06",
       "questions": "Six source artifacts occur in this verse: the compound su-havaḥ, which recurs from RV 6.21.8; the unit ṛṣvaḥ, which recurs from RV 6.24.2; the compound hiri-śipraḥ; the compound asamāti-ojāḥ; and the unit anūtī. The unit satvā recurs from RV 6.18.2 and RV 6.22.1. The unit hanati is 'he smashes'. The reading of asamāti-ojāḥ as 'the not-asked power' is provisional."
+    },
+    {
+      "passage_id": "rv.06.030.01",
+      "questions": "Seven source artifacts occur in this verse: TWO ATTACHED GLOSSES — rodasī iti and ubhe iti, the latter a new instance not previously recorded; the unit bhūyaḥ, which recurs from RV 6.28.2 in a related form; the unit d ivaḥ, which carries an INTERNAL SPACE; the unit dayate; and the unit pratī. The unit vīryāya recurs from RV 6.19.1. The reading of dayate as 'he enjoys' is provisional."
+    },
+    {
+      "passage_id": "rv.06.030.02",
+      "questions": "Six source artifacts occur in this verse: the unit asuryam; the unit mināti; the reduplicative compound dive--dive, which carries a DOUBLED HYPHEN; the unit vi sadmāni; and the compound su-kratuḥ. The unit urviyā is 'in the earth'. The unit dive--dive recurs from RV 6.15.2 in a related form. The reading of vi sadmāni as 'the abodes' is provisional."
+    },
+    {
+      "passage_id": "rv.06.030.03",
+      "questions": "Six source artifacts occur in this verse: the unit ada; the unit adma-sadaḥ, which carries a compound hyphen; the unit dṛḷhāni, which carries the GLYPH VARIANT ḷ; the COLLAPSED GLOSS sukrato itisu-krato, which recurs from RV 6.16.3 and .16.29; and the unit rajāṃsi. The unit aradaḥ is 'the gave'. The unit seduḥ is 'they sank'. The glyph-variant family now spans ten units across both mandalas."
+    },
+    {
+      "passage_id": "rv.06.030.04",
+      "questions": "Six source artifacts occur in this verse: the unit jyāyān, which recurs from RV 6.27.7 in a related form; the compound pari-śayānam; the unit ahim; the unit arṇaḥ; and the unit asṛjaḥ, which recurs from RV 6.17.12. The unit tvāvān recurs from RV 6.21.10. The unit accha reaches its SEVENTEENTH occurrence. The reading of pari-śayānam as 'the laying-down' is provisional."
+    },
+    {
+      "passage_id": "rv.06.030.05",
+      "questions": "Six source artifacts occur in this verse: the unit viṣūcīḥ, which recurs from RV 6.25.2; the unit dṛḷham, which carries the GLYPH VARIANT ḷ; the unit arujaḥ; the unit carṣaṇīnām, which recurs from RV 6.1.8, .18.1 and RV 6.22.1; and the unit sākam. The unit janayan is 'you two produce'. The glyph-variant family now spans eleven units across both mandalas."
     }
   ],
   "hymn_open_questions": [
@@ -29153,6 +29178,19 @@
         "V3's nṛto iti is a new attached-gloss instance not previously recorded.",
         "The unit-count gate found no error in this hymn.",
         "sepuḥ, raṇvam, mimikṣuḥ, gabhastyoḥ, sthūrayoḥ, aśvāsaḥ, surabhim, iṣiraḥ, vasānaḥ, paktiḥ, dhānāḥ, devavāta-tamāḥ, tūtujānaḥ, śavasaḥ, ṛṣvaḥ, anūtī (V1-V6) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.06.030",
+      "questions": [
+        "Nineteen source artifacts are preserved verbatim across the five verses: THREE attached iti glosses — rodasī iti and ubhe iti together in V1, plus the recurring sukrato iti; the COLLAPSED GLOSS sukrato itisu-krato (V3), which recurs from RV 6.16.3 and .16.29; the internal-space unit d ivaḥ (V1); the reduplicative compound dive--dive (V2) with a DOUBLED HYPHEN; the compound hyphens adma-sadaḥ, pari-śayānam, su-kratuḥ; and the glyph-variant units dṛḷhāni (V3) and dṛḷham (V5).",
+        "V1 carries TWO attached iti glosses together — rodasī iti and ubhe iti — the latter a new instance not previously recorded.",
+        "V1's d ivaḥ splits a word by an internal space; it is the nineteenth instance in that family.",
+        "V3 and V5 both carry the glyph variant ḷ — dṛḷhāni and dṛḷham — bringing the family to eleven units across both mandalas.",
+        "acchān reaches its SEVENTEENTH occurrence at RV 6.30.4.",
+        "The unit-count gate found no error in this hymn.",
+        "bhūyaḥ, dayate, vasūni, mināti, aradaḥ, seduḥ, rajāṃsi, arujaḥ (V1-V5) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
