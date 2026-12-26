@@ -23,6 +23,14 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
+# Standard Rigveda hymn counts per mandala (the inventory, not the read count).
+# These are stable textual facts and let the per-mandala Status column be
+# derived from the reading files instead of maintained by hand.
+MANDALA_TOTALS = {
+    1: 191, 2: 43, 3: 62, 4: 58, 5: 87,
+    6: 75, 7: 104, 8: 103, 9: 114, 10: 191,
+}
+
 
 def verses_of(doc: dict) -> list:
     vs = doc.get("verses")
@@ -119,6 +127,38 @@ def main() -> int:
                   lambda m: fix_row(m) if (int(m.group(1)), int(m.group(2))) in totals
                   else m.group(0),
                   text)
+
+    # Sync the per-mandala summary table's Status column. The Hymns/Verses
+    # columns carry the mandala inventory total, so they are left as-is; only
+    # the Status cell is recomputed from the read count. This table used to
+    # drift (Mandala 6 sat at "44 of 75" while the corpus was complete) because
+    # nothing derived it from the data.
+    def fix_mandala_row(match):
+        cells = [c.strip() for c in match.group(0).strip().strip("|").split("|")]
+        if len(cells) != 4 or not cells[0].isdigit():
+            return match.group(0)
+        m = int(cells[0])
+        if m not in MANDALA_TOTALS:
+            return match.group(0)
+        total = MANDALA_TOTALS[m]
+        read = mandala_tot.get(m, [0, 0, 0])[0]
+        if read == 0:
+            status = "\u2b1c pending"
+        elif read >= total:
+            first = "rv.%02d.001" % m
+            last = "rv.%02d.%03d" % (m, total)
+            status = ("\u2705 **COMPLETE** \u2014 %d of %d done (`%s`\u2013`%s`)"
+                      % (read, total, first, last))
+        else:
+            last_read = max(h for (mm, h) in got["rows"] if mm == m)
+            status = ("\U0001f536 **%d of %d done** (`rv.%02d.001`\u2013`rv.%02d.%03d`); "
+                      "**next** (`rv.%02d.%03d`)"
+                      % (read, total, m, m, last_read, m, last_read + 1))
+        cells[3] = status
+        return "| " + " | ".join(cells) + " |"
+
+    text = re.sub(r"^\| \d+ \|[^\n]*\|",
+                  fix_mandala_row, text, flags=re.MULTILINE)
     text = re.sub(r"\*\*\d+ of 1,028 hymns, [\d,]+ of 10,552 verses \([\d.]+%\)\*\*",
                   "**%d of 1,028 hymns, %s of 10,552 verses (%.1f%%).**" % (
                       len(got["rows"]), "{:,}".format(got["total_verses"]), pct),

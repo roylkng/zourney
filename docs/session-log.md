@@ -6,6 +6,27 @@ This page is the live work list. It is kept current as work lands; completed ite
 struck through rather than deleted, so the history of what was actually done stays visible.
 Nothing on this page is marked complete without real source work behind it.
 
+> **Correction, 2026-12-25 (Mandala 6 completion session).** This session read RV 6.51 →
+> RV 6.75 (25 hymns), closing **Mandala 6 at 75 of 75**. The reading packets themselves are
+> sound: `data/readings/` holds **516 files, 5,133 verses, 83,442 pada units**, and
+> `data/reading-checkpoint.json` agrees. Two bookkeeping errors were found and fixed, both
+> documentation-only — no pada unit, checksum or passage record was touched:
+>
+> 1. **The per-hymn "add a row" edits to this file were silent no-ops all session.** There is
+>    no per-hymn table in `session-log.md` (zero `| RV M.H |` rows in HEAD or in history), so
+>    every `str.replace()` targeting one matched nothing and inserted nothing. The running
+>    totals quoted in the commit messages (e.g. "7,976") were therefore **fiction**; the true
+>    corpus total is **5,133 verses**. The header figures were correct only because
+>    `scripts/sync_docs_from_readings.py --write` ran after each commit and derives them from
+>    the data.
+> 2. **The per-mandala summary table here was stale** — Mandala 6 sat at "44 of 75 done"
+>    because nothing derived that Status column from the data. `sync_docs_from_readings.py`
+>    has now been extended to recompute the per-mandala Status column from `data/readings/`
+>    (using the standard Rigvedic hymn counts as a constant), so it cannot drift again.
+>
+> `docs/TODO.md` was correct throughout: its table rows existed, so its edits landed. The
+> lesson stands — hand-maintained tallies drift; derive them from the data.
+
 ---
 
 ## 1. Reading packets — the Rigveda
@@ -15,12 +36,12 @@ the Aufrecht and Eichler witnesses.
 
 | Mandala | Hymns | Verses | Status |
 |---|---|---|---|
-| 1 | 191 | 2,006 | ✅ complete |
-| 2 | 43 | 429 | ✅ complete |
-| 3 | 62 | 617 | ✅ complete |
-| 4 | 58 | 589 | ✅ complete |
+| 1 | 191 | 2,006 | ✅ **COMPLETE** — 191 of 191 done (`rv.01.001`–`rv.01.191`) |
+| 2 | 43 | 429 | ✅ **COMPLETE** — 43 of 43 done (`rv.02.001`–`rv.02.043`) |
+| 3 | 62 | 617 | ✅ **COMPLETE** — 62 of 62 done (`rv.03.001`–`rv.03.062`) |
+| 4 | 58 | 589 | ✅ **COMPLETE** — 58 of 58 done (`rv.04.001`–`rv.04.058`) |
 | 5 | 87 | 727 | ✅ **COMPLETE** — 87 of 87 done (`rv.05.001`–`rv.05.087`) |
-| 6 | 75 | 765 | 🔶 **44 of 75 done** (`rv.06.001`–`rv.06.044`); **next** (`rv.06.045`) |
+| 6 | 75 | 765 | ✅ **COMPLETE** — 75 of 75 done (`rv.06.001`–`rv.06.075`) |
 | 7 | 104 | 841 | ⬜ pending |
 | 8 | 103 | 1,716 | ⬜ pending |
 | 9 | 114 | 1,108 | ⬜ pending |
@@ -29,8 +50,11 @@ the Aufrecht and Eichler witnesses.
 
 ### Next actions
 
-- [ ] **Mandala 5** — continue from `rv.06.045.01`. The source is already acquired and the
-      extraction is already gated, so the remaining work is purely authored analysis.
+- [ ] **Mandala 7** — continue from `rv.07.001.01`. Mandala 6 is complete (75 of 75). The
+      source is already acquired and the extraction is already gated, so the remaining work
+      is purely authored analysis. See the collapsed-unit register for RV 7.9, 38.10, 46.1,
+      47.4, 79.5 and the multiword-run register for RV 121.10, 61.10, 73.9, 93.16, 97.8,
+      177.1, 184.3, 164.49 before building those packets.
 - [x] ~~**Scan Mandala 5 for the multi-line verse defect.**~~ Done for **all ten mandalas**
       by `scripts/audit_gretil_rigveda_witnesses.py`. Mandala 5 has **4** wrapped verses and
       **52** run-together units. Per-verse unit counts are now trustworthy everywhere.
