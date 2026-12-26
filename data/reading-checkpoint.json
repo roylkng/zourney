@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.07.027.01",
+  "next_passage": "rv.07.028.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -5368,7 +5368,12 @@
     "rv.07.026.02",
     "rv.07.026.03",
     "rv.07.026.04",
-    "rv.07.026.05"
+    "rv.07.026.05",
+    "rv.07.027.01",
+    "rv.07.027.02",
+    "rv.07.027.03",
+    "rv.07.027.04",
+    "rv.07.027.05"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -27538,6 +27543,26 @@
     {
       "passage_id": "rv.07.026.05",
       "questions": "Six source artifacts occur in this verse: the INTERNAL-SPACE unit sahasr iṇaḥ; and the compound svasti-bhiḥ. The unit sahasr iṇaḥ carries an INTERNAL SPACE; it may be sahasrā-iṇaḥ or sahasram plus iṇaḥ, and the exact reading is uncertain. The compound svasti-bhiḥ holds a compound hyphen; recurs from RV 7.1.20, .7.1.25, .7.3.10, .7.7.7, .7.8.7, .7.9.6, .7.11.5, .7.12.3, .7.13.3, .7.14.3, .7.19.11, .7.20.10, .7.21.10, .7.22.9, .7.23.6, .7.24.6, .7.25.6. Vasiṣṭha is named in one pada unit. This verse has nineteen pada units."
+    },
+    {
+      "passage_id": "rv.07.027.01",
+      "questions": "Six source artifacts occur in this verse: TWO compound hyphens — nema-dhitā, nṛ-sātā; and the unit gomati. Each holds a compound hyphen. The compound nema-dhitā holds a compound hyphen. The compound nṛ-sātā holds a compound hyphen. The unit gomati is 'the cow-thinking'. The unit vraje is 'in the fold'. This verse has nineteen pada units."
+    },
+    {
+      "passage_id": "rv.07.027.02",
+      "questions": "Six source artifacts occur in this verse: the GLYPH-VARIANT dṛḷhā; magha-van (twice in this verse); and FOUR compound hyphens — sakhi-bhyaḥ, puru-hūta, nṛ-bhyaḥ, vi-cetāḥ, pari-vṛtam. The unit dṛḷhā carries a ḷ GLYPH VARIANT (U+1E37, where ḍ would be expected; recurs from RV 6.50.11, .6.51.5). The compound magha-van holds a compound hyphen; recurs widely and occurs TWICE in this verse. The compound sakhi-bhyaḥ holds a compound hyphen. The compound puru-hūta holds a compound hyphen; recurs from RV 7.24.1. The compound nṛ-bhyaḥ holds a compound hyphen. The compound vi-cetāḥ holds a compound hyphen. The compound pari-vṛtam holds a compound hyphen. This verse has twenty pada units."
+    },
+    {
+      "passage_id": "rv.07.027.03",
+      "questions": "Six source artifacts occur in this verse: TWO compound hyphens — viṣu-rūpam, upa-stutaḥ; and the unit carṣaṇīnām. Each holds a compound hyphen. The compound viṣu-rūpam holds a compound hyphen. The compound upa-stutaḥ holds a compound hyphen. The unit carṣaṇīnām is 'of the people'. The unit codat is 'he urged'. This verse has eighteen pada units."
+    },
+    {
+      "passage_id": "rv.07.027.04",
+      "questions": "Six source artifacts occur in this verse: the UNUSUAL form pīpāya; and FIVE compound hyphens — magha-vā, sa-hūtī, nṛ-bhyaḥ, abhi-vītā, sakhi-bhyaḥ. Each holds a compound hyphen. The compound magha-vā holds a compound hyphen. The compound sa-hūtī holds a compound hyphen. The unit pīpāya is an UNUSUAL form, perhaps a reduplicative or contraction ('for the growth'). The compound nṛ-bhyaḥ holds a compound hyphen; recurs from RV 7.27.2, .7.23.5, .7.24.4. The compound abhi-vītā holds a compound hyphen. The compound sakhi-bhyaḥ holds a compound hyphen; recurs from RV 7.27.2. This verse has twenty pada units."
+    },
+    {
+      "passage_id": "rv.07.027.05",
+      "questions": "Six source artifacts occur in this verse: the DOUBLED HYPHEN go--mat; THREE compound hyphens — aśva-vat, ratha-vat, svasti-bhiḥ; and the reduplicative vavṛtyāma. The unit go--mat carries a DOUBLED HYPHEN (the go-- family); recurs from RV 7.23.6. The compound aśva-vat holds a compound hyphen. The compound ratha-vat holds a compound hyphen. The compound svasti-bhiḥ holds a compound hyphen; recurs widely. The unit vavṛtyāma is a REDUPLICATIVE form of √vṛt (va- prefix). This verse has twenty pada units."
     }
   ],
   "hymn_open_questions": [
@@ -33502,6 +33527,18 @@
         "V1 carries the reduplicative jujoṣat (ju- prefix on √juṣ).",
         "magha-vānam recurs from RV 7.16.7, .7.20.10, .7.21.10; vi-bhaktā from RV 7.18.24; svasti-bhiḥ widely.",
         "navīyaḥ, vedhasaḥ, taraṇiḥ, mithaḥ-turaḥ, priyāṇi, kṛṣṭīnām (V1-V5) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.07.027",
+      "questions": [
+        "Source artifacts preserved verbatim across the five verses: 19 compound hyphens; 1 doubled hyphen (go--mat V5); the ḷ GLYPH VARIANT dṛḷhā (V2); the reduplicative vavṛtyāma (V5); the UNUSUAL form pīpāya (V4); no attached glosses, no internal spaces.",
+        "V2 carries magha-van TWICE in one verse, the ḷ glyph variant dṛḷhā (recurs from RV 6.50.11, .6.51.5), and puru-hūta (recurs from RV 7.24.1).",
+        "V4 carries the unusual form pīpāya ('for the growth', perhaps a reduplicative or contraction).",
+        "V5 carries the doubled-hyphen go--mat (recurs from RV 7.23.6) and the reduplicative vavṛtyāma.",
+        "nṛ-bhyaḥ recurs from RV 7.23.5, .7.24.4; sakhi-bhyaḥ from RV 7.27.2; svasti-bhiḥ widely.",
+        "nema-dhitā, gomati, vraje, cakānaḥ, carṣaṇīnām, viṣu-rūpam, varivaḥ, vyantaḥ (V1-V5) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
