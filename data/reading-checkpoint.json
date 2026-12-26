@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.07.024.01",
+  "next_passage": "rv.07.025.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -5351,7 +5351,13 @@
     "rv.07.023.03",
     "rv.07.023.04",
     "rv.07.023.05",
-    "rv.07.023.06"
+    "rv.07.023.06",
+    "rv.07.024.01",
+    "rv.07.024.02",
+    "rv.07.024.03",
+    "rv.07.024.04",
+    "rv.07.024.05",
+    "rv.07.024.06"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -27453,6 +27459,30 @@
     {
       "passage_id": "rv.07.023.06",
       "questions": "Six source artifacts occur in this verse: the DOUBLED HYPHEN go--mat; and THREE compound hyphens — vajra-bāhum, vīra-vat, svasti-bhiḥ. Each holds a compound hyphen. The unit go--mat carries a DOUBLED HYPHEN (the go-- family). The compound vajra-bāhum holds a compound hyphen. The compound vīra-vat holds a compound hyphen; recurs from RV 7.16.12. The compound svasti-bhiḥ holds a compound hyphen; recurs widely. Vasiṣṭha is named in one pada unit (vasiṣṭhāsaḥ). This verse has twenty pada units."
+    },
+    {
+      "passage_id": "rv.07.024.01",
+      "questions": "Six source artifacts occur in this verse: TWO compound hyphens — nṛ-bhiḥ, puru-hūta. Each holds a compound hyphen. The compound nṛ-bhiḥ holds a compound hyphen; recurs from RV 7.19.4, .7.20.8, .7.22.7. The compound puru-hūta holds a compound hyphen; compare puruhūte at RV 7.2.6, which carries the same first member. The unit yoniḥ is 'the origin'. The unit avitā is 'the support'. This verse has twenty-two pada units."
+    },
+    {
+      "passage_id": "rv.07.024.02",
+      "questions": "Six source artifacts occur in this verse: FOUR compound hyphens — dvi-barhāḥ, pari-siktā, visṛṣṭa-dhenā, su-vṛktiḥ. Each holds a compound hyphen. The compound dvi-barhāḥ holds a compound hyphen. The compound pari-siktā holds a compound hyphen. The compound visṛṣṭa-dhenā holds a compound hyphen. The compound su-vṛktiḥ holds a compound hyphen. The unit gṛbhītam is 'the grasped'. This verse has sixteen pada units."
+    },
+    {
+      "passage_id": "rv.07.024.03",
+      "questions": "Six source artifacts occur in this verse: the compound sama-peyāya; and the unit madryañcam. The compound sama-peyāya holds a compound hyphen. The unit madryañcam is 'the joy-seeking'. The unit ṛjīṣin is 'the wholesome'. The unit āṅgūṣam is 'the limb'. This verse has eighteen pada units."
+    },
+    {
+      "passage_id": "rv.07.024.04",
+      "questions": "Six source artifacts occur in this verse: the ATTACHED GLOSS asme iti; and FOUR compound hyphens — ūti-bhiḥ, sa-joṣāḥ, hari-aśva, su-śipra. Each holds a compound hyphen. The unit asme iti holds a word and its iti gloss ('to us' thus), recurs from RV 7.21.8, .7.22.9. The compound ūti-bhiḥ holds a compound hyphen; recurs from RV 7.19.3. The compound sa-joṣāḥ holds a compound hyphen; recurs widely. The compound hari-aśva holds a compound hyphen; recurs from RV 7.21.1, .7.22.1. The compound su-śipra holds a compound hyphen. This verse has seventeen pada units."
+    },
+    {
+      "passage_id": "rv.07.024.05",
+      "questions": "Six source artifacts occur in this verse: TWO compound hyphens — dhuri-iva, divi-iva; and the unit vasāūnām. Each holds a compound hyphen. The compound dhuri-iva holds a compound hyphen. The compound divi-iva holds a compound hyphen. The unit vasāūnām is 'of the rulers'. The unit śromatam is 'the comfort'. This verse has twenty-two pada units."
+    },
+    {
+      "passage_id": "rv.07.024.06",
+      "questions": "Six source artifacts occur in this verse: FOUR compound hyphens — su-matim, maghavat-bhyaḥ, su-vīrām, svasti-bhiḥ; and the unit vāryasya. Each holds a compound hyphen. The compound su-matim holds a compound hyphen; recurs from RV 7.5.9, .7.6.6. The compound maghavat-bhyaḥ holds a compound hyphen; recurs from RV 7.18.9. The compound su-vīrām holds a compound hyphen. The compound svasti-bhiḥ holds a compound hyphen; recurs widely. This verse has nineteen pada units."
     }
   ],
   "hymn_open_questions": [
@@ -33380,6 +33410,18 @@
         "Vasiṣṭha named V1; vasiṣṭhāsaḥ V6; Vṛtrāṇi V3; Airata, Nahi (V1-V2).",
         "sa-marye recurs from RV 7.19.2; mahi-tvā recurs from RV 7.13.2, .7.20.4; ni-yutaḥ from RV 7.18.10; vajra-bāhum from RV 7.18.12; svasti-bhiḥ widely.",
         "deva-jāmiḥ, vi-vāci, staryaḥ, śuṣmiṇam, tuvi-rādhasam, deva-trā (V1-V6) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.07.024",
+      "questions": [
+        "Source artifacts preserved verbatim across the six verses: 17 compound hyphens; 1 attached-gloss occurrence (asme iti V4); no doubled hyphens, no internal spaces.",
+        "V4 carries the attached gloss asme iti ('to us' thus), recurs from RV 7.21.8, .7.22.9.",
+        "V1 carries puru-hūta (compare puruhūte at RV 7.2.6); nṛ-bhiḥ recurs from RV 7.19.4, .7.20.8, .7.22.7.",
+        "V4 carries ūti-bhiḥ (recurs from RV 7.19.3), sa-joṣāḥ (recurs widely), hari-aśva (recurs from RV 7.21.1, .7.22.1).",
+        "V6 carries su-matim (recurs from RV 7.5.9, .7.6.6), maghavat-bhyaḥ (recurs from RV 7.18.9), svasti-bhiḥ (recurs widely).",
+        "yoniḥ, ṛjīṣin, madryañcam, āṅgūṣam, varīvṛjat, vasāūnām, śromatam, vāryasya (V1-V6) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
