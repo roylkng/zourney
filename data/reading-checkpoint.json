@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.07.043.01",
+  "next_passage": "rv.07.044.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -5533,7 +5533,12 @@
     "rv.07.042.03",
     "rv.07.042.04",
     "rv.07.042.05",
-    "rv.07.042.06"
+    "rv.07.042.06",
+    "rv.07.043.01",
+    "rv.07.043.02",
+    "rv.07.043.03",
+    "rv.07.043.04",
+    "rv.07.043.05"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -28363,6 +28368,26 @@
     {
       "passage_id": "rv.07.042.06",
       "questions": "Six source artifacts occur in this verse: the ATTACHED GLOSS asme iti; and THREE compound hyphens — rāyaḥ-kāmaḥ, viśva-psnyasya, svasti-bhiḥ. The unit asme iti holds a word and its iti gloss ('to us' thus); recurs from RV 7.20.5, .7.21.3, .7.22.2, .7.24.4, .7.29.5, .7.34.21. The compound rāyaḥ-kāmaḥ holds a compound hyphen; recurs from RV 7.33.3, .7.34.5. The compound viśva-psnyasya holds a compound hyphen. The compound svasti-bhiḥ holds a compound hyphen; recurs from RV 7.1.20/.25 onward. This verse has seventeen pada units."
+    },
+    {
+      "passage_id": "rv.07.043.01",
+      "questions": "Six source artifacts occur in this verse: the ATTACHED GLOSS pṛthivī iti; and THREE compound hyphens — deva-yantaḥ, namaḥ-bhiḥ, vi-yanti. The unit pṛthivī iti holds a word and its iti gloss ('the earth' thus). The compound deva-yantaḥ holds a compound hyphen. The compound namaḥ-bhiḥ holds a compound hyphen; recurs from RV 7.33.13, .7.34.14, .7.42.3. The compound vi-yanti holds a compound hyphen. This verse has eighteen pada units."
+    },
+    {
+      "passage_id": "rv.07.043.02",
+      "questions": "Six source artifacts occur in this verse: TWO compound hyphens — sa-manasaḥ, deva-yūni; and the unit ghṛtācīḥ. Each holds a compound hyphen. The compound sa-manasaḥ holds a compound hyphen; recurs from RV 7.43.4. The compound deva-yūni holds a compound hyphen. The unit ghṛtācīḥ is 'the butter-...'. The unit stṛṇīta is 'let the sacrifice-grass spread'. This verse has eighteen pada units."
+    },
+    {
+      "passage_id": "rv.07.043.03",
+      "questions": "Six source artifacts occur in this verse: the compound vi-bhṛtrāḥ; and the compound deva-tātā. Each holds a compound hyphen. The compound vi-bhṛtrāḥ holds a compound hyphen. The compound deva-tātā holds a compound hyphen; recurs from RV 7.41.6. The unit karitikaḥ is 'Karitika'. The unit mṛdhaḥ is 'the ...'. This verse has nineteen pada units."
+    },
+    {
+      "passage_id": "rv.07.043.04",
+      "questions": "Six source artifacts occur in this verse: TWO compound hyphens — su-dughāḥ, sa-manasaḥ; and the unit gantana. Each holds a compound hyphen. The compound su-dughāḥ holds a compound hyphen; recurs from RV 7.36.6. The compound sa-manasaḥ holds a compound hyphen; recurs from RV 7.43.2. The unit gantana is 'the going'. The unit jyeṣṭham is 'the eldest'. This verse has twenty pada units."
+    },
+    {
+      "passage_id": "rv.07.043.05",
+      "questions": "Six source artifacts occur in this verse: the compound sadha-mādaḥ; and the compound svasti-bhiḥ. Each holds a compound hyphen. The compound sadha-mādaḥ holds a compound hyphen; recurs from RV 7.32.1. The compound svasti-bhiḥ holds a compound hyphen; recurs from RV 7.1.20/.25 onward. The unit ariṣṭāḥ is 'the not-injuring', recurs from RV 7.42.4. The unit sahasāvan is 'the suddenly-...'. This verse has nineteen pada units."
     }
   ],
   "hymn_open_questions": [
@@ -34508,6 +34533,17 @@
         "adrī iti (V1) recurs from RV 7.39.1; oṃ iti (V3) from RV 6.71, .7.4.8/.9; asme iti (V6) from RV 7.20.5, .7.21.3, .7.22.2, .7.24.4, .7.29.5, .7.34.21; namaḥ-bhiḥ (V3) from RV 7.33.13, .7.34.14; rāyaḥ-kāmaḥ (V6) from RV 7.33.3, .7.34.5; svasti-bhiḥ (V6) from RV 7.1.20/.25 onward; mitrāvaruṇā (V5) from RV 7.41.1.",
         "agn iḥ (V4) carries the internal-space pattern of v i (RV 7.36.1, .7.36.5), ā vātasya (RV 7.36.3), ast i (RV 7.40.3), it i (RV 7.41.2).",
         "brahmāṇaḥ, krandanuḥ, adhvarasya, sana-vittaḥ, vīra-vāhaḥ, syona-śīḥ, viśva-psnyasya, sahasyam, duroṇe, revataḥ, iyatyai (V1-V6) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.07.043",
+      "questions": [
+        "Source artifacts preserved verbatim across the five verses: 11 compound hyphens; 1 attached-gloss occurrence (pṛthivī iti V1); no collapsed glosses, no doubled hyphens, no internal spaces.",
+        "The unit karitikaḥ (V3) is the word Karitika (a name), which happens to contain the 'iti' substring; it is NOT a gloss and is not counted among the collapsed glosses. Verified by inspection.",
+        "namaḥ-bhiḥ (V1) recurs from RV 7.33.13, .7.34.14, .7.42.3; deva-tātā (V3) from RV 7.41.6; su-dughāḥ (V4) from RV 7.36.6; sa-manasaḥ recurs (V2, V4); sadha-mādaḥ (V5) from RV 7.32.1; ariṣṭāḥ (V5) from RV 7.42.4; svasti-bhiḥ (V5) from RV 7.1.20/.25 onward.",
+        "pṛthivī iti (V1) is an attached gloss ('the earth' thus), distinct from the compound hyphens.",
+        "putrāsaḥ, vi-bhṛtrāḥ, sānau, viśvācī, mṛdhaḥ, sīṣapanta, joṣam, yajatrāḥ, dhārāḥ, gantana, sahasāvan, āskrāḥ, śocīṃṣi, ghṛtācīḥ, stṛṇīta (V1-V5) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
