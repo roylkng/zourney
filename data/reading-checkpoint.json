@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.06.034.01",
+  "next_passage": "rv.06.035.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4701,7 +4701,12 @@
     "rv.06.033.02",
     "rv.06.033.03",
     "rv.06.033.04",
-    "rv.06.033.05"
+    "rv.06.033.05",
+    "rv.06.034.01",
+    "rv.06.034.02",
+    "rv.06.034.03",
+    "rv.06.034.04",
+    "rv.06.034.05"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -24203,6 +24208,26 @@
     {
       "passage_id": "rv.06.033.05",
       "questions": "Six source artifacts occur in this verse: the unit aparāya; the unit mṛḷīkaḥ, which carries the GLYPH VARIANT ḷ; the unit abhiṣṭau, which recurs from RV 6.21.8 in a related form; the unit mahinasya, which recurs from RV 6.26.8 in a related form; the compound gosa-tamāḥ; and the unit pārye, which recurs from RV 6.18.14, .23.2 and RV 6.26.1. The unit itthā recurs from RV 5.84.1, .16.16, .18.5 and RV 6.32.5. The glyph-variant family now spans fourteen units across both mandalas."
+    },
+    {
+      "passage_id": "rv.06.034.01",
+      "questions": "Seven source artifacts occur in this verse: the unit tve; the unit vi-bhvaḥ; the unit manīṣāḥ; the compound uktha-arkā; and the unit pūrvīḥ, which recurs from RV 6.24.3 and RV 6.28.1 in related forms. The unit stutayaḥ is 'the praises'. The unit paspṛdhre is 'they longed'. The reading of vi-bhvaḥ as 'the mutual' is provisional."
+    },
+    {
+      "passage_id": "rv.06.034.02",
+      "questions": "Seven source artifacts occur in this verse: the unit puru-hūtaḥ, which recurs from RV 6.18.1 and RV 6.16.26 in related forms; the compound puru-gūrtaḥ; the unit ṛbhvā; the compound puru-praśastaḥ; and the compound anu-mādyaḥ. The compound puru-praśastaḥ holds TWO puru-prefixes with a single compound hyphen. The reading of puru-gūrtaḥ as 'the many-worked' is provisional."
+    },
+    {
+      "passage_id": "rv.06.034.03",
+      "questions": "Six source artifacts occur in this verse: the unit hiṃsanti; the unit vāṇīḥ; the unit nakṣanti; the unit vadharyantīḥ; the compound girvaṇasam; and the unit stotāraḥ. The unit śatam and sahasram occur in consecutive units. The unit śam is 'the peace'. The reading of hiṃsanti as 'they injure' is provisional."
+    },
+    {
+      "passage_id": "rv.06.034.04",
+      "questions": "Six source artifacts occur in this verse: the unit māsā; the unit arcāiva, which carries an internal contraction; the unit dhanvan; the unit satrāḥ; and the unit havanāni. The unit mimikṣaḥ recurs from RV 6.29.2 and .29.3. The unit vavṛdhuḥ recurs from RV 6.19.1 in a related form. The compound arcāiva joins yūthāiva and vanāiva in the internal-contraction class."
+    },
+    {
+      "passage_id": "rv.06.034.05",
+      "questions": "Six source artifacts occur in this verse: the unit āṅgūṣam; the compound mati-bhiḥ, which recurs from RV 6.22.2 and RV 6.23.6; the compound vṛtra-tūrye, which recurs from RV 6.18.6; the compound viśva-āyuḥ, which recurs from RV 6.20.5 and RV 6.33.4; and the unit avitā, which recurs from RV 6.33.4. The unit avāci is 'he spoke'. The reading of āṅgūṣam as 'the inch' is provisional."
     }
   ],
   "hymn_open_questions": [
@@ -29304,6 +29329,18 @@
         "samat-su recurs from RV 6.18.6 and RV 6.25.9; itthā recurs from RV 5.84.1, .16.16, .18.5 and RV 6.32.5.",
         "The unit-count gate found no error in this hymn.",
         "sauvaśvyam, dāsvān, aśāyaḥ, tvāūtaḥ, sanitā, vadhīḥ, su-dhitebhiḥ, akavābhiḥ, avitā, nema-dhitā, mṛḷīkaḥ, aparāya, abhiṣṭau, gosa-tamāḥ (V1-V5) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.06.034",
+      "questions": [
+        "Nineteen source artifacts are preserved verbatim across the five verses: the unit arcāiva (V4) with an internal contraction; the compound puru-gūrtaḥ and puru-praśastaḥ (V2), the latter holding a puru prefix with a single compound hyphen; and the compound hyphens uktha-arkā, vi-bhvaḥ, anu-mādyaḥ, puru-hūtaḥ, puru-gūrtaḥ, puru-praśastaḥ, girvaṇasam, mati-bhiḥ, vṛtra-tūrye, viśva-āyuḥ, arcāiva.",
+        "V2 carries THREE puru-prefixed compounds in one verse — puru-hūtaḥ, puru-gūrtaḥ and puru-praśastaḥ — the densest concentration of that prefix found so far.",
+        "V4's arcāiva joins yūthāiva (RV 6.19.3, .29.5) and vanāiva (RV 6.33.3) in the internal-contraction class.",
+        "V1 and V2 both use the standalone enclitic it and iti as separate pada units, which is unusual.",
+        "The unit-count gate found no error in this hymn.",
+        "tve, vi-bhvaḥ, manīṣāḥ, uktha-arkā, ṛbhvā, anu-mādyaḥ, hiṃsanti, vāṇīḥ, nakṣanti, vadharyantīḥ, stotāraḥ, girvaṇasam, āṅgūṣam, stotram, āṅgūṣam (V1-V5) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
