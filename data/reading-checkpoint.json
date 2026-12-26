@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.07.017.01",
+  "next_passage": "rv.07.018.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -5273,7 +5273,14 @@
     "rv.07.016.09",
     "rv.07.016.10",
     "rv.07.016.11",
-    "rv.07.016.12"
+    "rv.07.016.12",
+    "rv.07.017.01",
+    "rv.07.017.02",
+    "rv.07.017.03",
+    "rv.07.017.04",
+    "rv.07.017.05",
+    "rv.07.017.06",
+    "rv.07.017.07"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -27063,6 +27070,34 @@
     {
       "passage_id": "rv.07.016.12",
       "questions": "Six source artifacts occur in this verse: TWO compound hyphens — pra-cetasam, su-vīryam; and the unit hotāram. Each holds a compound hyphen. The compound pra-cetasam holds a compound hyphen. The compound su-vīryam holds a compound hyphen. The unit hotāram is 'the offering-priest'. The unit dāśuṣe is 'to the dasyu'. This verse has fourteen pada units."
+    },
+    {
+      "passage_id": "rv.07.017.01",
+      "questions": "Six source artifacts occur in this verse: TWO compound hyphens — su-samidhā, sam-iddhaḥ. The compound su-samidhā holds a compound hyphen. The compound sam-iddhaḥ holds a compound hyphen; recurs from RV 7.12.1. The unit urviyā is 'with the wide'. The unit stṛṇītām is 'you two spread'. This verse has nine pada units."
+    },
+    {
+      "passage_id": "rv.07.017.02",
+      "questions": "Six source artifacts occur in this verse: the unit uśatīḥ; and the unit uśataḥ. The unit uśatīḥ is 'the desiring'. The unit uśataḥ is 'the desiring'. The unit śrayantām is 'they may repose'. The unit dvāraḥ is 'the door'. This verse has eleven pada units."
+    },
+    {
+      "passage_id": "rv.07.017.03",
+      "questions": "Six source artifacts occur in this verse: TWO compound hyphens — su-adhvarā, jāta-vedaḥ. The compound su-adhvarā holds a compound hyphen. The compound jāta-vedaḥ holds a compound hyphen; recurs from RV 7.5.7, .7.5.8, .7.6.7, .7.8.6, .7.9.6, .7.12.2, .7.13.2. The unit vīhi is 'with the invocation'. The unit haviṣā is 'with the invocation'. This verse has eight pada units."
+    },
+    {
+      "passage_id": "rv.07.017.04",
+      "questions": "Six source artifacts occur in this verse: TWO compound hyphens — su-adhvarā, jāta-vedāḥ. The compound su-adhvarā holds a compound hyphen. The compound jāta-vedāḥ holds a compound hyphen; recurs from RV 7.5.7, .7.5.8, .7.6.7, .7.8.6, .7.9.6, .7.12.2. The unit piprayat is 'he two desires'. The unit amṛtān is 'the deathless'. This verse has eight pada units."
+    },
+    {
+      "passage_id": "rv.07.017.05",
+      "questions": "Six source artifacts occur in this verse: the COLLAPSED GLOSS pracetaitipra-cetaḥ. The unit pracetaitipra-cetaḥ is a COLLAPSED GLOSS ('the leading' thus, with the glossed repeat pra-cetaḥ fused). The unit vaṃsva could not be assigned a settled sense. The unit vāryāṇi could not be assigned a settled sense. The unit āśiṣaḥ is 'the blessings'. This verse has nine pada units."
+    },
+    {
+      "passage_id": "rv.07.017.06",
+      "questions": "Six source artifacts occur in this verse: the ATTACHED GLOSS oṃ iti; and the compound havya-vāham. The unit oṃ iti holds a word and its iti gloss, recurs from RV 6.71 and RV 7.4.8, .7.4.9. The compound havya-vāham holds a compound hyphen; recurs from RV 7.10.3, .7.11.4. The unit ūrjaḥ is 'the strength'. The unit napātam is 'the nourisher'. This verse has ten pada units."
+    },
+    {
+      "passage_id": "rv.07.017.07",
+      "questions": "Six source artifacts occur in this verse: the unit ratnā; and the unit iyānaḥ. The unit ratnā is 'with the jewel'. The unit iyānaḥ is 'the going'. The units te and te are repeated. The unit dāśataḥ is 'we two give'. This verse has eleven pada units."
     }
   ],
   "hymn_open_questions": [
@@ -32899,6 +32934,18 @@
         "V6's sukrato itisu-krato is a COLLAPSED GLOSS ('of good thought' thus, with the glossed repeat fused).",
         "V8's dīrgha-śrut appears TRUNCATED (the final vowel is absent); preserved rather than completed.",
         "gṛha-patiḥ recurs from RV 7.15.2; aṃhasaḥ recurs from RV 7.15.3/.13/.15; yaviṣṭhya from RV 7.1.3, .7.3.5, .7.10.5, .7.12.1.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.07.017",
+      "questions": [
+        "SAMHITA GAP: RV 7.17 is entirely absent from the Saṃhitā reference witness (read_samhita(7) holds no line for this hymn). The packet is built from the padapāṭha (rvpp_07u.htm) alone; no Saṃhitā comparison line exists for any of its seven verses. This gap is declared, not worked around.",
+        "Eight source artifacts are preserved verbatim across the seven verses: the COLLAPSED GLOSS pracetaitipra-cetaḥ (V5); the ATTACHED GLOSS oṃ iti (V6); and compound hyphens su-samidhā, sam-iddhaḥ, su-adhvarā (V3, V4), jāta-vedaḥ (V3), jāta-vedāḥ (V4), havya-vāham (V6).",
+        "V5's pracetaitipra-cetaḥ is a COLLAPSED GLOSS ('the leading' thus, with the glossed repeat pra-cetaḥ fused).",
+        "V6's oṃ iti is an ATTACHED GLOSS ('oṃ' thus), recurs from RV 6.71 and RV 7.4.8/.9.",
+        "sam-iddhaḥ recurs from RV 7.12.1; jāta-vedaḥ / jāta-vedāḥ recur from RV 7.5.7/.8 through RV 7.13.2; havya-vāham from RV 7.10.3, .7.11.4.",
+        "vaṃsva, vāryāṇi, urviyā, stṛṇītām, iyānaḥ (V1-V7) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }

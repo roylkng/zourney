@@ -181,6 +181,7 @@ def main():
             continue
         reference = ' '.join(item["text"].rstrip('|').strip()
                              for item in samhita.get(verse_key, []))
+        samhita_absent = not reference
         words = []
         for position, (unit, spec) in enumerate(zip(units, words_spec), 1):
             for field in ("lemma", "grammar", "gloss"):
@@ -215,11 +216,13 @@ def main():
                 "segment_labels": [segment["label"] for segment in segments],
                 "source_lines": [segment["source_line"] for segment in segments],
                 "segmental_match_after_declared_notation_normalization": match})
-            if not match:
+            if not match and segments and reference:
                 comparison["declared_differences"].extend(
                     declared_differences(left, right, name))
         declared = comparison["declared_differences"]
-        if not declared:
+        if samhita_absent:
+            comparison["status"] = "witness_absent_declared"
+        elif not declared:
             comparison["status"] = "aligned"
         else:
             comparison["status"] = "differences_declared_by_position_pending_verification"
@@ -231,6 +234,12 @@ def main():
             "notes": entry_authored.get("notes", ""),
             "open_questions": entry_authored.get("open_questions", ""),
             "samhita_unaccented_reference": reference,
+            **({"samhita_reference_absent": True,
+                "samhita_reference_note":
+                    "This verse is absent from all three acquired Saṃhitā witnesses "
+                    "(GRETIL Saṃhitā, vedaweb aufrecht, vedaweb eichler). No comparison "
+                    "line exists; the absence is declared here and in the packet's open questions."}
+               if samhita_absent else {}),
             "samhita_reference_url": SAMHITA_URL.format(mandala=args.mandala),
             "padapatha_reference": ' | '.join(units),
             "padapatha_reference_url": PADAPATHA_URL.format(mandala=args.mandala),

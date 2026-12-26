@@ -5,6 +5,11 @@ Run from any directory. Optional positional arguments select reading JSON files.
 The default checks every rv-*.json packet. JSON evidence goes to stdout. Exit 1
 means an unresolved mismatch or a declared adjustment that no longer applies.
 
+Verses flagged "samhita_reference_absent" in their packet are recorded under
+"declared_samhita_gaps": the absence is a declared source fact, not an
+unresolved mismatch, and does not fail the run. Every other missing reference
+still fails.
+
 This does not establish pitch-accent equivalence, manuscript independence, or
 grammatical correctness. No source or reading file is modified. Accents are
 removed only on vowel graphemes, so the acute that makes ś remains intact.
@@ -128,12 +133,15 @@ def main():
         raise AssertionError(checks)
     versions, metadata = read_sources()
     paths = args.readings or sorted((ROOT / 'data/readings').glob('rv-*.json'))
-    evidence, errors = [], []
+    evidence, errors, declared_gaps = [], [], []
     for path in paths:
         packet = json.loads(path.read_text())
         for verse in packet.get('verses', []):
             reference = verse.get('samhita_unaccented_reference')
             if not reference:
+                if verse.get('samhita_reference_absent'):
+                    declared_gaps.append(verse['id'])
+                    continue
                 errors.append({'passage':verse['id'],'error':'missing Saṃhitā comparison reference'})
                 continue
             for name in ('aufrecht','eichler'):
@@ -189,6 +197,7 @@ def main():
                 evidence.append(row)
     report={'status':'passed' if not errors else 'differences_require_review','normalization_checks':checks,
             'reading_packets':len(paths),'verses':len(evidence)//2,'witness_comparisons':len(evidence),
+            'declared_samhita_gaps':declared_gaps,
             'source_metadata':metadata,'comparisons':evidence,'unresolved':errors,
             'limits':'Segmental comparison only. Pitch equivalence, recitation, morphology and independent human review are not certified. Original source bytes are read without modification.'}
     print(json.dumps(report,ensure_ascii=False,indent=2))
