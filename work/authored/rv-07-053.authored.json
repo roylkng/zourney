@@ -1,0 +1,786 @@
+{
+ "title": "Ṛgveda 7.53: The-Heaven-and-Earth-hymn",
+ "verses": {
+  "01": {
+   "translation": "Forth, heaven, with-the-sacrifices; 'the earth' thus; with-the-bowings, the-with-..., he-praiseth; 'the-great' thus; 'the-sacrifice' thus; /; 'to you' thus; verily, the-former, the-seers, praising, before, 'the-earth' thus, they-placed; 'the-son-of-god' thus.",
+   "notes": "Heaven; 'the earth' thus; with the bowings; 'the-great' thus; the seers; the son of god.",
+   "open_questions": "Six source artifacts occur in this verse: FOUR ATTACHED GLOSSES — pṛthivī iti, bṛhatī iti, te iti, mahī iti; TWO collapsed glosses — yajatreiti, devaputreitideva-putre; the STRAY SEPARATOR /; and the ḷ GLYPH VARIANT īḷe; and the compound namaḥ-bhiḥ, sa-bādhaḥ. The unit pṛthivī iti holds a word and its iti gloss; bṛhatī iti likewise; te iti likewise; mahī iti likewise. The unit yajatreiti is a collapsed gloss ('the sacrifice' thus). The unit devaputreitideva-putre is a collapsed gloss with a compound hyphen ('the son of god' thus). The unit / is a stray separator; preserved verbatim. The unit īḷe carries the ḷ glyph (U+1E37). The compound namaḥ-bhiḥ holds a compound hyphen; recurs from RV 7.33.13. The compound sa-bādhaḥ holds a compound hyphen. This verse has twenty pada units.",
+   "words": [
+    {
+     "source_pada_unit_position": 1,
+     "surface": "pra",
+     "lemma": "pra",
+     "grammar": "pra, prefix",
+     "gloss": "forth",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 1,
+     "source_pada_unit": "pra"
+    },
+    {
+     "source_pada_unit_position": 2,
+     "surface": "dyāvā",
+     "lemma": "dyāvā",
+     "grammar": "dyāvā(?), 'heaven'; formation uncertain",
+     "gloss": "heaven (uncertain)",
+     "alternatives": [
+      "dyāvā as 'heaven, the sky'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 2,
+     "source_pada_unit": "dyāvā"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "yajñaiḥ",
+     "lemma": "yajñaiḥ",
+     "grammar": "yajñaiḥ(?), 'with the sacrifices'; instrumental pl.",
+     "gloss": "with the sacrifices (uncertain)",
+     "alternatives": [
+      "yajñaiḥ as 'with the sacrifices, with the rites'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 3,
+     "source_pada_unit": "yajñaiḥ"
+    },
+    {
+     "source_pada_unit_position": 4,
+     "surface": "pṛthivī iti",
+     "lemma": "pṛthivī iti",
+     "grammar": "pṛthivī with an attached iti gloss run together; 'the earth' thus",
+     "gloss": "the earth thus (attached gloss retained)",
+     "alternatives": [
+      "pṛthivī and iti taken apart"
+     ],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 4,
+     "source_pada_unit": "pṛthivī iti"
+    },
+    {
+     "source_pada_unit_position": 5,
+     "surface": "namaḥ-bhiḥ",
+     "lemma": "namaḥ-bhiḥ",
+     "grammar": "namaḥ + bhiḥ, 'with the bowings'; compound, sense uncertain; recurs from RV 7.33.13",
+     "gloss": "with the bowings (uncertain)",
+     "alternatives": [
+      "namaḥ-bhiḥ written without the compound hyphen"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 5,
+     "source_pada_unit": "namaḥ-bhiḥ"
+    },
+    {
+     "source_pada_unit_position": 6,
+     "surface": "sa-bādhaḥ",
+     "lemma": "sa-bādhaḥ",
+     "grammar": "sa + bādha, 'the with-...'; compound, sense uncertain",
+     "gloss": "the with-... (uncertain)",
+     "alternatives": [
+      "sa-bādhaḥ written without the compound hyphen"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 6,
+     "source_pada_unit": "sa-bādhaḥ"
+    },
+    {
+     "source_pada_unit_position": 7,
+     "surface": "īḷe",
+     "lemma": "īḷe",
+     "grammar": "īḷe(?), 'he praiseth'; ḷ glyph variant; formation uncertain",
+     "gloss": "he praiseth (ḷ glyph variant)",
+     "alternatives": [
+      "īḷe as 'he praiseth, he lauds'",
+      "the ḷ glyph (U+1E37) is a glyph variant"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 7,
+     "source_pada_unit": "īḷe"
+    },
+    {
+     "source_pada_unit_position": 8,
+     "surface": "bṛhatī iti",
+     "lemma": "bṛhatī iti",
+     "grammar": "bṛhatī with an attached iti gloss run together; 'the-great' thus",
+     "gloss": "the-great thus (attached gloss retained)",
+     "alternatives": [
+      "bṛhatī and iti taken apart"
+     ],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 8,
+     "source_pada_unit": "bṛhatī iti"
+    },
+    {
+     "source_pada_unit_position": 9,
+     "surface": "yajatreiti",
+     "lemma": "yajatreiti",
+     "grammar": "yajatra with an attached iti gloss run together; 'the-sacrifice' thus; collapsed gloss",
+     "gloss": "the-sacrifice thus (collapsed gloss retained)",
+     "alternatives": [
+      "yajatra and iti taken apart"
+     ],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 9,
+     "source_pada_unit": "yajatreiti"
+    },
+    {
+     "source_pada_unit_position": 10,
+     "surface": "/",
+     "lemma": "/",
+     "grammar": "stray separator; preserved verbatim",
+     "gloss": "/ (stray separator)",
+     "alternatives": [
+      "/ taken as a stray separator",
+      "preserved rather than removed, because removing it would be a transcription correction"
+     ],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 10,
+     "source_pada_unit": "/"
+    },
+    {
+     "source_pada_unit_position": 11,
+     "surface": "te iti",
+     "lemma": "te iti",
+     "grammar": "te with an attached iti gloss run together; 'to you' thus",
+     "gloss": "to you thus (attached gloss retained)",
+     "alternatives": [
+      "te and iti taken apart"
+     ],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 11,
+     "source_pada_unit": "te iti"
+    },
+    {
+     "source_pada_unit_position": 12,
+     "surface": "cit",
+     "lemma": "cit",
+     "grammar": "cit, enclitic particle",
+     "gloss": "verily",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 12,
+     "source_pada_unit": "cit"
+    },
+    {
+     "source_pada_unit_position": 13,
+     "surface": "hi",
+     "lemma": "hi",
+     "grammar": "hi, enclitic particle",
+     "gloss": "the former",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 13,
+     "source_pada_unit": "hi"
+    },
+    {
+     "source_pada_unit_position": 14,
+     "surface": "pūrve",
+     "lemma": "pūrve",
+     "grammar": "pūrve(?), 'the former'; formation uncertain",
+     "gloss": "the former (uncertain)",
+     "alternatives": [
+      "pūrve as 'the former, the earlier'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 14,
+     "source_pada_unit": "pūrve"
+    },
+    {
+     "source_pada_unit_position": 15,
+     "surface": "kavayaḥ",
+     "lemma": "kavayaḥ",
+     "grammar": "kavi, 'the seers'; formation uncertain",
+     "gloss": "the seers",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 15,
+     "source_pada_unit": "kavayaḥ"
+    },
+    {
+     "source_pada_unit_position": 16,
+     "surface": "gṛṇantaḥ",
+     "lemma": "gṛṇantaḥ",
+     "grammar": "√gṛṇ, 'praising'; formation uncertain",
+     "gloss": "praising (uncertain)",
+     "alternatives": [
+      "gṛṇantaḥ as 'praising, the praiser'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 16,
+     "source_pada_unit": "gṛṇantaḥ"
+    },
+    {
+     "source_pada_unit_position": 17,
+     "surface": "puraḥ",
+     "lemma": "puraḥ",
+     "grammar": "puraḥ(?), 'before'; formation uncertain",
+     "gloss": "before (uncertain)",
+     "alternatives": [
+      "puraḥ as 'before, in front'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 17,
+     "source_pada_unit": "puraḥ"
+    },
+    {
+     "source_pada_unit_position": 18,
+     "surface": "mahī iti",
+     "lemma": "mahī iti",
+     "grammar": "mahī with an attached iti gloss run together; 'the-earth' thus",
+     "gloss": "the-earth thus (attached gloss retained)",
+     "alternatives": [
+      "mahī and iti taken apart"
+     ],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 18,
+     "source_pada_unit": "mahī iti"
+    },
+    {
+     "source_pada_unit_position": 19,
+     "surface": "dadhire",
+     "lemma": "dadhire",
+     "grammar": "√dhā, 'they placed'; formation uncertain",
+     "gloss": "they placed (uncertain)",
+     "alternatives": [
+      "dadhire as 'they placed, they set'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 19,
+     "source_pada_unit": "dadhire"
+    },
+    {
+     "source_pada_unit_position": 20,
+     "surface": "devaputreitideva-putre",
+     "lemma": "devaputreitideva-putre",
+     "grammar": "deva-putre with an attached iti gloss run together; 'the-son-of-god' thus; collapsed gloss with a compound hyphen",
+     "gloss": "the son of god thus (collapsed gloss retained)",
+     "alternatives": [
+      "deva-putre and iti taken apart",
+      "the unit contains a compound hyphen (deva-putre)"
+     ],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 20,
+     "source_pada_unit": "devaputreitideva-putre"
+    }
+   ]
+  },
+  "02": {
+   "translation": "Forth; 'the-before-born' thus, the-before-born; by-the-father, with-the-new, with-the-songs, make-ye; in-the-house, of-the-true, forth, us; 'heaven-and-earth' thus; by-the-divine, by-the-born, gone; the-greatness, you-two, the-...",
+   "notes": "The before-born; by the father; with the songs; in the house; 'heaven-and-earth' thus; by the divine.",
+   "open_questions": "Six source artifacts occur in this verse: the COLLAAPSED-GLOSS WITH AN INTERNAL SPACE pūrvaje itipūrva-je; the ATTACHED GLOSS dyāvāpṛthivī iti; the compound gīḥ-bhiḥ; and the units navyasībhiḥ, varūtham. The unit pūrvaje itipūrva-je is a collapsed gloss ('the before-born' thus) WITH an internal space; retained verbatim. The unit dyāvāpṛthivī iti holds a word and its iti gloss ('heaven-and-earth' thus). The compound gīḥ-bhiḥ holds a compound hyphen. The unit navyasībhiḥ is 'with the new'. The unit varūtham is 'the ...'. This verse has seventeen pada units.",
+   "words": [
+    {
+     "source_pada_unit_position": 1,
+     "surface": "pra",
+     "lemma": "pra",
+     "grammar": "pra, prefix",
+     "gloss": "forth",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 1,
+     "source_pada_unit": "pra"
+    },
+    {
+     "source_pada_unit_position": 2,
+     "surface": "pūrvaje itipūrva-je",
+     "lemma": "pūrvaje itipūrva-je",
+     "grammar": "pūrvaje with an attached iti gloss run together; 'the-before-born' thus; collapsed gloss WITH an internal space; retained verbatim",
+     "gloss": "the before-born thus (collapsed gloss + internal space retained)",
+     "alternatives": [
+      "pūrvaje and iti taken apart",
+      "the unit has an INTERNAL SPACE; preserved rather than joined, because joining it would be a transcription correction"
+     ],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 2,
+     "source_pada_unit": "pūrvaje itipūrva-je"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "pitarā",
+     "lemma": "pitarā",
+     "grammar": "pitarā(?), 'by the father'; instrumental formation",
+     "gloss": "by the father (uncertain)",
+     "alternatives": [
+      "pitarā as 'by the father, by the sire'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 3,
+     "source_pada_unit": "pitarā"
+    },
+    {
+     "source_pada_unit_position": 4,
+     "surface": "navyasībhiḥ",
+     "lemma": "navyasībhiḥ",
+     "grammar": "navyasībhiḥ(?), 'with the new'; formation uncertain",
+     "gloss": "with the new (uncertain)",
+     "alternatives": [
+      "navyasībhiḥ as 'with the new, with the fresh'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 4,
+     "source_pada_unit": "navyasībhiḥ"
+    },
+    {
+     "source_pada_unit_position": 5,
+     "surface": "gīḥ-bhiḥ",
+     "lemma": "gīḥ-bhiḥ",
+     "grammar": "gī + bhiḥ, 'with the songs'; compound, sense uncertain",
+     "gloss": "with the songs (uncertain)",
+     "alternatives": [
+      "gīḥ-bhiḥ written without the compound hyphen"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 5,
+     "source_pada_unit": "gīḥ-bhiḥ"
+    },
+    {
+     "source_pada_unit_position": 6,
+     "surface": "kṛṇudhvam",
+     "lemma": "kṛṇudhvam",
+     "grammar": "√kṛ, 'make ye'; formation uncertain",
+     "gloss": "make ye (uncertain)",
+     "alternatives": [
+      "kṛṇudhvam as 'make ye, do ye'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 6,
+     "source_pada_unit": "kṛṇudhvam"
+    },
+    {
+     "source_pada_unit_position": 7,
+     "surface": "sadane",
+     "lemma": "sadane",
+     "grammar": "sadane(?), 'in the house'; locative formation",
+     "gloss": "in the house (uncertain)",
+     "alternatives": [
+      "sadane as 'in the house, in the abode'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 7,
+     "source_pada_unit": "sadane"
+    },
+    {
+     "source_pada_unit_position": 8,
+     "surface": "ṛtasya",
+     "lemma": "ṛtasya",
+     "grammar": "ṛtasya(?), 'of the true'; genitive formation",
+     "gloss": "of the true (uncertain)",
+     "alternatives": [
+      "ṛtasya as 'of the true, of the right'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 8,
+     "source_pada_unit": "ṛtasya"
+    },
+    {
+     "source_pada_unit_position": 9,
+     "surface": "ā",
+     "lemma": "ā",
+     "grammar": "ā, prefix",
+     "gloss": "forth",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 9,
+     "source_pada_unit": "ā"
+    },
+    {
+     "source_pada_unit_position": 10,
+     "surface": "naḥ",
+     "lemma": "naḥ",
+     "grammar": "asmad; dative or accusative pl.",
+     "gloss": "us",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 10,
+     "source_pada_unit": "naḥ"
+    },
+    {
+     "source_pada_unit_position": 11,
+     "surface": "dyāvāpṛthivī iti",
+     "lemma": "dyāvāpṛthivī iti",
+     "grammar": "dyāvāpṛthivī with an attached iti gloss run together; 'heaven-and-earth' thus",
+     "gloss": "heaven-and-earth thus (attached gloss retained)",
+     "alternatives": [
+      "dyāvāpṛthivī and iti taken apart"
+     ],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 11,
+     "source_pada_unit": "dyāvāpṛthivī iti"
+    },
+    {
+     "source_pada_unit_position": 12,
+     "surface": "daivyena",
+     "lemma": "daivyena",
+     "grammar": "daivyena(?), 'by the divine'; instrumental formation",
+     "gloss": "by the divine (uncertain)",
+     "alternatives": [
+      "daivyena as 'by the divine, by the heavenly'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 12,
+     "source_pada_unit": "daivyena"
+    },
+    {
+     "source_pada_unit_position": 13,
+     "surface": "janena",
+     "lemma": "janena",
+     "grammar": "jana(?), 'by the born'; instrumental formation",
+     "gloss": "by the born (uncertain)",
+     "alternatives": [
+      "janena as 'by the born, by the produced'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 13,
+     "source_pada_unit": "janena"
+    },
+    {
+     "source_pada_unit_position": 14,
+     "surface": "yātam",
+     "lemma": "yātam",
+     "grammar": "yātam(?), 'gone'; formation uncertain",
+     "gloss": "gone (uncertain)",
+     "alternatives": [
+      "yātam as 'gone, the gone'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 14,
+     "source_pada_unit": "yātam"
+    },
+    {
+     "source_pada_unit_position": 15,
+     "surface": "mahi",
+     "lemma": "mahi",
+     "grammar": "mahi(?), 'the greatness'; formation uncertain",
+     "gloss": "the greatness (uncertain)",
+     "alternatives": [
+      "mahi as 'the greatness, the majesty'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 15,
+     "source_pada_unit": "mahi"
+    },
+    {
+     "source_pada_unit_position": 16,
+     "surface": "vām",
+     "lemma": "vām",
+     "grammar": "yuṣmad; dative or accusative pl.",
+     "gloss": "you two",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 16,
+     "source_pada_unit": "vām"
+    },
+    {
+     "source_pada_unit_position": 17,
+     "surface": "varūtham",
+     "lemma": "varūtham",
+     "grammar": "varūtham(?), 'the ...'; formation uncertain",
+     "gloss": "the ... (uncertain)",
+     "alternatives": [
+      "varūtham as 'the ..., the ...'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 17,
+     "source_pada_unit": "varūtham"
+    }
+   ]
+  },
+  "03": {
+   "translation": "'Indeed' thus; to-you-two, the-treasure-given, are, the-many; 'heaven-and-earth' thus; to-the-good-giver; 'to us' thus, you-placed; which, the-not-being, the-...; you-two, protect; with-the-well-being; always, us.",
+   "notes": "'Indeed' thus; the treasure-given; 'heaven-and-earth' thus; to the good-giver; 'to us' thus; with the well-being.",
+   "open_questions": "Six source artifacts occur in this verse: THREE ATTACHED GLOSSES — uto iti, dyāvāpṛthivī iti, asme iti; and TWO compound hyphens — ratna-dheyāni, su-dāse, svasti-bhiḥ; and the unit askṛdhoyu. The unit uto iti holds a word and its iti gloss ('indeed' thus); recurs from RV 7.29. The unit dyāvāpṛthivī iti holds a word and its iti gloss ('heaven-and-earth' thus); recurs from RV 7.53.2. The unit asme iti holds a word and its iti gloss ('to us' thus); recurs from RV 7.20.5, .7.48.1, .7.48.4. The compound ratna-dheyāni holds a compound hyphen. The compound su-dāse holds a compound hyphen; recurs from RV 7.24.2. The compound svasti-bhiḥ holds a compound hyphen; recurs from RV 7.1.20/.25 onward. The unit askṛdhoyu is 'the ...'. This verse has eighteen pada units.",
+   "words": [
+    {
+     "source_pada_unit_position": 1,
+     "surface": "uto iti",
+     "lemma": "uto iti",
+     "grammar": "uto with an attached iti gloss run together; 'indeed' thus; recurs from RV 7.29",
+     "gloss": "indeed thus (attached gloss retained)",
+     "alternatives": [
+      "uto and iti taken apart"
+     ],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 1,
+     "source_pada_unit": "uto iti"
+    },
+    {
+     "source_pada_unit_position": 2,
+     "surface": "hi",
+     "lemma": "hi",
+     "grammar": "hi, enclitic particle",
+     "gloss": "the former",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 2,
+     "source_pada_unit": "hi"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "vām",
+     "lemma": "vām",
+     "grammar": "yuṣmad; dative or accusative pl.",
+     "gloss": "to you two",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 3,
+     "source_pada_unit": "vām"
+    },
+    {
+     "source_pada_unit_position": 4,
+     "surface": "ratna-dheyāni",
+     "lemma": "ratna-dheyāni",
+     "grammar": "ratna + dheyāni, 'the treasure-given'; compound, sense uncertain",
+     "gloss": "the treasure-given (uncertain)",
+     "alternatives": [
+      "ratna-dheyāni written without the compound hyphen"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 4,
+     "source_pada_unit": "ratna-dheyāni"
+    },
+    {
+     "source_pada_unit_position": 5,
+     "surface": "santi",
+     "lemma": "santi",
+     "grammar": "√as, 'are'; formation uncertain",
+     "gloss": "are (uncertain)",
+     "alternatives": [
+      "santi as 'are, they are'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 5,
+     "source_pada_unit": "santi"
+    },
+    {
+     "source_pada_unit_position": 6,
+     "surface": "purūṇi",
+     "lemma": "purūṇi",
+     "grammar": "purūṇi(?), 'the many'; formation uncertain",
+     "gloss": "the many (uncertain)",
+     "alternatives": [
+      "purūṇi as 'the many, the numerous'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 6,
+     "source_pada_unit": "purūṇi"
+    },
+    {
+     "source_pada_unit_position": 7,
+     "surface": "dyāvāpṛthivī iti",
+     "lemma": "dyāvāpṛthivī iti",
+     "grammar": "dyāvāpṛthivī with an attached iti gloss run together; 'heaven-and-earth' thus; recurs from RV 7.53.2",
+     "gloss": "heaven-and-earth thus (attached gloss retained)",
+     "alternatives": [
+      "dyāvāpṛthivī and iti taken apart"
+     ],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 7,
+     "source_pada_unit": "dyāvāpṛthivī iti"
+    },
+    {
+     "source_pada_unit_position": 8,
+     "surface": "su-dāse",
+     "lemma": "su-dāse",
+     "grammar": "su + dāse, 'to the good-giver'; compound, sense uncertain; recurs from RV 7.24.2",
+     "gloss": "to the good-giver (uncertain)",
+     "alternatives": [
+      "su-dāse written without the compound hyphen"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 8,
+     "source_pada_unit": "su-dāse"
+    },
+    {
+     "source_pada_unit_position": 9,
+     "surface": "asme iti",
+     "lemma": "asme iti",
+     "grammar": "asme with an attached iti gloss run together; 'to us' thus; recurs from RV 7.20.5, .7.48.1, .7.48.4",
+     "gloss": "to us thus (attached gloss retained)",
+     "alternatives": [
+      "asme and iti taken apart"
+     ],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 9,
+     "source_pada_unit": "asme iti"
+    },
+    {
+     "source_pada_unit_position": 10,
+     "surface": "dhattam",
+     "lemma": "dhattam",
+     "grammar": "√dhā, 'you placed'; formation uncertain",
+     "gloss": "you placed (uncertain)",
+     "alternatives": [
+      "dhattam as 'you placed, you set'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 10,
+     "source_pada_unit": "dhattam"
+    },
+    {
+     "source_pada_unit_position": 11,
+     "surface": "yat",
+     "lemma": "yat",
+     "grammar": "yat, relative pronoun n.",
+     "gloss": "which",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 11,
+     "source_pada_unit": "yat"
+    },
+    {
+     "source_pada_unit_position": 12,
+     "surface": "asat",
+     "lemma": "asat",
+     "grammar": "asat(?), 'the not-being'; formation uncertain",
+     "gloss": "the not-being (uncertain)",
+     "alternatives": [
+      "asat as 'the not-being, the unreal'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 12,
+     "source_pada_unit": "asat"
+    },
+    {
+     "source_pada_unit_position": 13,
+     "surface": "askṛdhoyu",
+     "lemma": "askṛdhoyu",
+     "grammar": "askṛdhoyu(?), 'the ...'; formation uncertain",
+     "gloss": "the ... (uncertain)",
+     "alternatives": [
+      "askṛdhoyu as 'the ..., the ...'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 13,
+     "source_pada_unit": "askṛdhoyu"
+    },
+    {
+     "source_pada_unit_position": 14,
+     "surface": "yūyam",
+     "lemma": "yūyam",
+     "grammar": "yuṣmad; nominative pl.",
+     "gloss": "you two",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 14,
+     "source_pada_unit": "yūyam"
+    },
+    {
+     "source_pada_unit_position": 15,
+     "surface": "pāta",
+     "lemma": "pāta",
+     "grammar": "√pā, 'protect'; formation uncertain",
+     "gloss": "protect (uncertain)",
+     "alternatives": [
+      "pāta as 'protect, may protect'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 15,
+     "source_pada_unit": "pāta"
+    },
+    {
+     "source_pada_unit_position": 16,
+     "surface": "svasti-bhiḥ",
+     "lemma": "svasti-bhiḥ",
+     "grammar": "svasti + bhiḥ, 'with the well-being'; compound, sense uncertain; recurs from RV 7.1.20/.25, .7.3.10, .7.7.7, .7.8.7, .7.9.6, .7.11.5, .7.12.3, .7.13.3, .7.14.3, .7.34.25, .7.35.15, .7.36.9, .7.39.7, .7.40.7, .7.41.7, .7.42.6, .7.45.4, .7.46.4, .7.47.4, .7.48.4, .7.51.3",
+     "gloss": "with the well-being (uncertain)",
+     "alternatives": [
+      "svasti-bhiḥ written without the compound hyphen"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 16,
+     "source_pada_unit": "svasti-bhiḥ"
+    },
+    {
+     "source_pada_unit_position": 17,
+     "surface": "sadā",
+     "lemma": "sadā",
+     "grammar": "sadā(?), 'always'; formation uncertain",
+     "gloss": "always (uncertain)",
+     "alternatives": [
+      "sadā as 'always, ever'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 17,
+     "source_pada_unit": "sadā"
+    },
+    {
+     "source_pada_unit_position": 18,
+     "surface": "naḥ",
+     "lemma": "naḥ",
+     "grammar": "asmad; dative or accusative pl.",
+     "gloss": "us",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 18,
+     "source_pada_unit": "naḥ"
+    }
+   ]
+  }
+ },
+ "open_questions": [
+  "Source artifacts preserved verbatim across the three verses: 8 compound hyphens; 8 attached-gloss occurrences; 3 collapsed glosses; 1 internal-space unit (pūrvaje itipūrva-je V2); 1 stray separator (/ V1); 1 ḷ glyph variant (īḷe V1); no doubled hyphens.",
+  "uto iti (V3) recurs from RV 7.29; asme iti (V3) from RV 7.20.5, .7.48.1, .7.48.4; su-dāse (V3) from RV 7.24.2; namaḥ-bhiḥ (V1) from RV 7.33.13; svasti-bhiḥ (V3) from RV 7.1.20/.25 onward.",
+  "The collapsed gloss pūrvaje itipūrva-je (V2) ALSO carries an internal space; it is both a collapsed gloss and an internal-space unit.",
+  "This is a first pass. No verse in this hymn has been independently reviewed."
+ ],
+ "reading_structure": "A three-verse heaven-and-earth hymn. V1 is artifact-dense: four attached glosses, two collapsed glosses, a stray separator, the ḷ glyph variant īḷe, and the compounds namaḥ-bhiḥ, sa-bādhaḥ. V2 the collapsed-gloss-with-internal-space pūrvaje itipūrva-je and the attached gloss dyāvāpṛthivī iti. V3 three attached glosses and three compounds.",
+ "interpretive_findings": [
+  "Six compound hyphens, eight attached glosses, three collapsed glosses, one internal-space unit, one stray separator and one ḷ glyph variant are preserved verbatim.",
+  "uto iti, asme iti, su-dāse, namaḥ-bhiḥ, svasti-bhiḥ recur across the hymn and earlier.",
+  "Every witness difference is declared by position and verified by re-derivation."
+ ]
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.07.053.01",
+  "next_passage": "rv.07.054.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -5573,7 +5573,10 @@
     "rv.07.051.03",
     "rv.07.052.01",
     "rv.07.052.02",
-    "rv.07.052.03"
+    "rv.07.052.03",
+    "rv.07.053.01",
+    "rv.07.053.02",
+    "rv.07.053.03"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -28563,6 +28566,18 @@
     {
       "passage_id": "rv.07.052.03",
       "questions": "Six source artifacts occur in this verse: the INTERNAL-SPACE unit pi tā; the compound sa-manasaḥ; and the units turaṇyavaḥ, aṅgirasaḥ, nakṣanta, iyānāḥ, yajatraḥ. The unit pi tā has an INTERNAL SPACE; retained verbatim. The compound sa-manasaḥ holds a compound hyphen. The unit turaṇyavaḥ is 'the ...'. The unit aṅgirasaḥ is 'the Aṅgirases'. The unit nakṣanta is 'they perceive'. The unit iyānāḥ is 'going'. This verse has seventeen pada units."
+    },
+    {
+      "passage_id": "rv.07.053.01",
+      "questions": "Six source artifacts occur in this verse: FOUR ATTACHED GLOSSES — pṛthivī iti, bṛhatī iti, te iti, mahī iti; TWO collapsed glosses — yajatreiti, devaputreitideva-putre; the STRAY SEPARATOR /; and the ḷ GLYPH VARIANT īḷe; and the compound namaḥ-bhiḥ, sa-bādhaḥ. The unit pṛthivī iti holds a word and its iti gloss; bṛhatī iti likewise; te iti likewise; mahī iti likewise. The unit yajatreiti is a collapsed gloss ('the sacrifice' thus). The unit devaputreitideva-putre is a collapsed gloss with a compound hyphen ('the son of god' thus). The unit / is a stray separator; preserved verbatim. The unit īḷe carries the ḷ glyph (U+1E37). The compound namaḥ-bhiḥ holds a compound hyphen; recurs from RV 7.33.13. The compound sa-bādhaḥ holds a compound hyphen. This verse has twenty pada units."
+    },
+    {
+      "passage_id": "rv.07.053.02",
+      "questions": "Six source artifacts occur in this verse: the COLLAAPSED-GLOSS WITH AN INTERNAL SPACE pūrvaje itipūrva-je; the ATTACHED GLOSS dyāvāpṛthivī iti; the compound gīḥ-bhiḥ; and the units navyasībhiḥ, varūtham. The unit pūrvaje itipūrva-je is a collapsed gloss ('the before-born' thus) WITH an internal space; retained verbatim. The unit dyāvāpṛthivī iti holds a word and its iti gloss ('heaven-and-earth' thus). The compound gīḥ-bhiḥ holds a compound hyphen. The unit navyasībhiḥ is 'with the new'. The unit varūtham is 'the ...'. This verse has seventeen pada units."
+    },
+    {
+      "passage_id": "rv.07.053.03",
+      "questions": "Six source artifacts occur in this verse: THREE ATTACHED GLOSSES — uto iti, dyāvāpṛthivī iti, asme iti; and TWO compound hyphens — ratna-dheyāni, su-dāse, svasti-bhiḥ; and the unit askṛdhoyu. The unit uto iti holds a word and its iti gloss ('indeed' thus); recurs from RV 7.29. The unit dyāvāpṛthivī iti holds a word and its iti gloss ('heaven-and-earth' thus); recurs from RV 7.53.2. The unit asme iti holds a word and its iti gloss ('to us' thus); recurs from RV 7.20.5, .7.48.1, .7.48.4. The compound ratna-dheyāni holds a compound hyphen. The compound su-dāse holds a compound hyphen; recurs from RV 7.24.2. The compound svasti-bhiḥ holds a compound hyphen; recurs from RV 7.1.20/.25 onward. The unit askṛdhoyu is 'the ...'. This verse has eighteen pada units."
     }
   ],
   "hymn_open_questions": [
@@ -34802,6 +34817,15 @@
         "Source artifacts preserved verbatim across the three verses: 4 compound hyphens; 1 internal-space unit (pi tā V3); no attached glosses, no collapsed glosses, no doubled hyphens, no glyph variants.",
         "The dvandva mitrāvaruṇā (V1) and dyāvāpṛthivī (V1) are written without compound hyphens; mitrāvaruṇā recurs from RV 7.41.1, .7.42.5, .7.50.1.",
         "pūḥ, sanema, mamahanta, bhujema, enaḥ, cayadhve, turaṇyavaḥ, aṅgirasaḥ, nakṣanta, iyānāḥ, yajatraḥ (V1-V3) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.07.053",
+      "questions": [
+        "Source artifacts preserved verbatim across the three verses: 8 compound hyphens; 8 attached-gloss occurrences; 3 collapsed glosses; 1 internal-space unit (pūrvaje itipūrva-je V2); 1 stray separator (/ V1); 1 ḷ glyph variant (īḷe V1); no doubled hyphens.",
+        "uto iti (V3) recurs from RV 7.29; asme iti (V3) from RV 7.20.5, .7.48.1, .7.48.4; su-dāse (V3) from RV 7.24.2; namaḥ-bhiḥ (V1) from RV 7.33.13; svasti-bhiḥ (V3) from RV 7.1.20/.25 onward.",
+        "The collapsed gloss pūrvaje itipūrva-je (V2) ALSO carries an internal space; it is both a collapsed gloss and an internal-space unit.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
