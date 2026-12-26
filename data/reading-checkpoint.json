@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.06.035.01",
+  "next_passage": "rv.06.036.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4706,7 +4706,12 @@
     "rv.06.034.02",
     "rv.06.034.03",
     "rv.06.034.04",
-    "rv.06.034.05"
+    "rv.06.034.05",
+    "rv.06.035.01",
+    "rv.06.035.02",
+    "rv.06.035.03",
+    "rv.06.035.04",
+    "rv.06.035.05"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -24228,6 +24233,26 @@
     {
       "passage_id": "rv.06.034.05",
       "questions": "Six source artifacts occur in this verse: the unit āṅgūṣam; the compound mati-bhiḥ, which recurs from RV 6.22.2 and RV 6.23.6; the compound vṛtra-tūrye, which recurs from RV 6.18.6; the compound viśva-āyuḥ, which recurs from RV 6.20.5 and RV 6.33.4; and the unit avitā, which recurs from RV 6.33.4. The unit avāci is 'he spoke'. The reading of āṅgūṣam as 'the inch' is provisional."
+    },
+    {
+      "passage_id": "rv.06.035.01",
+      "questions": "Seven source artifacts occur in this verse: the unit bhuvan; the compound ratha-kṣayāṇi; the compound sahasra-poṣyam; the unit vāsayaḥ; and the compound vāja-ratnāḥ. The unit kadā occurs FOUR times in this verse; all four are preserved. The reading of sahasra-poṣyam as 'the thousand-nourished' is provisional."
+    },
+    {
+      "passage_id": "rv.06.035.02",
+      "questions": "Seven source artifacts occur in this verse: the unit karhi, which recurs from RV 6.35.3; the unit nṛ-bhiḥ, which recurs from RV 6.19.12 and RV 6.22.1; the unit nīḷayāse; the compound tri-dhātu; the unit ājīn; and the compound svaḥ-vat, which recurs from RV 6.19.9. The ATTACHED GLOSS asme iti recurs from RV 6.19.9, .23.8 and RV 6.28.1. The reading of tri-dhātu as 'the three-placed' is provisional."
+    },
+    {
+      "passage_id": "rv.06.035.03",
+      "questions": "Seven source artifacts occur in this verse: the unit karhi, which recurs from RV 6.35.2; the compound viśva-psu; the unit ni-yutaḥ, which carries a compound hyphen; the DOUBLED-HYPHEN unit go--maghā, which recurs in a related form from RV 6.35.4; and the unit kṛṇavaḥ. The unit havanāni recurs from RV 6.34.4. The unit śaviṣṭha recurs from RV 6.19.6, .21.2 and RV 6.26.7. The reading of viśva-psu as 'the all-wealth' is provisional."
+    },
+    {
+      "passage_id": "rv.06.035.04",
+      "questions": "Seven source artifacts occur in this verse: the unit go--maghāḥ, which carries a DOUBLED HYPHEN; the compound aśva-candrāḥ; the compound vāja-śravasaḥ; the unit su-dughām; and the compound su-rucaḥ. The unit bharat-vājeṣu recurs from RV 6.23.10 and RV 6.25.15 in related forms. The unit pīpihi recurs from RV 6.17.8 in a related form. The reading of aśva-candrāḥ as 'the steed-moon' is provisional."
+    },
+    {
+      "passage_id": "rv.06.035.05",
+      "questions": "Six source artifacts occur in this verse: the unit vṛjanam; the unit gṛṇīṣe; the unit śukra-dughasya; the unit āṅgirasān; and the unit niḥ aram, which reads across two pada units. The unit anyathā recurs from RV 6.28.6 in a related form. The unit cit and śūra recur from RV 6.35.4. The reading of vṛjanam as 'the not-worshipped' is provisional."
     }
   ],
   "hymn_open_questions": [
@@ -29341,6 +29366,19 @@
         "V1 and V2 both use the standalone enclitic it and iti as separate pada units, which is unusual.",
         "The unit-count gate found no error in this hymn.",
         "tve, vi-bhvaḥ, manīṣāḥ, uktha-arkā, ṛbhvā, anu-mādyaḥ, hiṃsanti, vāṇīḥ, nakṣanti, vadharyantīḥ, stotāraḥ, girvaṇasam, āṅgūṣam, stotram, āṅgūṣam (V1-V5) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.06.035",
+      "questions": [
+        "Twenty-two source artifacts are preserved verbatim across the five verses: the ATTACHED GLOSS asme iti (V2); the DOUBLED-HYPHEN units go--maghā (V3) and go--maghāḥ (V4); the GLYPH-VARIANT unit nīḷayāse (V2); the compound hyphens ratha-kṣayāṇi, sahasra-poṣyam, vāja-ratnāḥ, nṛ-bhiḥ, tri-dhātu, svaḥ-vat, viśva-psu, ni-yutaḥ, aśva-candrāḥ, vāja-śravasaḥ, su-dughām, su-rucaḥ, śukra-dughasya.",
+        "V1's kadā occurs FOUR times in one verse; all four preserved. V2 and V3 both open with karhi svit tat indra yat — an identical opening sequence.",
+        "V2's nīḷayāse carries the glyph variant ḷ; the family now spans FIFTEEN units across both mandalas.",
+        "V3's go--maghā and V4's go--maghāḥ carry doubled hyphens in consecutive verses, in singular and plural.",
+        "V2 and V3 form an identical opening pair — karhi svit tat indra yat — with the differ continuing after it.",
+        "The unit-count gate caught one error: I dropped the standalone unit gāḥ from V2. Restored before write.",
+        "bhuvan, ratha-kṣayāṇi, sahasra-poṣyam, vāsayaḥ, nīḷayāse, ājīn, tri-dhātu, viśva-psu, yuvāse, aśva-candrāḥ, vāja-śravasaḥ, pīpihi, su-dughām, su-rucaḥ, rurucyāḥ, vṛjanam, gṛṇīṣe, āṅgirasān, jinva (V1-V5) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
