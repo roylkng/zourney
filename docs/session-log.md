@@ -1,6 +1,6 @@
 # Active TODO
 
-**Last updated:** 2026-12-25 · **Checkpoint:** `rv.07.035.01` · **First-pass passages:** 5,464
+**Last updated:** 2026-12-25 · **Checkpoint:** `rv.07.036.01` · **First-pass passages:** 5,479
 
 This page is the live work list. It is kept current as work lands; completed items are
 struck through rather than deleted, so the history of what was actually done stays visible.
@@ -42,16 +42,16 @@ the Aufrecht and Eichler witnesses.
 | 4 | 58 | 589 | ✅ **COMPLETE** — 58 of 58 done (`rv.04.001`–`rv.04.058`) |
 | 5 | 87 | 727 | ✅ **COMPLETE** — 87 of 87 done (`rv.05.001`–`rv.05.087`) |
 | 6 | 75 | 765 | ✅ **COMPLETE** — 75 of 75 done (`rv.06.001`–`rv.06.075`) |
-| 7 | 104 | 841 | 🔶 **34 of 104 done** (`rv.07.001`–`rv.07.034`); **next** (`rv.07.035`) |
+| 7 | 104 | 841 | 🔶 **35 of 104 done** (`rv.07.001`–`rv.07.035`); **next** (`rv.07.036`) |
 | 8 | 103 | 1,716 | ⬜ pending |
 | 9 | 114 | 1,108 | ⬜ pending |
 | 10 | 191 | 1,754 | ⬜ pending |
-| **Total** | **1,028** | **10,552** | **550 done / 478 remaining (51.8%)** |
+| **Total** | **1,028** | **10,552** | **551 done / 477 remaining (51.9%)** |
 
 ### Next actions
 
-- [ ] **Mandala 7** — RV 7.1–7.34 are done (Mandala 7 opened). Continue from
-      `rv.07.035.01`. The source is already acquired and the extraction is already gated, so
+- [ ] **Mandala 7** — RV 7.1–7.35 are done (Mandala 7 opened). Continue from
+      `rv.07.036.01`. The source is already acquired and the extraction is already gated, so
       the remaining work is purely authored analysis. See the collapsed-unit register for
       RV 7.9, 38.10, 46.1, 47.4, 79.5 and the multiword-run register for RV 121.10, 61.10,
       73.9, 93.16, 97.8, 177.1, 184.3, 164.49 before building those packets. Note the known
