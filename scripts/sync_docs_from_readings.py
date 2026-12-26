@@ -125,6 +125,18 @@ def main() -> int:
                   text)
     text = re.sub(r"`next_passage` = `rv\.\d+\.\d+\.\d+`\.",
                   "`next_passage` = `%s`." % cp["next_passage"], text)
+    # The session-log header carries the same two figures in a different shape:
+    # "Checkpoint: `rv.M.HH.VV` First-pass passages: N". Leaving it stale is what
+    # happened here, so it is synced from the same source of truth.
+    text = re.sub(r"\*\*Checkpoint:\*\* `rv\.\d+\.\d+\.\d+`",
+                  "**Checkpoint:** `%s`" % cp["next_passage"], text)
+    text = re.sub(r"\*\*First-pass passages:\*\* [\d,]+",
+                  "**First-pass passages:** %s" % "{:,}".format(got["total_verses"]),
+                  text)
+    text = re.sub(r"\*\*\d+ done / \d+ remaining \([\d.]+%\)\*\*",
+                  "**%d done / %d remaining (%.1f%%)**" % (
+                      len(got["rows"]), 1028 - len(got["rows"]), pct),
+                  text)
     log_path.write_text(text, encoding="utf-8")
     print("wrote %s" % log_path.relative_to(ROOT))
     return 0
