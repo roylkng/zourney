@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.07.030.01",
+  "next_passage": "rv.07.031.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -5383,7 +5383,12 @@
     "rv.07.029.02",
     "rv.07.029.03",
     "rv.07.029.04",
-    "rv.07.029.05"
+    "rv.07.029.05",
+    "rv.07.030.01",
+    "rv.07.030.02",
+    "rv.07.030.03",
+    "rv.07.030.04",
+    "rv.07.030.05"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -27613,6 +27618,26 @@
     {
       "passage_id": "rv.07.029.05",
       "questions": "VERBATIM REPEAT: RV 7.29.5 is identical to RV 7.28.5, unit by unit (20 units each, verified). It is recorded in full at this position, not merged. Source artifacts: THREE compound hyphens — magha-vānam, brahma-kṛtim, svasti-bhiḥ. Each holds a compound hyphen. magha-vānam recurs from RV 7.26.1, .2, .7.28.5; brahma-kṛtim from RV 7.28.5 (compare brahma-kṛtā at RV 7.10.3); svasti-bhiḥ widely. This verse has twenty pada units."
+    },
+    {
+      "passage_id": "rv.07.030.01",
+      "questions": "Six source artifacts occur in this verse: TWO compound hyphens — su-vajra, nṛ-pate; and the unit nṛmṇāya. Each holds a compound hyphen. The compound su-vajra holds a compound hyphen. The compound nṛ-pate holds a compound hyphen. The unit nṛmṇāya is 'to the man-ruling'. The unit paiṃsyāya is 'for the protecting'. This verse has nineteen pada units."
+    },
+    {
+      "passage_id": "rv.07.030.02",
+      "questions": "Six source artifacts occur in this verse: the ATTACHED GLOSS oṃ iti; and THREE compound hyphens — vi-vāci, su-hantu; and the unit senyaḥ. The unit oṃ iti recurs from RV 6.71 and RV 7.4.8/.9, .7.16.6, .7.18.3, .7.19.3, .7.20.2, .7.20.5, .7.21.2, .7.26.1, .7.29.2. The compound vi-vāci holds a compound hyphen; recurs from RV 7.26.2. The compound su-hantu holds a compound hyphen; recurs from RV 7.19.4. The unit senyaḥ is 'the army'. This verse has seventeen pada units."
+    },
+    {
+      "passage_id": "rv.07.030.03",
+      "questions": "Six source artifacts occur in this verse: FIVE compound hyphens — su-dinā, vi-ucchān, upa-mam, samat-su, su-bhagāya; and the unit ketum. Each holds a compound hyphen. The compound su-dinā holds a compound hyphen; recurs from RV 7.11.2, .7.18.21. The compound vi-ucchān holds a compound hyphen; recurs from RV 7.18.21. The compound upa-mam holds a compound hyphen; recurs from RV 7.30.4. The compound samat-su holds a compound hyphen. The compound su-bhagāya holds a compound hyphen. This verse has twenty pada units."
+    },
+    {
+      "passage_id": "rv.07.030.04",
+      "questions": "Six source artifacts occur in this verse: FOUR compound hyphens — sūri-bhyaḥ, upa-mam, su-ābhuvaḥ; and the unit jaraṇām. Each holds a compound hyphen. The compound sūri-bhyaḥ holds a compound hyphen; recurs from RV 7.18.21. The compound upa-mam holds a compound hyphen; recurs from RV 7.30.3. The compound su-ābhuvaḥ holds a compound hyphen. The unit jaraṇām is 'the aging'. The unit aśnavanta is 'they enjoyed'. This verse has eighteen pada units."
+    },
+    {
+      "passage_id": "rv.07.030.05",
+      "questions": "VERBATIM REPEAT (THIRD): RV 7.30.5 is identical to RV 7.29.5 and RV 7.28.5, unit by unit (20 units each, verified) — a three-fold repetition across three consecutive hymns. It is recorded in full at this position, not merged. Source artifacts: THREE compound hyphens — magha-vānam, brahma-kṛtim, svasti-bhiḥ. Each holds a compound hyphen. magha-vānam recurs from RV 7.26.1, .2, .7.28.5, .7.29.5; brahma-kṛtim from RV 7.28.5, .7.29.5 (compare brahma-kṛtā at RV 7.10.3); svasti-bhiḥ widely. This verse has twenty pada units."
     }
   ],
   "hymn_open_questions": [
@@ -33613,6 +33638,18 @@
         "V4 carries the internal contraction pitāiva ('the father-he'), recurs from RV 6.52.6.",
         "magha-van / magha-vānam recurs widely; brahma-kṛtim recurs from RV 7.28.5; hari-vaḥ from RV 7.19.7, .7.27.4; hari-bhiḥ from RV 7.23.3; svasti-bhiḥ widely.",
         "cāroḥ, arvācīnaḥ, aram-kṛtiḥ, puruṣyāḥ, aśṛṇoḥ, aviṣṭhaḥ (V1-V5) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.07.030",
+      "questions": [
+        "Source artifacts preserved verbatim across the five verses: 15 compound hyphens; 1 attached-gloss occurrence (oṃ iti V2); no doubled hyphens, no internal spaces.",
+        "V5 is a VERBATIM REPEAT (THIRD) of RV 7.29.5 and RV 7.28.5 (20 units each, verified identical) — a three-fold repetition across three consecutive hymns; recorded in full at this position, not merged.",
+        "V2 carries oṃ iti (recurs from RV 6.71 and RV 7.4.8/.9 through RV 7.29.2).",
+        "V3 and V4 each carry upa-mam (recurs from RV 5.34.9); V3 carries su-dinā and vi-ucchān (recurs from RV 7.11.2, .7.18.21); V4 carries sūri-bhyaḥ (recurs from RV 7.18.21).",
+        "nṛmṇāya, senyaḥ, samat-su, su-bhagāya, jaraṇām, aśnavanta (V1-V5) could not be assigned a settled lemma or sense.",
+        "magha-vānam, brahma-kṛtim, su-hantu, svasti-bhiḥ recur across the hymn and earlier.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
