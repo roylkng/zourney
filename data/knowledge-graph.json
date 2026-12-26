@@ -121120,6 +121120,101 @@
       "id": "lexeme:d946cb05bd9513ae",
       "label": "āṅgirasān",
       "type": "provisional_lexical_entry"
+    },
+    {
+      "id": "rv.06.036.01",
+      "label": "rv.06.036.01",
+      "type": "annotated_passage"
+    },
+    {
+      "id": "lexeme:671c750aa47e7413",
+      "label": "madāsaḥ",
+      "type": "provisional_lexical_entry"
+    },
+    {
+      "id": "lexeme:2ff939ddd0f5e214",
+      "label": "viśva-janyāḥ",
+      "type": "provisional_lexical_entry"
+    },
+    {
+      "id": "lexeme:d5f040db3ed10b46",
+      "label": "dhārayathāḥ",
+      "type": "provisional_lexical_entry"
+    },
+    {
+      "id": "rv.06.036.02",
+      "label": "rv.06.036.02",
+      "type": "annotated_passage"
+    },
+    {
+      "id": "lexeme:24d93393ab89510e",
+      "label": "yeje",
+      "type": "provisional_lexical_entry"
+    },
+    {
+      "id": "lexeme:c0e97cfd6c280b75",
+      "label": "syūma-gṛbhe",
+      "type": "provisional_lexical_entry"
+    },
+    {
+      "id": "lexeme:93f49ed4fe3f4c0d",
+      "label": "dudhaye",
+      "type": "provisional_lexical_entry"
+    },
+    {
+      "id": "lexeme:be1ddff2a108b8f6",
+      "label": "vṛñjanti",
+      "type": "provisional_lexical_entry"
+    },
+    {
+      "id": "rv.06.036.03",
+      "label": "rv.06.036.03",
+      "type": "annotated_passage"
+    },
+    {
+      "id": "lexeme:f4601eebb6642746",
+      "label": "sadhrīcīḥ",
+      "type": "provisional_lexical_entry"
+    },
+    {
+      "id": "lexeme:74f589ded04e9c38",
+      "label": "saścuḥ",
+      "type": "provisional_lexical_entry"
+    },
+    {
+      "id": "lexeme:12b86040a3187502",
+      "label": "uktha-śuṣmāḥ",
+      "type": "provisional_lexical_entry"
+    },
+    {
+      "id": "lexeme:e10ccc7edb0dd4fd",
+      "label": "uru-vyacasam",
+      "type": "provisional_lexical_entry"
+    },
+    {
+      "id": "rv.06.036.04",
+      "label": "rv.06.036.04",
+      "type": "annotated_passage"
+    },
+    {
+      "id": "lexeme:83c7191213ecda25",
+      "label": "asamaḥ",
+      "type": "provisional_lexical_entry"
+    },
+    {
+      "id": "rv.06.036.05",
+      "label": "rv.06.036.05",
+      "type": "annotated_passage"
+    },
+    {
+      "id": "lexeme:09afceb23026b6c9",
+      "label": "duvaḥ-yuḥ",
+      "type": "provisional_lexical_entry"
+    },
+    {
+      "id": "lexeme:cdd145d3746ef25d",
+      "label": "asaḥ",
+      "type": "provisional_lexical_entry"
     }
   ],
   "edges": [
@@ -693757,6 +693852,664 @@
       "type": "annotated_with_lemma",
       "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
       "note": "Project analysis at position 21. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rigveda-samhita-sakala",
+      "target": "rv.06.036.01",
+      "type": "contains",
+      "source_url": "https://github.com/VedaWebProject/vedaweb-data/tree/d3eb8af7324338161520d2d35eae8f7e985a19a5/rigveda/versions",
+      "note": "Canonical locator in the selected witness."
+    },
+    {
+      "source": "rv.06.036.01",
+      "target": "lexeme:1830e2ac51c2822f",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 1. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.01",
+      "target": "lexeme:671c750aa47e7413",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 2. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.01",
+      "target": "lexeme:7a09820f154feae3",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 3. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.01",
+      "target": "lexeme:2ff939ddd0f5e214",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 4. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.01",
+      "target": "lexeme:1830e2ac51c2822f",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 5. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.01",
+      "target": "lexeme:9bc0840ae080977b",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 6. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.01",
+      "target": "lexeme:efc7a8268b7e8bbd",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 7. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.01",
+      "target": "lexeme:ee425df98582637b",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 8. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.01",
+      "target": "lexeme:82dd22dd8b330b26",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 9. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.01",
+      "target": "lexeme:1830e2ac51c2822f",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 10. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.01",
+      "target": "lexeme:e98841cf486e203f",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 11. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.01",
+      "target": "lexeme:fe0aa10bf8ace9cc",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 12. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.01",
+      "target": "lexeme:793e26cb4cf0eab0",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 13. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.01",
+      "target": "lexeme:ba4aa455fda62a17",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 14. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.01",
+      "target": "lexeme:2dca3407507dd75c",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 15. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.01",
+      "target": "lexeme:d5f040db3ed10b46",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 16. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.01",
+      "target": "lexeme:08c257e0112329c6",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 17. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rigveda-samhita-sakala",
+      "target": "rv.06.036.02",
+      "type": "contains",
+      "source_url": "https://github.com/VedaWebProject/vedaweb-data/tree/d3eb8af7324338161520d2d35eae8f7e985a19a5/rigveda/versions",
+      "note": "Canonical locator in the selected witness."
+    },
+    {
+      "source": "rv.06.036.02",
+      "target": "lexeme:464167ad1996eb8a",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 1. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.02",
+      "target": "lexeme:43bedf2a1d0b6ca7",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 2. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.02",
+      "target": "lexeme:24d93393ab89510e",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 3. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.02",
+      "target": "lexeme:63d4d65b0272054b",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 4. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.02",
+      "target": "lexeme:239c287e655b1b87",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 5. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.02",
+      "target": "lexeme:d9808fb78056962e",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 6. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.02",
+      "target": "lexeme:1830e2ac51c2822f",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 7. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.02",
+      "target": "lexeme:9e61dca6318d4439",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 8. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.02",
+      "target": "lexeme:464167ad1996eb8a",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 9. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.02",
+      "target": "lexeme:56a07ff3197e6d31",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 10. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.02",
+      "target": "lexeme:c0e97cfd6c280b75",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 11. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.02",
+      "target": "lexeme:93f49ed4fe3f4c0d",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 12. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.02",
+      "target": "lexeme:780aeb93bee8cdae",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 13. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.02",
+      "target": "lexeme:6959097001d10501",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 14. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.02",
+      "target": "lexeme:d6706cbb37077ba6",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 15. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.02",
+      "target": "lexeme:be1ddff2a108b8f6",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 16. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.02",
+      "target": "lexeme:14c2529eb4498c5d",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 17. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.02",
+      "target": "lexeme:8c23fdd9f922e0ba",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 18. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rigveda-samhita-sakala",
+      "target": "rv.06.036.03",
+      "type": "contains",
+      "source_url": "https://github.com/VedaWebProject/vedaweb-data/tree/d3eb8af7324338161520d2d35eae8f7e985a19a5/rigveda/versions",
+      "note": "Canonical locator in the selected witness."
+    },
+    {
+      "source": "rv.06.036.03",
+      "target": "lexeme:1129e6f195d97e9e",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 1. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.03",
+      "target": "lexeme:f4601eebb6642746",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 2. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.03",
+      "target": "lexeme:271850acf17e6d1c",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 3. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.03",
+      "target": "lexeme:ebceda8237539732",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 4. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.03",
+      "target": "lexeme:36accddf0a8ab645",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 5. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.03",
+      "target": "lexeme:daf34300ec6c313a",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 6. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.03",
+      "target": "lexeme:74f589ded04e9c38",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 7. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.03",
+      "target": "lexeme:2020deed2cad718a",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 8. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.03",
+      "target": "lexeme:fde4108addc74271",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 9. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.03",
+      "target": "lexeme:3d9fc4bde7ceef05",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 10. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.03",
+      "target": "lexeme:d853cc61575bf594",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 11. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.03",
+      "target": "lexeme:12b86040a3187502",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 12. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.03",
+      "target": "lexeme:e10ccc7edb0dd4fd",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 13. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.03",
+      "target": "lexeme:3a91e0712aa6e65f",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 14. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.03",
+      "target": "lexeme:b7b13299a028c38e",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 15. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.03",
+      "target": "lexeme:5e0488fb77afac0f",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 16. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rigveda-samhita-sakala",
+      "target": "rv.06.036.04",
+      "type": "contains",
+      "source_url": "https://github.com/VedaWebProject/vedaweb-data/tree/d3eb8af7324338161520d2d35eae8f7e985a19a5/rigveda/versions",
+      "note": "Canonical locator in the selected witness."
+    },
+    {
+      "source": "rv.06.036.04",
+      "target": "lexeme:a44f0e38597dc55e",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 1. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.04",
+      "target": "lexeme:9bc0840ae080977b",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 2. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.04",
+      "target": "lexeme:42f40ef1c139d407",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 3. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.04",
+      "target": "lexeme:582d98acade91596",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 4. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.04",
+      "target": "lexeme:86ade8f8233c58c2",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 5. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.04",
+      "target": "lexeme:cfc25065243e0bd3",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 6. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.04",
+      "target": "lexeme:369e0d0f98b42261",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 7. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.04",
+      "target": "lexeme:79f3bdf7ffe416dd",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 8. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.04",
+      "target": "lexeme:93d730ab08cd1ea4",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 9. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.04",
+      "target": "lexeme:9b698b7affc38dfe",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 10. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.04",
+      "target": "lexeme:5893f1727efe418a",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 11. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.04",
+      "target": "lexeme:e9a0a1a9b8b558f8",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 12. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.04",
+      "target": "lexeme:83c7191213ecda25",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 13. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.04",
+      "target": "lexeme:7fdfd3711d2200b2",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 14. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.04",
+      "target": "lexeme:5a5918e15030b2b5",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 15. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.04",
+      "target": "lexeme:f66abce30e5a874e",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 16. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.04",
+      "target": "lexeme:653ec58f20885bd3",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 17. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.04",
+      "target": "lexeme:39269418d18aee6f",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 18. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rigveda-samhita-sakala",
+      "target": "rv.06.036.05",
+      "type": "contains",
+      "source_url": "https://github.com/VedaWebProject/vedaweb-data/tree/d3eb8af7324338161520d2d35eae8f7e985a19a5/rigveda/versions",
+      "note": "Canonical locator in the selected witness."
+    },
+    {
+      "source": "rv.06.036.05",
+      "target": "lexeme:a44f0e38597dc55e",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 1. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.05",
+      "target": "lexeme:764c4c7b78d6fd3b",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 2. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.05",
+      "target": "lexeme:51a6ed042ab7025b",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 3. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.05",
+      "target": "lexeme:5ebdbcf62a796e4a",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 4. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.05",
+      "target": "lexeme:d4904092655be0bf",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 5. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.05",
+      "target": "lexeme:09afceb23026b6c9",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 6. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.05",
+      "target": "lexeme:3670b3f6cb3c2c8e",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 7. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.05",
+      "target": "lexeme:3d9fc4bde7ceef05",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 8. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.05",
+      "target": "lexeme:bbb53afa2cc499f8",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 9. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.05",
+      "target": "lexeme:5478f05dfd941e62",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 10. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.05",
+      "target": "lexeme:9bc0840ae080977b",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 11. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.05",
+      "target": "lexeme:2c0dce1e95a73ddc",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 12. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.05",
+      "target": "lexeme:cdd145d3746ef25d",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 13. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.05",
+      "target": "lexeme:a92b6148c872a3f1",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 14. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.05",
+      "target": "lexeme:7f5f0dd236971079",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 15. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.05",
+      "target": "lexeme:47510e49819f3a37",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 16. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.05",
+      "target": "lexeme:7961ad6c2fe357f7",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 17. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.05",
+      "target": "lexeme:5695f776ad0171fe",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 18. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.05",
+      "target": "lexeme:592064efe9c97b89",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 19. This is not a universal claim about the term's meaning."
+    },
+    {
+      "source": "rv.06.036.05",
+      "target": "lexeme:69227d07498d8b2b",
+      "type": "annotated_with_lemma",
+      "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+      "note": "Project analysis at position 20. This is not a universal claim about the term's meaning."
     }
   ],
   "scope_note": "Typed textual relations and provisional annotations. Not a graph of metaphysical facts or an automatically inferred equivalence of concepts."
