@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.06.043.01",
+  "next_passage": "rv.06.044.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4745,7 +4745,11 @@
     "rv.06.042.01",
     "rv.06.042.02",
     "rv.06.042.03",
-    "rv.06.042.04"
+    "rv.06.042.04",
+    "rv.06.043.01",
+    "rv.06.043.02",
+    "rv.06.043.03",
+    "rv.06.043.04"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -24423,6 +24427,22 @@
     {
       "passage_id": "rv.06.042.04",
       "questions": "Six source artifacts occur in this verse: the REDUPLICATIVE dative asmai-asmai (V4); the ATTACHED GLOSS adhvaryo iti; and the compound hyphens abhi-śasteḥ and ava-sparat. The unit andhasaḥ is 'the blind'. The unit adhvaryuḥ recurs from RV 6.41.2. The unit kuvit recurs from RV 6.23.9. The reduplicative asmai-asmai repeats a dative with a single hyphen, joining tam-tam at RV 6.42.3 in this hymn."
+    },
+    {
+      "passage_id": "rv.06.043.01",
+      "questions": "Five source artifacts occur in this verse: the compound divaḥ-dāsāya, which recurs from RV 6.26.5 and RV 6.31.4; and the unit randhayaḥ, which recurs from RV 6.19.12. The unit made recurs from RV 6.27.1 and RV 6.27.2. The unit ayam and saḥ recur from RV 6.39.2 through RV 6.39.4. The reading of made as 'the maker' is provisional."
+    },
+    {
+      "passage_id": "rv.06.043.02",
+      "questions": "Six source artifacts occur in this verse: the unit tīvra-sutam; the unit madam; and the unit madhyam antam, which carries an INTERNAL SPACE. The unit piba recurs from RV 6.43.1. The unit ca and te recur from RV 6.43.1. The internal-space pattern now has twenty-one recorded instances."
+    },
+    {
+      "passage_id": "rv.06.043.03",
+      "questions": "Six source artifacts occur in this verse: the unit aśmanaḥ; the unit dṛḷhāḥ, which carries the GLYPH VARIANT ḷ; and the unit ava-asṛjaḥ, which carries a compound hyphen. The unit dṛḷhāḥ recurs from RV 6.20.7 and RV 6.30.3 in related forms. The unit gāḥ recurs from RV 6.35.2. The glyph-variant family now spans sixteen units across both mandalas."
+    },
+    {
+      "passage_id": "rv.06.043.04",
+      "questions": "Five source artifacts occur in this verse: the unit mandānaḥ; the unit andhasaḥ, which recurs from RV 6.42.4; and the unit māghonam. The unit śavaḥ recurs from RV 6.19.6 in a related form. The unit dadhiṣe is 'you two ask'. The reading of māghonam as 'the many-wealthy' is provisional."
     }
   ],
   "hymn_open_questions": [
@@ -29641,6 +29661,19 @@
         "This is the shortest hymn read so far at 47 pada units.",
         "The unit-count gate found no error in this hymn. A key-numbering error was caught first: I keyed the verses as 42-45 instead of 01-04.",
         "pipīṣate, jagmaye, nare, viduṣe, prati-etana, amatrebhiḥ, prati-bhūṣatha, medhiraḥ, abhi-śasteḥ, ava-sparat (V1-V4) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.06.043",
+      "questions": [
+        "Eleven source artifacts are preserved verbatim across the four verses: the internal-space unit madhyam antam (V2); the GLYPH-VARIANT unit dṛḷhāḥ (V3); and the compound hyphens divaḥ-dāsāya (twice), tīvra-sutam, ava-asṛjaḥ.",
+        "ALL FOUR VERSES CLOSE WITH THE IDENTICAL REFRAIN ayam saḥ somaḥ indra te sutaḥ piba — 'this, he, the-Soma; Indra, your, the-pressed, you-two-drink'. That is four occurrences of a seven-unit refrain, 28 units of the hymn's 53, and the most complete refrain found in this stretch.",
+        "Each verse opens with yasya 'of whom', forming a fourfold anaphora.",
+        "V3's dṛḷhāḥ carries the glyph variant ḷ; the family now spans sixteen units.",
+        "V2's madhyam antam is the twenty-first internal-space instance.",
+        "The unit-count gate found no error in this hymn.",
+        "made, randhayaḥ, madam, aśmanaḥ, mandānaḥ, māghonam, dadhiṣe (V1-V4) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
