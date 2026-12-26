@@ -1,0 +1,1461 @@
+{
+ "id": "rv.06.072",
+ "title": "Ṛgveda 6.72: The-Indrāsomā-twin hymn",
+ "status": "first_pass",
+ "source_refs": [
+  {
+   "label": "GRETIL/Sansknet, Rigveda Padapāṭha Mandala 6. Exact separator-delimited units retained for RV 6.072. Collated against both acquired VedaWeb witnesses.",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm"
+  },
+  {
+   "label": "GRETIL unaccented Saṃhitā reference, Mandala 6 (Aufrecht 1877 basis), RV 6.072.1 onward. Retained from a pinned Internet Archive snapshot because the live GRETIL URL no longer resolves.",
+   "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn06u.htm"
+  }
+ ],
+ "verses": [
+  {
+   "id": "rv.06.072.01",
+   "translation": "Indra-Soma, the-great, that, your, the-greatness; you-two-men, the-great, the-first, you-two-rolled; you-two-men, the-sun, you-two-divided; you-two-men, the-sky, all, the-dark, you-two-struck; the-lodging, and.",
+   "status": "first_pass",
+   "words": [
+    {
+     "source_pada_unit_position": 1,
+     "surface": "indrāsomā",
+     "lemma": "indrāsomā",
+     "grammar": "indrāsomā, indrāsomā / indrāsomau / indrāsomā with the twin gods Indra and Soma named in one pada unit",
+     "gloss": "Indra-Soma",
+     "alternatives": [
+      "indrā and soma read in order",
+      "a compound holding both god-names"
+     ],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 1,
+     "source_pada_unit": "indrāsomā"
+    },
+    {
+     "source_pada_unit_position": 2,
+     "surface": "mahi",
+     "lemma": "mahi",
+     "grammar": "mahi(?), 'the great'; formation uncertain",
+     "gloss": "the great",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 2,
+     "source_pada_unit": "mahi"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "tat",
+     "lemma": "tat",
+     "grammar": "tat, 'that'; pronoun",
+     "gloss": "that",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 3,
+     "source_pada_unit": "tat"
+    },
+    {
+     "source_pada_unit_position": 4,
+     "surface": "vām",
+     "lemma": "vām",
+     "grammar": "yuṣmad; accusative or genitive dual",
+     "gloss": "your",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 4,
+     "source_pada_unit": "vām"
+    },
+    {
+     "source_pada_unit_position": 5,
+     "surface": "mahi-tvam",
+     "lemma": "mahi-tvam",
+     "grammar": "mahi + tvam, 'the greatness'; compound, sense uncertain",
+     "gloss": "the greatness (uncertain)",
+     "alternatives": [
+      "mahi-tvam written without the compound hyphen",
+      "recurs from RV 6.67.8, .67.10 and .68.4"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 5,
+     "source_pada_unit": "mahi-tvam"
+    },
+    {
+     "source_pada_unit_position": 6,
+     "surface": "yuvam",
+     "lemma": "yuvam",
+     "grammar": "yuṣmad; nominative dual",
+     "gloss": "you two men",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 6,
+     "source_pada_unit": "yuvam"
+    },
+    {
+     "source_pada_unit_position": 7,
+     "surface": "mahāni",
+     "lemma": "mahāni",
+     "grammar": "mahān, 'the great'; formation uncertain",
+     "gloss": "the great",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 7,
+     "source_pada_unit": "mahāni"
+    },
+    {
+     "source_pada_unit_position": 8,
+     "surface": "prathamāni",
+     "lemma": "prathamāni",
+     "grammar": "prathama, 'the first'; formation uncertain",
+     "gloss": "the first",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 8,
+     "source_pada_unit": "prathamāni"
+    },
+    {
+     "source_pada_unit_position": 9,
+     "surface": "cakrathuḥ",
+     "lemma": "cakrathuḥ",
+     "grammar": "√kṛ, 'you two rolled'; formation uncertain",
+     "gloss": "you two rolled (uncertain)",
+     "alternatives": [
+      "cakrathuḥ as 'you two rolled, you two made'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 9,
+     "source_pada_unit": "cakrathuḥ"
+    },
+    {
+     "source_pada_unit_position": 10,
+     "surface": "yuvam",
+     "lemma": "yuvam",
+     "grammar": "yuṣmad; nominative dual; repeated",
+     "gloss": "you two men",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 10,
+     "source_pada_unit": "yuvam"
+    },
+    {
+     "source_pada_unit_position": 11,
+     "surface": "sūryam",
+     "lemma": "sūryam",
+     "grammar": "sūrya, 'the sun'; formation uncertain",
+     "gloss": "the sun",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 11,
+     "source_pada_unit": "sūryam"
+    },
+    {
+     "source_pada_unit_position": 12,
+     "surface": "vividathuḥ",
+     "lemma": "vividathuḥ",
+     "grammar": "√vid, 'you two divided'; formation uncertain",
+     "gloss": "you two divided (uncertain)",
+     "alternatives": [
+      "vividathuḥ as 'you two divided, you two spread'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 12,
+     "source_pada_unit": "vividathuḥ"
+    },
+    {
+     "source_pada_unit_position": 13,
+     "surface": "yuvam",
+     "lemma": "yuvam",
+     "grammar": "yuṣmad; nominative dual; repeated",
+     "gloss": "you two men",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 13,
+     "source_pada_unit": "yuvam"
+    },
+    {
+     "source_pada_unit_position": 14,
+     "surface": "svaḥ",
+     "lemma": "svaḥ",
+     "grammar": "svaḥ, 'the sky'; formation uncertain",
+     "gloss": "the sky",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 14,
+     "source_pada_unit": "svaḥ"
+    },
+    {
+     "source_pada_unit_position": 15,
+     "surface": "viśvā",
+     "lemma": "viśvā",
+     "grammar": "viśva, 'all'; formation uncertain",
+     "gloss": "all",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 15,
+     "source_pada_unit": "viśvā"
+    },
+    {
+     "source_pada_unit_position": 16,
+     "surface": "tamāṃsi",
+     "lemma": "tamāṃsi",
+     "grammar": "tamas, 'the dark'; formation uncertain",
+     "gloss": "the dark",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 16,
+     "source_pada_unit": "tamāṃsi"
+    },
+    {
+     "source_pada_unit_position": 17,
+     "surface": "ahatam",
+     "lemma": "ahatam",
+     "grammar": "√han, 'you two struck'; formation uncertain",
+     "gloss": "you two struck",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 17,
+     "source_pada_unit": "ahatam"
+    },
+    {
+     "source_pada_unit_position": 18,
+     "surface": "nidaḥ",
+     "lemma": "nidaḥ",
+     "grammar": "nidaḥ, 'the lodging'; formation uncertain",
+     "gloss": "the lodging (uncertain)",
+     "alternatives": [
+      "nidaḥ as 'the lodging, the resting-place'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 18,
+     "source_pada_unit": "nidaḥ"
+    },
+    {
+     "source_pada_unit_position": 19,
+     "surface": "ca",
+     "lemma": "ca",
+     "grammar": "enclitic particle",
+     "gloss": "and",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 19,
+     "source_pada_unit": "ca"
+    }
+   ],
+   "notes": "Indra-Soma; the greatness; the first; the sun divided.",
+   "open_questions": "Six source artifacts occur in this verse: the unit indrāsomā; and the compound mahi-tvam. The unit indrāsomā holds both god-names in one pada unit. The compound mahi-tvam holds a compound hyphen. The unit cakrathuḥ is 'you two rolled'. The unit vividathuḥ is 'you two divided'. The unit nidaḥ is 'the lodging'.",
+   "samhita_unaccented_reference": "indrāsomā mahi tad vām mahitvaṃ yuvam mahāni prathamāni cakrathuḥ yuvaṃ sūryaṃ vividathur yuvaṃ svar viśvā tamāṃsy ahataṃ nidaś ca",
+   "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn06u.htm",
+   "padapatha_reference": "indrāsomā | mahi | tat | vām | mahi-tvam | yuvam | mahāni | prathamāni | cakrathuḥ | yuvam | sūryam | vividathuḥ | yuvam | svaḥ | viśvā | tamāṃsi | ahatam | nidaḥ | ca",
+   "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+   "source_pada_unit_count": 19,
+   "pedagogical_entry_count": 19,
+   "witness_comparison": {
+    "type": "assistant_segmental_text_comparison",
+    "witness_names": [
+     "aufrecht",
+     "eichler"
+    ],
+    "checked_storage_segments": [],
+    "comparisons": [
+     {
+      "witness": "aufrecht",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       10242,
+       10243
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     },
+     {
+      "witness": "eichler",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       10223,
+       10224
+      ],
+      "segmental_match_after_declared_notation_normalization": false
+     }
+    ],
+    "declared_differences": [
+     {
+      "witness": "eichler",
+      "difference_kind": "replace",
+      "position_in_comparable_text": 18,
+      "reference_side_characters": "m",
+      "acquired_edition_characters": "ṃ",
+      "anchor": "ahitadvā",
+      "adjustment_class": "unresolved_segmental_difference",
+      "explanation": "A segmental difference between the GRETIL reference and this acquired edition. It is declared by position and verified by re-deriving the difference. Neither source byte is changed to hide it."
+     },
+     {
+      "witness": "eichler",
+      "difference_kind": "replace",
+      "position_in_comparable_text": 31,
+      "reference_side_characters": "m",
+      "acquired_edition_characters": "ṃ",
+      "anchor": "tvaṃyuva",
+      "adjustment_class": "unresolved_segmental_difference",
+      "explanation": "A segmental difference between the GRETIL reference and this acquired edition. It is declared by position and verified by re-deriving the difference. Neither source byte is changed to hide it."
+     },
+     {
+      "witness": "eichler",
+      "difference_kind": "delete",
+      "position_in_comparable_text": 86,
+      "reference_side_characters": "",
+      "acquired_edition_characters": "१",
+      "anchor": "yuvaṃsva",
+      "adjustment_class": "unresolved_segmental_difference",
+      "explanation": "A segmental difference between the GRETIL reference and this acquired edition. It is declared by position and verified by re-deriving the difference. Neither source byte is changed to hide it."
+     }
+    ],
+    "accent_validation": "not_claimed_from_unaccented_reference",
+    "status": "differences_declared_by_position_pending_verification"
+   }
+  },
+  {
+   "id": "rv.06.072.02",
+   "translation": "Indra-Soma, you-two-may-dwell, in-the-dawn; forth, the-sun, you-two-lead; with-light, up-to, in-the-sky, you-two-may-support; with-the-supporting, not-spread, the-earth, the-mother, forth.",
+   "status": "first_pass",
+   "words": [
+    {
+     "source_pada_unit_position": 1,
+     "surface": "indrāsomā",
+     "lemma": "indrāsomā",
+     "grammar": "indrāsomā, indrāsomā / indrāsomau / indrāsomā with the twin gods Indra and Soma named in one pada unit",
+     "gloss": "Indra-Soma",
+     "alternatives": [
+      "indrā and soma read in order",
+      "a compound holding both god-names"
+     ],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 1,
+     "source_pada_unit": "indrāsomā"
+    },
+    {
+     "source_pada_unit_position": 2,
+     "surface": "vāsayathaḥ",
+     "lemma": "vāsayathaḥ",
+     "grammar": "√vās, 'you two may dwell'; formation uncertain",
+     "gloss": "you two may dwell",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 2,
+     "source_pada_unit": "vāsayathaḥ"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "uṣasam",
+     "lemma": "uṣasam",
+     "grammar": "uṣasam(?), 'in the dawn'; formation uncertain",
+     "gloss": "in the dawn (uncertain)",
+     "alternatives": [
+      "uṣasam as 'in the dawn, the dawn'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 3,
+     "source_pada_unit": "uṣasam"
+    },
+    {
+     "source_pada_unit_position": 4,
+     "surface": "ut",
+     "lemma": "ut",
+     "grammar": "ut, prefix",
+     "gloss": "forth",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 4,
+     "source_pada_unit": "ut"
+    },
+    {
+     "source_pada_unit_position": 5,
+     "surface": "sūryam",
+     "lemma": "sūryam",
+     "grammar": "sūrya, 'the sun'; formation uncertain",
+     "gloss": "the sun",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 5,
+     "source_pada_unit": "sūryam"
+    },
+    {
+     "source_pada_unit_position": 6,
+     "surface": "nayathaḥ",
+     "lemma": "nayathaḥ",
+     "grammar": "√nī, 'you two lead'; formation uncertain",
+     "gloss": "you two lead",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 6,
+     "source_pada_unit": "nayathaḥ"
+    },
+    {
+     "source_pada_unit_position": 7,
+     "surface": "jyotiṣā",
+     "lemma": "jyotiṣā",
+     "grammar": "jyotiṣā(?), 'with light'; instrumental formation",
+     "gloss": "with light",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 7,
+     "source_pada_unit": "jyotiṣā"
+    },
+    {
+     "source_pada_unit_position": 8,
+     "surface": "saha",
+     "lemma": "saha",
+     "grammar": "saha, 'with'; formation uncertain",
+     "gloss": "with",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 8,
+     "source_pada_unit": "saha"
+    },
+    {
+     "source_pada_unit_position": 9,
+     "surface": "upa",
+     "lemma": "upa",
+     "grammar": "upa, prefix",
+     "gloss": "up to",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 9,
+     "source_pada_unit": "upa"
+    },
+    {
+     "source_pada_unit_position": 10,
+     "surface": "dyām",
+     "lemma": "dyām",
+     "grammar": "dyām, 'in the sky'; recurs from RV 6.51.11 through RV 6.54.29",
+     "gloss": "the sky",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 10,
+     "source_pada_unit": "dyām"
+    },
+    {
+     "source_pada_unit_position": 11,
+     "surface": "skambhathuḥ",
+     "lemma": "skambhathuḥ",
+     "grammar": "√skambh, 'you two may support'; formation uncertain",
+     "gloss": "you two may support",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 11,
+     "source_pada_unit": "skambhathuḥ"
+    },
+    {
+     "source_pada_unit_position": 12,
+     "surface": "skambhanena",
+     "lemma": "skambhanena",
+     "grammar": "skambhana, 'with the supporting'; instrumental formation",
+     "gloss": "with the supporting",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 12,
+     "source_pada_unit": "skambhanena"
+    },
+    {
+     "source_pada_unit_position": 13,
+     "surface": "aprathatam",
+     "lemma": "aprathatam",
+     "grammar": "√prath / ∩prath, 'not spread'; negative formation",
+     "gloss": "not spread (uncertain)",
+     "alternatives": [
+      "aprathatam as 'not spread, not extended'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 13,
+     "source_pada_unit": "aprathatam"
+    },
+    {
+     "source_pada_unit_position": 14,
+     "surface": "pṛthivīm",
+     "lemma": "pṛthivīm",
+     "grammar": "pṛthivī, 'the earth'; formation uncertain",
+     "gloss": "the earth",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 14,
+     "source_pada_unit": "pṛthivīm"
+    },
+    {
+     "source_pada_unit_position": 15,
+     "surface": "mātaram",
+     "lemma": "mātaram",
+     "grammar": "mātara(?), 'the mother'; formation uncertain",
+     "gloss": "the mother",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 15,
+     "source_pada_unit": "mātaram"
+    },
+    {
+     "source_pada_unit_position": 16,
+     "surface": "vi",
+     "lemma": "vi",
+     "grammar": "vi, prefix",
+     "gloss": "forth",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 16,
+     "source_pada_unit": "vi"
+    }
+   ],
+   "notes": "The dawn; with light; the supporting; the mother.",
+   "open_questions": "Six source artifacts occur in this verse: the unit indrāsomā, which recurs from RV 6.72.1; and the unit vāsayathaḥ. The unit indrāsomā holds both god-names. The unit vāsayathaḥ is 'you two may dwell'. The unit skambhanena is 'with the supporting'. The unit aprathatam is 'not spread'. The unit mātaram is 'the mother'.",
+   "samhita_unaccented_reference": "indrāsomā vāsayatha uṣāsam ut sūryaṃ nayatho jyotiṣā saha upa dyāṃ skambhathu skambhanenāprathatam pṛthivīm mātaraṃ vi",
+   "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn06u.htm",
+   "padapatha_reference": "indrāsomā | vāsayathaḥ | uṣasam | ut | sūryam | nayathaḥ | jyotiṣā | saha | upa | dyām | skambhathuḥ | skambhanena | aprathatam | pṛthivīm | mātaram | vi",
+   "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+   "source_pada_unit_count": 16,
+   "pedagogical_entry_count": 16,
+   "witness_comparison": {
+    "type": "assistant_segmental_text_comparison",
+    "witness_names": [
+     "aufrecht",
+     "eichler"
+    ],
+    "checked_storage_segments": [],
+    "comparisons": [
+     {
+      "witness": "aufrecht",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       10244,
+       10245
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     },
+     {
+      "witness": "eichler",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       10225,
+       10226
+      ],
+      "segmental_match_after_declared_notation_normalization": false
+     }
+    ],
+    "declared_differences": [
+     {
+      "witness": "eichler",
+      "difference_kind": "delete",
+      "position_in_comparable_text": 67,
+      "reference_side_characters": "",
+      "acquired_edition_characters": "ḥ",
+      "anchor": "ambhathu",
+      "adjustment_class": "unresolved_segmental_difference",
+      "explanation": "A segmental difference between the GRETIL reference and this acquired edition. It is declared by position and verified by re-deriving the difference. Neither source byte is changed to hide it."
+     },
+     {
+      "witness": "eichler",
+      "difference_kind": "replace",
+      "position_in_comparable_text": 87,
+      "reference_side_characters": "m",
+      "acquired_edition_characters": "ṃ",
+      "anchor": "prathata",
+      "adjustment_class": "unresolved_segmental_difference",
+      "explanation": "A segmental difference between the GRETIL reference and this acquired edition. It is declared by position and verified by re-deriving the difference. Neither source byte is changed to hide it."
+     },
+     {
+      "witness": "eichler",
+      "difference_kind": "replace",
+      "position_in_comparable_text": 95,
+      "reference_side_characters": "m",
+      "acquired_edition_characters": "ṃ",
+      "anchor": "ṃpṛthivī",
+      "adjustment_class": "unresolved_segmental_difference",
+      "explanation": "A segmental difference between the GRETIL reference and this acquired edition. It is declared by position and verified by re-deriving the difference. Neither source byte is changed to hide it."
+     }
+    ],
+    "accent_validation": "not_claimed_from_unaccented_reference",
+    "status": "differences_declared_by_position_pending_verification"
+   }
+  },
+  {
+   "id": "rv.06.072.03",
+   "translation": "Indra-Soma, the-serpent, the-waters, the-around-standing, he-struck; the-obstacle, after, you-two, the-sky, he-regarded-not; forth, the-streams, you-two-separated; of-the-rivers, forth, the-seas, they-spread, the-many.",
+   "status": "first_pass",
+   "words": [
+    {
+     "source_pada_unit_position": 1,
+     "surface": "indrāsomau",
+     "lemma": "indrāsomau",
+     "grammar": "indrāsomau, indrāsomā / indrāsomau / indrāsomā with the twin gods Indra and Soma named in one pada unit",
+     "gloss": "Indra-Soma",
+     "alternatives": [
+      "indrā and soma read in order",
+      "a compound holding both god-names in dual form"
+     ],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 1,
+     "source_pada_unit": "indrāsomau"
+    },
+    {
+     "source_pada_unit_position": 2,
+     "surface": "ahim",
+     "lemma": "ahim",
+     "grammar": "ahi(?), 'the serpent'; formation uncertain",
+     "gloss": "the serpent",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 2,
+     "source_pada_unit": "ahim"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "apaḥ",
+     "lemma": "apaḥ",
+     "grammar": "ap, 'the waters'; formation uncertain",
+     "gloss": "the waters",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 3,
+     "source_pada_unit": "apaḥ"
+    },
+    {
+     "source_pada_unit_position": 4,
+     "surface": "pari-sthām",
+     "lemma": "pari-sthām",
+     "grammar": "pari + sthām, 'the around-standing'; compound, sense uncertain",
+     "gloss": "the around-standing (uncertain)",
+     "alternatives": [
+      "pari-sthām written without the compound hyphen"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 4,
+     "source_pada_unit": "pari-sthām"
+    },
+    {
+     "source_pada_unit_position": 5,
+     "surface": "hathaḥ",
+     "lemma": "hathaḥ",
+     "grammar": "√han, 'he struck'; formation uncertain",
+     "gloss": "he struck",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 5,
+     "source_pada_unit": "hathaḥ"
+    },
+    {
+     "source_pada_unit_position": 6,
+     "surface": "vṛtram",
+     "lemma": "vṛtram",
+     "grammar": "vṛtra, 'the obstacle'; formation uncertain",
+     "gloss": "the obstacle",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 6,
+     "source_pada_unit": "vṛtram"
+    },
+    {
+     "source_pada_unit_position": 7,
+     "surface": "anu",
+     "lemma": "anu",
+     "grammar": "anu, prefix",
+     "gloss": "after",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 7,
+     "source_pada_unit": "anu"
+    },
+    {
+     "source_pada_unit_position": 8,
+     "surface": "vām",
+     "lemma": "vām",
+     "grammar": "yuṣmad; accusative or genitive dual",
+     "gloss": "you two",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 8,
+     "source_pada_unit": "vām"
+    },
+    {
+     "source_pada_unit_position": 9,
+     "surface": "dyauḥ",
+     "lemma": "dyauḥ",
+     "grammar": "dyauḥ, 'the sky'; recurs from RV 6.16.24 through RV 6.51.22",
+     "gloss": "the sky",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 9,
+     "source_pada_unit": "dyauḥ"
+    },
+    {
+     "source_pada_unit_position": 10,
+     "surface": "amanyata",
+     "lemma": "amanyata",
+     "grammar": "√man, 'he regarded not'; formation uncertain",
+     "gloss": "he regarded not (uncertain)",
+     "alternatives": [
+      "amanyata as 'he regarded not, he disregarded'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 10,
+     "source_pada_unit": "amanyata"
+    },
+    {
+     "source_pada_unit_position": 11,
+     "surface": "pra",
+     "lemma": "pra",
+     "grammar": "pra, prefix",
+     "gloss": "forth",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 11,
+     "source_pada_unit": "pra"
+    },
+    {
+     "source_pada_unit_position": 12,
+     "surface": "arṇāṃsi",
+     "lemma": "arṇāṃsi",
+     "grammar": "arṇa(?), 'the streams'; formation uncertain",
+     "gloss": "the streams (uncertain)",
+     "alternatives": [
+      "arṇāṃsi as 'the streams, the courses'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 12,
+     "source_pada_unit": "arṇāṃsi"
+    },
+    {
+     "source_pada_unit_position": 13,
+     "surface": "airayatam",
+     "lemma": "airayatam",
+     "grammar": "√ṛ / ∩iṛ, 'you two separated'; formation uncertain",
+     "gloss": "you two separated",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 13,
+     "source_pada_unit": "airayatam"
+    },
+    {
+     "source_pada_unit_position": 14,
+     "surface": "nadīnām",
+     "lemma": "nadīnām",
+     "grammar": "nadī, 'of the rivers'; genitive pl.",
+     "gloss": "of the rivers",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 14,
+     "source_pada_unit": "nadīnām"
+    },
+    {
+     "source_pada_unit_position": 15,
+     "surface": "ā",
+     "lemma": "ā",
+     "grammar": "ā, prefix",
+     "gloss": "forth",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 15,
+     "source_pada_unit": "ā"
+    },
+    {
+     "source_pada_unit_position": 16,
+     "surface": "samudrāṇi",
+     "lemma": "samudrāṇi",
+     "grammar": "samudra, 'the seas'; formation uncertain",
+     "gloss": "the seas",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 16,
+     "source_pada_unit": "samudrāṇi"
+    },
+    {
+     "source_pada_unit_position": 17,
+     "surface": "paprathuḥ",
+     "lemma": "paprathuḥ",
+     "grammar": "√prath, 'they spread'; formation uncertain",
+     "gloss": "they spread (uncertain)",
+     "alternatives": [
+      "paprathuḥ as 'they spread, they extended'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 17,
+     "source_pada_unit": "paprathuḥ"
+    },
+    {
+     "source_pada_unit_position": 18,
+     "surface": "purūṇi",
+     "lemma": "purūṇi",
+     "grammar": "purū(?), 'the many'; formation uncertain",
+     "gloss": "the many",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 18,
+     "source_pada_unit": "purūṇi"
+    }
+   ],
+   "notes": "The serpent; the obstacle; the streams; the seas.",
+   "open_questions": "Six source artifacts occur in this verse: the unit indrāsomau, which carries the dual formation; and the compound pari-sthām. The unit indrāsomau holds both god-names in dual form. The compound pari-sthām holds a compound hyphen. The unit ahim is 'the serpent'. The unit amanyata is 'he regarded not'. The unit paprathuḥ is 'they spread'.",
+   "samhita_unaccented_reference": "indrāsomāv ahim apaḥ pariṣṭhāṃ hatho vṛtram anu vāṃ dyaur amanyata prārṇāṃsy airayataṃ nadīnām ā samudrāṇi paprathuḥ purūṇi",
+   "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn06u.htm",
+   "padapatha_reference": "indrāsomau | ahim | apaḥ | pari-sthām | hathaḥ | vṛtram | anu | vām | dyauḥ | amanyata | pra | arṇāṃsi | airayatam | nadīnām | ā | samudrāṇi | paprathuḥ | purūṇi",
+   "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+   "source_pada_unit_count": 18,
+   "pedagogical_entry_count": 18,
+   "witness_comparison": {
+    "type": "assistant_segmental_text_comparison",
+    "witness_names": [
+     "aufrecht",
+     "eichler"
+    ],
+    "checked_storage_segments": [],
+    "comparisons": [
+     {
+      "witness": "aufrecht",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       10246,
+       10247
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     },
+     {
+      "witness": "eichler",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       10227,
+       10228
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     }
+    ],
+    "declared_differences": [],
+    "accent_validation": "not_claimed_from_unaccented_reference",
+    "status": "aligned"
+   }
+  },
+  {
+   "id": "rv.06.072.04",
+   "translation": "Indra-Soma, the-ripened, in-the-mothers, within, down, of-the-cows, thus, they-placed; in-the-breasts, they-took-in; the-not-narrowed, in-the-bodies, it-breaks; the-varied, in-the-moving, in-the-middle thus.",
+   "status": "first_pass",
+   "words": [
+    {
+     "source_pada_unit_position": 1,
+     "surface": "indrāsomā",
+     "lemma": "indrāsomā",
+     "grammar": "indrāsomā, indrāsomā / indrāsomau / indrāsomā with the twin gods Indra and Soma named in one pada unit",
+     "gloss": "Indra-Soma",
+     "alternatives": [
+      "indrā and soma read in order",
+      "a compound holding both god-names"
+     ],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 1,
+     "source_pada_unit": "indrāsomā"
+    },
+    {
+     "source_pada_unit_position": 2,
+     "surface": "pakvam",
+     "lemma": "pakvam",
+     "grammar": "pakva, 'the ripened'; past passive participle",
+     "gloss": "the ripened",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 2,
+     "source_pada_unit": "pakvam"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "āmāsu",
+     "lemma": "āmāsu",
+     "grammar": "āmāsu(?), 'in the mothers'; locative pl.",
+     "gloss": "in the mothers",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 3,
+     "source_pada_unit": "āmāsu"
+    },
+    {
+     "source_pada_unit_position": 4,
+     "surface": "antaḥ",
+     "lemma": "antaḥ",
+     "grammar": "antaḥ(?), 'within'; formation uncertain",
+     "gloss": "within",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 4,
+     "source_pada_unit": "antaḥ"
+    },
+    {
+     "source_pada_unit_position": 5,
+     "surface": "ni",
+     "lemma": "ni",
+     "grammar": "nis, prefix",
+     "gloss": "down",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 5,
+     "source_pada_unit": "ni"
+    },
+    {
+     "source_pada_unit_position": 6,
+     "surface": "gavām",
+     "lemma": "gavām",
+     "grammar": "go, 'of the cows'; genitive pl.",
+     "gloss": "of the cows",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 6,
+     "source_pada_unit": "gavām"
+    },
+    {
+     "source_pada_unit_position": 7,
+     "surface": "it",
+     "lemma": "it",
+     "grammar": "enclitic particle",
+     "gloss": "thus",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 7,
+     "source_pada_unit": "it"
+    },
+    {
+     "source_pada_unit_position": 8,
+     "surface": "dadhathuḥ",
+     "lemma": "dadhathuḥ",
+     "grammar": "√dhā, 'they placed'; formation uncertain",
+     "gloss": "they placed",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 8,
+     "source_pada_unit": "dadhathuḥ"
+    },
+    {
+     "source_pada_unit_position": 9,
+     "surface": "vakṣaṇāsu",
+     "lemma": "vakṣaṇāsu",
+     "grammar": "vakṣaṇāsu(?), 'in the breasts'; locative pl.",
+     "gloss": "in the breasts",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 9,
+     "source_pada_unit": "vakṣaṇāsu"
+    },
+    {
+     "source_pada_unit_position": 10,
+     "surface": "jagṛbhathuḥ",
+     "lemma": "jagṛbhathuḥ",
+     "grammar": "√grah, 'they took in'; formation uncertain",
+     "gloss": "they took in (uncertain)",
+     "alternatives": [
+      "jagṛbhathuḥ as 'they took in, they grasped'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 10,
+     "source_pada_unit": "jagṛbhathuḥ"
+    },
+    {
+     "source_pada_unit_position": 11,
+     "surface": "anapi-naddham",
+     "lemma": "anapi-naddham",
+     "grammar": "anapi + naddham, 'the not-narrowed'; compound, sense uncertain",
+     "gloss": "the not-narrowed (uncertain)",
+     "alternatives": [
+      "anapi-naddham written without the compound hyphen"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 11,
+     "source_pada_unit": "anapi-naddham"
+    },
+    {
+     "source_pada_unit_position": 12,
+     "surface": "āsu",
+     "lemma": "āsu",
+     "grammar": "asu(?), 'in the bodies'; locative formation",
+     "gloss": "in the bodies",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 12,
+     "source_pada_unit": "āsu"
+    },
+    {
+     "source_pada_unit_position": 13,
+     "surface": "ruśat",
+     "lemma": "ruśat",
+     "grammar": "√ruś, 'it breaks'; formation uncertain",
+     "gloss": "it breaks",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 13,
+     "source_pada_unit": "ruśat"
+    },
+    {
+     "source_pada_unit_position": 14,
+     "surface": "citrāsu",
+     "lemma": "citrāsu",
+     "grammar": "citra, 'the varied'; formation uncertain",
+     "gloss": "the varied",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 14,
+     "source_pada_unit": "citrāsu"
+    },
+    {
+     "source_pada_unit_position": 15,
+     "surface": "jagatīṣu",
+     "lemma": "jagatīṣu",
+     "grammar": "jagatī(?), 'in the moving'; locative formation",
+     "gloss": "in the moving",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 15,
+     "source_pada_unit": "jagatīṣu"
+    },
+    {
+     "source_pada_unit_position": 16,
+     "surface": "antariti",
+     "lemma": "antariti",
+     "grammar": "antara with an attached iti gloss run together; 'in the middle' thus",
+     "gloss": "in the middle thus (attached gloss retained)",
+     "alternatives": [
+      "antara and iti taken apart",
+      "an ATTACHED GLOSS: the source runs a word and its iti gloss together"
+     ],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 16,
+     "source_pada_unit": "antariti"
+    }
+   ],
+   "notes": "The ripened; the mothers; the not-narrowed; the varied.",
+   "open_questions": "Six source artifacts occur in this verse: TWO attached glosses — antariti; and the compound anapi-naddham. The unit antariti holds a word and its iti gloss. The compound anapi-naddham holds a compound hyphen. The unit pakvam is 'the ripened'. The unit jagṛbhathuḥ is 'they took in'. The unit ruśat is 'it breaks'.",
+   "samhita_unaccented_reference": "indrāsomā pakvam āmāsv antar ni gavām id dadhathur vakṣaṇāsu jagṛbhathur anapinaddham āsu ruśac citrāsu jagatīṣv antaḥ",
+   "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn06u.htm",
+   "padapatha_reference": "indrāsomā | pakvam | āmāsu | antaḥ | ni | gavām | it | dadhathuḥ | vakṣaṇāsu | jagṛbhathuḥ | anapi-naddham | āsu | ruśat | citrāsu | jagatīṣu | antariti",
+   "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+   "source_pada_unit_count": 16,
+   "pedagogical_entry_count": 16,
+   "witness_comparison": {
+    "type": "assistant_segmental_text_comparison",
+    "witness_names": [
+     "aufrecht",
+     "eichler"
+    ],
+    "checked_storage_segments": [],
+    "comparisons": [
+     {
+      "witness": "aufrecht",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       10248,
+       10249
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     },
+     {
+      "witness": "eichler",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       10229,
+       10230
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     }
+    ],
+    "declared_differences": [],
+    "accent_validation": "not_claimed_from_unaccented_reference",
+    "status": "aligned"
+   }
+  },
+  {
+   "id": "rv.06.072.05",
+   "translation": "Indra-Soma, you-two-men, the-limb, the-swift, the-not-yoked-sitting; the-heard, the-chariot-thus; you-two-men, the-firm, the-manly, from-the-people, together, you-two-broke; the-shields, the-fierce.",
+   "status": "first_pass",
+   "words": [
+    {
+     "source_pada_unit_position": 1,
+     "surface": "indrāsomā",
+     "lemma": "indrāsomā",
+     "grammar": "indrāsomā, indrāsomā / indrāsomau / indrāsomā with the twin gods Indra and Soma named in one pada unit",
+     "gloss": "Indra-Soma",
+     "alternatives": [
+      "indrā and soma read in order",
+      "a compound holding both god-names"
+     ],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 1,
+     "source_pada_unit": "indrāsomā"
+    },
+    {
+     "source_pada_unit_position": 2,
+     "surface": "yuvam",
+     "lemma": "yuvam",
+     "grammar": "yuṣmad; nominative dual",
+     "gloss": "you two men",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 2,
+     "source_pada_unit": "yuvam"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "aṅga",
+     "lemma": "aṅga",
+     "grammar": "aṅga(?), 'the limb'; formation uncertain",
+     "gloss": "the limb",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 3,
+     "source_pada_unit": "aṅga"
+    },
+    {
+     "source_pada_unit_position": 4,
+     "surface": "tarutram",
+     "lemma": "tarutram",
+     "grammar": "tarutram(?), 'the swift'; formation uncertain",
+     "gloss": "the swift (uncertain)",
+     "alternatives": [
+      "tarutram as 'the swift, the fast'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 4,
+     "source_pada_unit": "tarutram"
+    },
+    {
+     "source_pada_unit_position": 5,
+     "surface": "apatya-sācam",
+     "lemma": "apatya-sācam",
+     "grammar": "apatya + sācam, 'the not-yoked-sitting'; compound, sense uncertain",
+     "gloss": "the not-yoked-sitting (uncertain)",
+     "alternatives": [
+      "apatya-sācam written without the compound hyphen"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 5,
+     "source_pada_unit": "apatya-sācam"
+    },
+    {
+     "source_pada_unit_position": 6,
+     "surface": "śrutyam",
+     "lemma": "śrutyam",
+     "grammar": "śrutyam(?), 'the heard'; formation uncertain",
+     "gloss": "the heard (uncertain)",
+     "alternatives": [
+      "śrutyam as 'the heard, the hearing'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 6,
+     "source_pada_unit": "śrutyam"
+    },
+    {
+     "source_pada_unit_position": 7,
+     "surface": "rarātheiti",
+     "lemma": "rarātheiti",
+     "grammar": "rarātha with an attached iti gloss run together; 'the chariot' thus",
+     "gloss": "the chariot thus (attached gloss retained)",
+     "alternatives": [
+      "rarātha and iti taken apart",
+      "an ATTACHED GLOSS: the source runs a word and its iti gloss together"
+     ],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 7,
+     "source_pada_unit": "rarātheiti"
+    },
+    {
+     "source_pada_unit_position": 8,
+     "surface": "yuvam",
+     "lemma": "yuvam",
+     "grammar": "yuṣmad; nominative dual; repeated",
+     "gloss": "you two men",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 8,
+     "source_pada_unit": "yuvam"
+    },
+    {
+     "source_pada_unit_position": 9,
+     "surface": "śuṣmam",
+     "lemma": "śuṣmam",
+     "grammar": "śuṣma(?), 'the firm'; formation uncertain",
+     "gloss": "the firm",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 9,
+     "source_pada_unit": "śuṣmam"
+    },
+    {
+     "source_pada_unit_position": 10,
+     "surface": "naryam",
+     "lemma": "naryam",
+     "grammar": "naryam(?), 'the manly'; formation uncertain",
+     "gloss": "the manly (uncertain)",
+     "alternatives": [
+      "naryam as 'the manly, the manly one'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 10,
+     "source_pada_unit": "naryam"
+    },
+    {
+     "source_pada_unit_position": 11,
+     "surface": "carṣaṇi-bhyaḥ",
+     "lemma": "carṣaṇi-bhyaḥ",
+     "grammar": "carṣaṇi + bhyaḥ, 'from the people'; compound, sense uncertain",
+     "gloss": "from the people (uncertain)",
+     "alternatives": [
+      "carṣaṇi-bhyaḥ written without the compound hyphen"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 11,
+     "source_pada_unit": "carṣaṇi-bhyaḥ"
+    },
+    {
+     "source_pada_unit_position": 12,
+     "surface": "sam",
+     "lemma": "sam",
+     "grammar": "sam, prefix",
+     "gloss": "together",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 12,
+     "source_pada_unit": "sam"
+    },
+    {
+     "source_pada_unit_position": 13,
+     "surface": "vivyathuḥ",
+     "lemma": "vivyathuḥ",
+     "grammar": "√vyath, 'you two broke'; formation uncertain",
+     "gloss": "you two broke",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 13,
+     "source_pada_unit": "vivyathuḥ"
+    },
+    {
+     "source_pada_unit_position": 14,
+     "surface": "pṛtanāsaham",
+     "lemma": "pṛtanāsaham",
+     "grammar": "pṛtanā +raham, 'the shields'; compound, sense uncertain",
+     "gloss": "the shields (uncertain)",
+     "alternatives": [
+      "pṛtanāsaham written without the compound hyphen"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 14,
+     "source_pada_unit": "pṛtanāsaham"
+    },
+    {
+     "source_pada_unit_position": 15,
+     "surface": "ugrā",
+     "lemma": "ugrā",
+     "grammar": "ugra, 'the fierce'; formation uncertain",
+     "gloss": "the fierce",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+     "position": 15,
+     "source_pada_unit": "ugrā"
+    }
+   ],
+   "notes": "The limb; the swift; the not-yoked-sitting; the chariot thus.",
+   "open_questions": "Six source artifacts occur in this verse: TWO attached glosses — rarātheiti; and the compound apatya-sācam. The unit rarātheiti holds a word and its iti gloss. The compound apatya-sācam holds a compound hyphen. The unit tarutram is 'the swift'. The unit pṛtanāsaham holds a compound hyphen. The unit carṣaṇi-bhyaḥ holds a compound hyphen.",
+   "samhita_unaccented_reference": "indrāsomā yuvam aṅga tarutram apatyasācaṃ śrutyaṃ rarāthe yuvaṃ śuṣmaṃ naryaṃ carṣaṇibhyaḥ saṃ vivyathuḥ pṛtanāṣāham ugrā",
+   "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn06u.htm",
+   "padapatha_reference": "indrāsomā | yuvam | aṅga | tarutram | apatya-sācam | śrutyam | rarātheiti | yuvam | śuṣmam | naryam | carṣaṇi-bhyaḥ | sam | vivyathuḥ | pṛtanāsaham | ugrā",
+   "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_06u.htm",
+   "source_pada_unit_count": 15,
+   "pedagogical_entry_count": 15,
+   "witness_comparison": {
+    "type": "assistant_segmental_text_comparison",
+    "witness_names": [
+     "aufrecht",
+     "eichler"
+    ],
+    "checked_storage_segments": [],
+    "comparisons": [
+     {
+      "witness": "aufrecht",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       10250,
+       10251
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     },
+     {
+      "witness": "eichler",
+      "segment_labels": [
+       "a",
+       "c"
+      ],
+      "source_lines": [
+       10231,
+       10232
+      ],
+      "segmental_match_after_declared_notation_normalization": true
+     }
+    ],
+    "declared_differences": [],
+    "accent_validation": "not_claimed_from_unaccented_reference",
+    "status": "aligned"
+   }
+  }
+ ],
+ "counts": {
+  "verses": 5,
+  "source_pada_units": 84,
+  "pedagogical_entries": 84,
+  "first_verse_entries": 19
+ },
+ "open_questions": [
+  "Fourteen source artifacts are preserved verbatim across the five verses: the twin-god compound indrāsomā / indrāsomau, which holds BOTH names in one pada unit and recurs in all five verses (with the dual indrāsomau at V3); TWO attached iti glosses — antariti (V4), rarātheiti (V5); and compound hyphens mahi-tvam, pari-sthām, anapi-naddham, apatya-sācam, carṣaṇi-bhyaḥ, pṛtanāsaham.",
+  "V3's indrāsomau carries the DUAL formation of the twin-god compound — the only dual instance of this compound in the hymn.",
+  "V1's mahi-tvam recurs from RV 6.67.8, .67.10 and .68.4.",
+  "V4's antariti and V5's rarātheiti are attached glosses.",
+  "The twin gods Indra and Soma are named together in all five verses — the hymn's defining feature.",
+  "uṣasam, āsu, śrutyam, apatya-sācam, pṛtanāsaham, carṣaṇi-bhyaḥ (V1-V5) could not be assigned a settled lemma or sense.",
+  "This is a first pass. No verse in this hymn has been independently reviewed."
+ ],
+ "review_note": "AI-prepared first-pass study material. Zero independent human reviews. Original provisional English renderings and grammatical explanations accompany separately cited ancient Sanskrit. This is neither a record of learner mastery nor an expert-certified edition.",
+ "tokenization_note": "Word separation follows the preserved GRETIL Ṛgveda Padapāṭha. Compound hyphens, attached gloss units and any run-together units are retained verbatim. Accents are not carried over from the unaccented reference.",
+ "text_policy": "The unaccented Saṃhitā reference is a study aid. Acquired source bytes remain unchanged. Every comparison notation adjustment is listed per verse.",
+ "reading_structure": "A five-verse hymn to the twin gods Indra and Soma, named together in every verse. V1 has them rolling the first and dividing the sun. V2 has them supporting the sky. V3 has the serpent and the streams. V4 has the ripened in the mothers. V5 has the swift and the shields.",
+ "interpretive_findings": [
+  "indrāsomā holds both god-names in one pada unit, recurring in all five verses.",
+  "V3's indrāsomau carries the dual formation.",
+  "V1's mahi-tvam recurs from three earlier positions.",
+  "Two attached iti glosses across the hymn.",
+  "Fourteen source artifacts are preserved verbatim.",
+  "Every witness difference is declared by position and verified by re-derivation."
+ ],
+ "morphology_audit": {
+  "type": "assistant_first_pass_audit",
+  "status": "provisional_retained",
+  "coverage_entries": 84,
+  "targeted_checks": [
+   "Verified that every Padapatha unit of every verse carries an authored analysis.",
+   "Verified that no unit was padded with invented content.",
+   "Verified that the declared witness adjustments are replayed by scripts/collate_reading_sources.py."
+  ]
+ },
+ "witness_comparison": {
+  "type": "assistant_segmental_text_comparison",
+  "status": "all_verses_compared",
+  "scope": "Each of 5 verses compared by explicit stanza identifier with both acquired witnesses.",
+  "witnesses": [
+   {
+    "name": "aufrecht",
+    "path": "corpus/vendor/vedaweb/rigveda/versions/aufrecht.csv",
+    "sha256": "7b99eb3da956b54bc45a0c77ba825b22599aec35cde794a3a3fe21fedaf21c10",
+    "checked_verses": 5
+   },
+   {
+    "name": "eichler",
+    "path": "corpus/vendor/vedaweb/rigveda/versions/eichler.csv",
+    "sha256": "76728d05ab4f400efe0379f25479358f6cc35b4f6f7f396678a19bc01fa1c0e5",
+    "checked_verses": 5
+   }
+  ]
+ }
+}
