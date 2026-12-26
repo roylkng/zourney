@@ -1,6 +1,6 @@
 # Active TODO
 
-**Last updated:** 2026-12-25 · **Checkpoint:** `rv.06.059.01` · **First-pass passages:** 4,976
+**Last updated:** 2026-12-25 · **Checkpoint:** `rv.06.060.01` · **First-pass passages:** 4,986
 
 This page is the live work list. It is kept current as work lands; completed items are
 struck through rather than deleted, so the history of what was actually done stays visible.
@@ -25,7 +25,7 @@ the Aufrecht and Eichler witnesses.
 | 8 | 103 | 1,716 | ⬜ pending |
 | 9 | 114 | 1,108 | ⬜ pending |
 | 10 | 191 | 1,754 | ⬜ pending |
-| **Total** | **1,028** | **10,552** | **499 done / 529 remaining (47.2%)** |
+| **Total** | **1,028** | **10,552** | **500 done / 528 remaining (47.3%)** |
 
 ### Next actions
 
