@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.07.050.01",
+  "next_passage": "rv.07.051.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -5563,7 +5563,11 @@
     "rv.07.049.01",
     "rv.07.049.02",
     "rv.07.049.03",
-    "rv.07.049.04"
+    "rv.07.049.04",
+    "rv.07.050.01",
+    "rv.07.050.02",
+    "rv.07.050.03",
+    "rv.07.050.04"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -28513,6 +28517,22 @@
     {
       "passage_id": "rv.07.049.04",
       "questions": "Six source artifacts occur in this verse: the compound pra-viṣṭaḥ; and the units vaiśvānaraḥ, ūrjam, madanti. The compound pra-viṣṭaḥ holds a compound hyphen. The unit vaiśvānaraḥ is 'Vaiśvānara'. The unit ūrjam is 'the strength'. The unit madanti is 'they rejoice'. This verse has twenty pada units."
+    },
+    {
+      "passage_id": "rv.07.050.01",
+      "questions": "Six source artifacts occur in this verse: the dvandva mitrāvaruṇā; and TWO compound hyphens — vi-śvayat, duḥ-dṛśīkam; and the units ajakāvam, kulāyayat, tiraḥ, tsaruḥ. The dvandva mitrāvaruṇā is 'Mittrāvaruṇā'; written without the compound hyphen; recurs from RV 7.41.1, .7.42.5. The compound vi-śvayat holds a compound hyphen. The compound duḥ-dṛśīkam holds a compound hyphen. The unit ajakāvam is 'the ...'. The unit kulāyayat is 'the ...-leading'. This verse has twenty-one pada units."
+    },
+    {
+      "passage_id": "rv.07.050.02",
+      "questions": "Six source artifacts occur in this verse: TWO compound hyphens — vi-jāman, aṣṭhīvantau; and the units paruṣi, vandanam, bādhatām, śocan, itaḥ, tsaruḥ. The compound vi-jāman holds a compound hyphen. The compound aṣṭhīvantau holds a compound hyphen. The unit paruṣi is 'in the harsh'. The unit vandanam is 'the praising'. The unit bādhatām is 'may harm'. The unit śocan is 'grieving'. This verse has twenty-two pada units."
+    },
+    {
+      "passage_id": "rv.07.050.03",
+      "questions": "Six source artifacts occur in this verse: the units śalmalau, oṣadhībhyaḥ, viṣam, suvantu, tsaruḥ. No compound hyphens, no attached glosses. The unit śalmalau is 'the ...'. The unit oṣadhībhyaḥ is 'from the plants'. The unit viṣam is 'the uneven'. The unit suvantu is 'may press well'. This verse has twenty-two pada units."
+    },
+    {
+      "passage_id": "rv.07.050.04",
+      "questions": "Six source artifacts occur in this verse: FIVE compound hyphens — pra-vataḥ, ni-vataḥ, ut-vataḥ, udan-vatīḥ, anudakāḥ; and the units payasā, pinvamānāḥ, aśipadāḥ, aśimidāḥ. The compound pra-vataḥ holds a compound hyphen; recurs from RV 7.32.27. The compound ni-vataḥ holds a compound hyphen. The compound ut-vataḥ holds a compound hyphen. The compound udan-vatīḥ holds a compound hyphen. The compound anudakāḥ holds a compound hyphen. The unit payasā is 'with the milk'. This verse has twenty pada units."
     }
   ],
   "hymn_open_questions": [
@@ -34725,6 +34745,15 @@
         "Source artifacts preserved verbatim across the four verses: 7 compound hyphens; 1 attached-gloss occurrence (satyānṛte iti V3); no collapsed glosses, no doubled hyphens, no internal spaces, no glyph variants.",
         "The refrain tāḥ āpaḥ devīḥ iha mām avantu closes all four verses.",
         "The compounds samudra-jyeṣṭhāḥ, ani-viśamānāḥ (V1), svayam-jāḥ, samudra-arthāḥ (V2), ava-paśyan, madhu-ścutaḥ (V3), pra-viṣṭaḥ (V4) hold compound hyphens; the units vajrī, vṛṣabhaḥ, punānāḥ, khanitrimāḥ, śucayaḥ, pāvakāḥ, rājā, vaiśvānaraḥ, ūrjam could not be assigned a settled lemma.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.07.050",
+      "questions": [
+        "Source artifacts preserved verbatim across the four verses: 7 compound hyphens; no attached glosses, no collapsed glosses, no doubled hyphens, no internal spaces, no glyph variants.",
+        "The refrain mā mām padyena rapasā vidat tsaruḥ closes V1, V2 and V3. The dvandva mitrāvaruṇā (V1) is written without the compound hyphen; recurs from RV 7.41.1, .7.42.5. The compound pra-vataḥ (V4) recurs from RV 7.32.27.",
+        "ajakāvam, kulāyayat, tiraḥ, tsaruḥ, paruṣi, vandanam, bādhatām, śocan, itaḥ, śalmalau, oṣadhībhyaḥ, viṣam, suvantu, payasā, pinvamānāḥ, aśipadāḥ, aśimidāḥ (V1-V4) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
