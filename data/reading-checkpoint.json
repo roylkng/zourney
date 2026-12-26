@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.06.042.01",
+  "next_passage": "rv.06.043.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4741,7 +4741,11 @@
     "rv.06.041.02",
     "rv.06.041.03",
     "rv.06.041.04",
-    "rv.06.041.05"
+    "rv.06.041.05",
+    "rv.06.042.01",
+    "rv.06.042.02",
+    "rv.06.042.03",
+    "rv.06.042.04"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -24403,6 +24407,22 @@
     {
       "passage_id": "rv.06.041.05",
       "questions": "Six source artifacts occur in this verse: the COLLAPSED GLOSS śatakrato itiśata-krato, which recurs from RV 6.41.5 and RV 6.45.25; the unit bhavāti; the unit suteṣu; and the unit vikṣu. The compound pṛtanāsu recurs from RV 6.19.8 and RV 6.27.3 in a related form. The unit mādayasva recurs from RV 6.19.6 in a related form. The collapsed gloss śatakrato itiśata-krato is the most frequently repeated collapsed gloss in the register, occurring 20 times across Mandalas 1–6."
+    },
+    {
+      "passage_id": "rv.06.042.01",
+      "questions": "Five source artifacts occur in this verse: the compound aram-gamāya; the unit jagmaye; the compound apaścāt-daghvane, which carries a compound hyphen; and the unit nare. The unit pipīṣate is 'he longeth'. The reading of aram-gamāya as 'for the aroma-going' is provisional."
+    },
+    {
+      "passage_id": "rv.06.042.02",
+      "questions": "Six source artifacts occur in this verse: the compound prati-etana; the compound soma-pātanam; the unit amatrebhiḥ; the unit ṛjīṣiṇam, which recurs from RV 6.17.2 in a related form; and the compound indu-bhiḥ. The unit indra recurs from RV 6.19.4 and RV 6.41.2. The compound indu-bhiḥ recurs from RV 6.42.3. The reading of soma-pātanam as 'the Soma-drinking' is provisional."
+    },
+    {
+      "passage_id": "rv.06.042.03",
+      "questions": "Six source artifacts occur in this verse: the compound indu-bhiḥ, which recurs from RV 6.42.2; the unit prati-bhūṣatha; the unit medhiraḥ; and the unit tam-tam, a REDUPLICATIVE with a single hyphen. The unit dhṛṣat is 'bold'. The unit tam-tam repeats one word twice with a hyphen, joining rādhasaḥ-rādhasaḥ and bhūyaḥ-bhūyaḥ in the reduplicative class. The reading of prati-bhūṣatha as 'you two may be adorned' is provisional."
+    },
+    {
+      "passage_id": "rv.06.042.04",
+      "questions": "Six source artifacts occur in this verse: the REDUPLICATIVE dative asmai-asmai (V4); the ATTACHED GLOSS adhvaryo iti; and the compound hyphens abhi-śasteḥ and ava-sparat. The unit andhasaḥ is 'the blind'. The unit adhvaryuḥ recurs from RV 6.41.2. The unit kuvit recurs from RV 6.23.9. The reduplicative asmai-asmai repeats a dative with a single hyphen, joining tam-tam at RV 6.42.3 in this hymn."
     }
   ],
   "hymn_open_questions": [
@@ -29608,6 +29628,19 @@
         "vājrin recurs from RV 6.19.12, .20.7, .22.11 and RV 6.30.6 for the fifth time.",
         "The unit-count gate found no error in this hymn.",
         "aheḷamānaḥ, indavaḥ, sutāsaḥ, svam okaḥ, kākut, ūrmim, gavyuḥ, eṣaḥ, drapsaḥ, īśiṣe, vasyān, cikituṣe, titirvaḥ, taviṣīḥ, bhavāti (V1-V5) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.06.042",
+      "questions": [
+        "Fourteen source artifacts are preserved verbatim across the four verses: the REDUPLICATIVE datives asmai-asmai (V4) and tam-tam (V3), both with single hyphens; the ATTACHED GLOSS adhvaryo iti (V4); and the compound hyphens aram-gamāya, apaścāt-daghvane, prati-etana, soma-pātanam, indu-bhiḥ (twice), prati-bhūṣatha, abhi-śasteḥ, ava-sparat.",
+        "V3's tam-tam and V4's asmai-asmai form a REDUPLICATIVE PAIR within this hymn — the same word repeated twice with a single hyphen, in accusative and dative respectively.",
+        "V4's adhvaryo iti is an attached gloss on the officiant, a ritual role rather than a deity.",
+        "indu-bhiḥ occurs in V2 and V3, consecutive verses.",
+        "This is the shortest hymn read so far at 47 pada units.",
+        "The unit-count gate found no error in this hymn. A key-numbering error was caught first: I keyed the verses as 42-45 instead of 01-04.",
+        "pipīṣate, jagmaye, nare, viduṣe, prati-etana, amatrebhiḥ, prati-bhūṣatha, medhiraḥ, abhi-śasteḥ, ava-sparat (V1-V4) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
