@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.06.039.01",
+  "next_passage": "rv.06.040.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4726,7 +4726,12 @@
     "rv.06.038.02",
     "rv.06.038.03",
     "rv.06.038.04",
-    "rv.06.038.05"
+    "rv.06.038.05",
+    "rv.06.039.01",
+    "rv.06.039.02",
+    "rv.06.039.03",
+    "rv.06.039.04",
+    "rv.06.039.05"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -24328,6 +24333,26 @@
     {
       "passage_id": "rv.06.038.05",
       "questions": "Six source artifacts occur in this verse: the unit jajñānam; the unit sahase, which recurs from RV 6.25.6 in a related form; the unit vavṛdhānam; and the compound vṛtra-tūryeṣu. The unit asāmi recurs from RV 6.19.2. The unit rādhase recurs from RV 6.23.10 in a related form. The compound vṛtra-tūryeṣu joins vṛtra-tūrye at RV 6.18.6 and RV 6.34.5 in the tuvra-compound class."
+    },
+    {
+      "passage_id": "rv.06.039.01",
+      "questions": "Six source artifacts occur in this verse: the unit mandrasya; the unit vipra-manmanaḥ; the unit madhvaḥ; the unit sacanasya; and the DOUBLED-HYPHEN unit go--agrāḥ. The unit vacanasya recurs from RV 6.39.1 in a related form. The unit gṛṇate recurs from RV 6.34.3. The reading of vipra-manmanaḥ as 'the thought of the wise' is provisional."
+    },
+    {
+      "passage_id": "rv.06.039.02",
+      "questions": "Seven source artifacts occur in this verse: the unit uśānaḥ; the unit usrāḥ; the compound ṛtadhīti-bhiḥ; the compound ṛta-yuk; the unit arugṇam; and the compound vacaḥ-bhiḥ. The unit valasya recurs from RV 6.39.2 in a related form. The unit sānum is 'the bosom'. The compound ṛtadhīti-bhiḥ holds a compound hyphen with two members. The reading of arugṇam as 'the not-given' is provisional."
+    },
+    {
+      "passage_id": "rv.06.039.03",
+      "questions": "Six source artifacts occur in this verse: the unit adyutaḥ; the unit doṣā; and the compound śuci-janmanaḥ. The unit vastos recurs from RV 6.23.9 in a related form. The unit śaradaḥ recurs from RV 6.25.7, .28.7 and RV 6.38.4. The unit induḥ is 'of the moon'. The reading of adyutaḥ as 'the not-counted' is provisional."
+    },
+    {
+      "passage_id": "rv.06.039.04",
+      "questions": "Seven source artifacts occur in this verse: the unit rucānaḥ; the compound ṛtayuk-bhiḥ; the unit svaḥ-vidā, which carries an INTERNAL SPACE fused with nābhinā; the unit nābhinā; and the compound carṣaṇi-prāḥ, which recurs from RV 6.19.1. The unit vāsayat recurs from RV 6.39.1 in a related form. The internal-space pattern now has nineteen recorded instances."
+    },
+    {
+      "passage_id": "rv.06.039.05",
+      "questions": "Six source artifacts occur in this verse: the unit pinva; the compound vasu-deyāya; and the unit aviṣā. The unit gṛṇānaḥ recurs from RV 6.28.1 and RV 6.36.4. The unit oṣadhīḥ recurs from RV 6.21.9. The reading of vasu-deyāya as 'for the good-giving' is provisional."
     }
   ],
   "hymn_open_questions": [
@@ -29493,6 +29518,19 @@
         "dyu-matīm recurs from RV 6.16.45 and RV 6.18.14; avase reaches its tenth occurrence.",
         "The unit-count gate found no error in this hymn.",
         "bharṣat, panyasīm, yāman, vasataḥ, karṇā, ghoṣāt, tanyati, ṛcyamānā, anūṣi, paramayā, manma, aha, sahase, rādhase (V1-V5) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.06.039",
+      "questions": [
+        "Twenty-one source artifacts are preserved verbatim across the five verses: the DOUBLED-HYPHEN unit go--agrāḥ (V1); the internal-space unit svaḥ-vidā fused with nābhinā (V4); and the compound hyphens vipra-manmanaḥ, ṛtadhīti-bhiḥ, ṛta-yuk, vacaḥ-bhiḥ, ṛtayuk-bhiḥ, carṣaṇi-prāḥ, śuci-janmanaḥ, vasu-deyāya.",
+        "V2 and V4 form a TRUTH-COMPOUND PAIR: ṛta-yuk (V2) and ṛtayuk-bhiḥ (V4) carry the same compound with and without bhiḥ.",
+        "V4's svaḥ-vidā fuses with the following nābhinā by an internal space — the twentieth instance in that family.",
+        "V1's go--agrāḥ carries a doubled hyphen on a go-compound; the family now spans eight units.",
+        "V5's gṛṇānaḥ and gṛṇate both occur, and gṛṇate recurs from V1 in the same hymn.",
+        "The unit-count gate found no error in this hymn.",
+        "mandrasya, madhvaḥ, sacanasya, uśānaḥ, usrāḥ, arugṇam, sānum, adyutaḥ, doṣā, induḥ, rucānaḥ, aviṣā, ṛcase, rirīhi (V1-V5) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
