@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.07.044.01",
+  "next_passage": "rv.07.045.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -5538,7 +5538,12 @@
     "rv.07.043.02",
     "rv.07.043.03",
     "rv.07.043.04",
-    "rv.07.043.05"
+    "rv.07.043.05",
+    "rv.07.044.01",
+    "rv.07.044.02",
+    "rv.07.044.03",
+    "rv.07.044.04",
+    "rv.07.044.05"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -28388,6 +28393,26 @@
     {
       "passage_id": "rv.07.043.05",
       "questions": "Six source artifacts occur in this verse: the compound sadha-mādaḥ; and the compound svasti-bhiḥ. Each holds a compound hyphen. The compound sadha-mādaḥ holds a compound hyphen; recurs from RV 7.32.1. The compound svasti-bhiḥ holds a compound hyphen; recurs from RV 7.1.20/.25 onward. The unit ariṣṭāḥ is 'the not-injuring', recurs from RV 7.42.4. The unit sahasāvan is 'the suddenly-...'. This verse has nineteen pada units."
+    },
+    {
+      "passage_id": "rv.07.044.01",
+      "questions": "Six source artifacts occur in this verse: the INTERNAL-SPACE + ATTACHED-GLOSS unit dyāvāpṛth ivī iti; and TWO compound hyphens — dadhi-krām, sam-iddham. The unit dyāvāpṛth ivī iti has an INTERNAL SPACE (the split of dyāvāpṛthivī, heaven-and-earth) AND an attached iti gloss; retained verbatim. The compound dadhi-krām holds a compound hyphen; the Dadhī-kra name recurs through the hymn (dadhi-krām V1, V2; dadhi-krāvāṇam V3; dadhi-krāvā V4; dadhi-krāḥ V5). The compound sam-iddham holds a compound hyphen; recurs from RV 7.17. This verse has nineteen pada units."
+    },
+    {
+      "passage_id": "rv.07.044.02",
+      "questions": "Six source artifacts occur in this verse: the ḷ GLYPH VARIANT iḷām; the ATTACHED GLOSS oṃ iti; and THREE compound hyphens — dadhi-krām, ut-īrāṇāḥ, upa-prayantaḥ, su-havā. The unit iḷām carries the ḷ glyph (U+1E37); recurs from RV 7.16.8 (the goddess Iḷā). The unit oṃ iti holds a word and its iti gloss ('oṃ' thus); recurs from RV 6.71, .7.4.8/.9. The compound dadhi-krām holds a compound hyphen; recurs from RV 7.44.1. The compound ut-īrāṇāḥ holds a compound hyphen. The compound upa-prayantaḥ holds a compound hyphen. The compound su-havā holds a compound hyphen; recurs from RV 7.42.4. This verse has fifteen pada units."
+    },
+    {
+      "passage_id": "rv.07.044.03",
+      "questions": "Six source artifacts occur in this verse: the compound dadhi-krāvāṇam; and the compound duḥ-itā. Each holds a compound hyphen. The compound dadhi-krāvāṇam holds a compound hyphen; the Dadhī-kra name recurs through the hymn. The compound duḥ-itā holds a compound hyphen; recurs from RV 7.32.15. The unit māṃścatoḥ is 'of the flesh-eater'. The unit bubudhānaḥ is 'awakening'. This verse has seventeen pada units."
+    },
+    {
+      "passage_id": "rv.07.044.04",
+      "questions": "Six source artifacts occur in this verse: the compound dadhi-krāvā; and FOUR compound hyphens — pra-jānan, sam-vidānaḥ, vasu-bhiḥ, aṅgiraḥ-bhiḥ. The compound dadhi-krāvā holds a compound hyphen; the Dadhī-kra name recurs through the hymn. The compound pra-jānan holds a compound hyphen. The compound sam-vidānaḥ holds a compound hyphen. The compound vasu-bhiḥ holds a compound hyphen; recurs from RV 7.35.6. The compound aṅgiraḥ-bhiḥ holds a compound hyphen. This verse has fourteen pada units."
+    },
+    {
+      "passage_id": "rv.07.044.05",
+      "questions": "Six source artifacts occur in this verse: the compound dadhi-krāḥ; the compound anu-etavai; and the ATTACHED GLOSS oṃ iti. The compound dadhi-krāḥ holds a compound hyphen; the Dadhī-kra name recurs through the hymn. The compound anu-etavai holds a compound hyphen; recurs from RV 7.33.8. The unit oṃ iti holds a word and its iti gloss ('oṃ' thus); recurs from RV 6.71, .7.4.8/.9. The unit pathyām is 'in the path'. This verse has eighteen pada units."
     }
   ],
   "hymn_open_questions": [
@@ -34544,6 +34569,17 @@
         "namaḥ-bhiḥ (V1) recurs from RV 7.33.13, .7.34.14, .7.42.3; deva-tātā (V3) from RV 7.41.6; su-dughāḥ (V4) from RV 7.36.6; sa-manasaḥ recurs (V2, V4); sadha-mādaḥ (V5) from RV 7.32.1; ariṣṭāḥ (V5) from RV 7.42.4; svasti-bhiḥ (V5) from RV 7.1.20/.25 onward.",
         "pṛthivī iti (V1) is an attached gloss ('the earth' thus), distinct from the compound hyphens.",
         "putrāsaḥ, vi-bhṛtrāḥ, sānau, viśvācī, mṛdhaḥ, sīṣapanta, joṣam, yajatrāḥ, dhārāḥ, gantana, sahasāvan, āskrāḥ, śocīṃṣi, ghṛtācīḥ, stṛṇīta (V1-V5) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.07.044",
+      "questions": [
+        "Source artifacts preserved verbatim across the five verses: 15 compound hyphens; 3 attached-gloss occurrences (dyāvāpṛth ivī iti V1, oṃ iti V2, oṃ iti V5); 1 ḷ glyph variant (iḷām V2); no collapsed glosses, no doubled hyphens.",
+        "The unit dyāvāpṛth ivī iti (V1) is a COMPOUND artifact: it is counted among the attached glosses (it ends in 'iti') but ALSO carries an internal space (the split dyāvāpṛthivī, heaven-and-earth). Compare dyāvāpṛthivī iti at RV 7.35.5, written as one word.",
+        "The Dadhī-kra name recurs through the hymn in five forms: dadhi-krām (V1, V2), dadhi-krāvāṇam (V3), dadhi-krāvā (V4), dadhi-krāḥ (V5).",
+        "sam-iddham (V1) recurs from RV 7.17; oṃ iti (V2, V5) from RV 6.71, .7.4.8/.9; su-havā (V2) from RV 7.42.4; duḥ-itā (V3) from RV 7.32.15; vasu-bhiḥ (V4) from RV 7.35.6; anu-etavai (V5) from RV 7.33.8; iḷām (V2) from RV 7.16.8.",
+        "ut-īrāṇāḥ, māṃścatoḥ, bubudhānaḥ, bradhnam, babhrum, pra-jānan, sam-vidānaḥ, aṅgiraḥ-bhiḥ, pathyām, śardhaḥ, mahiṣāḥ, amūrāḥ (V1-V5) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
