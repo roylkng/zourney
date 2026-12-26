@@ -236,8 +236,9 @@ Recorded in `data/readings-schema-normalization-audit.json`.
 | RV 6.15 | 19 | 364 | 4493 |
 | RV 6.16 | 48 | 494 | 4541 |
 | RV 6.17 | 15 | 281 | 4556 |
+| RV 6.18 | 15 | 284 | 4571 |
 
-`next_passage` = `rv.06.018.01`. **458 of 1,028 hymns, 4,556 of 10,552 verses (43.2%).**
+`next_passage` = `rv.06.019.01`. **459 of 1,028 hymns, 4,571 of 10,552 verses (43.3%).**
 
 **Mandala 5 is COMPLETE: 87 of 87 hymns, 727 verses, from `rv.05.001` to `rv.05.087.09`.**
 
@@ -323,7 +324,7 @@ authored analysis.
 | RV 4.40 | 5 | 87 | 3499 |
 | RV 4.41 | 11 | 199 | 3510 |
 | RV 4.42 | 10 | 172 | 3520 |
-| RV 4.43 | 7 | 133 | 3527 |
+| RV 4.43 | 7 | 136 | 3527 |
 | RV 4.44 | 7 | 128 | 3534 |
 | RV 4.45 | 7 | 128 | 3541 |
 | RV 4.46 | 7 | 63 | 3548 |
@@ -3083,15 +3084,15 @@ Continued the sequential first-pass reading packets through the end of Maṇḍa
 | RV 1.182 | 8 | 47 | 145 | 1918 |
 | RV 1.183 | 6 | 22 | 119 | 1924 |
 | RV 1.184 | 6 | 22 | 104 | 1930 |
-| RV 1.185 | 11 | 46 | 195 | 1941 |
+| RV 1.185 | 11 | 46 | 200 | 1941 |
 | RV 1.186 | 11 | 39 | 207 | 1952 |
 | RV 1.187 | 11 | 34 | 130 | 1963 |
 | RV 1.188 | 11 | 32 | 109 | 1974 |
 | RV 1.189 | 8 | 39 | 146 | 1982 |
 | RV 1.190 | 8 | 44 | 145 | 1990 |
-| RV 1.191 | 16 | 76 | 227 | 2006 |
+| RV 1.191 | 16 | 76 | 234 | 2006 |
 
-**Maṇḍala 1 is now complete: 191 hymns, 2,006 passages, `next_passage` = `rv.02.001.01`.**
+**Maṇḍala 1 is now complete: 191 hymns, 2,006 passages, `next_passage` = `rv.06.019.01`.**
 
 Lexicon grew from 10,286 to 10,990 entries. Collation now stands at 4,012 total comparisons, all `match=True`, `unresolved=0`.
 
