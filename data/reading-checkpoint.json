@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.07.048.01",
+  "next_passage": "rv.07.049.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -5555,7 +5555,11 @@
     "rv.07.047.01",
     "rv.07.047.02",
     "rv.07.047.03",
-    "rv.07.047.04"
+    "rv.07.047.04",
+    "rv.07.048.01",
+    "rv.07.048.02",
+    "rv.07.048.03",
+    "rv.07.048.04"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -28473,6 +28477,22 @@
     {
       "passage_id": "rv.07.047.04",
       "questions": "Six source artifacts occur in this verse: TWO compound hyphens — raśmi-bhiḥ, svasti-bhiḥ; and the units ātatāna, sindhavaḥ, varivaḥ. The compound raśmi-bhiḥ holds a compound hyphen. The compound svasti-bhiḥ holds a compound hyphen; recurs from RV 7.1.20/.25 onward. The unit ātatāna is 'outstretched'. The unit sindhavaḥ is 'the streams'. The unit varivaḥ is 'the water'. This verse has nineteen pada units."
+    },
+    {
+      "passage_id": "rv.07.048.01",
+      "questions": "Six source artifacts occur in this verse: the ATTACHED GLOSS asme iti; and THREE compound hyphens — ṛbhu-kṣaṇaḥ, magha-vānaḥ, vi-bhvaḥ; and the unit arvācaḥ. The unit asme iti holds a word and its iti gloss ('to us' thus); recurs from RV 7.20.5, .7.21.3, .7.22.2, .7.24.4, .7.29.5, .7.34.21, .7.42.6, .7.45.4. The compound ṛbhu-kṣaṇaḥ holds a compound hyphen. The compound magha-vānaḥ holds a compound hyphen; the magha-van family recurs from RV 7.18 onward. The compound vi-bhvaḥ holds a compound hyphen; the vi-bhva family recurs through the hymn. The unit arvācaḥ is 'the swift'. This verse has seventeen pada units."
+    },
+    {
+      "passage_id": "rv.07.048.02",
+      "questions": "Six source artifacts occur in this verse: FOUR compound hyphens — ṛbhu-bhiḥ, vi-bhvaḥ, vi-bhumiḥ, vāja-sātau; and the unit śavasā. The compound ṛbhu-bhiḥ holds a compound hyphen. The compound vi-bhvaḥ holds a compound hyphen; the vi-bhva family recurs through the hymn. The compound vi-bhumiḥ holds a compound hyphen; recurs from RV 7.32.23. The compound vāja-sātau holds a compound hyphen. The unit śavasā is 'with the power'. This verse has seventeen pada units."
+    },
+    {
+      "passage_id": "rv.07.048.03",
+      "questions": "Six source artifacts occur in this verse: FOUR compound hyphens — upara-tāti, vi-bhvā, ṛbhukṣāḥ, śatroḥ; and the units vanvan, mithatyā, kṛṇavan, nṛmṇam. The compound upara-tāti holds a compound hyphen. The compound vi-bhvā holds a compound hyphen; the vi-bhva family recurs through the hymn. The compound ṛbhukṣāḥ holds a compound hyphen; recurs from RV 7.2.3. The compound śatroḥ holds a compound hyphen. The unit vanvan is 'desiring'. The unit mithatyā is 'with the false'. This verse has twenty-one pada units."
+    },
+    {
+      "passage_id": "rv.07.048.04",
+      "questions": "Six source artifacts occur in this verse: the ATTACHED GLOSS asme iti; and TWO compound hyphens — sa-joṣāḥ, svasti-bhiḥ; and the units varivaḥ, kartana, avase, iṣam, vasavaḥ, dadīran. The unit asme iti holds a word and its iti gloss ('to us' thus); recurs from RV 7.20.5, .7.21.3, .7.22.2, .7.24.4, .7.29.5, .7.34.21, .7.42.6, .7.45.4, .7.48.1. The compound sa-joṣāḥ holds a compound hyphen; recurs from RV 7.34.23. The compound svasti-bhiḥ holds a compound hyphen; recurs from RV 7.1.20/.25 onward. The unit varivaḥ is 'the water'. The unit kartana is 'the ...'. This verse has twenty pada units."
     }
   ],
   "hymn_open_questions": [
@@ -34667,6 +34687,15 @@
         "Source artifacts preserved verbatim across the four verses: 13 compound hyphens; 1 ḷ glyph variant (iḷaḥ V1); no attached glosses, no collapsed glosses, no doubled hyphens, no internal spaces.",
         "iḷaḥ (V1) recurs from RV 7.16.8; vasu-bhiḥ (V2) from RV 7.35.6, .7.40.4, .7.42.4, .7.44.4; śata-pavitrāḥ (V3) from RV 7.28.4; sindhu-bhyaḥ (V3) from RV 7.2.3; svasti-bhiḥ (V4) from RV 7.1.20/.25 onward.",
         "aripram, aśyāma, napāt, madantīḥ, pāthaḥ, ātatāna, sindhavaḥ, varivaḥ (V1-V4) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.07.048",
+      "questions": [
+        "Source artifacts preserved verbatim across the four verses: 11 compound hyphens; 2 attached-gloss occurrences (asme iti V1, asme iti V4); no collapsed glosses, no doubled hyphens, no internal spaces, no glyph variants.",
+        "The vi-bhva family recurs through the hymn (vi-bhvaḥ V1/V2, vi-bhvā V3); vi-bhumiḥ (V2) recurs from RV 7.32.23; ṛbhukṣāḥ (V3) from RV 7.2.3; magha-vānaḥ (V1) from the magha-van family; sa-joṣāḥ (V4) from RV 7.34.23; asme iti (V1, V4) from RV 7.20.5 onward; svasti-bhiḥ (V4) from RV 7.1.20/.25 onward.",
+        "arvācaḥ, śavasā, vanvan, mithatyā, kṛṇavan, nṛmṇam, kartana, avase, iṣam, vasavaḥ, dadīran (V1-V4) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
