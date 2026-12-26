@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.07.010.01",
+  "next_passage": "rv.07.011.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -5227,7 +5227,12 @@
     "rv.07.009.03",
     "rv.07.009.04",
     "rv.07.009.05",
-    "rv.07.009.06"
+    "rv.07.009.06",
+    "rv.07.010.01",
+    "rv.07.010.02",
+    "rv.07.010.03",
+    "rv.07.010.04",
+    "rv.07.010.05"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -26833,6 +26838,26 @@
     {
       "passage_id": "rv.07.009.06",
       "questions": "Six source artifacts occur in this verse: FIVE compound hyphens — sam-idhānaḥ, puram-dhim, puru-nīthā, jāta-vedaḥ, svasti-bhiḥ. Each holds a compound hyphen. The compound sam-idhānaḥ is 'with the together-kindling'. The compound puram-dhim is 'the fort-thinking'. The compound puru-nīthā is 'the many-led'. The compound jāta-vedaḥ is 'the born-knowing'. The compound svasti-bhiḥ is 'with well-being'. Vasiṣṭha is named in one pada unit. This verse has seventeen pada units."
+    },
+    {
+      "passage_id": "rv.07.010.01",
+      "questions": "Six source artifacts occur in this verse: the INTERNAL-SPACE unit har iḥ; and the unit ajīgariti, whose -iti ending resembles a gloss particle but may be a verb form. The unit har iḥ carries an INTERNAL SPACE (the expected hari or harḥ split in the source). The unit ajīgariti ends in -iti, which may be an attached gloss ('the not-old thus') or a verb form; the grammar is uncertain. The unit davidyutat is 'it shines from above'. The unit uśatīḥ is 'the desiring'. This verse has nineteen pada units."
+    },
+    {
+      "passage_id": "rv.07.010.02",
+      "questions": "Six source artifacts occur in this verse: the compound deva-yāvā; and the unit vaniṣṭhaḥ. The compound deva-yāvā holds a compound hyphen. The unit vaniṣṭhaḥ is 'the most-seeking'. The unit uśijaḥ is 'the strength-giving'. The unit tanvānāḥ is 'extending'. The unit dravat is 'the runner'. This verse has twenty pada units."
+    },
+    {
+      "passage_id": "rv.07.010.03",
+      "questions": "Six source artifacts occur in this verse: FIVE compound hyphens — deva-yantīḥ, su-sandṛśam, su-pratīkam, su-añcam, havya-vāham; and the unit aratim. Each holds a compound hyphen. The compound deva-yantīḥ is 'the god-going'. The compound su-sandṛśam is 'the well-seeing'. The compound su-pratīkam is 'the well-answering'. The compound su-añcam is 'the well-seeking'. The compound havya-vāham is 'the offering-bearing'. This verse has fourteen pada units."
+    },
+    {
+      "passage_id": "rv.07.010.04",
+      "questions": "Six source artifacts occur in this verse: FIVE compound hyphens — vasu-bhiḥ, sa-joṣāḥ, viśva-janyām, ṛkva-bhiḥ, viśva-vāram. Each holds a compound hyphen. The compound vasu-bhiḥ is 'with the goods'. The compound sa-joṣāḥ is 'with the together-joy'. The compound viśva-janyām is 'the all-born'. The compound ṛkva-bhiḥ is 'with the Ṛk-songs'. The compound viśva-vāram is 'the all-protecting'. Bṛhaspati is named in one pada unit. This verse has sixteen pada units."
+    },
+    {
+      "passage_id": "rv.07.010.05",
+      "questions": "Six source artifacts occur in this verse: the units kṣapāvān, atandraḥ; and the compound rayīṇām. The unit kṣapāvān is 'he shone forth'. The unit atandraḥ is 'the not-sleeping'. The compound rayīṇām holds a compound hyphen. The unit yaviṣṭham is 'the most-young'. The unit hotāram is 'the offering-priest'. This verse has seventeen pada units."
     }
   ],
   "hymn_open_questions": [
@@ -32587,6 +32612,18 @@
         "jāta-vedaḥ / jāta-vedāḥ recurs across RV 7.5–7.9; sam-idhānaḥ / sam-idhānam recurs across RV 7.6–7.9; svasti-bhiḥ recurs from RV 7.1.20/.25.",
         "Vasiṣṭha is named in V6; this is the third Vasiṣṭha hymn of the series (RV 7.7, 7.8, 7.9).",
         "abodhi, jāraḥ, punānaḥ, amūraḥ, īḷenyaḥ, riṣaṇyaḥ, viśvān (V1-V6) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.07.010",
+      "questions": [
+        "Sixteen source artifacts are preserved verbatim across the five verses: the INTERNAL-SPACE unit har iḥ (V1); the uncertain ajīgariti (V1); and compound hyphens deva-yāvā, deva-yantīḥ, su-sandṛśam, su-pratīkam, su-añcam, havya-vāham, vasu-bhiḥ, sa-joṣāḥ, viśva-janyām, ṛkva-bhiḥ, viśva-vāram, rayīṇām.",
+        "V1's har iḥ carries an INTERNAL SPACE (the expected hari or harḥ split in the source); preserved verbatim.",
+        "V1's ajīgariti ends in -iti, which may be an attached gloss ('the not-old thus') or a verb form; the grammar is uncertain and it is preserved verbatim rather than resolved.",
+        "V3 carries FIVE compound-hyphen compounds; V4 carries FIVE compound-hyphen compounds.",
+        "sa-joṣāḥ recurs from RV 5.17.5 through RV 7.5.9; viśva-vāram from RV 7.7.5; yaviṣṭham from RV 7.1.3, .7.3.5.",
+        "uṣaḥ, davidyutat, vṛṣā, uśijaḥ, vaniṣṭhaḥ, aratim, kṣapāvān, atandraḥ (V1-V5) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
