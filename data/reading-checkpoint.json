@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.07.045.01",
+  "next_passage": "rv.07.046.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -5543,7 +5543,11 @@
     "rv.07.044.02",
     "rv.07.044.03",
     "rv.07.044.04",
-    "rv.07.044.05"
+    "rv.07.044.05",
+    "rv.07.045.01",
+    "rv.07.045.02",
+    "rv.07.045.03",
+    "rv.07.045.04"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -28413,6 +28417,22 @@
     {
       "passage_id": "rv.07.044.05",
       "questions": "Six source artifacts occur in this verse: the compound dadhi-krāḥ; the compound anu-etavai; and the ATTACHED GLOSS oṃ iti. The compound dadhi-krāḥ holds a compound hyphen; the Dadhī-kra name recurs through the hymn. The compound anu-etavai holds a compound hyphen; recurs from RV 7.33.8. The unit oṃ iti holds a word and its iti gloss ('oṃ' thus); recurs from RV 6.71, .7.4.8/.9. The unit pathyām is 'in the path'. This verse has eighteen pada units."
+    },
+    {
+      "passage_id": "rv.07.045.01",
+      "questions": "Six source artifacts occur in this verse: FOUR compound hyphens — su-ratnaḥ, antarikṣa-prāḥ, ni-veśayan, pra-suvan; and the unit vahamānaḥ. Each holds a compound hyphen. The compound su-ratnaḥ holds a compound hyphen. The compound antarikṣa-prāḥ holds a compound hyphen. The compound ni-veśayan holds a compound hyphen. The compound pra-suvan holds a compound hyphen. This verse has seventeen pada units."
+    },
+    {
+      "passage_id": "rv.07.045.02",
+      "questions": "Six source artifacts occur in this verse: the ATTACHED GLOSS bāhū iti; and the unit śithirā. The unit bāhū iti holds a word and its iti gloss ('the arms' thus). The unit śithirā is 'the loose'. The unit bṛhantā is 'the great'. The unit hiraṇyayā is 'with the golden'. This verse has twenty pada units."
+    },
+    {
+      "passage_id": "rv.07.045.03",
+      "questions": "Six source artifacts occur in this verse: FOUR compound hyphens — saha-vā, vasu-patiḥ, vi-śrayamāṇaḥ, marta-bhojanam; and the unit urūcīm. Each holds a compound hyphen. The compound saha-vā holds a compound hyphen. The compound vasu-patiḥ holds a compound hyphen. The compound vi-śrayamāṇaḥ holds a compound hyphen. The compound marta-bhojanam holds a compound hyphen; recurs from RV 7.38.2. The unit urūcīm is 'the wide-shining'. This verse has seventeen pada units."
+    },
+    {
+      "passage_id": "rv.07.045.04",
+      "questions": "Six source artifacts occur in this verse: the ATTACHED GLOSS asme iti; and FOUR compound hyphens — su-jihvam, pūrṇa-gabhastim, su-pāṇim, svasti-bhiḥ. The unit asme iti holds a word and its iti gloss ('to us' thus); recurs from RV 7.20.5, .7.21.3, .7.22.2, .7.24.4, .7.29.5, .7.34.21, .7.42.6. The compound su-jihvam holds a compound hyphen. The compound pūrṇa-gabhastim holds a compound hyphen. The compound su-pāṇim holds a compound hyphen. The compound svasti-bhiḥ holds a compound hyphen; recurs from RV 7.1.20/.25 onward. This verse has seventeen pada units."
     }
   ],
   "hymn_open_questions": [
@@ -34580,6 +34600,15 @@
         "The Dadhī-kra name recurs through the hymn in five forms: dadhi-krām (V1, V2), dadhi-krāvāṇam (V3), dadhi-krāvā (V4), dadhi-krāḥ (V5).",
         "sam-iddham (V1) recurs from RV 7.17; oṃ iti (V2, V5) from RV 6.71, .7.4.8/.9; su-havā (V2) from RV 7.42.4; duḥ-itā (V3) from RV 7.32.15; vasu-bhiḥ (V4) from RV 7.35.6; anu-etavai (V5) from RV 7.33.8; iḷām (V2) from RV 7.16.8.",
         "ut-īrāṇāḥ, māṃścatoḥ, bubudhānaḥ, bradhnam, babhrum, pra-jānan, sam-vidānaḥ, aṅgiraḥ-bhiḥ, pathyām, śardhaḥ, mahiṣāḥ, amūrāḥ (V1-V5) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.07.045",
+      "questions": [
+        "Source artifacts preserved verbatim across the four verses: 12 compound hyphens; 2 attached-gloss occurrences (bāhū iti V2, asme iti V4); no collapsed glosses, no doubled hyphens, no internal spaces, no glyph variants.",
+        "marta-bhojanam (V3) recurs from RV 7.38.2; asme iti (V4) from RV 7.20.5, .7.21.3, .7.22.2, .7.24.4, .7.29.5, .7.34.21, .7.42.6; svasti-bhiḥ (V4) from RV 7.1.20/.25 onward.",
+        "savitāram, antarikṣa-prāḥ, saha-vā, vi-śrayamāṇaḥ, urūcīm, śithirā, bṛhantā, hiraṇyayā, anaṣṭām, paniṣṭa, apasyām, savitāram, īḷate, citram, vayaḥ (V1-V4) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
