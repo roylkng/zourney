@@ -20,7 +20,7 @@ the Aufrecht and Eichler witnesses.
 | 3 | 62 | 617 | ✅ complete |
 | 4 | 58 | 589 | ✅ complete |
 | 5 | 87 | 727 | ✅ **COMPLETE** — 87 of 87 done (`rv.05.001`–`rv.05.087`) |
-| 6 | 75 | 765 | 🔶 **64 of 75 done** (`rv.06.001`–`rv.06.064`); **next** (`rv.06.065`) |
+| 6 | 75 | 765 | 🔶 **65 of 75 done** (`rv.06.001`–`rv.06.065`); **next** (`rv.06.066`) |
 | 7 | 104 | 841 | ⬜ pending |
 | 8 | 103 | 1,716 | ⬜ pending |
 | 9 | 114 | 1,108 | ⬜ pending |
