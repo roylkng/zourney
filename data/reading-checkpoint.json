@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.06.058.01",
+  "next_passage": "rv.06.059.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4974,7 +4974,11 @@
     "rv.06.057.03",
     "rv.06.057.04",
     "rv.06.057.05",
-    "rv.06.057.06"
+    "rv.06.057.06",
+    "rv.06.058.01",
+    "rv.06.058.02",
+    "rv.06.058.03",
+    "rv.06.058.04"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -25568,6 +25572,22 @@
     {
       "passage_id": "rv.06.057.06",
       "questions": "Six source artifacts occur in this verse: the compound abhīśūn-iva, which recurs from RV 6.49.6 in a related form; and the unit yuvāmahe. The unit sārathiḥ is 'the charioteer'. The unit mahyai is 'the horse'. The unit abhīśūn-iva holds a compound hyphen."
+    },
+    {
+      "passage_id": "rv.06.058.01",
+      "questions": "Seven source artifacts occur in this verse, tied with the highest count in this hymn: THREE attached iti glosses in consecutive units — viṣurūpeitiviṣu-rūpe, which fuses a word with an iti gloss and a glossed repeat, ahanī iti, and the collapsed gloss class; plus the compound dyauḥ-iva. The attached glosses carry words and glosses run together. The compound dyauḥ-iva holds a compound hyphen. This verse has nineteen pada units, the longest in this hymn."
+    },
+    {
+      "passage_id": "rv.06.058.02",
+      "questions": "Seven source artifacts occur in this verse, tied with the highest count in this hymn: the compound aja-aśvaḥ, which recurs from RV 6.55.3 and .55.4; and the compounds paśu-pāḥ, vāja-pastyaḥ, dhiyam-jinvaḥ, ut-varīvṛjat, sam-cakṣāṇaḥ. The one-horse compound holds a compound hyphen. The epithets paśu-pāḥ, vāja-pastyaḥ, dhiyam-jinvaḥ, ut-varīvṛjat, sam-cakṣāṇaḥ all hold compound hyphens. This verse carries SIX compound-hyphen epithets."
+    },
+    {
+      "passage_id": "rv.06.058.03",
+      "questions": "Seven source artifacts occur in this verse: the ATTACHED GLOSS antariti; and the compound hiraṇyayīḥ. The unit nāvaḥ is 'the ships'. The attached gloss antariti holds a word and its iti gloss. The unit antariti is 'in the middle thus'. The compound hiraṇyayīḥ holds a compound hyphen. The unit dūtyām is 'on the message'."
+    },
+    {
+      "passage_id": "rv.06.058.04",
+      "questions": "Seven source artifacts occur in this verse: the compounds su-bandhuḥ, magha-vā, dasma-vacārḥ, su-añcam; and the unit iḷaḥ. The unit iḷaḥ carries the GLYPH VARIANT ḷ and recurs from RV 6.52.16 in a related form. The compound su-bandhuḥ and su-añcam hold compound hyphens. The compound magha-vā and dasma-vacārḥ hold compound hyphens. The unit devāsaḥ recurs from RV 6.52.7 in a related form."
     }
   ],
   "hymn_open_questions": [
@@ -30983,6 +31003,19 @@
         "The fused separator / tābhyām matches RV 6.16.30 '/ rakṣa' and RV 6.52.17 '/ viśve', where the separator joins a following word.",
         "Pūṣan and its forms recur throughout: V1, .57.4, .57.5, .57.6; Indra at V1, .57.4, .57.6.",
         "sakhyāya, camvoḥ, ritaḥ, vṛkṣasya, sacā, mahyai (V1-V6) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.06.058",
+      "questions": [
+        "Twenty-one source artifacts are preserved verbatim across the four verses: THREE attached iti glosses — viṣurūpeitiviṣu-rūpe (a collapsed gloss), ahanī iti, antariti — the GLYPH VARIANT iḷaḥ (V4); and the compound hyphens dyauḥ-iva, aja-aśvaḥ, paśu-pāḥ, vāja-pastyaḥ, dhiyam-jinvaḥ, ut-varīvṛjat, sam-cakṣāṇaḥ, hiraṇyayīḥ, su-bandhuḥ, magha-vā, dasma-vacārḥ, su-añcam.",
+        "V1 and V2 each carry SEVEN artifacts, tied for the highest count in this hymn.",
+        "V2 carries SIX compound-hyphen epithets in one verse — paśu-pāḥ, vāja-pastyaḥ, dhiyam-jinvaḥ, ut-varīvṛjat, sam-cakṣāṇaḥ, aja-aśvaḥ.",
+        "V1's viṣurūpeitiviṣu-rūpe is a COLLAPSED GLOSS holding a word, an iti gloss and a glossed repeat.",
+        "V4's iḷaḥ carries the glyph variant ḷ, recurs from RV 6.52.16.",
+        "V2's ut-varīvṛjat holds THREE compound members with a single hyphen.",
+        "śithirām, aṣṭrām, dūtyām, nāvaḥ, iḷaḥ, magha-vā, dasma-vacārḥ, su-añcam (V1-V4) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
