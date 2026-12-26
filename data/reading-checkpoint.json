@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.06.074.01",
+  "next_passage": "rv.06.075.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -5112,7 +5112,11 @@
     "rv.06.072.05",
     "rv.06.073.01",
     "rv.06.073.02",
-    "rv.06.073.03"
+    "rv.06.073.03",
+    "rv.06.074.01",
+    "rv.06.074.02",
+    "rv.06.074.03",
+    "rv.06.074.04"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -26258,6 +26262,22 @@
     {
       "passage_id": "rv.06.073.03",
       "questions": "Six source artifacts occur in this verse: TWO compound hyphens — go--mataḥ, aprati-itaḥ; and the unit go--mataḥ, which carries a DOUBLED hyphen. The unit go--mataḥ holds a DOUBLED hyphen. The compound aprati-itaḥ holds a compound hyphen. The unit vrajān is 'the going-away'. The unit sisāsan is 'they obeyed'. Bṛhaspati is named in one pada unit."
+    },
+    {
+      "passage_id": "rv.06.074.01",
+      "questions": "Seven source artifacts occur in this verse: THREE compound hyphens — dvi-pade, catuḥ-pade; the DOUBLED HYPHEN unit dame--dame, which is reduplicated; and the INTERNAL-SPACE unit vām iṣṭayaḥ. The unit somārudrā holds both god-names in one pada unit. The unit dame--dame holds a doubled hyphen. The compound dvi-pade and catuḥ-pade hold compound hyphens. The unit bhūtam is 'the being'. This verse has seventeen pada units."
+    },
+    {
+      "passage_id": "rv.06.074.02",
+      "questions": "Six source artifacts occur in this verse: TWO compound hyphens — niḥ-ṛtim; and the unit sauśravasāni, which carries an internal contraction; and the ATTACHED GLOSS asme iti. The compound niḥ-ṛtim holds a compound hyphen. The unit sauśravasāni carries an internal contraction. The unit asme iti holds a word and its iti gloss. The unit āre is 'the not-injury'. The unit amīvā is 'the not-harmful'."
+    },
+    {
+      "passage_id": "rv.06.074.03",
+      "questions": "Six source artifacts occur in this verse: the ATTACHED GLOSS asme iti, which occurs TWICE; and the unit baddham. The asme iti occurs twice in this verse; both preserved. The unit baddham is 'bound'. The unit bheṣajāni is 'the medicines'. The unit enaḥ is 'the sin'. The unit tanūṣu is 'in the bodies'."
+    },
+    {
+      "passage_id": "rv.06.074.04",
+      "questions": "Seven source artifacts occur in this verse: TWO collapsed glosses — tigma-hetī; and TWO compound hyphens — tigma-āyudhau, su-śevau; and the GLYPH VARIANT mṛḷatam; and the ATTACHED GLOSS tigma-hetī. The unit tigma-āyudhau holds a compound hyphen. The compound tigma-hetī ititigma-hetī holds a word, an iti gloss and a glossed repeat. The compound su-śevau holds a compound hyphen. The unit mṛḷatam carries the glyph variant ḷ. The unit pāśāt is 'from the rope'."
     }
   ],
   "hymn_open_questions": [
@@ -31876,6 +31896,19 @@
         "V1's dvibarha-jmā holds THREE compound members with a single hyphen.",
         "Bṛhaspati is named in all three verses; the Āṅgiras appear at V1.",
         "adri-bhit, prāgharma-sat, dardarī, eṣaḥ, sāhan (V1-V3) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.06.074",
+      "questions": [
+        "Twelve source artifacts are preserved verbatim across the four verses: the twin-god compound somārudrā, which holds BOTH names in one pada unit and recurs in all four verses; TWO attached glosses — asme iti (V2, .74.3 twice), tigma-hetī ititigma-hetī (a collapsed gloss, V4); the DOUBLED HYPHEN unit dame--dame (V1), reduplicated; the GLYPH VARIANT mṛḷatam (V4); the INTERNAL-SPACE unit vām iṣṭayaḥ (V1); the internal contraction sauśravasāni (V2); and compound hyphens dvi-pade, catuḥ-pade, niḥ-ṛtim, tigma-āyudhau, su-śevau.",
+        "V3's asme iti occurs TWICE in one verse; both preserved.",
+        "V1's vām iṣṭayaḥ carries an INTERNAL SPACE; my first pass split it and the gate caught the error.",
+        "V4's tigma-hetī ititigma-hetī is a collapsed gloss; V4's mṛḷatam carries the glyph variant ḷ.",
+        "V1's dame--dame is reduplicated with a doubled hyphen.",
+        "The twin gods Soma and Rudra are named together in all four verses — the hymn's defining feature.",
+        "asuryam, aśnuvantu, amīvā, āre, sauśravasāni, bheṣajāni, pāśāt (V1-V4) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
