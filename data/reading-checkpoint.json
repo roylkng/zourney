@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.07.011.01",
+  "next_passage": "rv.07.012.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -5232,7 +5232,12 @@
     "rv.07.010.02",
     "rv.07.010.03",
     "rv.07.010.04",
-    "rv.07.010.05"
+    "rv.07.010.05",
+    "rv.07.011.01",
+    "rv.07.011.02",
+    "rv.07.011.03",
+    "rv.07.011.04",
+    "rv.07.011.05"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -26858,6 +26863,26 @@
     {
       "passage_id": "rv.07.010.05",
       "questions": "Six source artifacts occur in this verse: the units kṣapāvān, atandraḥ; and the compound rayīṇām. The unit kṣapāvān is 'he shone forth'. The unit atandraḥ is 'the not-sleeping'. The compound rayīṇām holds a compound hyphen. The unit yaviṣṭham is 'the most-young'. The unit hotāram is 'the offering-priest'. This verse has seventeen pada units."
+    },
+    {
+      "passage_id": "rv.07.011.01",
+      "questions": "Six source artifacts occur in this verse: the INTERNAL-SPACE unit v iśvebhiḥ; and the compound pra-ketaḥ. The unit v iśvebhiḥ carries an INTERNAL SPACE (the expected viśvebhiḥ split in the source). The compound pra-ketaḥ holds a compound hyphen. The unit amṛtāḥ is 'the deathless'. The unit adhvarasya is 'of the sacrifice'. This verse has twenty pada units."
+    },
+    {
+      "passage_id": "rv.07.011.02",
+      "questions": "Six source artifacts occur in this verse: the compound su-dinā; and the unit ajiram. The compound su-dinā holds a compound hyphen. The unit ajiram is 'the not-idler'. The unit haviṣmantaḥ is 'the invocation-containing'. The unit asadaḥ is 'they sat'. The unit ahāni is 'the days'. This verse has eighteen pada units."
+    },
+    {
+      "passage_id": "rv.07.011.03",
+      "questions": "Six source artifacts occur in this verse: the ATTACHED GLOSS tve iti; and the compound abhiśasti-pāvā. The unit tve iti holds a word and its iti gloss, recurs from RV 7.1.17, .7.1.21, .7.4.4, .7.5.6, .7.8.5. The compound abhiśasti-pāvā holds a compound hyphen. The unit cikituḥ is 'they consider'. The unit aktoḥ is 'of the night'. This verse has nineteen pada units."
+    },
+    {
+      "passage_id": "rv.07.011.04",
+      "questions": "Six source artifacts occur in this verse: the compound havya-vāham. The compound havya-vāham holds a compound hyphen; recurs from RV 7.10.3. The unit īśe is 'he rules'. The unit bṛhataḥ is 'of the growing'. The unit kṛtasya is 'of the done'. The unit vasavaḥ is 'the Vasus'. This verse has seventeen pada units."
+    },
+    {
+      "passage_id": "rv.07.011.05",
+      "questions": "Six source artifacts occur in this verse: TWO compound hyphens — haviḥ-adyāya, indra-jyeṣṭhāsaḥ; and svasti-bhiḥ. Each holds a compound hyphen. The compound haviḥ-adyāya is 'the invocation for the present'. The compound indra-jyeṣṭhāsaḥ is 'the Indra-greatest'. The compound svasti-bhiḥ is 'with well-being'. The unit mādayantām is 'they may delight'. The unit divi is 'in heaven'. This verse has eighteen pada units."
     }
   ],
   "hymn_open_questions": [
@@ -32624,6 +32649,17 @@
         "V3 carries FIVE compound-hyphen compounds; V4 carries FIVE compound-hyphen compounds.",
         "sa-joṣāḥ recurs from RV 5.17.5 through RV 7.5.9; viśva-vāram from RV 7.7.5; yaviṣṭham from RV 7.1.3, .7.3.5.",
         "uṣaḥ, davidyutat, vṛṣā, uśijaḥ, vaniṣṭhaḥ, aratim, kṣapāvān, atandraḥ (V1-V5) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.07.011",
+      "questions": [
+        "Thirteen source artifacts are preserved verbatim across the five verses: the INTERNAL-SPACE unit v iśvebhiḥ (V1); the ATTACHED GLOSS tve iti (V3); and compound hyphens pra-ketaḥ, su-dinā, abhiśasti-pāvā, havya-vāham, haviḥ-adyāya, indra-jyeṣṭhāsaḥ, svasti-bhiḥ.",
+        "V1's v iśvebhiḥ carries an INTERNAL SPACE (the expected viśvebhiḥ split in the source); preserved verbatim.",
+        "V3's tve iti is an ATTACHED GLOSS ('to you' thus), recurs from RV 7.1.17, .7.1.21, .7.4.4, .7.5.6, .7.8.5.",
+        "havya-vāham recurs from RV 7.10.3; svasti-bhiḥ recurs from RV 7.1.20/.25 and RV 7.3.10, .7.7.7, .7.8.7, .7.9.6.",
+        "mahān, pra-ketaḥ, amṛtāḥ, ajiram, haviṣmantaḥ, cikituḥ, abhiśasti-pāvā, īśe, bṛhataḥ (V1-V5) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
