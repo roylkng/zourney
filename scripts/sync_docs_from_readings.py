@@ -89,11 +89,9 @@ def main() -> int:
     if not args.write:
         return 0
 
-    log_path = ROOT / "docs/session-log.md"
-    text = log_path.read_text(encoding="utf-8")
     # Recompute the running-total column of the per-hymn tables.
     #
-    # Two table shapes exist in this file:
+    # Two table shapes exist in these files:
     #   4 columns: | Hymn | Verses | Units | Checkpoint after |
     #   5 columns: | Hymn | Verses | Missing forms | Pada units | Checkpoint after |
     # The running total is the LAST numeric column in both. Rewriting a 5-column
@@ -122,11 +120,6 @@ def main() -> int:
             cells[3] = str(row["units"])
             cells[4] = str(totals[(mandala, hymn)])
         return "| " + " | ".join(cells) + " |"
-
-    text = re.sub(r"\| RV (\d+)\.(\d+) \|[^\n]*\|",
-                  lambda m: fix_row(m) if (int(m.group(1)), int(m.group(2))) in totals
-                  else m.group(0),
-                  text)
 
     # Sync the per-mandala summary table's Status column. The Hymns/Verses
     # columns carry the mandala inventory total, so they are left as-is; only
@@ -157,28 +150,38 @@ def main() -> int:
         cells[3] = status
         return "| " + " | ".join(cells) + " |"
 
-    text = re.sub(r"^\| \d+ \|[^\n]*\|",
-                  fix_mandala_row, text, flags=re.MULTILINE)
-    text = re.sub(r"\*\*\d+ of 1,028 hymns, [\d,]+ of 10,552 verses \([\d.]+%\)\*\*",
-                  "**%d of 1,028 hymns, %s of 10,552 verses (%.1f%%).**" % (
-                      len(got["rows"]), "{:,}".format(got["total_verses"]), pct),
-                  text)
-    text = re.sub(r"`next_passage` = `rv\.\d+\.\d+\.\d+`\.",
-                  "`next_passage` = `%s`." % cp["next_passage"], text)
-    # The session-log header carries the same two figures in a different shape:
-    # "Checkpoint: `rv.M.HH.VV` First-pass passages: N". Leaving it stale is what
-    # happened here, so it is synced from the same source of truth.
-    text = re.sub(r"\*\*Checkpoint:\*\* `rv\.\d+\.\d+\.\d+`",
-                  "**Checkpoint:** `%s`" % cp["next_passage"], text)
-    text = re.sub(r"\*\*First-pass passages:\*\* [\d,]+",
-                  "**First-pass passages:** %s" % "{:,}".format(got["total_verses"]),
-                  text)
-    text = re.sub(r"\*\*\d+ done / \d+ remaining \([\d.]+%\)\*\*",
-                  "**%d done / %d remaining (%.1f%%)**" % (
-                      len(got["rows"]), 1028 - len(got["rows"]), pct),
-                  text)
-    log_path.write_text(text, encoding="utf-8")
-    print("wrote %s" % log_path.relative_to(ROOT))
+    # Every figure below is derived from the data, never hand-maintained. Both
+    # docs/session-log.md and docs/TODO.md carry the same header and per-mandala
+    # table, so the same substitutions are applied to each. Hand-maintained
+    # tallies in these files had drifted; deriving them from data/readings/ is
+    # the durable fix.
+    subs = [
+        (r"\| RV (\d+)\.(\d+) \|[^\n]*\|",
+         lambda m: fix_row(m) if (int(m.group(1)), int(m.group(2))) in totals
+         else m.group(0), 0),
+        (r"^\| \d+ \|[^\n]*\|", fix_mandala_row, re.MULTILINE),
+        (r"\*\*\d+ of 1,028 hymns, [\d,]+ of 10,552 verses \([\d.]+%\)\*\*",
+         "**%d of 1,028 hymns, %s of 10,552 verses (%.1f%%).**" % (
+             len(got["rows"]), "{:,}".format(got["total_verses"]), pct), 0),
+        (r"`next_passage` = `rv\.\d+\.\d+\.\d+`\.",
+         "`next_passage` = `%s`." % cp["next_passage"], 0),
+        # The headers carry the checkpoint and passage count in this shape:
+        # "Checkpoint: `rv.M.HH.VV` First-pass passages: N".
+        (r"\*\*Checkpoint:\*\* `rv\.\d+\.\d+\.\d+`",
+         "**Checkpoint:** `%s`" % cp["next_passage"], 0),
+        (r"\*\*First-pass passages:\*\* [\d,]+",
+         "**First-pass passages:** %s" % "{:,}".format(got["total_verses"]), 0),
+        (r"\*\*\d+ done / \d+ remaining \([\d.]+%\)\*\*",
+         "**%d done / %d remaining (%.1f%%)**" % (
+             len(got["rows"]), 1028 - len(got["rows"]), pct), 0),
+    ]
+    for rel in ("docs/session-log.md", "docs/TODO.md"):
+        path = ROOT / rel
+        text = path.read_text(encoding="utf-8")
+        for pat, repl, flags in subs:
+            text = re.sub(pat, repl, text, flags=flags)
+        path.write_text(text, encoding="utf-8")
+        print("wrote %s" % rel)
     return 0
 
 

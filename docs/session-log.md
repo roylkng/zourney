@@ -1,6 +1,6 @@
 # Active TODO
 
-**Last updated:** 2026-12-25 · **Checkpoint:** `rv.07.001.01` · **First-pass passages:** 5,133
+**Last updated:** 2026-12-25 · **Checkpoint:** `rv.07.002.01` · **First-pass passages:** 5,158
 
 This page is the live work list. It is kept current as work lands; completed items are
 struck through rather than deleted, so the history of what was actually done stays visible.
@@ -42,19 +42,21 @@ the Aufrecht and Eichler witnesses.
 | 4 | 58 | 589 | ✅ **COMPLETE** — 58 of 58 done (`rv.04.001`–`rv.04.058`) |
 | 5 | 87 | 727 | ✅ **COMPLETE** — 87 of 87 done (`rv.05.001`–`rv.05.087`) |
 | 6 | 75 | 765 | ✅ **COMPLETE** — 75 of 75 done (`rv.06.001`–`rv.06.075`) |
-| 7 | 104 | 841 | ⬜ pending |
+| 7 | 104 | 841 | 🔶 **1 of 104 done** (`rv.07.001`–`rv.07.001`); **next** (`rv.07.002`) |
 | 8 | 103 | 1,716 | ⬜ pending |
 | 9 | 114 | 1,108 | ⬜ pending |
 | 10 | 191 | 1,754 | ⬜ pending |
-| **Total** | **1,028** | **10,552** | **516 done / 512 remaining (48.6%)** |
+| **Total** | **1,028** | **10,552** | **517 done / 511 remaining (48.9%)** |
 
 ### Next actions
 
-- [ ] **Mandala 7** — continue from `rv.07.001.01`. Mandala 6 is complete (75 of 75). The
-      source is already acquired and the extraction is already gated, so the remaining work
-      is purely authored analysis. See the collapsed-unit register for RV 7.9, 38.10, 46.1,
-      47.4, 79.5 and the multiword-run register for RV 121.10, 61.10, 73.9, 93.16, 97.8,
-      177.1, 184.3, 164.49 before building those packets.
+- [ ] **Mandala 7** — RV 7.1 is done (25 verses, 386 units; opens Mandala 7). Continue from
+      `rv.07.002.01`. The source is already acquired and the extraction is already gated, so
+      the remaining work is purely authored analysis. See the collapsed-unit register for
+      RV 7.9, 38.10, 46.1, 47.4, 79.5 and the multiword-run register for RV 121.10, 61.10,
+      73.9, 93.16, 97.8, 177.1, 184.3, 164.49 before building those packets. Note the known
+      Saṃhitā-reference gaps in Mandala 7: hymn 17 is entirely absent, and RV 7.32.3 and
+      RV 7.34.1–21 have no comparison line.
 - [x] ~~**Scan Mandala 5 for the multi-line verse defect.**~~ Done for **all ten mandalas**
       by `scripts/audit_gretil_rigveda_witnesses.py`. Mandala 5 has **4** wrapped verses and
       **52** run-together units. Per-verse unit counts are now trustworthy everywhere.

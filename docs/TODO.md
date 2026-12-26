@@ -1,6 +1,6 @@
 # Active TODO
 
-**Last updated:** 2026-12-25 · **Checkpoint:** `rv.06.045.01` · **First-pass passages:** 4,771
+**Last updated:** 2026-12-25 · **Checkpoint:** `rv.07.002.01` · **First-pass passages:** 5,158
 
 This page is the live work list. It is kept current as work lands; completed items are
 struck through rather than deleted, so the history of what was actually done stays visible.
@@ -15,22 +15,23 @@ the Aufrecht and Eichler witnesses.
 
 | Mandala | Hymns | Verses | Status |
 |---|---|---|---|
-| 1 | 191 | 2,006 | ✅ complete |
-| 2 | 43 | 429 | ✅ complete |
-| 3 | 62 | 617 | ✅ complete |
-| 4 | 58 | 589 | ✅ complete |
+| 1 | 191 | 2,006 | ✅ **COMPLETE** — 191 of 191 done (`rv.01.001`–`rv.01.191`) |
+| 2 | 43 | 429 | ✅ **COMPLETE** — 43 of 43 done (`rv.02.001`–`rv.02.043`) |
+| 3 | 62 | 617 | ✅ **COMPLETE** — 62 of 62 done (`rv.03.001`–`rv.03.062`) |
+| 4 | 58 | 589 | ✅ **COMPLETE** — 58 of 58 done (`rv.04.001`–`rv.04.058`) |
 | 5 | 87 | 727 | ✅ **COMPLETE** — 87 of 87 done (`rv.05.001`–`rv.05.087`) |
-| 6 | 75 | 765 | ✅ **COMPLETE — 75 of 75 hymns** (`rv.06.001`–`rv.06.075`) |
-| 7 | 104 | 841 | ⬜ pending |
+| 6 | 75 | 765 | ✅ **COMPLETE** — 75 of 75 done (`rv.06.001`–`rv.06.075`) |
+| 7 | 104 | 841 | 🔶 **1 of 104 done** (`rv.07.001`–`rv.07.001`); **next** (`rv.07.002`) |
 | 8 | 103 | 1,716 | ⬜ pending |
 | 9 | 114 | 1,108 | ⬜ pending |
 | 10 | 191 | 1,754 | ⬜ pending |
-| **Total** | **1,028** | **10,552** | **485 done / 543 remaining (45.2%)** |
+| **Total** | **1,028** | **10,552** | **517 done / 511 remaining (48.9%)** |
 
 ### Next actions
 
-- [ ] **Mandala 5** — continue from `rv.06.045.01`. The source is already acquired and the
-      extraction is already gated, so the remaining work is purely authored analysis.
+- [ ] **Mandala 7** — RV 7.1 is done (25 verses, 386 units; opens Mandala 7). Continue from
+      `rv.07.002.01`. The source is already acquired and the extraction is already gated, so
+      the remaining work is purely authored analysis.
 - [x] ~~**Scan Mandala 5 for the multi-line verse defect.**~~ Done for **all ten mandalas**
       by `scripts/audit_gretil_rigveda_witnesses.py`. Mandala 5 has **4** wrapped verses and
       **52** run-together units. Per-verse unit counts are now trustworthy everywhere.
@@ -39,8 +40,9 @@ the Aufrecht and Eichler witnesses.
 - [ ] **RV 7.17, RV 7.32.3 and RV 7.34.1–21 have no Saṃhitā comparison line.** The
       unaccented reference is missing 29 verses in Mandala 7 and 61 in Mandala 1. Packets for
       those verses must state that no comparison line exists.
-- [ ] Mandala 6 → 10, in order.
-- [ ] Mandala-5 milestone audit + session-log entry when RV 5.87 lands.
+- [ ] Mandala 7 → 10, in order. (Mandala 6 is complete at 75 of 75.)
+- [x] ~~Mandala-5 milestone audit + session-log entry when RV 5.87 lands.~~ Done; Mandala 5
+      closed at 87 of 87 and the session-log per-mandala table now derives from the data.
 
 ### Standing rules for this track
 
