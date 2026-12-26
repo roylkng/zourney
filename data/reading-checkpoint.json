@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.07.052.01",
+  "next_passage": "rv.07.053.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -5570,7 +5570,10 @@
     "rv.07.050.04",
     "rv.07.051.01",
     "rv.07.051.02",
-    "rv.07.051.03"
+    "rv.07.051.03",
+    "rv.07.052.01",
+    "rv.07.052.02",
+    "rv.07.052.03"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -28548,6 +28551,18 @@
     {
       "passage_id": "rv.07.051.03",
       "questions": "Six source artifacts occur in this verse: the compound svasti-bhiḥ; and the units marutaḥ, ṛbhavaḥ, tustuvānāḥ. The compound svasti-bhiḥ holds a compound hyphen; recurs from RV 7.1.20/.25 onward. The unit marutaḥ is 'the Maruts'. The unit ṛbhavaḥ is 'the ṛbhus'. The unit tustuvānāḥ is 'praising'. This verse has twenty pada units."
+    },
+    {
+      "passage_id": "rv.07.052.01",
+      "questions": "Six source artifacts occur in this verse: the dvandva mitrāvaruṇā; and TWO compound hyphens — deva-trā, martya-trā; and the units pūḥ, sanema, dyāvāpṛthivī. The dvandva mitrāvaruṇā is 'Mittrāvaruṇā'; written without the compound hyphen; recurs from RV 7.41.1, .7.42.5, .7.50.1. The compound deva-trā holds a compound hyphen. The compound martya-trā holds a compound hyphen. The unit pūḥ is 'the purifier'. The unit sanema is 'may we dwell'. The unit dyāvāpṛthivī is 'heaven-and-earth'. This verse has thirteen pada units."
+    },
+    {
+      "passage_id": "rv.07.052.02",
+      "questions": "Six source artifacts occur in this verse: the compound anya-jātam; and the units mamahanta, bhujema, enaḥ, cayadhve. The compound anya-jātam holds a compound hyphen. The unit mamahanta is 'they-not'. The unit bhujema is 'may we enjoy'. The unit enaḥ is 'by this'. The unit cayadhve is 'we collected'. This verse has twenty pada units."
+    },
+    {
+      "passage_id": "rv.07.052.03",
+      "questions": "Six source artifacts occur in this verse: the INTERNAL-SPACE unit pi tā; the compound sa-manasaḥ; and the units turaṇyavaḥ, aṅgirasaḥ, nakṣanta, iyānāḥ, yajatraḥ. The unit pi tā has an INTERNAL SPACE; retained verbatim. The compound sa-manasaḥ holds a compound hyphen. The unit turaṇyavaḥ is 'the ...'. The unit aṅgirasaḥ is 'the Aṅgirases'. The unit nakṣanta is 'they perceive'. The unit iyānāḥ is 'going'. This verse has seventeen pada units."
     }
   ],
   "hymn_open_questions": [
@@ -34778,6 +34793,15 @@
         "Source artifacts preserved verbatim across the three verses: 4 compound hyphens; no attached glosses, no collapsed glosses, no doubled hyphens, no internal spaces, no glyph variants.",
         "svasti-bhiḥ (V3) recurs from RV 7.1.20/.25 onward through .7.48.4.",
         "turāsaḥ, aditiḥ, mādayantām, rajiṣṭhāḥ, gopāḥ, marutaḥ, ṛbhavaḥ, tustuvānāḥ (V1-V3) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.07.052",
+      "questions": [
+        "Source artifacts preserved verbatim across the three verses: 4 compound hyphens; 1 internal-space unit (pi tā V3); no attached glosses, no collapsed glosses, no doubled hyphens, no glyph variants.",
+        "The dvandva mitrāvaruṇā (V1) and dyāvāpṛthivī (V1) are written without compound hyphens; mitrāvaruṇā recurs from RV 7.41.1, .7.42.5, .7.50.1.",
+        "pūḥ, sanema, mamahanta, bhujema, enaḥ, cayadhve, turaṇyavaḥ, aṅgirasaḥ, nakṣanta, iyānāḥ, yajatraḥ (V1-V3) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
