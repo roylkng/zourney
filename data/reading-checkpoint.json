@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.06.040.01",
+  "next_passage": "rv.06.041.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -4731,7 +4731,12 @@
     "rv.06.039.02",
     "rv.06.039.03",
     "rv.06.039.04",
-    "rv.06.039.05"
+    "rv.06.039.05",
+    "rv.06.040.01",
+    "rv.06.040.02",
+    "rv.06.040.03",
+    "rv.06.040.04",
+    "rv.06.040.05"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -24353,6 +24358,26 @@
     {
       "passage_id": "rv.06.039.05",
       "questions": "Six source artifacts occur in this verse: the unit pinva; the compound vasu-deyāya; and the unit aviṣā. The unit gṛṇānaḥ recurs from RV 6.28.1 and RV 6.36.4. The unit oṣadhīḥ recurs from RV 6.21.9. The reading of vasu-deyāya as 'for the good-giving' is provisional."
+    },
+    {
+      "passage_id": "rv.06.040.01",
+      "questions": "Seven source artifacts occur in this verse: the unit madāya; the ATTACHED GLOSS harī iti, which recurs from RV 6.20.9, .38.1, .40.1, .57.3 and RV 6.59.1 in related forms; the unit sakhāyā; the unit ni-sadya, which carries a compound hyphen; and the unit gṛṇate. The unit gaṇe is 'in the assembly'. The unit atha recurs from RV 6.40.4. The reading of sakhāyā as 'for friendship' is provisional."
+    },
+    {
+      "passage_id": "rv.06.040.02",
+      "questions": "Seven source artifacts occur in this verse: the unit jajñanaḥ; the unit ndra, which is TRUNCATED from indra; the unit apibaḥ; the unit vi-rapśin, which recurs from RV 6.22.6 in a related form; the ATTACHED GLOSS oṃ iti; and the unit pītaye. The unit adriḥ recurs from RV 6.39.2 in a related form. The unit sam occurs twice. The truncation ndra is preserved without repair."
+    },
+    {
+      "passage_id": "rv.06.040.03",
+      "questions": "Six source artifacts occur in this verse: the compound sam-iddhe; the unit vahiṣṭhāḥ, which recurs from RV 6.21.12; the unit tvāyatā; the unit johavīmi; and the compound suvitāya, which recurs from RV 6.32.4 in a related form. The unit sute recurs from RV 6.23.1 through RV 6.35.1. The unit vahantu recurs from RV 6.37.1. The reading of sam-iddhe as 'the together-pressed' is provisional."
+    },
+    {
+      "passage_id": "rv.06.040.04",
+      "questions": "Six source artifacts occur in this verse: the unit uśatā, which recurs from RV 6.39.2 in a related form; the unit yayātha; the unit soma-peyam; and the unit brahmāṇi, which recurs from RV 6.23.6. The unit atha recurs from RV 6.40.1. The unit śaśvat recurs from RV 6.20.8, .21.8 and RV 6.32.3. The reading of soma-peyam as 'the Soma-drinking' is provisional."
+    },
+    {
+      "passage_id": "rv.06.040.05",
+      "questions": "Six source artifacts occur in this verse: the unit ṛdhak; the compound sa-joṣāḥ, which reaches its TENTH occurrence; the compound girvaṇaḥ, which recurs from RV 6.32.4; and the compound marut-bhiḥ. The unit niyutvān is 'having many helps'. The unit sve sadane reads across two pada units. The compound marut-bhiḥ joins niyut-bhiḥ at RV 6.22.11 in the -bhiḥ compound class."
     }
   ],
   "hymn_open_questions": [
@@ -29531,6 +29556,19 @@
         "V5's gṛṇānaḥ and gṛṇate both occur, and gṛṇate recurs from V1 in the same hymn.",
         "The unit-count gate found no error in this hymn.",
         "mandrasya, madhvaḥ, sacanasya, uśānaḥ, usrāḥ, arugṇam, sānum, adyutaḥ, doṣā, induḥ, rucānaḥ, aviṣā, ṛcase, rirīhi (V1-V5) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.06.040",
+      "questions": [
+        "Twenty source artifacts are preserved verbatim across the five verses: THREE attached iti glosses — harī iti (V1) and oṃ iti (V2); the TRUNCATED unit ndra (V2), an indra with its first syllable lost; and the compound hyphens ni-sadya, sam-iddhe, soma-peyam, sa-joṣāḥ, marut-bhiḥ, vi-rapśin, vi-cetāḥ.",
+        "V2's ndra is a TRUNCATED indra, joining tman at RV 6.12.3 as the second truncated form found. Both are preserved without repair.",
+        "V1 and V4 both open with imperatives addressed to Indra and close with dhāḥ / dhāt — a paired closing formula.",
+        "sa-joṣāḥ reaches its TENTH occurrence at RV 6.40.5, its widest spread across both mandalas.",
+        "V3's vahiṣṭhāḥ and V4's śaśvat both recur from earlier hymns; V5's marut-bhiḥ joins the -bhiḥ compound class.",
+        "The unit-count gate found no error in this hymn.",
+        "madāya, sakhāyā, gaṇe, jajñanaḥ, apibaḥ, pītaye, sam-iddhe, tvāyatā, ṛdhak, niyutvān, soma-peyam, uśatā, yayātha (V1-V5) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }

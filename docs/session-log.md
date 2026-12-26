@@ -1,56 +1,6 @@
-## The source-artifact register (derived, not counted by hand)
-
-`scripts/build_artifact_register.py` derives the full artifact inventory from the
-GRETIL padapāṭha extraction over Mandalas 1–6, written to
-`data/rigveda-artifact-register.json`.
-
-It exists because the running per-hymn tallies in this log systematically
-UNDERCOUNTED every class. Counting a glyph variant against the verse in which the
-writer happened to notice it is not a class count. The derived figures:
-
-| Class | Units |
-|---|---|
-| attached iti gloss | 1,236 |
-| internal space | 357 |
-| glyph variant ḷ | 340 |
-| doubled hyphen | 228 |
-| stray separator | 16 |
-| collapsed iti gloss | 31 |
-
-The per-hymn notes below therefore understate these classes and are kept as a
-record of what was noticed when, not as counts. Where a note says, for example,
-that the glyph-variant family "spans fifteen units", the true figure over Mandalas
-1–6 is 340.
-
-Two classification bugs were found and fixed while building this:
-
-1. A naive substring test matched `iti` inside ordinary words — `karitikaḥ`
-   (karit+iti+kaḥ) and `aditim` (ad+iti+m) were counted as glosses. `iti` now has
-   to be a separate token.
-2. Pada keys collide across Mandalas: RV 1.7.9 and RV 3.7.9 both use the key
-   `007.09`, so the later Mandala silently overwrote the earlier one. Records now
-   carry the Mandala and a full passage identifier.
-
-**One large unit the register rediscovered.** RV 3.7.9 pada unit 6 is a single
-93-character run-together unit:
-
-    citrāyaḥraśmayaḥḥsu-yāmāḥḥdevaḥhotaḥḥmandra-taraḥḥcikitvānḥmahaḥḥdevānḥrodasī itiḥāḥihaḥvakṣi
-
-It holds at least nine words and one attached gloss fused into one pada unit, with
-the ḍh digraph collapsed to ḥ throughout — far larger than any collapse recorded
-in Mandala 6.
-
-This is NOT a new finding. Checking `data/readings/rv-03-007.json` shows the unit
-was already handled correctly: its word entry carries a vendor-defect grammar note
-naming the `ḥḥ` separators, preserves the merged token verbatim, and marks the
-lemma and sense uncertain. My first note called this a new defect and an accounting
-risk; that was wrong. The register independently re-derived a defect the readings
-had already declared, which is a useful cross-check on the readings, not a
-finding against them.
-
 # Active TODO
 
-**Last updated:** 2026-12-25 · **Checkpoint:** `rv.06.040.01` · **First-pass passages:** 4,724
+**Last updated:** 2026-12-25 · **Checkpoint:** `rv.06.041.01` · **First-pass passages:** 4,729
 
 This page is the live work list. It is kept current as work lands; completed items are
 struck through rather than deleted, so the history of what was actually done stays visible.
@@ -70,16 +20,16 @@ the Aufrecht and Eichler witnesses.
 | 3 | 62 | 617 | ✅ complete |
 | 4 | 58 | 589 | ✅ complete |
 | 5 | 87 | 727 | ✅ **COMPLETE** — 87 of 87 done (`rv.05.001`–`rv.05.087`) |
-| 6 | 75 | 765 | 🔶 **39 of 75 done** (`rv.06.001`–`rv.06.039`); **next** (`rv.06.040`) |
+| 6 | 75 | 765 | 🔶 **40 of 75 done** (`rv.06.001`–`rv.06.040`); **next** (`rv.06.041`) |
 | 7 | 104 | 841 | ⬜ pending |
 | 8 | 103 | 1,716 | ⬜ pending |
 | 9 | 114 | 1,108 | ⬜ pending |
 | 10 | 191 | 1,754 | ⬜ pending |
-| **Total** | **1,028** | **10,552** | **479 done / 549 remaining (44.8%)** |
+| **Total** | **1,028** | **10,552** | **480 done / 548 remaining (44.8%)** |
 
 ### Next actions
 
-- [ ] **Mandala 5** — continue from `rv.06.040.01`. The source is already acquired and the
+- [ ] **Mandala 5** — continue from `rv.06.041.01`. The source is already acquired and the
       extraction is already gated, so the remaining work is purely authored analysis.
 - [x] ~~**Scan Mandala 5 for the multi-line verse defect.**~~ Done for **all ten mandalas**
       by `scripts/audit_gretil_rigveda_witnesses.py`. Mandala 5 has **4** wrapped verses and
