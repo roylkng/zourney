@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-23",
-  "next_passage": "rv.07.012.01",
+  "next_passage": "rv.07.013.01",
   "completed_first_pass": [
     "rv.01.001.01",
     "rv.01.001.02",
@@ -5237,7 +5237,10 @@
     "rv.07.011.02",
     "rv.07.011.03",
     "rv.07.011.04",
-    "rv.07.011.05"
+    "rv.07.011.05",
+    "rv.07.012.01",
+    "rv.07.012.02",
+    "rv.07.012.03"
   ],
   "independent_review_count": 0,
   "completed_source_token_first_pass": [
@@ -26883,6 +26886,18 @@
     {
       "passage_id": "rv.07.011.05",
       "questions": "Six source artifacts occur in this verse: TWO compound hyphens — haviḥ-adyāya, indra-jyeṣṭhāsaḥ; and svasti-bhiḥ. Each holds a compound hyphen. The compound haviḥ-adyāya is 'the invocation for the present'. The compound indra-jyeṣṭhāsaḥ is 'the Indra-greatest'. The compound svasti-bhiḥ is 'with well-being'. The unit mādayantām is 'they may delight'. The unit divi is 'in heaven'. This verse has eighteen pada units."
+    },
+    {
+      "passage_id": "rv.07.012.01",
+      "questions": "Six source artifacts occur in this verse: the INTERNAL-SPACE unit ci tra-bhānum; TWO attached glosses — rodasī iti, urvī iti; and compound hyphens sam-iddhaḥ, su-āhutam. The unit ci tra-bhānum carries an INTERNAL SPACE; it may be a split of citra-bhānum (which recurs as citra-bhānuḥ at RV 7.9.3) or of ci(t) plus tra-bhānum. The unit rodasī iti holds a word and its iti gloss, recurs from RV 2.3.6 through RV 7.9. The unit urvī iti holds a word and its iti gloss. The compound sam-iddhaḥ holds a compound hyphen. The compound su-āhutam holds a compound hyphen. This verse has fifteen pada units."
+    },
+    {
+      "passage_id": "rv.07.012.02",
+      "questions": "Six source artifacts occur in this verse: TWO compound hyphens — duḥ-itāni, jāta-vedāḥ; and the unit sāhvān. The compound duḥ-itāni holds a compound hyphen. The compound jāta-vedāḥ holds a compound hyphen; recurs from RV 7.5.7, .7.5.8, .7.6.7, .7.8.6, .7.9.6. The unit sāhvān is 'the quick-helping'. The unit duḥ-itāt is 'from the hard-to-bear'. The unit avadyāt is 'from the reckless'. This verse has twenty pada units."
+    },
+    {
+      "passage_id": "rv.07.012.03",
+      "questions": "Six source artifacts occur in this verse: THREE compound hyphens — mati-bhiḥ, su-saṇanāni, svasti-bhiḥ; and the ATTACHED GLOSS tve iti. Each holds a compound hyphen. The compound mati-bhiḥ is 'with the thoughts'. The compound su-saṇanāni is 'the well-seeking'. The compound svasti-bhiḥ is 'with well-being'. The unit tve iti holds a word and its iti gloss, recurs from RV 7.1.17, .7.1.21, .7.4.4, .7.5.6, .7.8.5, .7.11.3. Varuṇa and Mitra are named together in one pada unit each. This verse has eighteen pada units."
     }
   ],
   "hymn_open_questions": [
@@ -32660,6 +32675,17 @@
         "V3's tve iti is an ATTACHED GLOSS ('to you' thus), recurs from RV 7.1.17, .7.1.21, .7.4.4, .7.5.6, .7.8.5.",
         "havya-vāham recurs from RV 7.10.3; svasti-bhiḥ recurs from RV 7.1.20/.25 and RV 7.3.10, .7.7.7, .7.8.7, .7.9.6.",
         "mahān, pra-ketaḥ, amṛtāḥ, ajiram, haviṣmantaḥ, cikituḥ, abhiśasti-pāvā, īśe, bṛhataḥ (V1-V5) could not be assigned a settled lemma or sense.",
+        "This is a first pass. No verse in this hymn has been independently reviewed."
+      ]
+    },
+    {
+      "id": "rv.07.012",
+      "questions": [
+        "Thirteen source artifacts are preserved verbatim across the three verses: the INTERNAL-SPACE unit ci tra-bhānum (V1); TWO attached glosses — rodasī iti, urvī iti (V1); tve iti (V3); and compound hyphens sam-iddhaḥ, su-āhutam, duḥ-itāni, jāta-vedāḥ, mati-bhiḥ, su-saṇanāni, svasti-bhiḥ.",
+        "V1's ci tra-bhānum carries an INTERNAL SPACE; it may be a split of citra-bhānum (recurs as citra-bhānuḥ at RV 7.9.3) or of ci(t) plus tra-bhānum; preserved verbatim.",
+        "V1's rodasī iti and urvī iti are ATTACHED GLOSSES; tve iti recurs from RV 7.1.17/.21, .7.4.4, .7.5.6, .7.8.5, .7.11.3.",
+        "jāta-vedāḥ recurs from RV 7.5.7/.8, .7.6.7, .7.8.6, .7.9.6; svasti-bhiḥ recurs widely.",
+        "aganma, duroṇe, pratyañcam, sāhvān, maghonaḥ (V1-V3) could not be assigned a settled lemma or sense.",
         "This is a first pass. No verse in this hymn has been independently reviewed."
       ]
     }
