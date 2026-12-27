@@ -212,3 +212,60 @@ Check áraṇaṁ with a Vedic lexicon and other occurrences, then compare the s
 **Limits**
 
 Interpretation of selected Sanskrit passages. No credited Rigveda first pass here, independent review, observed behaviour or demonstrated historical influence.
+
+## Does doubt about a final answer mean that nothing can be known?
+
+`knowing-1` · AI supervisor · 2026-12-28
+
+The hymn asks who could vouch for the origin. The Kena questions what counts as knowing Brahman. Neither requires abandoning inquiry.
+
+- `assertion.knowing.origin` · textual statement · **text attested**
+  - supports · `rv.10.129.04` · `vedaweb-rigveda` · `ev.knowing.origin.1` · no credited RV first pass · *sató bándhum ásati nír avindan hr̥dí pratī́ṣyā kaváyo manīṣā́*
+  - supports · `rv.10.129.06` · `vedaweb-rigveda` · `ev.knowing.origin.2` · no credited RV first pass · *kó addhā́ veda ká ihá prá vocat kúta ā́jātā kúta iyáṁ vísr̥ṣṭiḥ*
+  - supports · `rv.10.129.06` · `vedaweb-rigveda` · `ev.knowing.origin.3` · no credited RV first pass · *arvā́g devā́ asyá visárjanenā́thā kó veda yáta ābabhū́va*
+  - supports · `rv.10.129.07` · `vedaweb-rigveda` · `ev.knowing.origin.4` · no credited RV first pass · *iyáṁ vísr̥ṣṭir yáta ābabhū́va yádi vā dadhé yádi vā ná*
+  - supports · `rv.10.129.07` · `vedaweb-rigveda` · `ev.knowing.origin.5` · no credited RV first pass · *yó asyā́dhyakṣaḥ paramé vyòman só aṅgá veda yádi vā ná véda*
+- `assertion.knowing.kena` · textual statement · **text attested**
+  - supports · `kena.ws.01.06` · `wikisource-kena` · `ev.knowing.kena.1` · *यन्मनसा न मनुते येनाहुर्मनो मतम् । तदेव ब्रह्म त्वं विद्धि*
+  - supports · `kena.ws.02.01` · `wikisource-kena` · `ev.knowing.kena.2` · *यदि मन्यसे सुवेदेति*
+  - supports · `kena.ws.02.02` · `wikisource-kena` · `ev.knowing.kena.3` · *नाहं मन्ये सुवेदेति नो न वेदेति वेद च*
+  - supports · `kena.ws.02.03` · `wikisource-kena` · `ev.knowing.kena.4` · *यस्यामतं तस्य मतं मतं यस्य न वेद सः*
+  - supports · `kena.ws.02.05` · `wikisource-kena` · `ev.knowing.kena.5` · *इह चेदवेदीदथ सत्यमस्ति न चेदिहावेदीन्महती विनष्टिः*
+  - context · `kena.ws.04.01` · `wikisource-kena` · `ev.knowing.kena.6` · *सा ब्रह्मेति होवाच*
+- `assertion.knowing.witnesses` · textual relationship · **text attested**
+  - supports · `kena.ws.02.01` · `wikisource-kena` · `ev.knowing.witnesses.1` · *ते मन्ये विदितम्*
+  - supports · `jub.sl.source0040` · `sanskrit-library-jaiminiya-upanishad-brahmana` · `ev.knowing.witnesses.2` · *eva te manye 'viditam*
+  - context · `kena.ws.02.02` · `wikisource-kena` · `ev.knowing.witnesses.3` · *यो नस्तद्वेद तद्वेद*
+  - supports · `jub.sl.source0040` · `sanskrit-library-jaiminiya-upanishad-brahmana` · `ev.knowing.witnesses.4` · *yo nas tad veda tad veda*
+  - supports · `kena.ws.02.03` · `wikisource-kena` · `ev.knowing.witnesses.5` · *अविज्ञातं विजानतां विज्ञातमविजानताम्*
+  - supports · `jub.sl.source0040` · `sanskrit-library-jaiminiya-upanishad-brahmana` · `ev.knowing.witnesses.6` · *avijñātaṃ vijānatāṃ avijānatām*
+- `assertion.knowing.scope` · interpretation · **provisional**
+  - supports · `rv.10.129.06` · `vedaweb-rigveda` · `ev.knowing.scope.1` · no credited RV first pass · *kó addhā́ veda ká ihá prá vocat kúta ā́jātā kúta iyáṁ vísr̥ṣṭiḥ*
+  - qualifies · `rv.10.129.04` · `vedaweb-rigveda` · `ev.knowing.scope.2` · no credited RV first pass · *sató bándhum ásati nír avindan hr̥dí pratī́ṣyā kaváyo manīṣā́*
+  - qualifies · `rv.10.129.07` · `vedaweb-rigveda` · `ev.knowing.scope.3` · no credited RV first pass · *yó asyā́dhyakṣaḥ paramé vyòman só aṅgá veda yádi vā ná véda*
+  - supports · `kena.ws.01.06` · `wikisource-kena` · `ev.knowing.scope.4` · *यन्मनसा न मनुते येनाहुर्मनो मतम्*
+  - challenges · `kena.ws.02.03` · `wikisource-kena` · `ev.knowing.scope.5` · *यस्यामतं तस्य मतं*
+  - supports · `kena.ws.02.05` · `wikisource-kena` · `ev.knowing.scope.6` · *न चेदिहावेदीन्महती विनष्टिः*
+- `assertion.knowing.scope` supported by `assertion.knowing.origin` (provisional)
+- `assertion.knowing.scope` supported by `assertion.knowing.kena` (provisional)
+- `assertion.knowing.witnesses` qualifies `assertion.knowing.scope` (provisional)
+
+**Rival explanation**
+
+Both passages might be riddles that teach a positive answer indirectly. The poets report a discovery, and Umā identifies Brahman.
+
+**What complicates it**
+
+The overseer never speaks. In the Kena the identity of the speaker at the end of 2.1 depends partly on how the text is divided. Even the two captured Sanskrit forms differ.
+
+**What could change the answer**
+
+Set aside the last clause of the hymn and the disputed readings at Kena 2.1 and 2.3. Compare the objects of finding and knowing in verses 4 and 6 with the demand to know in Kena 1.6 and the loss in 2.5. A single conclusion of universal ignorance would need to explain all four.
+
+**Next test**
+
+Ask a reader to reconstruct a positive answer to the hymn from verses 2–5, then explain what evidence identifies the One with the overseer. Check a further Sanskrit edition of Kena 2.1–5 with an apparatus.
+
+**Limits**
+
+Interpretive comparison of related readings within each work. No independent review, experimental evidence, reading credit or proposed common metaphysics.
