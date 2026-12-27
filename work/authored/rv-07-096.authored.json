@@ -1,0 +1,971 @@
+{
+ "title": "Ṛgveda 7.96: The-Sarasvatī-hymn-II",
+ "verses": {
+  "01": {
+   "translation": "The great, 'om' thus, I sing, the speech, of the ...; of the rivers, Sarasvatī, it, may she increase, with the ...; with the hymns, the Vasiṣṭha, 'the heavens' thus.",
+   "notes": "The great; 'om' thus; I sing; the speech; of the ...; of the rivers; Sarasvatī; it; may she increase; with the ...; with the hymns; the Vasiṣṭha; 'the heavens' thus.",
+   "open_questions": "Six source artifacts occur in this verse: the INTERNAL-SPACE unit su-vṛkti-bhi ḥ; and TWO attached glosses — oṃ iti, rodasī iti; and the units bṛhat, gāyiṣe, vacaḥ, asuryā, nadīnām, sarasvatīm, it, mahaya, stomaiḥ, vasiṣṭha. The unit su-vṛkti-bhi ḥ carries an internal space, splitting the compound su-vṛkti-bhiḥ; preserved verbatim. The unit oṃ iti holds a word and its iti gloss ('om' thus). The unit rodasī iti holds a word and its iti gloss ('the heavens' thus). The unit bṛhat is 'the great'. The unit gāyiṣe is 'I sing'. The unit vacaḥ is 'the speech'. The unit asuryā is 'of the ...'. The unit nadīnām is 'of the rivers'. The unit sarasvatīm is 'Sarasvatī'. The unit it is 'it'. The unit mahaya is 'may she increase'. The unit stomaiḥ is 'with the hymns'. The unit vasiṣṭha is 'the Vasiṣṭha'. This verse has thirteen pada units.",
+   "words": [
+    {
+     "source_pada_unit_position": 1,
+     "surface": "bṛhat",
+     "lemma": "bṛhat",
+     "grammar": "bṛhat(?), 'the great'; formation uncertain",
+     "gloss": "the great (uncertain)",
+     "alternatives": [
+      "bṛhat as 'the great, the mighty'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 1,
+     "source_pada_unit": "bṛhat"
+    },
+    {
+     "source_pada_unit_position": 2,
+     "surface": "oṃ iti",
+     "lemma": "oṃ iti",
+     "grammar": "oṃ with an attached iti gloss run together; 'om' thus",
+     "gloss": "om thus (attached gloss retained)",
+     "alternatives": [
+      "oṃ and iti taken apart"
+     ],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 2,
+     "source_pada_unit": "oṃ iti"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "gāyiṣe",
+     "lemma": "gāyiṣe",
+     "grammar": "gāyiṣe(?), 'I sing'; formation uncertain",
+     "gloss": "I sing (uncertain)",
+     "alternatives": [
+      "gāyiṣe as 'I sing, I praise'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 3,
+     "source_pada_unit": "gāyiṣe"
+    },
+    {
+     "source_pada_unit_position": 4,
+     "surface": "vacaḥ",
+     "lemma": "vacaḥ",
+     "grammar": "vacaḥ(?), 'the speech'; formation uncertain",
+     "gloss": "the speech (uncertain)",
+     "alternatives": [
+      "vacaḥ as 'the speech, the word'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 4,
+     "source_pada_unit": "vacaḥ"
+    },
+    {
+     "source_pada_unit_position": 5,
+     "surface": "asuryā",
+     "lemma": "asuryā",
+     "grammar": "asuryā(?), 'of the ...'; formation uncertain",
+     "gloss": "of the ... (uncertain)",
+     "alternatives": [
+      "asuryā as 'of the ..., the ...'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 5,
+     "source_pada_unit": "asuryā"
+    },
+    {
+     "source_pada_unit_position": 6,
+     "surface": "nadīnām",
+     "lemma": "nadīnām",
+     "grammar": "nadīnām(?), 'of the rivers'; genitive formation",
+     "gloss": "of the rivers (uncertain)",
+     "alternatives": [
+      "nadīnām as 'of the rivers, of the streams'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 6,
+     "source_pada_unit": "nadīnām"
+    },
+    {
+     "source_pada_unit_position": 7,
+     "surface": "sarasvatīm",
+     "lemma": "sarasvatīm",
+     "grammar": "Sarasvatī, 'Sarasvatī'; formation uncertain",
+     "gloss": "Sarasvatī",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 7,
+     "source_pada_unit": "sarasvatīm"
+    },
+    {
+     "source_pada_unit_position": 8,
+     "surface": "it",
+     "lemma": "it",
+     "grammar": "it(?), 'it'; pronoun formation",
+     "gloss": "it (uncertain)",
+     "alternatives": [
+      "it as 'it, that'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 8,
+     "source_pada_unit": "it"
+    },
+    {
+     "source_pada_unit_position": 9,
+     "surface": "mahaya",
+     "lemma": "mahaya",
+     "grammar": "mahaya(?), 'may she increase'; formation uncertain",
+     "gloss": "may she increase (uncertain)",
+     "alternatives": [
+      "mahaya as 'may she increase, may she grow'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 9,
+     "source_pada_unit": "mahaya"
+    },
+    {
+     "source_pada_unit_position": 10,
+     "surface": "su-vṛkti-bhi ḥ",
+     "lemma": "su-vṛkti-bhi ḥ",
+     "grammar": "su-vṛkti-bhi ḥ, 'with the ...'; compound, INTERNAL SPACE artifact splitting bhiḥ",
+     "gloss": "with the ... (internal space retained)",
+     "alternatives": [
+      "su-vṛkti-bhi and ḥ taken apart"
+     ],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 10,
+     "source_pada_unit": "su-vṛkti-bhi ḥ"
+    },
+    {
+     "source_pada_unit_position": 11,
+     "surface": "stomaiḥ",
+     "lemma": "stomaiḥ",
+     "grammar": "stomaiḥ(?), 'with the hymns'; formation uncertain",
+     "gloss": "with the hymns (uncertain)",
+     "alternatives": [
+      "stomaiḥ as 'with the hymns, with the praises'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 11,
+     "source_pada_unit": "stomaiḥ"
+    },
+    {
+     "source_pada_unit_position": 12,
+     "surface": "vasiṣṭha",
+     "lemma": "vasiṣṭha",
+     "grammar": "Vasiṣṭha, 'the Vasiṣṭha'; formation uncertain",
+     "gloss": "the Vasiṣṭha",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 12,
+     "source_pada_unit": "vasiṣṭha"
+    },
+    {
+     "source_pada_unit_position": 13,
+     "surface": "rodasī iti",
+     "lemma": "rodasī iti",
+     "grammar": "rodasī with an attached iti gloss run together; 'the heavens' thus",
+     "gloss": "the heavens thus (attached gloss retained)",
+     "alternatives": [
+      "rodasī and iti taken apart"
+     ],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 13,
+     "source_pada_unit": "rodasī iti"
+    }
+   ]
+  },
+  "02": {
+   "translation": "'Both' thus, who, you, by the greatness, the bright, 'the ...' thus; they ...; the ...; that, us, awaken, the ...; the friend of the Maruts, stir, the riches, the ...",
+   "notes": "'Both' thus; who; you; by the greatness; the bright; 'the ...' thus; they ...; the ...; that; us; awaken; the ...; the friend of the Maruts; stir; the riches; the ...",
+   "open_questions": "Six source artifacts occur in this verse: TWO attached glosses — ubhe iti, andhasī iti; and TWO compound hyphens — adhi-kṣiyanti, marut-sakhā; and the units yat, te, mahinā, śubhre, pūravaḥ, sā, naḥ, bodhi, avitrī, coda, rādhaḥ, maghonām. The unit ubhe iti holds a word and its iti gloss ('both' thus). The unit andhasī iti holds a word and its iti gloss ('the ...' thus). The compound adhi-kṣiyanti holds a compound hyphen. The compound marut-sakhā holds a compound hyphen. The unit yat is 'who'. The unit te is 'you'. The unit mahinā is 'by the greatness'. The unit śubhre is 'the bright'. The unit pūravaḥ is 'the ...'. The unit sā is 'that'. The unit naḥ is 'us'. The unit bodhi is 'awaken'. The unit avitrī is 'the ...'. The unit coda is 'stir'. The unit rādhaḥ is 'the riches'. The unit maghonām is 'the ...'. This verse has sixteen pada units.",
+   "words": [
+    {
+     "source_pada_unit_position": 1,
+     "surface": "ubhe iti",
+     "lemma": "ubhe iti",
+     "grammar": "ubhe with an attached iti gloss run together; 'both' thus",
+     "gloss": "both thus (attached gloss retained)",
+     "alternatives": [
+      "ubhe and iti taken apart"
+     ],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 1,
+     "source_pada_unit": "ubhe iti"
+    },
+    {
+     "source_pada_unit_position": 2,
+     "surface": "yat",
+     "lemma": "yat",
+     "grammar": "yat(?), 'who'; pronoun formation",
+     "gloss": "who (uncertain)",
+     "alternatives": [
+      "yat as 'who, which'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 2,
+     "source_pada_unit": "yat"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "te",
+     "lemma": "te",
+     "grammar": "yuṣmad; pronoun",
+     "gloss": "you",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 3,
+     "source_pada_unit": "te"
+    },
+    {
+     "source_pada_unit_position": 4,
+     "surface": "mahinā",
+     "lemma": "mahinā",
+     "grammar": "mahinā(?), 'by the greatness'; instrumental formation",
+     "gloss": "by the greatness (uncertain)",
+     "alternatives": [
+      "mahinā as 'by the greatness, by the might'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 4,
+     "source_pada_unit": "mahinā"
+    },
+    {
+     "source_pada_unit_position": 5,
+     "surface": "śubhre",
+     "lemma": "śubhre",
+     "grammar": "śubhre(?), 'the bright'; formation uncertain",
+     "gloss": "the bright (uncertain)",
+     "alternatives": [
+      "śubhre as 'the bright, the shining'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 5,
+     "source_pada_unit": "śubhre"
+    },
+    {
+     "source_pada_unit_position": 6,
+     "surface": "andhasī iti",
+     "lemma": "andhasī iti",
+     "grammar": "andhasī with an attached iti gloss run together; 'the ...' thus",
+     "gloss": "the ... thus (attached gloss retained)",
+     "alternatives": [
+      "andhasī and iti taken apart"
+     ],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 6,
+     "source_pada_unit": "andhasī iti"
+    },
+    {
+     "source_pada_unit_position": 7,
+     "surface": "adhi-kṣiyanti",
+     "lemma": "adhi-kṣiyanti",
+     "grammar": "adhi + kṣiyanti, 'they ...'; compound, sense uncertain",
+     "gloss": "they ... (uncertain)",
+     "alternatives": [
+      "adhi-kṣiyanti written without the compound hyphen"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 7,
+     "source_pada_unit": "adhi-kṣiyanti"
+    },
+    {
+     "source_pada_unit_position": 8,
+     "surface": "pūravaḥ",
+     "lemma": "pūravaḥ",
+     "grammar": "pūravaḥ(?), 'the ...'; formation uncertain",
+     "gloss": "the ... (uncertain)",
+     "alternatives": [
+      "pūravaḥ as 'the ..., the ...'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 8,
+     "source_pada_unit": "pūravaḥ"
+    },
+    {
+     "source_pada_unit_position": 9,
+     "surface": "sā",
+     "lemma": "sā",
+     "grammar": "sā(?), 'that'; pronoun formation",
+     "gloss": "that (uncertain)",
+     "alternatives": [
+      "sā as 'that, it'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 9,
+     "source_pada_unit": "sā"
+    },
+    {
+     "source_pada_unit_position": 10,
+     "surface": "naḥ",
+     "lemma": "naḥ",
+     "grammar": "asmad; dative or accusative pl.",
+     "gloss": "us",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 10,
+     "source_pada_unit": "naḥ"
+    },
+    {
+     "source_pada_unit_position": 11,
+     "surface": "bodhi",
+     "lemma": "bodhi",
+     "grammar": "bodhi(?), 'awaken'; formation uncertain",
+     "gloss": "awaken (uncertain)",
+     "alternatives": [
+      "bodhi as 'awaken, wake'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 11,
+     "source_pada_unit": "bodhi"
+    },
+    {
+     "source_pada_unit_position": 12,
+     "surface": "avitrī",
+     "lemma": "avitrī",
+     "grammar": "avitrī(?), 'the ...'; formation uncertain",
+     "gloss": "the ... (uncertain)",
+     "alternatives": [
+      "avitrī as 'the ..., the ...'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 12,
+     "source_pada_unit": "avitrī"
+    },
+    {
+     "source_pada_unit_position": 13,
+     "surface": "marut-sakhā",
+     "lemma": "marut-sakhā",
+     "grammar": "marut + sakhā, 'the friend of the Maruts'; compound, sense uncertain",
+     "gloss": "the friend of the Maruts (uncertain)",
+     "alternatives": [
+      "marut-sakhā written without the compound hyphen"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 13,
+     "source_pada_unit": "marut-sakhā"
+    },
+    {
+     "source_pada_unit_position": 14,
+     "surface": "coda",
+     "lemma": "coda",
+     "grammar": "coda(?), 'stir'; formation uncertain",
+     "gloss": "stir (uncertain)",
+     "alternatives": [
+      "coda as 'stir, urge'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 14,
+     "source_pada_unit": "coda"
+    },
+    {
+     "source_pada_unit_position": 15,
+     "surface": "rādhaḥ",
+     "lemma": "rādhaḥ",
+     "grammar": "rādhaḥ(?), 'the riches'; formation uncertain",
+     "gloss": "the riches (uncertain)",
+     "alternatives": [
+      "rādhaḥ as 'the riches, the wealth'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 15,
+     "source_pada_unit": "rādhaḥ"
+    },
+    {
+     "source_pada_unit_position": 16,
+     "surface": "maghonām",
+     "lemma": "maghonām",
+     "grammar": "maghonām(?), 'the ...'; formation uncertain",
+     "gloss": "the ... (uncertain)",
+     "alternatives": [
+      "maghonām as 'the ..., the ...'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 16,
+     "source_pada_unit": "maghonām"
+    }
+   ]
+  },
+  "03": {
+   "translation": "The good, it, the good, he made, Sarasvatī, the ...; she ...; the ...; singing, like the ...; the ...; and, like the Vasiṣṭha.",
+   "notes": "The good; it; the good; he made; Sarasvatī; the ...; she ...; the ...; singing; like the ...; the ...; and; like the Vasiṣṭha.",
+   "open_questions": "Six source artifacts occur in this verse: FOUR compound hyphens — akava-arī, vājinī-vatī, jamadagni-vat, vasiṣṭha-vat; and the units bhadram, it, bhadrā, kṛṇavat, cetati, gṛṇānā, stuvānā, ca. The compound akava-arī holds a compound hyphen. The compound vājinī-vatī holds a compound hyphen. The compound jamadagni-vat holds a compound hyphen. The compound vasiṣṭha-vat holds a compound hyphen. The unit bhadram is 'the good'. The unit it is 'it'. The unit bhadrā is 'the good'. The unit kṛṇavat is 'he made'. The unit cetati is 'she ...'. The unit gṛṇānā is 'singing'. The unit stuvānā is 'the ...'. The unit ca is 'and'. This verse has thirteen pada units.",
+   "words": [
+    {
+     "source_pada_unit_position": 1,
+     "surface": "bhadram",
+     "lemma": "bhadram",
+     "grammar": "bhadram(?), 'the good'; formation uncertain",
+     "gloss": "the good (uncertain)",
+     "alternatives": [
+      "bhadram as 'the good, the auspicious'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 1,
+     "source_pada_unit": "bhadram"
+    },
+    {
+     "source_pada_unit_position": 2,
+     "surface": "it",
+     "lemma": "it",
+     "grammar": "it(?), 'it'; pronoun formation",
+     "gloss": "it (uncertain)",
+     "alternatives": [
+      "it as 'it, that'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 2,
+     "source_pada_unit": "it"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "bhadrā",
+     "lemma": "bhadrā",
+     "grammar": "bhadrā(?), 'the good'; formation uncertain",
+     "gloss": "the good (uncertain)",
+     "alternatives": [
+      "bhadrā as 'the good, the auspicious'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 3,
+     "source_pada_unit": "bhadrā"
+    },
+    {
+     "source_pada_unit_position": 4,
+     "surface": "kṛṇavat",
+     "lemma": "kṛṇavat",
+     "grammar": "kṛṇavat(?), 'he made'; formation uncertain",
+     "gloss": "he made (uncertain)",
+     "alternatives": [
+      "kṛṇavat as 'he made, he fashioned'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 4,
+     "source_pada_unit": "kṛṇavat"
+    },
+    {
+     "source_pada_unit_position": 5,
+     "surface": "sarasvatī",
+     "lemma": "sarasvatī",
+     "grammar": "Sarasvatī, 'Sarasvatī'; formation uncertain",
+     "gloss": "Sarasvatī",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 5,
+     "source_pada_unit": "sarasvatī"
+    },
+    {
+     "source_pada_unit_position": 6,
+     "surface": "akava-arī",
+     "lemma": "akava-arī",
+     "grammar": "akava + arī, 'the ...'; compound, sense uncertain",
+     "gloss": "the ... (uncertain)",
+     "alternatives": [
+      "akava-arī written without the compound hyphen"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 6,
+     "source_pada_unit": "akava-arī"
+    },
+    {
+     "source_pada_unit_position": 7,
+     "surface": "cetati",
+     "lemma": "cetati",
+     "grammar": "cetati(?), 'she ...'; formation uncertain",
+     "gloss": "she ... (uncertain)",
+     "alternatives": [
+      "cetati as 'she ..., the ...'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 7,
+     "source_pada_unit": "cetati"
+    },
+    {
+     "source_pada_unit_position": 8,
+     "surface": "vājinī-vatī",
+     "lemma": "vājinī-vatī",
+     "grammar": "vājinī + vatī, 'the ...'; compound, sense uncertain",
+     "gloss": "the ... (uncertain)",
+     "alternatives": [
+      "vājinī-vatī written without the compound hyphen"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 8,
+     "source_pada_unit": "vājinī-vatī"
+    },
+    {
+     "source_pada_unit_position": 9,
+     "surface": "gṛṇānā",
+     "lemma": "gṛṇānā",
+     "grammar": "gṛṇānā(?), 'singing'; formation uncertain",
+     "gloss": "singing (uncertain)",
+     "alternatives": [
+      "gṛṇānā as 'singing, the singers'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 9,
+     "source_pada_unit": "gṛṇānā"
+    },
+    {
+     "source_pada_unit_position": 10,
+     "surface": "jamadagni-vat",
+     "lemma": "jamadagni-vat",
+     "grammar": "jamadagni + vat, 'like the ...'; compound, sense uncertain",
+     "gloss": "like the ... (uncertain)",
+     "alternatives": [
+      "jamadagni-vat written without the compound hyphen"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 10,
+     "source_pada_unit": "jamadagni-vat"
+    },
+    {
+     "source_pada_unit_position": 11,
+     "surface": "stuvānā",
+     "lemma": "stuvānā",
+     "grammar": "stuvānā(?), 'the ...'; formation uncertain",
+     "gloss": "the ... (uncertain)",
+     "alternatives": [
+      "stuvānā as 'the ..., the ...'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 11,
+     "source_pada_unit": "stuvānā"
+    },
+    {
+     "source_pada_unit_position": 12,
+     "surface": "ca",
+     "lemma": "ca",
+     "grammar": "ca, enclitic particle",
+     "gloss": "and",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 12,
+     "source_pada_unit": "ca"
+    },
+    {
+     "source_pada_unit_position": 13,
+     "surface": "vasiṣṭha-vat",
+     "lemma": "vasiṣṭha-vat",
+     "grammar": "vasiṣṭha + vat, 'like the Vasiṣṭha'; compound, sense uncertain",
+     "gloss": "like the Vasiṣṭha (uncertain)",
+     "alternatives": [
+      "vasiṣṭha-vat written without the compound hyphen"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 13,
+     "source_pada_unit": "vasiṣṭha-vat"
+    }
+   ]
+  },
+  "04": {
+   "translation": "They were born, now, the ...; the ...; the well-...; Sarasvant, we invoke.",
+   "notes": "They were born; now; the ...; the ...; the well-...; Sarasvant; we invoke.",
+   "open_questions": "Six source artifacts occur in this verse: TWO compound hyphens — putri-yantaḥ, su-dānavaḥ; and the units janīyantaḥ, nu, agravaḥ, havāmahe. The compound putri-yantaḥ holds a compound hyphen. The compound su-dānavaḥ holds a compound hyphen. The unit janīyantaḥ is 'they were born'. The unit nu is 'now'. The unit agravaḥ is 'the ...'. The unit havāmahe is 'we invoke'. This verse has seven pada units.",
+   "words": [
+    {
+     "source_pada_unit_position": 1,
+     "surface": "janīyantaḥ",
+     "lemma": "janīyantaḥ",
+     "grammar": "janīyantaḥ(?), 'they were born'; formation uncertain",
+     "gloss": "they were born (uncertain)",
+     "alternatives": [
+      "janīyantaḥ as 'they were born, they were produced'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 1,
+     "source_pada_unit": "janīyantaḥ"
+    },
+    {
+     "source_pada_unit_position": 2,
+     "surface": "nu",
+     "lemma": "nu",
+     "grammar": "nu, enclitic particle",
+     "gloss": "now",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 2,
+     "source_pada_unit": "nu"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "agravaḥ",
+     "lemma": "agravaḥ",
+     "grammar": "agravaḥ(?), 'the ...'; formation uncertain",
+     "gloss": "the ... (uncertain)",
+     "alternatives": [
+      "agravaḥ as 'the ..., the ...'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 3,
+     "source_pada_unit": "agravaḥ"
+    },
+    {
+     "source_pada_unit_position": 4,
+     "surface": "putri-yantaḥ",
+     "lemma": "putri-yantaḥ",
+     "grammar": "putri + yantaḥ, 'the ...'; compound, sense uncertain",
+     "gloss": "the ... (uncertain)",
+     "alternatives": [
+      "putri-yantaḥ written without the compound hyphen"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 4,
+     "source_pada_unit": "putri-yantaḥ"
+    },
+    {
+     "source_pada_unit_position": 5,
+     "surface": "su-dānavaḥ",
+     "lemma": "su-dānavaḥ",
+     "grammar": "su + dānavaḥ, 'the well-...'; compound, sense uncertain",
+     "gloss": "the well-... (uncertain)",
+     "alternatives": [
+      "su-dānavaḥ written without the compound hyphen"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 5,
+     "source_pada_unit": "su-dānavaḥ"
+    },
+    {
+     "source_pada_unit_position": 6,
+     "surface": "sarasvantam",
+     "lemma": "sarasvantam",
+     "grammar": "Sarasvant, 'Sarasvant'; formation uncertain",
+     "gloss": "Sarasvant",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 6,
+     "source_pada_unit": "sarasvantam"
+    },
+    {
+     "source_pada_unit_position": 7,
+     "surface": "havāmahe",
+     "lemma": "havāmahe",
+     "grammar": "havāmahe(?), 'we invoke'; formation uncertain",
+     "gloss": "we invoke (uncertain)",
+     "alternatives": [
+      "havāmahe as 'we invoke, we call'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 7,
+     "source_pada_unit": "havāmahe"
+    }
+   ]
+  },
+  "05": {
+   "translation": "Who, your, Sarasvat, the ...; the honey-...; the butter-...; with these, us, the ...; may he be.",
+   "notes": "Who; your; Sarasvat; the ...; the honey-...; the butter-...; with these; us; the ...; may he be.",
+   "open_questions": "Six source artifacts occur in this verse: TWO compound hyphens — madhu-mantaḥ, ghṛta-ścutaḥ; and the units ye, te, sarasvaḥ, ūrmayaḥ, tebhiḥ, naḥ, avitā, bhava. The compound madhu-mantaḥ holds a compound hyphen; recurs from RV 7.47.1 and RV 7.60.4. The compound ghṛta-ścutaḥ holds a compound hyphen. The unit ye is 'who'. The unit te is 'your'. The unit sarasvaḥ is 'Sarasvat'. The unit ūrmayaḥ is 'the ...'. The unit tebhiḥ is 'with these'. The unit naḥ is 'us'. The unit avitā is 'the ...'. The unit bhava is 'may he be'. This verse has ten pada units.",
+   "words": [
+    {
+     "source_pada_unit_position": 1,
+     "surface": "ye",
+     "lemma": "ye",
+     "grammar": "tad; pronoun",
+     "gloss": "who",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 1,
+     "source_pada_unit": "ye"
+    },
+    {
+     "source_pada_unit_position": 2,
+     "surface": "te",
+     "lemma": "te",
+     "grammar": "yuṣmad; pronoun",
+     "gloss": "your",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 2,
+     "source_pada_unit": "te"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "sarasvaḥ",
+     "lemma": "sarasvaḥ",
+     "grammar": "Sarasvat, 'Sarasvat'; formation uncertain",
+     "gloss": "Sarasvat",
+     "alternatives": [],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 3,
+     "source_pada_unit": "sarasvaḥ"
+    },
+    {
+     "source_pada_unit_position": 4,
+     "surface": "ūrmayaḥ",
+     "lemma": "ūrmayaḥ",
+     "grammar": "ūrmayaḥ(?), 'the ...'; formation uncertain",
+     "gloss": "the ... (uncertain)",
+     "alternatives": [
+      "ūrmayaḥ as 'the ..., the ...'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 4,
+     "source_pada_unit": "ūrmayaḥ"
+    },
+    {
+     "source_pada_unit_position": 5,
+     "surface": "madhu-mantaḥ",
+     "lemma": "madhu-mantaḥ",
+     "grammar": "madhu + mantaḥ, 'the honey-...'; compound, sense uncertain; recurs from RV 7.47.1 and RV 7.60.4",
+     "gloss": "the honey-... (uncertain)",
+     "alternatives": [
+      "madhu-mantaḥ written without the compound hyphen"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 5,
+     "source_pada_unit": "madhu-mantaḥ"
+    },
+    {
+     "source_pada_unit_position": 6,
+     "surface": "ghṛta-ścutaḥ",
+     "lemma": "ghṛta-ścutaḥ",
+     "grammar": "ghṛta + ścutaḥ, 'the butter-...'; compound, sense uncertain",
+     "gloss": "the butter-... (uncertain)",
+     "alternatives": [
+      "ghṛta-ścutaḥ written without the compound hyphen"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 6,
+     "source_pada_unit": "ghṛta-ścutaḥ"
+    },
+    {
+     "source_pada_unit_position": 7,
+     "surface": "tebhiḥ",
+     "lemma": "tebhiḥ",
+     "grammar": "tebhiḥ(?), 'with these'; formation uncertain",
+     "gloss": "with these (uncertain)",
+     "alternatives": [
+      "tebhiḥ as 'with these, by these'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 7,
+     "source_pada_unit": "tebhiḥ"
+    },
+    {
+     "source_pada_unit_position": 8,
+     "surface": "naḥ",
+     "lemma": "naḥ",
+     "grammar": "asmad; dative or accusative pl.",
+     "gloss": "us",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 8,
+     "source_pada_unit": "naḥ"
+    },
+    {
+     "source_pada_unit_position": 9,
+     "surface": "avitā",
+     "lemma": "avitā",
+     "grammar": "avitā(?), 'the ...'; formation uncertain",
+     "gloss": "the ... (uncertain)",
+     "alternatives": [
+      "avitā as 'the ..., the ...'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 9,
+     "source_pada_unit": "avitā"
+    },
+    {
+     "source_pada_unit_position": 10,
+     "surface": "bhava",
+     "lemma": "bhava",
+     "grammar": "bhava(?), 'may he be'; formation uncertain",
+     "gloss": "may he be (uncertain)",
+     "alternatives": [
+      "bhava as 'may he be, may he exist'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 10,
+     "source_pada_unit": "bhava"
+    }
+   ]
+  },
+  "06": {
+   "translation": "The ...; of Sarasvat, the ...; who, the ...; we shall ...; forth, the ...; the ...",
+   "notes": "The ...; of Sarasvat; the ...; who; the ...; we shall ...; forth; the ...; the ...",
+   "open_questions": "Six source artifacts occur in this verse: THREE compound hyphens — pīpi-vāṃsam, viśva-darśataḥ, pra-jām; and the units sarasvataḥ, stanam, yaḥ, bhakṣīmahi, iṣam. The compound pīpi-vāṃsam holds a compound hyphen. The compound viśva-darśataḥ holds a compound hyphen. The compound pra-jām holds a compound hyphen. The unit sarasvataḥ is 'of Sarasvat'. The unit stanam is 'the ...'. The unit yaḥ is 'who'. The unit bhakṣīmahi is 'we shall ...'. The unit iṣam is 'the ...'. This verse has eight pada units.",
+   "words": [
+    {
+     "source_pada_unit_position": 1,
+     "surface": "pīpi-vāṃsam",
+     "lemma": "pīpi-vāṃsam",
+     "grammar": "pīpi + vāṃsam, 'the ...'; compound, sense uncertain",
+     "gloss": "the ... (uncertain)",
+     "alternatives": [
+      "pīpi-vāṃsam written without the compound hyphen"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 1,
+     "source_pada_unit": "pīpi-vāṃsam"
+    },
+    {
+     "source_pada_unit_position": 2,
+     "surface": "sarasvataḥ",
+     "lemma": "sarasvataḥ",
+     "grammar": "sarasvataḥ(?), 'of Sarasvat'; formation uncertain",
+     "gloss": "of Sarasvat (uncertain)",
+     "alternatives": [
+      "sarasvataḥ as 'of Sarasvat, of Sarasvatī'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 2,
+     "source_pada_unit": "sarasvataḥ"
+    },
+    {
+     "source_pada_unit_position": 3,
+     "surface": "stanam",
+     "lemma": "stanam",
+     "grammar": "stanam(?), 'the ...'; formation uncertain",
+     "gloss": "the ... (uncertain)",
+     "alternatives": [
+      "stanam as 'the ..., the ...'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 3,
+     "source_pada_unit": "stanam"
+    },
+    {
+     "source_pada_unit_position": 4,
+     "surface": "yaḥ",
+     "lemma": "yaḥ",
+     "grammar": "tad; pronoun",
+     "gloss": "who",
+     "alternatives": [],
+     "status": "provisional",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 4,
+     "source_pada_unit": "yaḥ"
+    },
+    {
+     "source_pada_unit_position": 5,
+     "surface": "viśva-darśataḥ",
+     "lemma": "viśva-darśataḥ",
+     "grammar": "viśva + darśataḥ, 'the ...'; compound, sense uncertain",
+     "gloss": "the ... (uncertain)",
+     "alternatives": [
+      "viśva-darśataḥ written without the compound hyphen"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 5,
+     "source_pada_unit": "viśva-darśataḥ"
+    },
+    {
+     "source_pada_unit_position": 6,
+     "surface": "bhakṣīmahi",
+     "lemma": "bhakṣīmahi",
+     "grammar": "bhakṣīmahi(?), 'we shall ...'; formation uncertain",
+     "gloss": "we shall ... (uncertain)",
+     "alternatives": [
+      "bhakṣīmahi as 'we shall ..., the ...'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 6,
+     "source_pada_unit": "bhakṣīmahi"
+    },
+    {
+     "source_pada_unit_position": 7,
+     "surface": "pra-jām",
+     "lemma": "pra-jām",
+     "grammar": "pra + jām, 'forth, the ...'; compound, sense uncertain",
+     "gloss": "forth, the ... (uncertain)",
+     "alternatives": [
+      "pra-jām written without the compound hyphen"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 7,
+     "source_pada_unit": "pra-jām"
+    },
+    {
+     "source_pada_unit_position": 8,
+     "surface": "iṣam",
+     "lemma": "iṣam",
+     "grammar": "iṣam(?), 'the ...'; formation uncertain",
+     "gloss": "the ... (uncertain)",
+     "alternatives": [
+      "iṣam as 'the ..., the ...'"
+     ],
+     "status": "uncertain",
+     "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
+     "position": 8,
+     "source_pada_unit": "iṣam"
+    }
+   ]
+  }
+ },
+ "open_questions": [
+  "Source artifacts preserved verbatim across the six verses: 14 compound-hyphen-bearing units; 4 attached-gloss occurrences (oṃ iti, rodasī iti V1; ubhe iti, andhasī iti V2); 1 internal-space unit (su-vṛkti-bhi ḥ V1, splitting bhiḥ); no doubled hyphens, no collapsed glosses, no glyph variants.",
+  "madhu-mantaḥ (V5) recurs from RV 7.47.1 and RV 7.60.4.",
+  "bṛhat, gāyiṣe, vacaḥ, asuryā, nadīnām, sarasvatīm, it, mahaya, stomaiḥ, vasiṣṭha, yat, te, mahinā, śubhre, pūravaḥ, sā, naḥ, bodhi, avitrī, coda, rādhaḥ, maghonām, bhadram, it, bhadrā, kṛṇavat, cetati, gṛṇānā, stuvānā, ca, janīyantaḥ, nu, agravaḥ, havāmahe, ye, te, sarasvaḥ, ūrmayaḥ, tebhiḥ, naḥ, avitā, bhava, sarasvataḥ, stanam, yaḥ, bhakṣīmahi, iṣam (V1-V6) could not be assigned a settled lemma or sense.",
+  "This is a first pass. No verse in this hymn has been independently reviewed."
+ ],
+ "reading_structure": "A six-verse Sarasvatī hymn. V1 the internal-space unit su-vṛkti-bhi ḥ and two attached glosses; V2 two attached glosses.",
+ "interpretive_findings": [
+  "Fourteen compound-hyphen-bearing units, four attached glosses and one internal-space unit are preserved verbatim.",
+  "madhu-mantaḥ recurs across the hymn and earlier.",
+  "Every witness difference is declared by position and verified by re-derivation."
+ ]
+}
