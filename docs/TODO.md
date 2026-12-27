@@ -1,9 +1,9 @@
 # Active work
 
 <!-- reading-summary -->
-Packet inventory includes 5,939 verses. Of these, 5,927 are drafts and 12 have evidence-backed first passes. Independent human reviews total 0.
+Packet inventory includes 5,949 verses. Of these, 5,937 are drafts and 12 have evidence-backed first passes. Independent human reviews total 0.
 
-Next reading to check is `rv.01.002.04`. The first address without a packet is `rv.07.103.01` (inventory only).
+Next reading to check is `rv.01.002.04`. The first address without a packet is `rv.07.104.01` (inventory only).
 <!-- /reading-summary -->
 
 ## Current assignment for Pi
