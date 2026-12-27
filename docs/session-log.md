@@ -105,3 +105,11 @@ The map now has eight entities, 22 claims, 77 evidence spans and 17 relations, u
 The shared wish to become many occurs twice in Chāndogya 6.2.3 and once in Taittirīya 2.6.1 in the exact-string check. Ṛgveda 10.72.2–3 repeats a birth construction where 10.129.4 describes a bond. Added the comparison to the [evidence records](research-cases.md#does-asat-here-mean-that-absolutely-nothing-existed). No inferred borrowing or advance to the reading checkpoint. The next study asks what the seed and salt examples in Chāndogya 6.12–13 establish.
 
 The map grew from eight entities, 22 claims, 77 cited spans and 17 relations to nine, 28, 101 and 23. Both the standalone build and full validator passed, including verification of 501 vendor files. All 17 tests, the wrong-edition regression, source plan and evaluation, research cases and local link checks passed. The queue still starts with `find/sa/kapisthala-katha-samhita`. RV 1.2.4 remains next for reading, with 12 credited first passes and zero independent reviews.
+
+## 2026-12-28 · The seed and salt
+
+[Study 5](../notes/research/005-seed-and-salt.md) follows Śvetaketu’s answers in Chāndogya 6.12–13 and compares Hume’s identity rendering of *tat tvam asi* with Olivelle’s reading of *tat* as “thus.” The father has already proposed a common root in 6.8.4. The salt demonstrates how changing the method of inquiry can reveal a presence. A shared self requires further argument.
+
+An exact search of 628 records found nine addresses using *tat tvam asi śvetaketo iti*. The first eight are followed by requests for more instruction. The ninth closes with the narrator’s report of understanding. The anomalous spelling at 6.13.2 occurs in the GRETIL XML at line 10818. Published comparisons support a provisional reading with *aṅga*. No source bytes or normalized text were changed.
+
+The archive now has 10 entities, 32 claims, 123 evidence spans and 27 relations. The standalone build, full validation including 501 vendor files, wrong-edition regression, 17 tests, source plan and evaluation, research cases and local link checks passed. Reading credit and independent review remain unchanged. The [next study](TODO.md#active-study-in-parallel-with-sourcing) asks how a learner can check a teacher’s claims in 6.14–16.

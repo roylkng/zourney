@@ -332,3 +332,59 @@ Compare the examples of the seed and dissolved salt in Chāndogya 6.12–13. Ide
 **Limits**
 
 A provisional comparison of received passages and two interpretive approaches. No attribution of direct borrowing, independent review, credited Rigveda reading or cosmological result.
+
+## What can the seed and salt establish about the self?
+
+`unseen-1` · AI supervisor · 2026-12-28
+
+The examples answer a reason to doubt the teaching. They show how something can escape a particular search. Identifying the student’s self with the root of all things requires a further premise.
+
+- `assertion.unseen.seed` · textual statement · **text attested**
+  - supports · `chandogya.06.12.01` · `gretil-chandogya` · `ev.unseen.seed.1` · *kim atra paśyasīti | aṇvya ivemā dhānā bhagava iti*
+  - supports · `chandogya.06.12.01` · `gretil-chandogya` · `ev.unseen.seed.2` · *bhinnā bhagava iti | kim atra paśyasīti | na kiṃcana bhagava iti*
+  - supports · `chandogya.06.12.02` · `gretil-chandogya` · `ev.unseen.seed.3` · *yaṃ vai somyaitam aṇimānaṃ na nibhālayasa etasya vai somyaiṣo 'ṇimna evaṃ mahānyagrodhas tiṣṭhati | śraddhatsva somyeti*
+- `assertion.unseen.salt` · textual statement · **text attested**
+  - supports · `chandogya.06.13.01` · `gretil-chandogya` · `ev.unseen.salt.1` · *lavaṇam etad udake 'vadhāyātha mā prātar upasīdathā iti | sa ha tathā cakāra*
+  - supports · `chandogya.06.13.01` · `gretil-chandogya` · `ev.unseen.salt.2` · *aṅga tad āhareti | tad dhāvamṛśya na viveda*
+  - supports · `chandogya.06.13.02` · `gretil-chandogya` · `ev.unseen.salt.3` · *an;gāsyāntād ācāmeti | katham iti | lavaṇam iti | madhyād ācāmeti | katham iti | lavaṇam iti | antād ācāmeti | katham iti | lavaṇam iti*
+  - context · `chandogya.06.13.02` · `gretil-chandogya` · `ev.unseen.salt.4` · *taṃ hovācātra vāva kila tat somya na nibhālayase 'traiva kileti*
+- `assertion.unseen.refrain` · textual relationship · **text attested**
+  - supports · `chandogya.06.08.07` · `gretil-chandogya` · `ev.unseen.refrain.1` · *tat satyam | sa ātmā | tat tvam asi śvetaketo iti | bhūya eva mā bhagavān vijñāpayatv iti*
+  - supports · `chandogya.06.09.04` · `gretil-chandogya` · `ev.unseen.refrain.2` · *tat satyam | sa ātmā | tat tvam asi śvetaketo iti | bhūya eva mā bhagavān vijñāpayatv iti*
+  - supports · `chandogya.06.10.03` · `gretil-chandogya` · `ev.unseen.refrain.3` · *tat satyam | sa ātmā | tat tvam asi śvetaketo iti | bhūya eva mā bhagavān vijñāpayatv iti*
+  - supports · `chandogya.06.11.03` · `gretil-chandogya` · `ev.unseen.refrain.4` · *tat satyam | sa ātmā | tat tvam asi śvetaketo iti | bhūya eva mā bhagavān vijñāpayatv iti*
+  - supports · `chandogya.06.12.03` · `gretil-chandogya` · `ev.unseen.refrain.5` · *tat satyam | sa ātmā | tat tvam asi śvetaketo iti | bhūya eva mā bhagavān vijñāpayatv iti*
+  - supports · `chandogya.06.13.03` · `gretil-chandogya` · `ev.unseen.refrain.6` · *tat satyam | sa ātmā | tat tvam asi śvetaketo iti | bhūya eva mā bhagavān vijñāpayatv iti*
+  - supports · `chandogya.06.14.03` · `gretil-chandogya` · `ev.unseen.refrain.7` · *tat satyam | sa ātmā | tat tvam asi śvetaketo iti | bhūya eva mā bhagavān vijñāpayatv iti*
+  - supports · `chandogya.06.15.03` · `gretil-chandogya` · `ev.unseen.refrain.8` · *tat satyam | sa ātmā | tat tvam asi śvetaketo iti | bhūya eva mā bhagavān vijñāpayatv iti*
+  - supports · `chandogya.06.16.03` · `gretil-chandogya` · `ev.unseen.refrain.9` · *tat satyam | sa ātmā | tat tvam asi śvetaketo iti | tad dhāsya vijajñāv iti vijajñāv iti*
+  - context · `chandogya.06.07.06` · `gretil-chandogya` · `ev.unseen.refrain.10` · *tad dhāsya vijajñāv iti vijajñāv iti*
+- `assertion.unseen.inference` · interpretation · **provisional**
+  - supports · `chandogya.06.12.01` · `gretil-chandogya` · `ev.unseen.inference.1` · *kim atra paśyasīti | na kiṃcana bhagava iti*
+  - supports · `chandogya.06.13.02` · `gretil-chandogya` · `ev.unseen.inference.2` · *madhyād ācāmeti | katham iti | lavaṇam iti*
+  - qualifies · `chandogya.06.08.04` · `gretil-chandogya` · `ev.unseen.inference.3` · *sanmūlāḥ somyemāḥ sarvāḥ prajāḥ sadāyatanāḥ satpratiṣṭhāḥ*
+  - challenges · `chandogya.06.08.07` · `gretil-chandogya` · `ev.unseen.inference.4` · *sa ya eṣo 'ṇimaitad ātmyam idaṃ sarvam | tat satyam | sa ātmā | tat tvam asi śvetaketo iti*
+  - context · `chandogya.06.01.04` · `gretil-chandogya` · `ev.unseen.inference.5` · *vācārambhaṇaṃ vikāro nāmadheyaṃ mṛttikety eva satyam*
+- `assertion.unseen.inference` supported by `assertion.unseen.seed` (provisional)
+- `assertion.unseen.inference` supported by `assertion.unseen.salt` (provisional)
+- `assertion.unseen.refrain` qualifies `assertion.unseen.inference` (provisional)
+
+**Rival explanation**
+
+The teacher intends the examples to work cumulatively with the clay, the teaching of a common root and the student’s trust. Their aim may be recognition of something already taught.
+
+**What complicates it**
+
+The Sanskrit tat admits competing interpretations. Both readings retain the preceding claim about the self of everything. Eight requests for more instruction do not tell us which lesson convinced the student.
+
+**What could change the answer**
+
+Grant all of the son’s observations while allowing different conditions for tree growth and dissolved salt. What additional observation or premise would rule that account out?
+
+**Next test**
+
+Read 6.14–16 in full. Compare a guide’s directions, loss of recognition and a truth ordeal. Which examples give a learner a way to check the teacher’s claim independently?
+
+**Limits**
+
+One received Sanskrit text, with an irregularity at 6.13.2. No reconstructed source, experimental result, observed learner outcome or independent review.

@@ -14,6 +14,8 @@ Our [questions](docs/research-programme.md#scope-of-inquiry) concern how we know
 
 - **[Study 4 · Can something come from nothing?](notes/research/004-being-and-nonbeing.md)** Follow a disagreement about the beginning through the Chāndogya, the Taittirīya and two Ṛgveda hymns. What can a lump of clay tell us about existence?
 
+- **[Study 5 · What can the seed and salt tell us about ourselves?](notes/research/005-seed-and-salt.md)** A son sees nothing inside a seed and tastes salt he can no longer find. How much of *tat tvam asi* can he check for himself?
+
 - **[Source evaluation](docs/source-evaluation.md)** covers each registration and pending acquisition route. The [research programme](docs/research-programme.md) prioritizes future materials and explains how to compare whole works, test our own ideas and measure learning. See [worked research questions](docs/research-cases.md).
 
 - **[Pi supervision and assignments](docs/pi-supervision.md)**. Run `/zourney-status` for a read-only briefing or `/zourney` for one [sourcing assignment](docs/source-plan.md). [The 27 December source report](docs/source-acquisition-2026-12-27.md) records the latest imports and limits.
