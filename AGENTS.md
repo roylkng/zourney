@@ -1,5 +1,27 @@
 # Zourney working instructions
 
+## Current assignment · sourcing under supervision
+
+On “continue” or `/zourney`, source work takes priority. Read `docs/pi-supervision.md`, `docs/TODO.md` and `docs/source-plan.md` from disk. Run `git status --short --branch`, `python3 scripts/source_plan.py --check` and `python3 scripts/source_plan.py --next`. Check the latest session notes and selected task evidence. Execute one ready assignment, then stop and report. An explicit user assignment takes precedence. `/zourney-status` is read-only.
+
+Follow the source-check template, append a task-specific evidence report and a single attempt in `data/source-attempts.jsonl`, run the full checks in the supervision guide and append to the session log. A worker may submit or report a blocker. Only the supervisor records a review decision or reopens work. Leave local changes for review. Never promote a lead, a commentary-only witness, a different recension, or an English introduction to captured primary or translation credit. Do not change governance, dispatch rules, tests or baselines to make an assignment pass. Re-read these instructions after compaction.
+
+For each acquisition check the relevant source and route in `docs/source-evaluation.md`. Separate catalogue context from candidate links. Identify dependent editions, reprints, OCR and shared translations in the evidence report. Assess availability, textual reliability, independence and reuse individually.
+
+## Research only when assigned
+
+For an explicit synthesis or theory assignment read `docs/research-programme.md`, `docs/research-cases.md` and `docs/knowledge-architecture.md`. Follow the final Pi checklist in the programme. Use one question, a bounded scope and a recorded rival. Preserve the user's actual words separately from AI restatements. Leave unperformed learning tests and independent reviews uncredited. Generated lexical matches, quotations reused across claims and repeated agent agreement cannot establish a theory. Never move a reading checkpoint or consume a sourcing task for synthesis alone.
+
+## Corrective reading rules · only for explicitly assigned reading
+
+These instructions supersede the old "finish the Rigveda" checklist and any cached direction to advance one hymn per run. They apply to Pi sessions, resumed work and other coding agents.
+
+- Pause bulk Rigveda packet generation. On "continue", check `git status --short`, read `docs/TODO.md`, `docs/repository-review-2026-12-27.md` and the current checkpoint. Preserve concurrent edits. Never stage, commit, push or discard another agent's work. Do not replace the session log with the TODO list.
+- For source work, continue the Sanskrit and English acquisition priorities below. For reading work, repair existing passages in received order, starting with the first outstanding passage in `data/reading-checkpoint.json`. Keep one coherent passage or short passage group per iteration. The next address without a packet is inventory only.
+- Existing `first_pass` labels are historical. Use the evidence requirements in `docs/reading-quality.md`. An unscreened or unfinished entry stays a draft. Never advance a pointer, generate progress by hand, or promote an entry because a script passed. Do not edit the quality policy, tests, or baselines to make your own reading pass.
+- Before claiming a repair, show the Sanskrit, previous interpretation, corrected sense, clause structure, evidence and remaining doubts. Check person, number, case, finite verb, negation and referents against the cited passage. Distinguish Padapāṭha editorial markers from spoken Saṃhitā words. A list of glosses is insufficient. Give an exact published comparison and justify important disagreements. If evidence is unavailable, document the gap and leave the passage pending.
+- Run `python3 scripts/audit_reading_quality.py`, `python3 scripts/build.py`, `python3 scripts/validate.py`, `python3 scripts/collate_reading_sources.py` and `python3 -m unittest discover -s tests` before reporting success on readings. Stop on a failure, fix its cause and rerun. Report packet inventory, evidence-backed first passes and independent human reviews separately. AI review is never human review.
+
 ## Purpose
 
 Build a source-grounded, cumulative study of Hindu textual traditions, beginning with Vedic literature. Preserve the larger inventory while reading passages in their textual, linguistic, ritual, and interpretive contexts.
@@ -35,8 +57,8 @@ The immediate phase prioritizes full available Sanskrit and English source colle
 
 - Use portable UTF-8 JSON/JSONL and Markdown as the source of truth. The local SQLite database is a disposable query index. `web/library/` and `scripts/serve.py` provide the default reader.
 - Keep `data/word-ledgers/` graphic-token counts separate from the Rigveda source Padapāṭha units and from narrative-study counts. Multiple study layers can refer to one passage without becoming additional source passages.
-- Run `python scripts/build.py` and `python scripts/validate.py` after changes to source data or reading records.
+- Run `python3 scripts/build.py` and `python3 scripts/validate.py` after changes to source data or reading records.
 - Keep the reader usable offline. The standard-library SQLite index is rebuilt from the archive. Do not add a database service, embeddings, or an LLM dependency merely to browse the collection.
-- Use `python scripts/serve.py` for the default reader. The optional `python scripts/build.py --standalone` writes a legacy snapshot to `build/collection.html`. Never restore the old large generated HTML as the canonical archive.
+- Use `python3 scripts/serve.py` for the default reader. The optional `python3 scripts/build.py --standalone` writes a legacy snapshot to `build/collection.html`. Never restore the old large generated HTML as the canonical archive.
 - Validate source counts, stable IDs, lossless source reconstruction, references, and coverage assertions before committing.
 - Log substantive new findings and unresolved problems in `docs/session-log.md`.

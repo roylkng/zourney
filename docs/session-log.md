@@ -1,229 +1,59 @@
-# Active TODO
+# Session log
 
-**Last updated:** 2026-12-25 · **Checkpoint:** `rv.07.103.01` · **First-pass passages:** 5,939
+## 2026-12-27 · Repository and translation review at `4b152c7`
 
-This page is the live work list. It is kept current as work lands; completed items are
-struck through rather than deleted, so the history of what was actually done stays visible.
-Nothing on this page is marked complete without real source work behind it.
+The [repository review](repository-review-2026-12-27.md) recommends pausing new Rigveda packets for quality checks and continuing source acquisition. The rebuild and integrity checks passed. Of 5,829 recorded verses, 2,221 project translations repeat the Sanskrit tokens in order, including every verse in books 2–4. The [read-only audit](../scripts/audit_reading_quality.py) lists passages to inspect. Its flags do not establish a translation error rate.
 
-> **Correction, 2026-12-25 (Mandala 6 completion session).** This session read RV 6.51 →
-> RV 6.75 (25 hymns), closing **Mandala 6 at 75 of 75**. The reading packets themselves are
-> sound: `data/readings/` holds **516 files, 5,133 verses, 83,442 pada units**, and
-> `data/reading-checkpoint.json` agrees. Two bookkeeping errors were found and fixed, both
-> documentation-only — no pada unit, checksum or passage record was touched:
->
-> 1. **The per-hymn "add a row" edits to this file were silent no-ops all session.** There is
->    no per-hymn table in `session-log.md` (zero `| RV M.H |` rows in HEAD or in history), so
->    every `str.replace()` targeting one matched nothing and inserted nothing. The running
->    totals quoted in the commit messages (e.g. "7,976") were therefore **fiction**; the true
->    corpus total is **5,133 verses**. The header figures were correct only because
->    `scripts/sync_docs_from_readings.py --write` ran after each commit and derives them from
->    the data.
-> 2. **The per-mandala summary table here was stale** — Mandala 6 sat at "44 of 75 done"
->    because nothing derived that Status column from the data. `sync_docs_from_readings.py`
->    has now been extended to recompute the per-mandala Status column from `data/readings/`
->    (using the standard Rigvedic hymn counts as a constant), so it cannot drift again.
->
-> `docs/TODO.md` was correct throughout: its table rows existed, so its edits landed. The
-> lesson stands — hand-maintained tallies drift; derive them from the data.
+The 90 reported Saṃhitā gaps are present in the preserved GRETIL files under labels without a segment letter. The older comparison references, grammatical analyses and prose source mappings also need review. The audit changed no source, reading, checkpoint or independent-review count.
 
----
+## 2026-12-27 · Corrective workflow and RV 1.1 pilot
 
-## 1. Reading packets — the Rigveda
+The current [work list](TODO.md) and [Pi instructions](../AGENTS.md) replace the superseded [session snapshot](session-log-pre-review.md). Earlier history remains available with `git show 000e73b^:docs/session-log.md`. The generator now writes only a bounded summary in the work list.
 
-Source-grounded first-pass packets built from the GRETIL Ṛgveda Padapāṭha, collated against
-the Aufrecht and Eichler witnesses.
+The rebuild counts 9 evidence-backed provisional readings, 5,820 drafts and zero independent human reviews. The previous 5,829 count measured packet inventory. I retained the existing English for RV 1.1.1–9 after checking the Sanskrit, notes and archived Griffith hymn, adding syntax, context, comparison excerpts and reasons. Verse 7 retains the disputed interpretation of doṣāvastaḥ. Verse 8 depends on the preceding sentence. The next repair is RV 1.2.1. Reassess older notes before accepting them and keep the draft lemma graph out of conclusions.
 
-| Mandala | Hymns | Verses | Status |
-|---|---|---|---|
-| 1 | 191 | 2,006 | ✅ **COMPLETE** — 191 of 191 done (`rv.01.001`–`rv.01.191`) |
-| 2 | 43 | 429 | ✅ **COMPLETE** — 43 of 43 done (`rv.02.001`–`rv.02.043`) |
-| 3 | 62 | 617 | ✅ **COMPLETE** — 62 of 62 done (`rv.03.001`–`rv.03.062`) |
-| 4 | 58 | 589 | ✅ **COMPLETE** — 58 of 58 done (`rv.04.001`–`rv.04.058`) |
-| 5 | 87 | 727 | ✅ **COMPLETE** — 87 of 87 done (`rv.05.001`–`rv.05.087`) |
-| 6 | 75 | 765 | ✅ **COMPLETE** — 75 of 75 done (`rv.06.001`–`rv.06.075`) |
-| 7 | 104 | 841 | 🔶 **102 of 104 done** (`rv.07.001`–`rv.07.102`); **next** (`rv.07.103`) |
-| 8 | 103 | 1,716 | ⬜ pending |
-| 9 | 114 | 1,108 | ⬜ pending |
-| 10 | 191 | 1,754 | ⬜ pending |
-| **Total** | **1,028** | **10,552** | **618 done / 410 remaining (56.3%)** |
+All 90 unsuffixed Saṃhitā references are present, and the 29 erroneous absence flags in book 7 are corrected. Direct collation now covers 11,658 comparisons. Of these, 3,565 differ after initial normalization. These include orthographic differences. The 3,581 historical Aufrecht-based references remain identifiable separately. Duplicate 9.97.36 is blocked pending explicit alignment. Seven existing prose scans are linked to catalogue works, bringing recorded Sanskrit source presence to 18/23 prose identities. Fragment identities and extent still need checking.
 
-### Next actions
+The normal and standalone builds and validators passed, including the localhost reader tests and verification of 475 source files. Ten regression tests passed. The rebuilt reader returned 9 word studies, 5,820 drafts and `rv.01.002.01` as the next reading. Pi's installed resource loader recognized the project instructions and command in an isolated trusted-project check. An already running session still needs a fresh instruction.
 
-- [ ] **Mandala 7** — RV 7.1–7.102 are done (Mandala 7 opened). Continue from
-      `rv.07.103.01`. The source is already acquired and the extraction is already gated, so
-      the remaining work is purely authored analysis. See the collapsed-unit register for
-      RV 7.9, 38.10, 46.1, 47.4, 79.5 and the multiword-run register for RV 121.10, 61.10,
-      73.9, 93.16, 97.8, 177.1, 184.3, 164.49 before building those packets. Note the known
-      Saṃhitā-reference gaps in Mandala 7: hymn 17 is entirely absent, and RV 7.32.3 and
-      RV 7.34.1–21 have no comparison line.
-- [x] ~~**Scan Mandala 5 for the multi-line verse defect.**~~ Done for **all ten mandalas**
-      by `scripts/audit_gretil_rigveda_witnesses.py`. Mandala 5 has **4** wrapped verses and
-      **52** run-together units. Per-verse unit counts are now trustworthy everywhere.
-- [ ] **RV 9.97 is mislabelled in the source.** Two verses carry the label `RV_9,97.36` and
-      none carries `RV_9,97.35`. Resolve by explicit passage identifier, never by line number.
-- [ ] **RV 7.17, RV 7.32.3 and RV 7.34.1–21 have no Saṃhitā comparison line.** The
-      unaccented reference is missing 29 verses in Mandala 7 and 61 in Mandala 1. Packets for
-      those verses must state that no comparison line exists.
-- [ ] Mandala 6 → 10, in order.
-- [ ] Mandala-5 milestone audit + session-log entry when RV 5.87 lands.
+## 2026-12-27 · Vāyu, RV 1.2.1–3
 
-### Standing rules for this track
+I checked the [first three verses](../notes/rigveda/01.002.md) against both VedaWeb witnesses, both GRETIL layers and Griffith 1.2. The 27 teaching entries correspond to 27 source units. The three occurrences of the editorial marker after vāyo remain within their source units. The hymn turns to two addressees at verse 4.
 
-- A packet may only be built from a complete, source-grounded padapāṭha extraction. Never pad a truncated extraction with invented content.
-- `source_pada_unit_count == len(words) == pedagogical_entry_count` per verse, unless `word_entries_exceed_pada_unit_count` is set and the reason is recorded.
-- Never merge two editions by line number; align by explicit passage identifiers.
-- Independent-review count stays **0** unless a real review has happened.
-- Record uncertain grammar, alternative senses and recension differences as open questions.
+- In 1.2.1, *teṣām pāhi śrudhī havam* still reads “Drink of them and hear the call.” The partitive refers to the Soma portions. Sāyaṇa allows an understood share. The quality suggested by *darśata* remains open.
+- In 1.2.2, *ukthebhir jarante tvām acchā* describes one act of singing toward Vāyu. I removed a repeated expression of direction and shortened “know the appointed days” to “know the days.” The surrounding rite suggests timing. See Thomson p. 323 and the parallel in RV 8.2.16. I could check only an indexed excerpt of Sāyaṇa for this verse.
+- In 1.2.3, *tava prapṛñcatī dhenā jigāti dāśuṣe* previously gave a “reaching stream.” The working reading now gives Vāyu a voice reaching the giver, following Sāyaṇa’s *vāk* and comparing RV 10.104.10. Griffith’s stream remains plausible. The separated plural *dhenāḥ* in the river comparison at 4.58.6 cautions against treating identical continuous spellings as identical forms. The choice and the force of *prapṛñcatī* remain open. The reader now shows the reasons for uncertain words.
 
-### The packet pipeline now in the repository
+The full audit still flags 4,431 verses for inspection. All 11,658 witness comparisons replayed, including the recorded differences. The build, standalone validation with HTTP checks, JavaScript syntax check and all ten unit tests passed. Of 5,829 packet verses, 12 have evidence-backed first passes and 5,817 remain drafts. There are zero independent human reviews. The next reading is RV 1.2.4.
 
-The previous extraction recipe lived in `/tmp/zrun/pipeline.py`, an ephemeral path. The
-pipeline is now durable and split so that mechanical derivation cannot invent analysis:
+## 2026-12-27 · Sāmaveda prose source checks
 
-| Script | Role |
-|---|---|
-| `scripts/acquire_gretil_rigveda.py` | Capture and register both GRETIL witness families |
-| `scripts/audit_gretil_rigveda_witnesses.py` | Mandala-level integrity scan, all ten mandalas |
-| `scripts/rigveda_packet_scaffold.py` | Emit the mechanical layer only |
-| `scripts/assemble_rigveda_packet.py` | Merge authored analysis with the mechanical layer; **refuses to write** if any unit lacks an analysis |
+The [source audit](samaveda-prose-candidates.md) and [gap register](../data/missing-items-register.json) distinguish five already captured prose identities from the five outstanding ones. Four outstanding works now have specific electronic leads. The earlier “no witness” statement for Saṃhitopaniṣad was incorrect. The Sharma reprint contains Devatādhyāya, Saṃhitopaniṣad and Vaṃśa with Sanskrit commentary. The third title is hard to recognize in the OCR at index 225 but clear in the scan. I verified all four temporary file hashes, all 259 OCR leaf identifiers, selected body images and the end leaves.
 
-Authored content lives outside the packet in `work/authored/rv-MM-NNN.authored.json`.
+The printed rights notice and digitizer’s CC0 marking remain unresolved. No new source or translation was added to the archive. Check the earlier Saṃhitopaniṣad edition separately. The post-register build, full standalone validation and register count checks passed.
 
----
+## 2026-12-27 · Acquisition and Pi supervision
 
-## 2. Source defects (15 open)
+The [inspection report](source-acquisition-2026-12-27.md) records five volumes, 492 scan pages and 26 new vendor files. Burnell’s Sāmavidhāna and Jaiminīya Ārṣeya add 102 and 30 Sanskrit source views. The Saṃhitopaniṣad and Vaṃśa commentary scans remain reference-only. Keith’s Śāṅkhāyana adds 72 English pages from the Berkeley copy. I verified the blank page in a different copy, the Berkeley image of printed p. 12, and the transition from translation to appendix. OCR is uncorrected. The remaining commentary, end matter, recension and rights checks are recorded in the source plan.
 
-Recorded in `data/missing-items-register.json` and `docs/missing-items-register.md`.
+Active Sanskrit presence rose from 140 to 142 of 148 work identities. English presence rose from 71 to 72. There are 2,009 source views and 7,982 English records. All 47 missing Muktikā English entries now have candidate file and line pointers. No new English Upaniṣad capture was credited. Seven ranges in the broader candidate register lack an established local credit. No blanket reuse evidence was found for this compilation. Structured Sanskrit remains 53,205 passages. Packet inventory is 5,829 with 12 evidence-backed first passes, 5,817 drafts and zero independent reviews. The next reading remains RV 1.2.4.
 
-| Defect | Status |
-|---|---|
-| `gretil-rvpp-multiline-verse-extraction` | ✅ **found + fixed** for M1–M4. Now **superseded**: the durable audit finds 49 wrapped verses in all ten mandalas, including **RV 1.9.8, which the earlier pass missed** and which is now repaired. |
-| `gretil-rvpp-multiline-verse-label-orphan` | 🆕 **found, measured, gated.** 49 wrapped verses. Zero unclassified rejected lines, so nothing is silently dropped. |
-| `gretil-rvpp-verse-9-97-mislabel` | 🆕 **found + measured.** 1,108 markers, 1,107 distinct identifiers. |
-| `gretil-rv-hn-samhita-reference-incomplete` | 🆕 **found + measured.** M1 missing 61 verses, M7 missing 29. |
-| `gretil-rvpp-run-together-and-doubled-hyphen-units` | 🆕 **found + measured.** 703 run-together and 421 doubled-hyphen units. |
-| `rigveda-recurring-verse-texts` | 🆕 **found + measured.** The verse count counts *positions*, not distinct texts: 69 texts recur across 174 positions, so 105 positions are recurrences. The largest group occurs 14 times. |
-| `gretil-rvpp-internal-space-units` | 🆕 **found + measured.** 3,355 units carry an internal space instead of the pipe separator; 2,680 are normal attached `iti` glosses, and **675 destroy a unit boundary** (165 likely two-fused-words, 510 likely space-inside-one-word). |
-| `gretil-rvpp-merged-pada-units` | ⚠️ 4 confirmed instances (RV 3.7.9, 3.39.2, 3.47.4, 4.38.10). Preserved verbatim, never split. The wider class above now supersedes its scope. |
-| `vedaweb-aufrecht-orphan-pitch` | ⚠️ 28 CSV rows, all in RV 1.36. Documented. |
-| `samaveda-page-order` | 🔒 **blocked** — needs visual scan comparison |
-| `keith-ii-tsvii419` | 🔒 **blocked** — needs visual scan comparison |
-| `atharvaveda-i-pagination` | 🔒 **blocked** — needs visual scan comparison |
-| `rigveda-i-scans` | 🔒 **blocked** — needs visual scan comparison |
-| `taittiriya-glyphs` | ⚠️ glyph audit labels the repair a hypothesis, not a verified fix |
-| `griffith-yajurvi-omission` | ⚠️ VS 23.20–31 unreproducible in that edition; no replacement identified |
+The [supervisor guide](pi-supervision.md) and [generated source plan](source-plan.md) now control default Pi continuation. The plan includes all active catalogue identities, the known partial-English cases, selected source defects and individual extent audits. First assigned search is Kapiṣṭhala-Kaṭha, including comparison of two reprint leads and the 1932 control. Attempts require a task-specific evidence note. Review of a worker submission is separate from human philological review.
 
-### Next actions
+The build, standalone export, full validator with HTTP checks, all 13 tests, source-plan check and diff check passed. All 501 vendor files verified. I checked the five new source associations and the unchanged reading checkpoint through the rebuilt reader. Pi’s installed resource loader recognized AGENTS.md and both project commands in an isolated trusted-project test. No agent was started.
 
-- [x] ~~Keep scanning every new mandala for merged tokens and multi-line verses.~~ Now a
-      single command over all ten mandalas rather than a per-mandala manual scan.
-- [ ] The four image-based defects need OCR or a vision-capable model. **Still blocked** until
-      tooling changes.
-- [ ] **Decide whether the 31 low-similarity cross-witness verses need review before their
-      packets are built.** The list is in `data/gretil-rigveda-witness-audit.json`.
+## 2026-12-27 · Source evaluation and research governance
 
----
+The [source evaluation](source-evaluation.md) now reconciles all 221 registrations with 53,205 structured records, 2,009 views and 7,982 English records. It distinguishes six discovery entries and 215 registrations with files. Sanskrit for 95 of the 108 Muktikā identities relies entirely on Wikisource in the present primary mappings. Of 72 work identities with English reader records, 71 have a single translator credit string. The remaining case has limited overlap. The separate Taittirīya-associated Mahānārāyaṇa still has no reader row. Three stored Sanskrit sources have no rows of their own.
 
-## 3. Acquisition gaps
+The plan now separates catalogue context from actual candidate links. Twenty-one missing English assignments have only a search route. Six scan metadata descriptions incorrectly called a Public Domain Mark an uploader dedication. Corrected the register and historical scan manifest, regenerated the scan audit and views and retained original vendor bytes. Edition-level reuse questions remain open.
 
-### Rigveda witnesses — closed this session
+The [research programme](research-programme.md) evaluates future additions, covers the extended and deferred inventory and defines the path from passage to theory and learning checks. The [three cases](research-cases.md) reference all nine existing claims. The validator checks evidence against relation endpoints and rejects current support from rejected or superseded claims. No test of reader learning or independent philological review was performed. No acquisition, reading credit, assertion or queue status changed. The next task remains `find/sa/kapisthala-katha-samhita`.
 
-- [x] ~~Preserve the GRETIL Padapāṭha and Saṃhitā reference bytes the packets cite.~~
-      **20 files acquired and registered** with per-file provenance. See
-      [the witness report](gretil-rigveda-witnesses.md).
-- [x] ~~Re-acquire the exact 246 MB Ārṣeya scan PDF.~~ **Done**, sha256 verified
-      `d78a49694275307c…`. The build and validation gates run again.
-- [ ] **The live `rv_hn` URL is dead.** The Saṃhitā reference now exists only through
-      Internet Archive snapshots. If those snapshots lapse, the comparison line for every
-      existing packet becomes unreproducible from the live web. **This is worth a second
-      witness.**
+The standalone build and full validation including HTTP checks passed with 501 vendor files. All 17 unit tests, the wrong-edition rejection, source-plan, source-evaluation, research-case, local document link and diff checks passed. The installed Pi resource loader recognized both prompts and the updated root instructions without starting an agent.
 
-### Sanskrit prose — 10 missing, 5 acquired, 2 witnesses located
+## 2026-12-27 · Integrate GitHub main through RV 7.102
 
-- [ ] Ārṣeya / Chāndogya / Kāṭhaka remnants / Vaṃśa — acquired but **fragmentary or rights-blocked**; not complete.
-- [ ] **No witness located:** `samhitopanishad-brahmana`, `kathaka-aranyaka`.
-- [ ] **Sāmavidhāna Brāhmaṇa** — both witnesses severely degraded; not acquired.
-- [ ] **Devatādhyāya Brāhmaṇa** — `india.history.resource.16585` is a weak fragment only.
+Integrated the 20 upstream commits through `084c756`. The [historical snapshot](session-log-pre-review.md) retains the previous log, including the later inventory checkpoint. All 16 additional hymn packets lacked the required first-pass evidence. Every one of their 110 verses also triggered a screening flag. Changed only hymn and verse statuses to draft, verified the remaining packet bytes against the remote commit and left all authored files intact. No change to the reading gate or its legacy boundary.
 
-### English Upaniṣads — 47 missing
-
-- [ ] **13 with zero witness:** Āruṇeya, Nṛsiṃhatāpanī, Kṣurikā, Śukarahasya, Rāmarahasya, Mudgala, Mahat, Ekākṣara, Akṣi, Pāśupatabrahma, Parabrahma, Śāṭyāyanī, Bahvṛca.
-- [ ] **34 generic archive.org hits** that need individual per-text verification.
-- [ ] **7 weak single hits.**
-
-### Saṃhitās — 2 missing
-
-- [ ] `samaveda-samhita-jaiminiya` — `rights_blocked_and_defective_ocr`.
-- [ ] `kapisthala-katha-samhita` — `rights_blocked_fragmentary` (TITUS electronic text).
-
----
-
-## 4. Repo and tooling
-
-- [x] ~~Push to `roylkng/zourney` main~~ — **done**, `a65df8a`.
-- [x] ~~Compress and push the 235 MB Arseya Brāhmaṇa PDF~~ — **done** as a labelled derivative.
-- [x] ~~Spot-check hand-authored word analyses in `rv-01-025.json` … `rv-01-029.json`.~~
-      **Done and repaired.** Two mechanical repairs are recorded in
-      `data/readings-schema-normalization-audit.json`:
-      - the corrupted codepoint `bᛝhataḥ` (U+16DD, a Runic letter) is now `bṛhataḥ` (U+1E5B).
-        Exactly one occurrence, in `interpretive_findings`. The word entry itself was already correct.
-      - **738** `alternatives` fields held a bare string instead of a list, across **229** files.
-      - **Two further codepoint corruptions found by the new script gate:** U+11C7 (a Hangul Jamo
-        letter) for U+1E47 in `rv-01-010.json`, and U+1155 for U+1E45 in `rv-01-114.json`. In both
-        cases the word entry's own `surface` and `source_pada_unit` were already correct, so the
-        intended character was confirmed against the preserved source. The corpus now scans clean.
-        Each string was wrapped in a one-element list. No text was added, removed or reworded, and
-        each file kept its own original indentation so the diff stays reviewable.
-- [ ] **Decide on Git LFS.** The exact 246 MB scan PDF is now back on this working copy but is
-      *still* not in git; only the lossy derivative is. **A fresh clone still cannot verify
-      that source.** This is an infrastructure decision that needs your call.
-- [ ] **Pin down the `source_lines` off-by-one** between the work JSON (`sl[1]`) and a fresh
-      `read_versions()` lookup. Collate still passes; the convention should be fixed.
-- [ ] **Confirm the Citron truncation fix** in a live session after reselecting `/model` + `/thinking`.
-- [ ] Extend `collate_reading_sources.py` beyond the Rigveda — it only globs `data/readings/rv-*.json`.
-
-### New gate behaviour worth knowing
-
-`scripts/collate_reading_sources.py` now verifies **declared differences by position**. New
-packets declare every witness difference with its position and the exact characters on both
-sides, and the gate re-derives the difference set and fails if the declaration does not
-match. This replaces replay-by-string-substitution for new packets, because blind
-replacement is unsafe here: the Eichler witness writes final anusvāra where the GRETIL
-reference writes final m, and one verse can contain several such sites plus an inserted
-consonant. **The 354 pre-existing packets are untouched and still pass the original path.**
-
----
-
-## 5. Scope question — answered
-
-The Rigveda is **one of four Vedas**. Reading packets exist *only* for the Rigveda.
-
-**Decision taken 2026-12-25: Depth.** Finish the Rigveda, then move to the next Veda.
-This session proceeded on that basis.
-
-### Honest size of what remains
-
-670 hymns and **6,864 verses** remain, carrying roughly **103,200 padapāṭha units** that each
-need a lemma, a grammatical identification and a gloss. At the observed rate of about one
-hymn per substantial work block, **the Rigveda will not be completed in a single session** —
-it is a multi-session track. The infrastructure is now the bottleneck-remover: source bytes
-are preserved, extraction is gated for all ten mandalas, and the assembler refuses to write
-a packet with any invented content.
-
----
-
-## How to verify the current state
-
-```bash
-python3 scripts/build.py
-python3 scripts/validate.py
-python3 scripts/validate_historical_sanskrit_scans.py
-python3 scripts/collate_reading_sources.py
-python3 scripts/audit_gretil_rigveda_witnesses.py
-python3 scripts/serve.py          # reader at 127.0.0.1:8000
-```
-
-Collation: **7,376 comparisons, unresolved 0**. The witness audit reports **zero
-unclassified rejected lines** across all ten mandalas. All 3,688 packets match the
-corrected padapāṭha extraction exactly. Independent human reviews: **0**.
+The combined archive has 5,939 packet passages, 5,927 drafts, 12 evidence-backed first passes and zero independent reviews. The audit flags 4,541 verses for inspection. The reading checkpoint remains RV 1.2.4 and the inventory gap moves to RV 7.103.1. The 11,878 collation comparisons passed consistency checks, with 3,627 direct GRETIL differences retained for inspection. The standalone rebuild, full validator including HTTP checks and 501 vendor files, all 17 tests, source and research checks and wrong-edition regression passed. The next Pi assignment remains `find/sa/kapisthala-katha-samhita`.

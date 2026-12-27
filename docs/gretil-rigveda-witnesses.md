@@ -13,13 +13,7 @@ retrieved, and what the acquisition exposed.
 | `rvpp_NNu.htm` — Rigveda Padapāṭha, Sansknet input | every packet, for its word units | URL cited, bytes not preserved |
 | `rv_hnNNu.htm` — unaccented Saṃhitā reference | every packet, for its comparison line | URL cited, bytes not preserved, **and the live URL now answers 404** |
 
-A second, unrelated integrity gap was found first: the build and validation gates
-could not run at all on a fresh clone. `corpus/vendor/internet-archive/cWMF_arseya-…/source.pdf`
-is 246,697,263 bytes and exceeds GitHub's 100 MB per-file limit, so only a labelled
-lossy derivative is tracked. The exact bytes were re-acquired from Internet Archive
-and verified against the recorded sha256 `d78a49694275307c…` before any other work
-continued. **A fresh clone still cannot rebuild the gate on the exact bytes**; that
-remains the open Git LFS decision in the active TODO.
+The exact Ārṣeya scan is now versioned through Git LFS. A fresh checkout needs the LFS object for validation.
 
 ## What was acquired
 
@@ -106,32 +100,17 @@ The Saṃhitā witness settles which side is defective: it places
 `somaṃ gāvo dhenavo vāvaśānāḥ …` at 9.97.35 and `evā naḥ soma pariṣicyamāna …` at
 9.97.36. **RV 9.97 must never be aligned by line number or by label alone.**
 
-### 3. The Saṃhitā reference is incomplete in two mandalas
+### 3. Whole-verse labels recovered on 27 December
 
-- Mandala 1: 1,945 labelled verses against the pinned witness's 2,006 — **61 absent**.
-- Mandala 7: 812 against 841 — **29 absent**, being the whole of RV 7.17 (7 verses),
-  RV 7.32.3, and RV 7.34.1–21.
+All 10,552 Saṃhitā verse IDs are present. The earlier parser required a final segment letter and skipped 61 unsuffixed labels in book 1 and 29 in book 7. They are now classified as whole verses. The corrections cover RV 7.17, 7.32.3 and 7.34.1–21. Existing comparison references in RV 1.7–4.58 used the Aufrecht text. The reader retrieves GRETIL directly, and collation reports direct differences separately from the old declarations.
 
-The eight remaining mandalas match exactly. The reference is a study aid, not an
-authoritative recension, and packets for the absent verses must say so.
+### 4. Word-boundary checks
 
-### 4. Unit-level artifacts are wider than previously recorded
+The [audit](../data/gretil-rigveda-witness-audit.json) reports 441 possible fused units involving *iti* and 421 doubled hyphens. These are heuristic warnings. The former 703 count included lexical sequences in *aditiḥ* and *aditim*. Only standalone Padapāṭha markers are removed for comparison. Preserve the original wording when investigating a boundary.
 
-The register previously recorded four merged-pada instances. The audit counts
-**703 run-together units** (an attached `iti` gloss fused with a following pada word,
-e.g. `virūpeitivi-rūpe` at RV 5.1.4) and **421 doubled-hyphen units** (e.g.
-`go--bhiḥ` at RV 5.1.3, `dame--dame` at RV 5.1.5). All are preserved verbatim and
-never split, because splitting would be a transcription correction rather than a
-source reading.
+### 5. Similarity and identity
 
-### 31 verses where the two witnesses disagree substantially
-
-A cross-witness check re-joins each padapāṭha verse and compares it with the Saṃhitā
-lines for the same explicit identifier, folding pitch, separators and the padapāṭha's
-own `iti` glosses. Sequence comparison is used rather than positional comparison, so
-one inserted character does not shift a whole verse into apparent disagreement. Below
-a 0.80 similarity, **31 verses** are queued for explicit inspection. This is a review
-trigger, not a judgement, and the threshold is declared in the script.
+The audit compares 10,550 unambiguous addresses. RV 9.97.35 has no Padapāṭha marker and the duplicate 36 is excluded. Both occurrences retain their source line locations. At a similarity threshold of 0.80, 43 passages require inspection. The exact match count now measures equality separately from that threshold.
 
 ## What this does not establish
 
@@ -143,7 +122,6 @@ trigger, not a judgement, and the threshold is declared in the script.
 ## Reproduce
 
 ```bash
-python3 scripts/acquire_gretil_rigveda.py        # capture and register, idempotent
 python3 scripts/audit_gretil_rigveda_witnesses.py
 python3 scripts/build.py
 python3 scripts/validate.py

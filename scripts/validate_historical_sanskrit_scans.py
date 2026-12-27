@@ -74,6 +74,7 @@ def validate_historical_sanskrit_scans(root=ROOT):
                 require(row["source_word_count"] == len(all_words), f"WORD count changed: {identifier}")
                 for key, expected in {"source_id": witness["source_id"], "work_id": witness["work_id"], "source_path": xml_item["path"], "source_sha256": xml_item["sha256"], "source_scan_path": pdf_item["path"], "source_scan_sha256": pdf_item["sha256"], "source_object_index": index, "source_scan_page_index": index, "source_order": index + 1, "view_type": "scope_unresolved", "unit_kind": "whole_source_view_not_canonical_passage", "source_edition_status": witness["edition_status"], "license": witness["license"]}.items():
                     require(row.get(key) == expected, f"{identifier}: {key} differs")
+                require(row["script"] == witness.get("script", "Devanagari"), f"Wrong scan script: {identifier}")
                 require(all(row.get(key) is False for key in ("counts_as_structured_passage", "counts_as_read", "independently_reviewed")), f"Source OCR page promoted to study: {identifier}")
                 require(all(warning in row["source_warnings"] for warning in witness["reader_warnings"]), f"Missing OCR warning: {identifier}")
                 for issue in witness["known_anomalies"]:

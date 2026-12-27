@@ -48,7 +48,7 @@ CAPTURE_LOG = ROOT / "data/gretil-rigveda-capture-log.json"
 # that are empty, truncated or from the wrong mandala. They are never used to
 # invent text.
 PADAPATHA_MARKER = re.compile(r"//\s*RV_(\d+),(\d+)\.(\d+)\s*//")
-SAMHITA_LABEL = re.compile(r"RV_(\d+),(\d{3})\.(\d{2})([a-z])\b")
+SAMHITA_LABEL = re.compile(r"RV_(\d+),(\d{3})\.(\d{2})([a-z]?)\b")
 ERROR_MARKERS = ("temporarily offline", "wayback machine has not archived",
                  "<title>404", "not found\n")
 
@@ -146,9 +146,9 @@ def identify(raw, family, mandala, expected):
         # Repetition is therefore structural and is described, not flagged.
         letters = {}
         for _, b, c_, letter in labels:
-            letters.setdefault(f"{int(b):03d}.{int(c_):02d}", []).append(letter)
+            letters.setdefault(f"{int(b):03d}.{int(c_):02d}", []).append(letter or "whole")
         findings["line_label_sequence_counts"] = {
-            "->".join(seq): sum(1 for seqs in letters.values()
+            seq: sum(1 for seqs in letters.values()
                                 if "->".join(seqs) == seq)
             for seq in sorted({"->".join(seqs) for seqs in letters.values()})}
         single = sorted(verse for verse, seqs in letters.items() if len(seqs) == 1)
@@ -304,9 +304,9 @@ def register(entries, captured_at):
                                        for e in sorted(mine, key=lambda e: int(e["mandala"]))},
                 "findings": {str(int(e["mandala"])): e.get("findings", {})
                              for e in sorted(mine, key=lambda e: int(e["mandala"]))},
-                "completeness": ("digital_witness_captured_not_a_critical_edition"
-                                 if family == "rvpp" else
-                                 "digital_witness_captured_incomplete_against_pinned_witness"),
+                "completeness": ("digital_witness_captured_incomplete_against_pinned_witness"
+                                 if any(e.get("findings", {}).get("missing_against_pinned_witness") for e in mine)
+                                 else "digital_witness_captured_not_a_critical_edition"),
             },
             "notes": [
                 "This witness is preserved byte for byte and is not normalized into "

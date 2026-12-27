@@ -1,14 +1,16 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-27",
   "catalogued_works": 159,
-  "acquired_work_records": 135,
+  "acquired_work_records": 142,
   "structured_passages": 53205,
-  "first_pass_passages": 5939,
+  "first_pass_passages": 12,
+  "reading_packet_passages": 5939,
+  "draft_passages": 5927,
   "narrative_passages": 12,
-  "source_views": 1877,
-  "translation_records": 7910,
-  "translation_works": 71,
+  "source_views": 2009,
+  "translation_records": 7982,
+  "translation_works": 72,
   "translation_by_work": {
     "muktika-upanishad": 12,
     "sarvasara-upanishad": 5,
@@ -62,6 +64,7 @@
     "aitareya-aranyaka": 141,
     "aitareya-brahmana": 237,
     "kausitaki-brahmana": 184,
+    "sankhayana-aranyaka": 72,
     "taittiriya-samhita": 637,
     "yogacudamani-upanishad": 6,
     "daksinamurti-upanishad": 9,
@@ -83,7 +86,7 @@
     "mantrika-upanishad": 2
   },
   "translation_records_by_kind": {
-    "translation_ocr_page": 6730,
+    "translation_ocr_page": 6802,
     "translation_section": 1180
   },
   "source_token_study_passages": 12,
@@ -98,7 +101,7 @@
     "hymns": 1028,
     "verses": 10552,
     "editions": 2,
-    "first_pass_passages": 5939
+    "first_pass_passages": 12
   },
   "structured_by_work": {
     "rigveda-samhita-sakala": 10552,

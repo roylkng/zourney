@@ -15,6 +15,7 @@ import xml.etree.ElementTree as ET
 from collections import Counter, defaultdict
 from html.parser import HTMLParser
 from pathlib import Path
+from reading_quality import reading_status, source_for
 
 ROOT = Path(__file__).resolve().parents[1]
 RV_WORK = "rigveda-samhita-sakala"
@@ -269,6 +270,10 @@ def validate_readings(root, passages):
                     f"{identifier}: pedagogical entry positions are not contiguous")
             if verse.get("status") == "independently_reviewed":
                 require(verse.get("reviewer"), f"{identifier}: independent review has no reviewer")
+            if identifier.startswith("rv."):
+                expected_units, _ = source_for(identifier)
+                require([u.strip() for u in verse.get("padapatha_reference", "").split("|")] == expected_units,
+                        f"{identifier}: Padapāṭha differs from the preserved source")
             if "padapatha_reference" in verse:
                 units = [unit.strip() for unit in verse["padapatha_reference"].split("|")]
                 require(all(units), f"{identifier}: empty source Padapatha unit")
@@ -428,7 +433,7 @@ def validate_narrative_readings(root, passages):
 
 def validate_generated_data(root, config, works, sources, records, passages, readings, documents, rv_counts, narratives):
     by_work = Counter(record["work_id"] for record in records)
-    completed = {key for key, value in readings.items() if value.get("translation")}
+    completed = {key for key, value in readings.items() if reading_status(value) != "draft"}
     read_counts = Counter(passages[key]["work_id"] for key in completed)
     narrative_counts = Counter(passages[key]["work_id"] for key in narratives)
     token_studies = {}
@@ -456,6 +461,7 @@ def validate_generated_data(root, config, works, sources, records, passages, rea
     expected = {"schema_version": 1, "as_of": config["as_of"],
                 "catalogued_works": len(works), "acquired_work_records": len(acquired),
                 "structured_passages": len(records), "first_pass_passages": len(completed),
+                "reading_packet_passages": len(readings), "draft_passages": len(readings)-len(completed),
                 "narrative_passages": len(narratives),
                 "source_views":len(source_views),
                 "translation_records":len(translations),
@@ -490,7 +496,9 @@ def validate_generated_data(root, config, works, sources, records, passages, rea
         require(indexed[work_id] == projected, f"Stale generated catalogue entry: {work_id}")
     checkpoint = read_json(root / "data/reading-checkpoint.json")
     next_rv = next((r["id"] for r in records if r["work_id"] == RV_WORK and r["id"] not in completed), None)
+    next_packet = next((r["id"] for r in records if r["work_id"] == RV_WORK and r["id"] not in readings), None)
     checks = {"as_of": config["as_of"], "next_passage": next_rv,
+              "next_unprocessed_passage": next_packet, "draft_count": len(readings)-len(completed),
               "completed_first_pass": sorted(completed), "independent_review_count": independent,
               "completed_source_token_first_pass":sorted(token_studies),
               "source_token_open_questions":[{"passage_id":key,"questions":value.get('open_questions',[])}
@@ -569,7 +577,7 @@ def validate_html(root, config, sources, records, readings, progress, index, gra
     require(payload[end:].strip() in ("", ";"), "Unexpected code after embedded collection data")
     for name, value in {"meta": {"date": config["as_of"], "scope_note": config["scope_note"]},
                         "sources": list(sources.values()), "works": index, "progress": progress,
-                        "readings": readings, "narrative_readings": narratives, "graph": graph,
+                        "readings": {k: v for k, v in readings.items() if reading_status(v) != "draft"}, "narrative_readings": narratives, "graph": graph,
                         "study": read_json(root / "data/study-progress.json")}.items():
         require(bundle.get(name) == value, f"Offline reader embeds stale {name}")
     displayed = keyed(bundle.get("passages", []), "embedded passage")
@@ -663,10 +671,16 @@ def validate(root, standalone=False):
                                                     passages, readings, documents, rv_counts, narratives)
     from validate_study_scope import validate_study_scope
     study = validate_study_scope(root)
+    from source_plan import update as check_source_plan
+    check_source_plan(root)
     from validate_store import validate_store
     library_store = validate_store(root=root)
     from validate_knowledge import validate_knowledge
     knowledge = validate_knowledge(root=root)
+    from source_evaluation import update as check_source_evaluation
+    from research_cases import update as check_research_cases
+    check_source_evaluation(root)
+    check_research_cases(root)
     from validate_source_views import validate_source_views
     source_views = validate_source_views(root=root)
     if standalone:

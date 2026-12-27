@@ -4,13 +4,17 @@ A source-accountable study of the Vedas and Upaniṣads. Preserve the Sanskrit, 
 
 ## Start here
 
+- **[Source evaluation](docs/source-evaluation.md)** covers each registration and pending acquisition route. The [research programme](docs/research-programme.md) prioritizes future materials and explains how to compare whole works, test our own ideas and measure learning. See [three worked questions](docs/research-cases.md).
+
+- **[Pi supervision and assignments](docs/pi-supervision.md)**. Run `/zourney-status` for a read-only briefing or `/zourney` for one [sourcing assignment](docs/source-plan.md). [The 27 December source report](docs/source-acquisition-2026-12-27.md) records the latest imports and limits.
+
 - **[Modular text and evidence reader](docs/storage-and-reader.md)**. Run `python scripts/serve.py` from the repository and open <http://127.0.0.1:8000/>. It loads the selected source, its studies and evidence links on demand. The versioned archive remains available independently of the reader.
 - **[Sanskrit and English acquisition coverage](docs/english-coverage.md)**. Published English translations now have their own reader layer, with translator, edition, exact source locator and OCR or omission warnings. [Reader details](docs/english-translation-reader.md).
 - **Māṇḍūkya, all twelve primary passages:** [narrative study](notes/upanishads/mandukya.md) and [exact source-token word ledger](notes/upanishads/mandukya-word-study.md). The ledger maps every written token to provisional grammatical analysis, while preserving source spelling, sandhi choices and unresolved interpretation.
-- **Rigveda word studies:** [1.1](notes/rigveda/01.001.md), [1.2](notes/rigveda/01.002.md), [1.3](notes/rigveda/01.003.md), [1.4](notes/rigveda/01.004.md), [1.5](notes/rigveda/01.005.md), [1.6](notes/rigveda/01.006.md). Sixty mantras, 583 teaching entries and 579 exact source Padapāṭha units.
+- **Early Rigveda study notes, subject to reassessment:** [1.1](notes/rigveda/01.001.md), [1.2](notes/rigveda/01.002.md), [1.3](notes/rigveda/01.003.md), [1.4](notes/rigveda/01.004.md), [1.5](notes/rigveda/01.005.md), [1.6](notes/rigveda/01.006.md). Sixty mantras, 583 teaching entries and 579 exact source Padapāṭha units.
 - **[Vedic and Upaniṣadic coverage](docs/study-coverage.md)** and **[current measurements](docs/coverage.md)**. Acquisition, source segmentation, narrative study, word analysis and review have separate states.
 - **[Textual map and chronology](docs/textual-map-and-chronology.md)**. How the Vedas, recensions and Upaniṣads relate.
-- **[Active TODO](docs/TODO.md)** — the live work list: Rigveda reading-packet progress (Mandalas 1–4 complete, Mandala 5 begun, 356 of 1,028 hymns), the thirteen open source defects, acquisition gaps and repo/tooling items. The scope question is answered: **depth** — finish the Rigveda first. Completed items are struck through rather than deleted.
+- **[Active work](docs/TODO.md)**. Bulk Rigveda generation is paused. [Reading quality](docs/reading-quality.md) explains which provisional studies receive first-pass credit. In Pi, run `/reload` then `/zourney` from the project root.
 - **[The two cited GRETIL Rigveda witnesses](docs/gretil-rigveda-witnesses.md)** — the Padapāṭha and unaccented Saṃhitā reference bytes that every reading packet cites, now preserved with per-file provenance, together with the ten-mandala integrity audit and the four defects it exposed.
 
 ## Current priority
@@ -27,7 +31,7 @@ The [generated coverage snapshot](docs/coverage.md), [study measurements](data/s
 
 | Tradition and selected witness | Structured representation | Material qualification |
 |---|---:|---|
-| Rigveda, Śākala | 10,552 stanza IDs in two preserved editions | Word studies cover 1.1–1.6. Two digital witnesses do not exhaust the Rigvedic tradition |
+| Rigveda, Śākala | 10,552 stanza IDs in two preserved editions | See the generated coverage for first-pass credit. Two digital witnesses do not exhaust the Rigvedic tradition |
 | Rigvedic Khilāni supplement | 604 parent source records, with separately preserved ancillary wording | Main and Khila-Khila appendix namespaces remain distinct. This is not a complete Bāṣkala recension |
 | Sāmaveda, Kauthuma | 3,715 labelled source lines | Repeated and malformed source labels remain explicit. This is not a canonical mantra count |
 | Sāmaveda, Rāṇāyanīya | 164 scan-linked OCR page views from Benfey's 1848 edition | Purvārcika and Uttarārcika verse body. Printed pages 54 and 55 each occur twice. Chant books and an independently corrected transcription are not supplied |
@@ -57,7 +61,7 @@ Source-quality details are in the [Upaniṣad report](docs/upanishad-acquisition
 
 English historical-edition captures now provide source wording for **61 of the 108 named Upaniṣads**. Hume's thirteen principal selections and Aiyar's thirty further works retain their 658 OCR reader pages. Six earlier historical components add fifteen identities through 127 exact excerpts. The [latest three witnesses](docs/more-upanishad-english-acquisition.md) add Kṛṣṇa, Paramahaṃsa and a two-verse Mantrikā specimen through 26 further excerpts. Four captured identities have known omissions: Bṛhajjābāla, Dakṣiṇāmūrti, Gopālatāpanī and Mantrikā. The remaining 47 source-presence gaps are enumerated in the [bilingual coverage register](docs/english-coverage.md). These are not 61 certified complete translations. Aiyar's three-chapter Maitreya/Maitreyī remains separate from Hume's seven-prapāṭhaka Maitrī.
 
-The [historical English prose acquisition](docs/english-vedic-prose-acquisition.md) adds 2,792 OCR pages from all five Eggeling Śatapatha parts and Keith's Rigveda Brahmanas and Aitareya Āraṇyaka. Eggeling stops at XIV.3 and excludes XIV.4–9. An inserted Vājasaneyi XVI translation, introductory pages and known commentary-only pages remain preserved outside the relevant body counts. English prose coverage has its own table in the bilingual register. The full English reader now has 7,910 records across 71 work identities, including 6,730 OCR pages, 1,027 Rigveda hymn bodies and 153 historical excerpts.
+The [historical English prose acquisition](docs/english-vedic-prose-acquisition.md) adds 2,792 OCR pages from all five Eggeling Śatapatha parts and Keith's Rigveda Brahmanas and Aitareya Āraṇyaka. Eggeling stops at XIV.3 and excludes XIV.4–9. An inserted Vājasaneyi XVI translation, introductory pages and known commentary-only pages remain preserved outside the relevant body counts. English prose coverage has its own table in the bilingual register. The [Keith Śāṅkhāyana import](docs/source-acquisition-2026-12-27.md) adds 72 English page views. See [live coverage](docs/coverage.md) for current counts.
 
 The Rigveda English witness preserves all 1,028 hymn-page captures but only 1,027 contain actual translation text. Its 1.179 notice remains a gap in Griffith's digital witness. The [separately attributed Wilson supplement](docs/english-rigveda-wilson-supplement.md) now supplies English for all six verses of 1.179 and for the Latin passages 1.126.6–7, with eight scan-linked transcriptions and exact OCR evidence. Griffith's Book 8 sequence differs from the Sanskrit witness's numbering. The archive never joins these editions by equal numeric labels alone.
 
@@ -74,7 +78,7 @@ OCR-empty pages, introductions, indexes and omission appendices remain in the ex
 
 ## Reading without silently skipping words
 
-Every word study retains the cited source units, grammatical analysis, original English rendering, alternatives and unresolved questions. A sandhi segment, grammatical word, compound component and whitespace token are different units. The source-to-teaching mapping makes those distinctions explicit.
+A complete word study retains the cited source units, grammatical analysis, original English rendering, alternatives and unresolved questions. A sandhi segment, grammatical word, compound component and whitespace token are different units. The source-to-teaching mapping makes those distinctions explicit.
 
 Narrative studies and exact source-token ledgers have separate data layers. Māṇḍūkya's narrative studies retain their translations, explanations and unresolved questions. Source-token ledgers account for the selected witness's written tokens and connect them to provisional grammatical analysis. These tokens are counted separately from the transmitted Rigveda Padapāṭha units. The 29 Kārikā verses interleaved in the selected source remain separate from the Upaniṣad's twelve primary passages.
 
@@ -99,6 +103,7 @@ See the [reading method](docs/research-method.md). Source import never marks a p
 | `data/readings/` | Provisional translations with unit-mapped word analysis |
 | `data/narrative-readings/` | Passage interpretations that do not imply exhaustive word accounting |
 | `data/word-ledgers/` | Exact graphic-token spans, complete character partitions and provisional analyses |
+| `data/research/questions.json` | Versioned research questions, rival explanations and proposed tests linked to claims |
 | `data/knowledge/` | Scoped assertions, source evidence and recorded claim revisions |
 | `data/*-import-audit.json` | Exact source partitions, irregularities and preserved related material |
 | `data/study-progress.json` | Generated coverage for the active scope |
@@ -138,4 +143,4 @@ See [sources and rights](docs/sources-and-rights.md) and the per-witness acquisi
 
 ## Continuity
 
-The [session log](docs/session-log.md), [checkpoint](data/reading-checkpoint.json), [acquisition continuation](docs/acquisition-continuation.md) and [contributor instructions](AGENTS.md) preserve the work. The next received-order hymn is **Rigveda 5.3**. Māṇḍūkya's narrative and source-token work retain separate measurements and unresolved source comparisons. See the [evidence architecture](docs/knowledge-architecture.md) for the cumulative claim model and the [coverage-gap audit](docs/vedic-survival-and-gaps.md) for surviving witnesses still to acquire.
+The [session log](docs/session-log.md), [checkpoint](data/reading-checkpoint.json), [acquisition continuation](docs/acquisition-continuation.md) and [contributor instructions](AGENTS.md) preserve the work. Use `next_passage` for corrective work. `next_unprocessed_passage` only marks the end of packet inventory. Māṇḍūkya's narrative and source-token work retain separate measurements and unresolved source comparisons. See the [evidence architecture](docs/knowledge-architecture.md) for the cumulative claim model and the [coverage-gap audit](docs/vedic-survival-and-gaps.md) for surviving witnesses still to acquire.

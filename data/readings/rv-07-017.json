@@ -137,9 +137,7 @@
    ],
    "notes": "The well-kindled; with the together-sacrifice; the sacred grass.",
    "open_questions": "Six source artifacts occur in this verse: TWO compound hyphens — su-samidhā, sam-iddhaḥ. The compound su-samidhā holds a compound hyphen. The compound sam-iddhaḥ holds a compound hyphen; recurs from RV 7.12.1. The unit urviyā is 'with the wide'. The unit stṛṇītām is 'you two spread'. This verse has nine pada units.",
-   "samhita_unaccented_reference": "",
-   "samhita_reference_absent": true,
-   "samhita_reference_note": "This verse is absent from all three acquired Saṃhitā witnesses (GRETIL Saṃhitā, vedaweb aufrecht, vedaweb eichler). No comparison line exists; the absence is declared here and in the packet's open questions.",
+   "samhita_unaccented_reference": "agne bhava suṣamidhā samiddha uta barhir urviyā vi stṛṇītām",
    "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn07u.htm",
    "padapatha_reference": "agne | bhava | su-samidhā | sam-iddhaḥ | uta | barhiḥ | urviyā | vi | stṛṇītām",
    "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
@@ -151,7 +149,9 @@
      "aufrecht",
      "eichler"
     ],
-    "checked_storage_segments": [],
+    "checked_storage_segments": [
+     "whole"
+    ],
     "comparisons": [
      {
       "witness": "aufrecht",
@@ -161,7 +161,7 @@
       "source_lines": [
        10580
       ],
-      "segmental_match_after_declared_notation_normalization": false
+      "segmental_match_after_declared_notation_normalization": true
      },
      {
       "witness": "eichler",
@@ -171,12 +171,12 @@
       "source_lines": [
        10561
       ],
-      "segmental_match_after_declared_notation_normalization": false
+      "segmental_match_after_declared_notation_normalization": true
      }
     ],
     "declared_differences": [],
     "accent_validation": "not_claimed_from_unaccented_reference",
-    "status": "witness_absent_declared"
+    "status": "aligned"
    }
   },
   {
@@ -327,9 +327,7 @@
    ],
    "notes": "The door; the desiring; forth; you two bring.",
    "open_questions": "Six source artifacts occur in this verse: the unit uśatīḥ; and the unit uśataḥ. The unit uśatīḥ is 'the desiring'. The unit uśataḥ is 'the desiring'. The unit śrayantām is 'they may repose'. The unit dvāraḥ is 'the door'. This verse has eleven pada units.",
-   "samhita_unaccented_reference": "",
-   "samhita_reference_absent": true,
-   "samhita_reference_note": "This verse is absent from all three acquired Saṃhitā witnesses (GRETIL Saṃhitā, vedaweb aufrecht, vedaweb eichler). No comparison line exists; the absence is declared here and in the packet's open questions.",
+   "samhita_unaccented_reference": "uta dvāra uśatīr vi śrayantām uta devāṃ uśata ā vaheha",
    "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn07u.htm",
    "padapatha_reference": "uta | dvāraḥ | uśatīḥ | vi | śrayantām | uta | devān | uśataḥ | ā | vaha | iha",
    "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
@@ -341,7 +339,9 @@
      "aufrecht",
      "eichler"
     ],
-    "checked_storage_segments": [],
+    "checked_storage_segments": [
+     "whole"
+    ],
     "comparisons": [
      {
       "witness": "aufrecht",
@@ -364,9 +364,30 @@
       "segmental_match_after_declared_notation_normalization": false
      }
     ],
-    "declared_differences": [],
+    "declared_differences": [
+     {
+      "witness": "aufrecht",
+      "difference_kind": "replace",
+      "position_in_comparable_text": 32,
+      "reference_side_characters": "ṃ",
+      "acquired_edition_characters": "m̐",
+      "anchor": "mutadevā",
+      "adjustment_class": "unresolved_segmental_difference",
+      "explanation": "A segmental difference between the GRETIL reference and this acquired edition. It is declared by position and verified by re-deriving the difference. Neither source byte is changed to hide it."
+     },
+     {
+      "witness": "eichler",
+      "difference_kind": "replace",
+      "position_in_comparable_text": 32,
+      "reference_side_characters": "ṃ",
+      "acquired_edition_characters": "m̐",
+      "anchor": "mutadevā",
+      "adjustment_class": "unresolved_segmental_difference",
+      "explanation": "A segmental difference between the GRETIL reference and this acquired edition. It is declared by position and verified by re-deriving the difference. Neither source byte is changed to hide it."
+     }
+    ],
     "accent_validation": "not_claimed_from_unaccented_reference",
-    "status": "witness_absent_declared"
+    "status": "differences_declared_by_position_pending_verification"
    }
   },
   {
@@ -485,9 +506,7 @@
    ],
    "notes": "With the invocation; the well-sacrificed; the born-knowing.",
    "open_questions": "Six source artifacts occur in this verse: TWO compound hyphens — su-adhvarā, jāta-vedaḥ. The compound su-adhvarā holds a compound hyphen. The compound jāta-vedaḥ holds a compound hyphen; recurs from RV 7.5.7, .7.5.8, .7.6.7, .7.8.6, .7.9.6, .7.12.2, .7.13.2. The unit vīhi is 'with the invocation'. The unit haviṣā is 'with the invocation'. This verse has eight pada units.",
-   "samhita_unaccented_reference": "",
-   "samhita_reference_absent": true,
-   "samhita_reference_note": "This verse is absent from all three acquired Saṃhitā witnesses (GRETIL Saṃhitā, vedaweb aufrecht, vedaweb eichler). No comparison line exists; the absence is declared here and in the packet's open questions.",
+   "samhita_unaccented_reference": "agne vīhi haviṣā yakṣi devān svadhvarā kṛṇuhi jātavedaḥ",
    "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn07u.htm",
    "padapatha_reference": "agne | vīhi | haviṣā | yakṣi | devān | su-adhvarā | kṛṇuhi | jāta-vedaḥ",
    "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
@@ -499,7 +518,9 @@
      "aufrecht",
      "eichler"
     ],
-    "checked_storage_segments": [],
+    "checked_storage_segments": [
+     "whole"
+    ],
     "comparisons": [
      {
       "witness": "aufrecht",
@@ -509,7 +530,7 @@
       "source_lines": [
        10582
       ],
-      "segmental_match_after_declared_notation_normalization": false
+      "segmental_match_after_declared_notation_normalization": true
      },
      {
       "witness": "eichler",
@@ -522,9 +543,20 @@
       "segmental_match_after_declared_notation_normalization": false
      }
     ],
-    "declared_differences": [],
+    "declared_differences": [
+     {
+      "witness": "eichler",
+      "difference_kind": "delete",
+      "position_in_comparable_text": 24,
+      "reference_side_characters": "",
+      "acquired_edition_characters": "t",
+      "anchor": "kṣidevān",
+      "adjustment_class": "unresolved_segmental_difference",
+      "explanation": "A segmental difference between the GRETIL reference and this acquired edition. It is declared by position and verified by re-deriving the difference. Neither source byte is changed to hide it."
+     }
+    ],
     "accent_validation": "not_claimed_from_unaccented_reference",
-    "status": "witness_absent_declared"
+    "status": "differences_declared_by_position_pending_verification"
    }
   },
   {
@@ -639,9 +671,7 @@
    ],
    "notes": "The well-sacrificed; the born-knowing; the deathless.",
    "open_questions": "Six source artifacts occur in this verse: TWO compound hyphens — su-adhvarā, jāta-vedāḥ. The compound su-adhvarā holds a compound hyphen. The compound jāta-vedāḥ holds a compound hyphen; recurs from RV 7.5.7, .7.5.8, .7.6.7, .7.8.6, .7.9.6, .7.12.2. The unit piprayat is 'he two desires'. The unit amṛtān is 'the deathless'. This verse has eight pada units.",
-   "samhita_unaccented_reference": "",
-   "samhita_reference_absent": true,
-   "samhita_reference_note": "This verse is absent from all three acquired Saṃhitā witnesses (GRETIL Saṃhitā, vedaweb aufrecht, vedaweb eichler). No comparison line exists; the absence is declared here and in the packet's open questions.",
+   "samhita_unaccented_reference": "svadhvarā karati jātavedā yakṣad devāṃ amṛtān piprayac ca",
    "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn07u.htm",
    "padapatha_reference": "su-adhvarā | karati | jāta-vedāḥ | yakṣat | devān | amṛtān | piprayat | ca",
    "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
@@ -653,7 +683,9 @@
      "aufrecht",
      "eichler"
     ],
-    "checked_storage_segments": [],
+    "checked_storage_segments": [
+     "whole"
+    ],
     "comparisons": [
      {
       "witness": "aufrecht",
@@ -676,9 +708,30 @@
       "segmental_match_after_declared_notation_normalization": false
      }
     ],
-    "declared_differences": [],
+    "declared_differences": [
+     {
+      "witness": "aufrecht",
+      "difference_kind": "replace",
+      "position_in_comparable_text": 33,
+      "reference_side_characters": "ṃ",
+      "acquired_edition_characters": "m̐",
+      "anchor": "kṣaddevā",
+      "adjustment_class": "unresolved_segmental_difference",
+      "explanation": "A segmental difference between the GRETIL reference and this acquired edition. It is declared by position and verified by re-deriving the difference. Neither source byte is changed to hide it."
+     },
+     {
+      "witness": "eichler",
+      "difference_kind": "replace",
+      "position_in_comparable_text": 33,
+      "reference_side_characters": "ṃ",
+      "acquired_edition_characters": "m̐",
+      "anchor": "kṣaddevā",
+      "adjustment_class": "unresolved_segmental_difference",
+      "explanation": "A segmental difference between the GRETIL reference and this acquired edition. It is declared by position and verified by re-deriving the difference. Neither source byte is changed to hide it."
+     }
+    ],
     "accent_validation": "not_claimed_from_unaccented_reference",
-    "status": "witness_absent_declared"
+    "status": "differences_declared_by_position_pending_verification"
    }
   },
   {
@@ -806,9 +859,7 @@
    ],
    "notes": "The lineal; the not-to-be-asked; 'the leading' thus; the blessings.",
    "open_questions": "Six source artifacts occur in this verse: the COLLAPSED GLOSS pracetaitipra-cetaḥ. The unit pracetaitipra-cetaḥ is a COLLAPSED GLOSS ('the leading' thus, with the glossed repeat pra-cetaḥ fused). The unit vaṃsva could not be assigned a settled sense. The unit vāryāṇi could not be assigned a settled sense. The unit āśiṣaḥ is 'the blessings'. This verse has nine pada units.",
-   "samhita_unaccented_reference": "",
-   "samhita_reference_absent": true,
-   "samhita_reference_note": "This verse is absent from all three acquired Saṃhitā witnesses (GRETIL Saṃhitā, vedaweb aufrecht, vedaweb eichler). No comparison line exists; the absence is declared here and in the packet's open questions.",
+   "samhita_unaccented_reference": "vaṃsva viśvā vāryāṇi pracetaḥ satyā bhavantv āśiṣo no adya",
    "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn07u.htm",
    "padapatha_reference": "vaṃsva | viśvā | vāryāṇi | pracetaitipra-cetaḥ | satyāḥ | bhavantu | āśiṣaḥ | naḥ | adya",
    "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
@@ -820,7 +871,9 @@
      "aufrecht",
      "eichler"
     ],
-    "checked_storage_segments": [],
+    "checked_storage_segments": [
+     "whole"
+    ],
     "comparisons": [
      {
       "witness": "aufrecht",
@@ -830,7 +883,7 @@
       "source_lines": [
        10584
       ],
-      "segmental_match_after_declared_notation_normalization": false
+      "segmental_match_after_declared_notation_normalization": true
      },
      {
       "witness": "eichler",
@@ -840,12 +893,12 @@
       "source_lines": [
        10565
       ],
-      "segmental_match_after_declared_notation_normalization": false
+      "segmental_match_after_declared_notation_normalization": true
      }
     ],
     "declared_differences": [],
     "accent_validation": "not_claimed_from_unaccented_reference",
-    "status": "witness_absent_declared"
+    "status": "aligned"
    }
   },
   {
@@ -988,9 +1041,7 @@
    ],
    "notes": "'Oṃ' thus; the offering-bearing; the strength; the nourisher.",
    "open_questions": "Six source artifacts occur in this verse: the ATTACHED GLOSS oṃ iti; and the compound havya-vāham. The unit oṃ iti holds a word and its iti gloss, recurs from RV 6.71 and RV 7.4.8, .7.4.9. The compound havya-vāham holds a compound hyphen; recurs from RV 7.10.3, .7.11.4. The unit ūrjaḥ is 'the strength'. The unit napātam is 'the nourisher'. This verse has ten pada units.",
-   "samhita_unaccented_reference": "",
-   "samhita_reference_absent": true,
-   "samhita_reference_note": "This verse is absent from all three acquired Saṃhitā witnesses (GRETIL Saṃhitā, vedaweb aufrecht, vedaweb eichler). No comparison line exists; the absence is declared here and in the packet's open questions.",
+   "samhita_unaccented_reference": "tvām u te dadhire havyavāhaṃ devāso agna ūrja ā napātam",
    "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn07u.htm",
    "padapatha_reference": "tvām | oṃ iti | te | dadhire | havya-vāham | devāsaḥ | agne | ūrjaḥ | ā | napātam",
    "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
@@ -1002,7 +1053,9 @@
      "aufrecht",
      "eichler"
     ],
-    "checked_storage_segments": [],
+    "checked_storage_segments": [
+     "whole"
+    ],
     "comparisons": [
      {
       "witness": "aufrecht",
@@ -1012,7 +1065,7 @@
       "source_lines": [
        10585
       ],
-      "segmental_match_after_declared_notation_normalization": false
+      "segmental_match_after_declared_notation_normalization": true
      },
      {
       "witness": "eichler",
@@ -1022,12 +1075,12 @@
       "source_lines": [
        10566
       ],
-      "segmental_match_after_declared_notation_normalization": false
+      "segmental_match_after_declared_notation_normalization": true
      }
     ],
     "declared_differences": [],
     "accent_validation": "not_claimed_from_unaccented_reference",
-    "status": "witness_absent_declared"
+    "status": "aligned"
    }
   },
   {
@@ -1180,9 +1233,7 @@
    ],
    "notes": "To you, to you; for the god; with the jewel; the going.",
    "open_questions": "Six source artifacts occur in this verse: the unit ratnā; and the unit iyānaḥ. The unit ratnā is 'with the jewel'. The unit iyānaḥ is 'the going'. The units te and te are repeated. The unit dāśataḥ is 'we two give'. This verse has eleven pada units.",
-   "samhita_unaccented_reference": "",
-   "samhita_reference_absent": true,
-   "samhita_reference_note": "This verse is absent from all three acquired Saṃhitā witnesses (GRETIL Saṃhitā, vedaweb aufrecht, vedaweb eichler). No comparison line exists; the absence is declared here and in the packet's open questions.",
+   "samhita_unaccented_reference": "te te devāya dāśataḥ syāma maho no ratnā vi dadha iyānaḥ",
    "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn07u.htm",
    "padapatha_reference": "te | te | devāya | dāśataḥ | syāma | mahaḥ | naḥ | ratnā | vi | dadhaḥ | iyānaḥ",
    "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
@@ -1194,7 +1245,9 @@
      "aufrecht",
      "eichler"
     ],
-    "checked_storage_segments": [],
+    "checked_storage_segments": [
+     "whole"
+    ],
     "comparisons": [
      {
       "witness": "aufrecht",
@@ -1204,7 +1257,7 @@
       "source_lines": [
        10586
       ],
-      "segmental_match_after_declared_notation_normalization": false
+      "segmental_match_after_declared_notation_normalization": true
      },
      {
       "witness": "eichler",
@@ -1214,12 +1267,12 @@
       "source_lines": [
        10567
       ],
-      "segmental_match_after_declared_notation_normalization": false
+      "segmental_match_after_declared_notation_normalization": true
      }
     ],
     "declared_differences": [],
     "accent_validation": "not_claimed_from_unaccented_reference",
-    "status": "witness_absent_declared"
+    "status": "aligned"
    }
   }
  ],
@@ -1230,7 +1283,6 @@
   "first_verse_entries": 9
  },
  "open_questions": [
-  "SAMHITA GAP: RV 7.17 is entirely absent from the Saṃhitā reference witness (read_samhita(7) holds no line for this hymn). The packet is built from the padapāṭha (rvpp_07u.htm) alone; no Saṃhitā comparison line exists for any of its seven verses. This gap is declared, not worked around.",
   "Eight source artifacts are preserved verbatim across the seven verses: the COLLAPSED GLOSS pracetaitipra-cetaḥ (V5); the ATTACHED GLOSS oṃ iti (V6); and compound hyphens su-samidhā, sam-iddhaḥ, su-adhvarā (V3, V4), jāta-vedaḥ (V3), jāta-vedāḥ (V4), havya-vāham (V6).",
   "V5's pracetaitipra-cetaḥ is a COLLAPSED GLOSS ('the leading' thus, with the glossed repeat pra-cetaḥ fused).",
   "V6's oṃ iti is an ATTACHED GLOSS ('oṃ' thus), recurs from RV 6.71 and RV 7.4.8/.9.",
@@ -1241,9 +1293,9 @@
  "review_note": "AI-prepared first-pass study material. Zero independent human reviews. Original provisional English renderings and grammatical explanations accompany separately cited ancient Sanskrit. This is neither a record of learner mastery nor an expert-certified edition.",
  "tokenization_note": "Word separation follows the preserved GRETIL Ṛgveda Padapāṭha. Compound hyphens, attached gloss units and any run-together units are retained verbatim. Accents are not carried over from the unaccented reference.",
  "text_policy": "The unaccented Saṃhitā reference is a study aid. Acquired source bytes remain unchanged. Every comparison notation adjustment is listed per verse.",
- "reading_structure": "A seven-verse Agni pressing hymn, absent from the Saṃhitā reference. V1 has the well-kindled. V3 and V4 carry the well-sacrificed and the born-knowing. V5 has the collapsed gloss pracetaitipra-cetaḥ. V6 has the attached gloss oṃ iti.",
+ "reading_structure": "A seven-verse Agni pressing hymn. V1 has the well-kindled. V3 and V4 carry the well-sacrificed and the born-knowing. V5 has the collapsed gloss pracetaitipra-cetaḥ. V6 has the attached gloss oṃ iti.",
  "interpretive_findings": [
-  "RV 7.17 is entirely absent from the Saṃhitā reference; the gap is declared.",
+  "The unsuffixed Saṃhitā labels mark whole verses. The previous parser skipped them.",
   "V5's pracetaitipra-cetaḥ is a collapsed gloss.",
   "V6's oṃ iti is an attached gloss.",
   "Eight source artifacts are preserved verbatim.",

@@ -13,6 +13,7 @@ import sqlite3
 import sys
 from urllib.parse import parse_qs, unquote, urlsplit
 
+from reading_quality import source_for, reference_text
 from build_store import DEFAULT_DATABASE, ROOT, build_store, display_versions, search_normalize, store_is_current, warning_list
 
 
@@ -95,7 +96,7 @@ def translation_editions(connection, work_id):
 
 PASSAGE_SUMMARY = """SELECT p.id,p.work_id,p.source_id,p.ordinal,p.reference,
  substr(p.display_text,1,220) AS excerpt,p.has_warnings,
- CASE WHEN r.passage_id IS NOT NULL THEN 'word_study'
+ CASE WHEN r.status='draft' THEN 'word_draft' WHEN r.passage_id IS NOT NULL THEN 'word_study'
       WHEN l.passage_id IS NOT NULL THEN 'source_token_study'
       WHEN n.passage_id IS NOT NULL THEN 'narrative_study' ELSE 'unread' END AS study_status
  FROM passages p LEFT JOIN readings r ON r.passage_id=p.id
@@ -105,13 +106,17 @@ PASSAGE_SUMMARY = """SELECT p.id,p.work_id,p.source_id,p.ordinal,p.reference,
 
 def study_record(connection, passage_id, kind):
     table = {"word": "readings", "narrative": "narrative_readings", "source_tokens": "word_ledgers"}[kind]
-    row = connection.execute(f"SELECT s.record_json,d.record_json AS document_json,d.canonical_path,d.note_path FROM {table} s JOIN reading_documents d ON d.id=s.document_id WHERE s.passage_id=?", (passage_id,)).fetchone()
+    row = connection.execute(f"SELECT s.status,s.record_json,d.record_json AS document_json,d.canonical_path,d.note_path FROM {table} s JOIN reading_documents d ON d.id=s.document_id WHERE s.passage_id=?", (passage_id,)).fetchone()
     if not row:
         return None
     document = json.loads(row["document_json"])
     document.pop("verses", None)
     document.pop("passages", None)
-    return {"record": json.loads(row["record_json"]), "document": document,
+    reference = {}
+    if kind == "word" and passage_id.startswith("rv."):
+        _, lines = source_for(passage_id)
+        reference = {"gretil_reference": reference_text(lines)}
+    return {"record": json.loads(row["record_json"]), "document": document, "effective_status": row["status"], **reference,
             "canonical_path": row["canonical_path"], "note_path": row["note_path"]}
 
 
@@ -208,7 +213,7 @@ def query_api(connection, path, params=None):
         manifest = json.loads(connection.execute("SELECT value_json FROM metadata WHERE key='input_manifest'").fetchone()[0])
         result["fingerprint"] = manifest["fingerprint"]
         result["canonical_input_files"] = len(manifest["files"])
-        next_row = connection.execute("SELECT p.id FROM passages p LEFT JOIN readings r ON r.passage_id=p.id WHERE p.work_id='rigveda-samhita-sakala' AND r.passage_id IS NULL ORDER BY p.ordinal LIMIT 1").fetchone()
+        next_row = connection.execute("SELECT p.id FROM passages p LEFT JOIN readings r ON r.passage_id=p.id WHERE p.work_id='rigveda-samhita-sakala' AND (r.passage_id IS NULL OR r.status='draft') ORDER BY p.ordinal LIMIT 1").fetchone()
         result["next_word_study"] = next_row[0] if next_row else None
         return result
     if path == "/api/works":
@@ -246,9 +251,9 @@ def query_api(connection, path, params=None):
         if not work_id:
             raise APIError("Choose work_id when listing passages. Use /api/search to search the whole corpus.")
         study = one(params, "study", "all")
-        study_filter = {"all": "", "word": " AND r.passage_id IS NOT NULL", "tokens": " AND l.passage_id IS NOT NULL", "narrative": " AND n.passage_id IS NOT NULL", "unread": " AND r.passage_id IS NULL AND n.passage_id IS NULL AND l.passage_id IS NULL"}
+        study_filter = {"all": "", "word": " AND r.status!='draft'", "draft": " AND r.status='draft'", "tokens": " AND l.passage_id IS NOT NULL", "narrative": " AND n.passage_id IS NOT NULL", "unread": " AND r.passage_id IS NULL AND n.passage_id IS NULL AND l.passage_id IS NULL"}
         if study not in study_filter:
-            raise APIError("study must be all, word, tokens, narrative or unread")
+            raise APIError("study must be all, word, draft, tokens, narrative or unread")
         sql = PASSAGE_SUMMARY + " WHERE p.work_id=?" + study_filter[study]
         total = connection.execute("SELECT count(*) FROM (" + sql + ")", (work_id,)).fetchone()[0]
         rows = connection.execute(sql + " ORDER BY p.ordinal LIMIT ? OFFSET ?", (work_id, limit, offset))

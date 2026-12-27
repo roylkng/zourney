@@ -70,6 +70,8 @@ def hymn_verses(mandala, hymn):
     prefix = f"{hymn:03d}."
     verses = []
     for verse in sorted(v for v in pada if v.startswith(prefix)):
+        if not pada[verse] or not samhita.get(verse):
+            raise ValueError(f"{mandala}.{verse}: ambiguous or missing witness. Resolve before drafting.")
         units = [entry['unit'] for entry in pada[verse]]
         verses.append({
             'id': f"rv.{mandala:02d}.{verse}",

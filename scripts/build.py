@@ -11,8 +11,10 @@ import hashlib
 import json
 import re
 import runpy
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
+from reading_quality import reading_status
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -331,6 +333,16 @@ def build_graph(works, readings, passages, sources):
             "scope_note": "Typed textual relations and provisional annotations. Not a graph of metaphysical facts or an automatically inferred equivalence of concepts."}
 
 
+def run_stage(path):
+    # Each importer owns its CLI. Build options must not leak into its parser.
+    previous = sys.argv
+    try:
+        sys.argv = [str(path)]
+        runpy.run_path(str(path), run_name="__main__")
+    finally:
+        sys.argv = previous
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--standalone", action="store_true", help="Also export the legacy complete HTML snapshot to build/collection.html")
@@ -342,11 +354,11 @@ def main():
     records, audit = build_rigveda(config)
     katha_importer = ROOT / "scripts/import_gretil.py"
     if katha_importer.exists():
-        runpy.run_path(str(katha_importer), run_name="__main__")
+        run_stage(katha_importer)
     for name in ("import_prose.py", "import_additional.py", "import_vedic_prose.py", "import_samhitas.py", "import_upanishads.py", "import_khilani.py", "import_source_views.py", "import_kathaka_views.py", "import_maitrayani.py", "import_satapatha.py", "import_satapatha_wiki.py", "import_historical_sanskrit_scans.py", "import_jaiminiya_upanisad_brahmana.py", "import_more_vedic_prose.py", "import_english_translations.py", "import_historical_upanishad_english.py", "import_rigveda_english.py", "import_more_upanishad_english.py"):
         importer = ROOT / "scripts" / name
         if importer.exists():
-            runpy.run_path(str(importer), run_name="__main__")
+            run_stage(importer)
     for path in sorted((ROOT / "corpus/normalized").glob("*.jsonl")):
         if path.name != "rigveda.jsonl":
             records.extend(json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip())
@@ -365,8 +377,8 @@ def main():
     translation_counts = Counter(row['work_id'] for row in translations)
     by_work = Counter(r["work_id"] for r in records)
     passage_work = {r["id"]: r["work_id"] for r in records}
-    read_counts = Counter(passage_work[key]
-                          for key, value in readings.items() if value.get("translation"))
+    read_ids = {key for key, value in readings.items() if reading_status(value) != "draft"}
+    read_counts = Counter(passage_work[key] for key in read_ids)
     narrative_counts = Counter(passage_work[key] for key in narrative_readings)
     acquired = defaultdict(list)
     for source in sources:
@@ -397,6 +409,8 @@ def main():
                 "catalogued_works": len(works), "acquired_work_records": len(acquired),
                 "structured_passages": len(records),
                 "first_pass_passages": sum(read_counts.values()),
+                "reading_packet_passages": len(readings),
+                "draft_passages": len(readings) - len(read_ids),
                 "narrative_passages": len(narrative_readings),
                 "source_views": len(source_views),
                 "translation_records": len(translations),
@@ -420,10 +434,11 @@ def main():
     study = build_study_progress(works, readings)
     graph = build_graph(works, readings, records, sources)
     write_json(DATA / "knowledge-graph.json", graph)
-    read_ids = set(readings)
+    next_packet = next((r["id"] for r in records if r["work_id"] == RV_WORK and r["id"] not in readings), None)
     next_rv = next((r["id"] for r in records if r["work_id"] == RV_WORK and r["id"] not in read_ids), None)
     write_json(DATA / "reading-checkpoint.json", {
         "schema_version": 1, "as_of": config["as_of"], "next_passage": next_rv,
+        "next_unprocessed_passage": next_packet, "draft_count": len(readings) - len(read_ids),
         "completed_first_pass": sorted(read_ids), "independent_review_count": independent,
         "completed_source_token_first_pass": sorted(token_studies),
         "source_token_open_questions": [{"passage_id": key, "questions": value.get('open_questions', [])}
@@ -432,12 +447,12 @@ def main():
                        for key, value in readings.items() if value.get("open_questions")],
         "hymn_open_questions": [{"id": h["id"], "questions": h.get("open_questions", [])}
                                 for h in hymn_readings if h.get("open_questions")],
-        "note": "Continue sequentially while keeping unresolved earlier questions visible. This checkpoint does not certify mastery."})
+        "note": "Repair next_passage first. next_unprocessed_passage is inventory only. Legacy labels without evidence are drafts. This checkpoint does not certify mastery."})
     if args.standalone:
         source_lookup = {s["id"]: s for s in sources}
         bundle = {"meta": {"date": config["as_of"], "scope_note": config["scope_note"]},
                   "works": works, "sources": sources, "progress": progress,
-                  "readings": readings, "narrative_readings": narrative_readings,
+                  "readings": {k: v for k, v in readings.items() if k in read_ids}, "narrative_readings": narrative_readings,
                   "passages": [browser_passage(r, source_lookup) for r in records],
                   "graph": graph, "study": study}
         template = (ROOT / "web/template.html").read_text(encoding="utf-8")
@@ -457,19 +472,26 @@ def main():
                f"- Separate whole-source views: {len(source_views)}. These do not add to structured-passage or reading totals.\n"
                f"- English translation records: {len(translations):,} across {len(translation_counts)} work identities. Source pages and edition sections are separate units, outside Sanskrit and project-study totals.\n"
                f"- Ṛgveda: {audit['counts']['verses']:,} stanza IDs, {audit['counts']['hymns']:,} hymns, two preserved editions.\n"
-               f"- First-pass passages with project renderings: {sum(read_counts.values())}.\n"
+               f"- Packet inventory: {len(readings):,} passages, including {len(readings)-len(read_ids):,} drafts. First address without a packet: `{next_packet}`.\n"
+               f"- Evidence-backed first passes: {sum(read_counts.values())}.\n"
                f"- Separate provisional narrative passage studies: {len(narrative_readings)}. These do not count as exhaustive word analysis.\n"
-               f"- Pedagogical word-analysis entries: {progress['word_annotations']}.\n"
+               f"- Pedagogical entries including drafts: {progress['word_annotations']}.\n"
                f"- Separate source-token studies: {len(token_studies)} passages, {progress['source_graphic_tokens_accounted']} graphic source tokens, {progress['source_token_teaching_components']} teaching components. These are not Padapāṭha counts.\n"
                f"- Independently reviewed passages: {independent}.\n"
-               f"- Next received-order passage: `{next_rv}`.\n\n"
+               f"- Next passage requiring first-pass work: `{next_rv}`.\n\n"
                "These are different measurements. Full import coverage does not imply full reading or understanding.\n\n"
                f"The two Ṛgveda witnesses differ in segment labels at {len(audit['segmentation_disagreements'])} stanza IDs. "
                f"The import preserves {len(audit['extra_field_issues'])} source row with extra TSV fields. "
                "See `data/import-audit.json` for the exact records.\n")
     (ROOT / "docs/coverage.md").write_text(summary, encoding="utf-8")
-    runpy.run_path(str(ROOT/'scripts/update_vedic_coverage.py'), run_name='__main__')
-    runpy.run_path(str(ROOT/'scripts/update_english_coverage.py'), run_name='__main__')
+    run_stage(ROOT / "scripts/update_vedic_coverage.py")
+    run_stage(ROOT / "scripts/update_english_coverage.py")
+    from source_plan import update as refresh_source_plan
+    refresh_source_plan(ROOT, write=True)
+    from source_evaluation import update as refresh_source_evaluation
+    from research_cases import update as refresh_research_cases
+    refresh_source_evaluation(ROOT, write=True)
+    refresh_research_cases(ROOT, write=True)
     from build_store import build_store
     store_result = build_store(root=ROOT)
     print(json.dumps({"progress": progress, "store": store_result, "standalone_export": args.standalone}, ensure_ascii=False))

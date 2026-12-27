@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-27",
   "counts": {
-    "translation_records": 7910,
+    "translation_records": 7982,
     "translation_records_by_kind": {
-      "translation_ocr_page": 6730,
+      "translation_ocr_page": 6802,
       "translation_section": 1180
     },
-    "works_with_english_reader_records": 71,
-    "works_with_english_edition_files": 71,
-    "english_source_editions_or_components": 29,
+    "works_with_english_reader_records": 72,
+    "works_with_english_edition_files": 72,
+    "english_source_editions_or_components": 30,
     "muktika_members_with_english_files": 61,
     "muktika_members_without_english_files": 47,
     "muktika_members_with_known_english_gaps": 4,
     "principal_upanishads_with_english_files": 13,
     "samhita_targets_with_english_files": 5,
     "vedic_prose_catalogue_targets": 23,
-    "vedic_prose_with_sanskrit_primary": 13,
-    "vedic_prose_with_english_files": 5,
+    "vedic_prose_with_sanskrit_primary": 20,
+    "vedic_prose_with_english_files": 6,
     "vedic_prose_with_known_english_gaps": 1
   },
   "counting_rule": "English source-file presence, page or hymn views, proofreading, Sanskrit alignment and project study are distinct. A captured edition can contain omissions, Latin passages and OCR defects.",
@@ -2354,7 +2354,7 @@
     {
       "work_id": "chandogya-brahmana",
       "title": "Chāndogya Brāhmaṇa",
-      "sanskrit_primary_captured": false,
+      "sanskrit_primary_captured": true,
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
@@ -2413,10 +2413,12 @@
       "work_id": "sankhayana-aranyaka",
       "title": "Śāṅkhāyana Āraṇyaka",
       "sanskrit_primary_captured": true,
-      "english_edition_files_captured": false,
-      "english_source_ids": [],
-      "english_reader_records": 0,
-      "english_capture_status": "not_acquired",
+      "english_edition_files_captured": true,
+      "english_source_ids": [
+        "ia-keith-sankhayana-aranyaka-1908"
+      ],
+      "english_reader_records": 72,
+      "english_capture_status": "captured_extent_not_certified",
       "known_english_gaps": [],
       "complete_english_work_verified": false,
       "proofreading_complete": false,
@@ -2456,7 +2458,7 @@
     {
       "work_id": "sadvimsa-brahmana",
       "title": "Ṣaḍviṃśa Brāhmaṇa",
-      "sanskrit_primary_captured": false,
+      "sanskrit_primary_captured": true,
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
@@ -2470,7 +2472,7 @@
     {
       "work_id": "samavidhana-brahmana",
       "title": "Sāmavidhāna Brāhmaṇa",
-      "sanskrit_primary_captured": false,
+      "sanskrit_primary_captured": true,
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
@@ -2484,7 +2486,7 @@
     {
       "work_id": "arseya-brahmana-kauthuma",
       "title": "Ārṣeya Brāhmaṇa, Kauthuma",
-      "sanskrit_primary_captured": false,
+      "sanskrit_primary_captured": true,
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
@@ -2526,7 +2528,7 @@
     {
       "work_id": "vamsa-brahmana",
       "title": "Vaṃśa Brāhmaṇa",
-      "sanskrit_primary_captured": false,
+      "sanskrit_primary_captured": true,
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
@@ -2540,7 +2542,7 @@
     {
       "work_id": "jaiminiya-arseya-brahmana",
       "title": "Jaiminīya Ārṣeya Brāhmaṇa",
-      "sanskrit_primary_captured": false,
+      "sanskrit_primary_captured": true,
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
@@ -2554,7 +2556,7 @@
     {
       "work_id": "kathaka-brahmana-remnants",
       "title": "Kāṭhaka Brāhmaṇa, remnants",
-      "sanskrit_primary_captured": false,
+      "sanskrit_primary_captured": true,
       "english_edition_files_captured": false,
       "english_source_ids": [],
       "english_reader_records": 0,
@@ -4056,6 +4058,40 @@
         "Printed 226 begins the separate NOTES section. The subsequent notes, indexes and final corrections through printed 260 are ancillary and outside translation-body counts.",
         "The article title, opening body, final body, notes boundary, final corrections and rights notice were visually checked. Exact printed labels were cross-checked against the captured JSTOR article XML.",
         "No automatic Sanskrit-English verse alignment is asserted. This source does not add Sanskrit normalized passages or project readings."
+      ]
+    },
+    {
+      "source_id": "ia-keith-sankhayana-aranyaka-1908",
+      "label": "Śāṅkhāyana Āraṇyaka, Keith (1908)",
+      "url": "https://archive.org/details/sankhayanaaranya00keitrich",
+      "translator": "Arthur Berriedale Keith",
+      "publication_year": 1908,
+      "work_ids": [
+        "sankhayana-aranyaka"
+      ],
+      "reader_records": 72,
+      "coverage": {
+        "state": "historical_translation_ocr_unverified",
+        "counts_as_acquired_primary": false,
+        "normalized_source_records": 0,
+        "source_ocr_pages": 112,
+        "body_ocr_objects": 72,
+        "separate_source_views": 0,
+        "completeness": "Printed pp. 1–72, translation including footnotes. OCR objects 20–91 correspond to leaves 21–92. The separate Mahāvrata appendix begins on printed p. 73. Recensional extent remains unverified.",
+        "reading_status": "unstarted",
+        "independently_reviewed": false,
+        "translation_ocr_pages": 72,
+        "complete_work_claim": false,
+        "work_coverage": {
+          "sankhayana-aranyaka": {
+            "extent": "Printed pp. 1–72, translation including footnotes. OCR objects 20–91 correspond to leaves 21–92. The separate Mahāvrata appendix begins on printed p. 73. Recensional extent remains unverified.",
+            "known_gaps": []
+          }
+        }
+      },
+      "notes": [
+        "Printed pp. 1–72, translation including footnotes. OCR objects 20–91 correspond to leaves 21–92. The separate Mahāvrata appendix begins on printed p. 73. Recensional extent remains unverified.",
+        "Uncorrected historical OCR includes commentary and footnotes. The title, opening, selected pages and transition to the appendix have been checked against images. Verse alignment remains open."
       ]
     }
   ]

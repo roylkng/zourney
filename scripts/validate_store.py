@@ -8,6 +8,7 @@ from contextlib import closing
 from html.parser import HTMLParser
 import json
 from pathlib import Path
+from reading_quality import reading_status
 import re
 import sqlite3
 import threading
@@ -148,7 +149,9 @@ def validate_store(root=ROOT, db_path=None, *, check_http=True):
             document_count += 1
             token_records.extend(document["passages"])
         require(connection.execute("SELECT count(*) FROM reading_documents").fetchone()[0] == document_count, "Extra reading documents")
-        counts["word_studies"] = exact_records(connection, "readings", word_records, db_id="passage_id")
+        total = exact_records(connection, "readings", word_records, db_id="passage_id")
+        counts["word_drafts"] = sum(reading_status(record) == "draft" for record in word_records)
+        counts["word_studies"] = total - counts["word_drafts"]
         counts["narrative_studies"] = exact_records(connection, "narrative_readings", narrative_records, db_id="passage_id")
         counts["source_token_studies"] = exact_records(connection, "word_ledgers", token_records, db_id="passage_id")
         counts["source_graphic_tokens"] = sum(len(record["source_tokens"]) for record in token_records)
@@ -179,6 +182,9 @@ def validate_store(root=ROOT, db_path=None, *, check_http=True):
         counts["assertion_relations"] = exact_records(connection, "assertion_relations", relations)
 
         meta = query_api(connection, "/api/meta")
+        checkpoint = read_json(root / "data/reading-checkpoint.json")
+        require(meta["next_word_study"] == checkpoint["next_passage"], "Reader and checkpoint disagree")
+        require(counts["word_studies"] == len(checkpoint["completed_first_pass"]), "Drafts inflated study count")
         require(meta["counts"] == counts, "Metadata counts differ from canonical records")
         require(meta["fingerprint"] == fingerprint, "Index fingerprint differs")
         for row in connection.execute("SELECT * FROM works"):
@@ -192,7 +198,7 @@ def validate_store(root=ROOT, db_path=None, *, check_http=True):
                                    and source.get("coverage", {}).get("counts_as_acquired_primary") is not False
                                    for source in primary_sources)
             require(row["acquired_source_count"] == expected_primary, "Published translations inflated acquired primary-source counts")
-            expected_words = connection.execute("SELECT count(*) FROM readings r JOIN passages p ON r.passage_id=p.id WHERE p.work_id=?", (work_id,)).fetchone()[0]
+            expected_words = connection.execute("SELECT count(*) FROM readings r JOIN passages p ON r.passage_id=p.id WHERE p.work_id=? AND r.status!='draft'", (work_id,)).fetchone()[0]
             expected_narratives = connection.execute("SELECT count(*) FROM narrative_readings n JOIN passages p ON n.passage_id=p.id WHERE p.work_id=?", (work_id,)).fetchone()[0]
             expected_tokens = connection.execute("SELECT count(*) FROM word_ledgers l JOIN passages p ON l.passage_id=p.id WHERE p.work_id=?", (work_id,)).fetchone()[0]
             require((row["reading_count"], row["narrative_count"], row["token_ledger_count"]) == (expected_words, expected_narratives, expected_tokens), "Per-work study counts differ")
@@ -205,6 +211,8 @@ def validate_store(root=ROOT, db_path=None, *, check_http=True):
             for key, studies in [("word_reading", word_records), ("narrative_reading", narrative_records), ("word_ledger", token_records)]:
                 for study in studies:
                     detail = query_api(connection, "/api/passages/" + study["id"])
+                    if key == "word_reading":
+                        require(detail[key]["effective_status"] == reading_status(study), "Incorrect draft status")
                     require(detail[key] is not None and detail[key]["record"] == study, "Study detail API altered or confused separate study layers")
             for record in token_records[:1]:
                 work_id = connection.execute("SELECT work_id FROM passages WHERE id=?", (record["id"],)).fetchone()[0]

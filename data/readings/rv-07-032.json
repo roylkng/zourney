@@ -725,10 +725,8 @@
     }
    ],
    "notes": "The wealth-wishing; the vajra-handed; the well-right.",
-   "open_questions": "Six source artifacts occur in this verse: THREE compound hyphens — rāyaḥ-kāmaḥ, vajra-hastam, su-dakṣiṇam; and the SAṂHITĀ GAP. This verse is RV 7.32.3, which is ABSENT from all three acquired Saṃhitā witnesses (GRETIL rv_hn07u.htm, vedaweb aufrecht.csv, eichler.csv); the packet declares the gap via the structural mechanism rather than working around it. The compound rāyaḥ-kāmaḥ holds a compound hyphen. The compound vajra-hastam holds a compound hyphen; compare vajra-hasta at RV 7.32.4. The compound su-dakṣiṇam holds a compound hyphen. This verse has seven pada units.",
-   "samhita_unaccented_reference": "",
-   "samhita_reference_absent": true,
-   "samhita_reference_note": "This verse is absent from all three acquired Saṃhitā witnesses (GRETIL Saṃhitā, vedaweb aufrecht, vedaweb eichler). No comparison line exists; the absence is declared here and in the packet's open questions.",
+   "open_questions": "Check the interpretation of the three compounds. The Saṃhitā uses an unsuffixed whole-verse label. The compound rāyaḥ-kāmaḥ holds a compound hyphen. The compound vajra-hastam holds a compound hyphen; compare vajra-hasta at RV 7.32.4. The compound su-dakṣiṇam holds a compound hyphen. This verse has seven pada units.",
+   "samhita_unaccented_reference": "rāyaskāmo vajrahastaṃ sudakṣiṇam putro na pitaraṃ huve",
    "samhita_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn07u.htm",
    "padapatha_reference": "rāyaḥ-kāmaḥ | vajra-hastam | su-dakṣiṇam | putraḥ | na | pitaram | huve",
    "padapatha_reference_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_07u.htm",
@@ -740,7 +738,9 @@
      "aufrecht",
      "eichler"
     ],
-    "checked_storage_segments": [],
+    "checked_storage_segments": [
+     "whole"
+    ],
     "comparisons": [
      {
       "witness": "aufrecht",
@@ -750,7 +750,7 @@
       "source_lines": [
        10831
       ],
-      "segmental_match_after_declared_notation_normalization": false
+      "segmental_match_after_declared_notation_normalization": true
      },
      {
       "witness": "eichler",
@@ -763,9 +763,20 @@
       "segmental_match_after_declared_notation_normalization": false
      }
     ],
-    "declared_differences": [],
+    "declared_differences": [
+     {
+      "witness": "eichler",
+      "difference_kind": "replace",
+      "position_in_comparable_text": 29,
+      "reference_side_characters": "m",
+      "acquired_edition_characters": "ṃ",
+      "anchor": "udakṣiṇa",
+      "adjustment_class": "unresolved_segmental_difference",
+      "explanation": "A segmental difference between the GRETIL reference and this acquired edition. It is declared by position and verified by re-deriving the difference. Neither source byte is changed to hide it."
+     }
+    ],
     "accent_validation": "not_claimed_from_unaccented_reference",
-    "status": "witness_absent_declared"
+    "status": "differences_declared_by_position_pending_verification"
    }
   },
   {
@@ -7352,7 +7363,6 @@
  },
  "open_questions": [
   "Source artifacts preserved verbatim across the twenty-seven verses: 52 compound hyphens; 3 doubled hyphens (go--mati V10, dive--dive V19, bhare--bhare V24); 1 attached gloss (mo iti V1); 1 collapsed gloss (radavaso itirada-vaso V18); 1 internal space (pra-vataḥ śaśvatīḥ V27); 2 iva artifacts (taṣṭāiva V20 contraction, adugdhāḥ-iva V22 compound-with-iva).",
-  "V3 (RV 7.32.3) is ABSENT from all three acquired Saṃhitā witnesses (GRETIL rv_hn07u.htm, vedaweb aufrecht.csv, eichler.csv); the packet declares the gap via the structural mechanism rather than working around it. This is the same declared-gap pattern as RV 7.17.",
   "magha-van recurs eight times (V7, V14, V15, V19, V21, V23, V24, V25); puru-hūta recurs (V17, V20, V26); vṛtra-han recurs from RV 7.31.6, .7.16.12.",
   "dive--dive recurs from RV 6.15.2, .6.71.6; taṣṭāiva carries the iva-contraction pattern of vṛtrāiva (RV 7.18.3), indrāiva (RV 7.18.7, .7.21.4), rājāiva (RV 7.18.8).",
   "vāghataḥ, tvāyavaḥ, jaritāraḥ, varāūtham, tvāhatasya, jigyuṣaḥ, akharvam, avasyuḥ, tvāvān, jyāyaḥ, kanīyasaḥ (V1-V27) could not be assigned a settled lemma or sense.",
@@ -7361,9 +7371,9 @@
  "review_note": "AI-prepared first-pass study material. Zero independent human reviews. Original provisional English renderings and grammatical explanations accompany separately cited ancient Sanskrit. This is neither a record of learner mastery nor an expert-certified edition.",
  "tokenization_note": "Word separation follows the preserved GRETIL Ṛgveda Padapāṭha. Compound hyphens, attached gloss units and any run-together units are retained verbatim. Accents are not carried over from the unaccented reference.",
  "text_policy": "The unaccented Saṃhitā reference is a study aid. Acquired source bytes remain unchanged. Every comparison notation adjustment is listed per verse.",
- "reading_structure": "A twenty-seven-verse Indra much-invoked hymn, the largest read so far. V3 is absent from the Saṃhitā (declared). V10 carries go--mati; V18 the collapsed gloss radavaso itirada-vaso; V19 dive--dive; V20 taṣṭāiva; V22 adugdhāḥ-iva; V24 bhare--bhare; V27 the internal space pra-vataḥ śaśvatīḥ.",
+ "reading_structure": "A twenty-seven-verse Indra much-invoked hymn, the largest read so far. V10 carries go--mati; V18 the collapsed gloss radavaso itirada-vaso; V19 dive--dive; V20 taṣṭāiva; V22 adugdhāḥ-iva; V24 bhare--bhare; V27 the internal space pra-vataḥ śaśvatīḥ.",
  "interpretive_findings": [
-  "V3 is absent from the Saṃhitā; the packet declares the gap structurally.",
+  "The unsuffixed Saṃhitā labels mark whole verses. The previous parser skipped them.",
   "Three doubled hyphens (go--mati, dive--dive, bhare--bhare) and two collapsed/iva artifacts are preserved verbatim.",
   "magha-van recurs eight times across the hymn.",
   "puru-hūta, vṛtra-han, dive--dive recur across the hymn and earlier.",

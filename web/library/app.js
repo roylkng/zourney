@@ -88,7 +88,8 @@ function renderCounts(meta) {
     ["Source views", meta.counts.source_views, ""],
     ["English records", meta.counts.translation_records, ""],
     ["Catalogue records", meta.counts.works, ""],
-    ["Word studies", meta.counts.word_studies, "study-count"],
+    ["First passes", meta.counts.word_studies, "study-count"],
+    ["Reading drafts", meta.counts.word_drafts, ""],
     ["Source-token studies", meta.counts.source_token_studies, "study-count"],
     ["Narrative studies", meta.counts.narrative_studies, "study-count"],
     ["Independent reviews", meta.counts.independent_reviews, "study-count"]
@@ -99,7 +100,7 @@ function renderCounts(meta) {
 }
 function workSubtitle(work) {
   const translations = work.translation_count ? ` · ${number(work.translation_count)} English records` : "";
-  if (work.passage_count) return `${number(work.passage_count)} source records${translations}${work.reading_count ? ` · ${number(work.reading_count)} word studies` : ""}${work.token_ledger_count ? ` · ${number(work.token_ledger_count)} source-token studies` : ""}${work.narrative_count ? ` · ${number(work.narrative_count)} narrative studies` : ""}`;
+  if (work.passage_count) return `${number(work.passage_count)} source records${translations}${work.reading_count ? ` · ${number(work.reading_count)} first passes` : ""}${work.token_ledger_count ? ` · ${number(work.token_ledger_count)} source-token studies` : ""}${work.narrative_count ? ` · ${number(work.narrative_count)} narrative studies` : ""}`;
   if (work.source_view_count) return `${number(work.source_view_count)} whole-source view${work.source_view_count === 1 ? "" : "s"}${translations} · segmentation pending`;
   if (work.translation_count) return `${number(work.translation_count)} English translation records · Sanskrit witness ${work.acquired_source_count ? "acquired" : "not acquired"}`;
   return work.acquired_source_count ? "Witness acquired · segmentation pending" : "Catalogue record · source not acquired";
@@ -154,7 +155,7 @@ function renderWork(work) {
   add(node, paragraph(record.description || "", "description"));
   const badges = add(element("div", "badges"), badge(`${number(work.passage_count)} structured source records`), badge(`${number(work.source_view_count)} whole-source views`));
   if (work.translation_count) add(badges, badge(`${number(work.translation_count)} English translation records`));
-  if (work.reading_count) add(badges, badge(`${number(work.reading_count)} word studies`, "study"));
+  if (work.reading_count) add(badges, badge(`${number(work.reading_count)} first passes`, "study"));
   if (work.token_ledger_count) add(badges, badge(`${number(work.token_ledger_count)} source-token studies`, "study"));
   if (work.narrative_count) add(badges, badge(`${number(work.narrative_count)} narrative studies`, "study"));
   add(node, badges);
@@ -252,6 +253,7 @@ async function loadPassages(offset = 0, openFirst = false) {
     button.classList.toggle("studied", ["word_study", "narrative_study", "source_token_study"].includes(item.study_status));
     button.classList.toggle("warn", Boolean(item.has_warnings));
     button.title = kind === "translation" ? `${item.reference} · ${item.translator} · ${item.edition_title}` : `${item.id}${item.study_status ? ` · ${readable(item.study_status)}` : " · source view, not counted as a structured passage"}`;
+    if (item.study_status === "word_draft") add(button, element("small", "edition-label", "Draft"));
     if (kind === "translation") add(button, element("small", "edition-label", item.translator));
     add($("passage-list"), button);
   }
@@ -284,8 +286,12 @@ function wordTable(words) {
     if (word.source_pada_unit) add(first, element("small", "", `Source: ${word.source_pada_unit}`));
     const morphology = element("td", "grammar", asText(word.grammar));
     const meaning = add(element("td", "meaning"), paragraph(word.gloss));
+    if (word.status === "uncertain") {
+      add(meaning, badge("Uncertain", "warning"));
+      if (word.uncertainty_reason) add(meaning, paragraph(word.uncertainty_reason, "study-note"));
+    }
     if (word.alternatives?.length) add(meaning, details("Recorded alternatives", list(word.alternatives)));
-    if (word.source_url) add(meaning, link("Lexical / grammatical reference", word.source_url));
+    if (word.source_url) add(meaning, link("Source reference", word.source_url));
     add(body, add(element("tr"), first, morphology, meaning));
   }
   add(table, head, body);
@@ -294,8 +300,19 @@ function wordTable(words) {
 function renderStudy(study, narrative = false) {
   const node = element("section", "study-section");
   const record = study.record, document = study.document;
-  add(node, paragraph(narrative ? "Narrative study · provisional" : "Word-by-word study · provisional", "eyebrow"), element("h3", "", "Original project translation"));
-  add(node, paragraph(record.translation, "translation"));
+  const draft = !narrative && study.effective_status === "draft";
+  add(node, paragraph(narrative ? "Narrative study · provisional" : draft ? "Draft · excluded from first passes" : "Word-by-word study · provisional", "eyebrow"));
+  if (draft) {
+    add(node, paragraph("This draft may repeat Sanskrit or contain incorrect grammar and unfinished English. Check the published sources before relying on it.", "study-note"),
+      details("Inspect draft wording", paragraph(record.translation, "translation")));
+  } else {
+    add(node, element("h3", "", "Original project translation"), paragraph(record.translation, "translation"));
+    const evidence = record.first_pass_evidence;
+    if (evidence) add(node, element("h4", "", "Syntax and context"),
+      paragraph(evidence.syntax), paragraph(evidence.context), paragraph(evidence.grammar_reference, "study-note"),
+      element("h4", "", "Published comparison"), paragraph(evidence.quote),
+      paragraph(evidence.translation_id, "study-note"), paragraph(evidence.comparison));
+  }
   if (narrative) add(node, paragraph("This close reading explains the passage, but does not claim complete word-by-word source accounting or independent review.", "study-note"));
   else add(node, paragraph(`${number(record.words?.length)} teaching entries · ${number(record.source_pada_unit_count)} source Pada units. Counts describe this annotation system. Prepared study material does not record personal mastery.`, "study-note"));
   if (record.analysis?.length) add(node, element("h4", "", "Reading the passage"), list(record.analysis));
@@ -303,7 +320,7 @@ function renderStudy(study, narrative = false) {
   if (record.key_terms?.length) add(node, details("Key terms and compounds", list(record.key_terms)));
   if (record.words?.length) add(node, details(`Word ledger (${record.words.length} entries)`, wordTable(record.words)));
   if (record.open_questions?.length) add(node, details("Unresolved questions", list(record.open_questions)));
-  if (record.padapatha_reference) add(node, details("Separated source units and reading aid", paragraph(record.padapatha_reference, "sanskrit"), record.padapatha_reference_url ? link("Padapāṭha reference", record.padapatha_reference_url) : null, paragraph(record.samhita_unaccented_reference || "", "sanskrit"), paragraph(document.tokenization_note || "", "study-note")));
+  if (record.padapatha_reference) add(node, details("Separated source units and reading aid", paragraph(record.padapatha_reference, "sanskrit"), record.padapatha_reference_url ? link("Padapāṭha reference", record.padapatha_reference_url) : null, paragraph(study.gretil_reference || record.samhita_unaccented_reference || "", "sanskrit"), paragraph(document.tokenization_note || "", "study-note")));
   if (document.review_note || document.text_policy) add(node, details("Status and method", paragraph(document.review_note || "This material is provisional and has no independent human review."), paragraph(document.text_policy || "")));
   if (study.note_path) add(node, add(paragraph("", "note-link"), link("Open the full Markdown study note", "/" + study.note_path)));
   if (document.source_refs?.length) add(node, details("Study references", citations(document.source_refs)));

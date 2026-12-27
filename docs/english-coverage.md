@@ -2,7 +2,7 @@
 
 Generated from the acquired source register and actual English reader records.
 
-The reader has **7,910 English source records** across **71 work identities**. The records are OCR pages and edition-level sections, not a combined verse total.
+The reader has **7,982 English source records** across **72 work identities**. The records are OCR pages and edition-level sections, not a combined verse total.
 
 Some published English source text is captured for **61 of the 108 named Upaniṣads**. **47 remain without a captured English edition**. At least **4 captured identities have specifically recorded missing portions**. All 13 members of the principal selection have an English source capture. These are source-presence figures. Complete English works, translation accuracy and completed study are not certified.
 
@@ -150,21 +150,21 @@ These are the current catalogue identities, including separately catalogued frag
 | Śatapatha Brāhmaṇa, Kāṇva | Present, extent qualified | Not acquired | 0 |
 | Taittirīya Brāhmaṇa | Present, extent qualified | Not acquired | 0 |
 | Tāṇḍya Brāhmaṇa | Present, extent qualified | Not acquired | 0 |
-| Chāndogya Brāhmaṇa | Not acquired | Not acquired | 0 |
+| Chāndogya Brāhmaṇa | Present, extent qualified | Not acquired | 0 |
 | Jaiminīya Brāhmaṇa | Present, extent qualified | Not acquired | 0 |
 | Gopatha Brāhmaṇa | Present, extent qualified | Not acquired | 0 |
 | Aitareya Āraṇyaka | Present, extent qualified | Captured, extent not certified | 141 |
-| Śāṅkhāyana Āraṇyaka | Present, extent qualified | Not acquired | 0 |
+| Śāṅkhāyana Āraṇyaka | Present, extent qualified | Captured, extent not certified | 72 |
 | Taittirīya Āraṇyaka | Present, extent qualified | Not acquired | 0 |
 | Jaiminīya Upaniṣad Brāhmaṇa | Present, extent qualified | Captured, extent not certified | 145 |
-| Ṣaḍviṃśa Brāhmaṇa | Not acquired | Not acquired | 0 |
-| Sāmavidhāna Brāhmaṇa | Not acquired | Not acquired | 0 |
-| Ārṣeya Brāhmaṇa, Kauthuma | Not acquired | Not acquired | 0 |
+| Ṣaḍviṃśa Brāhmaṇa | Present, extent qualified | Not acquired | 0 |
+| Sāmavidhāna Brāhmaṇa | Present, extent qualified | Not acquired | 0 |
+| Ārṣeya Brāhmaṇa, Kauthuma | Present, extent qualified | Not acquired | 0 |
 | Devatādhyāya Brāhmaṇa | Not acquired | Not acquired | 0 |
 | Saṃhitopaniṣad Brāhmaṇa | Not acquired | Not acquired | 0 |
-| Vaṃśa Brāhmaṇa | Not acquired | Not acquired | 0 |
-| Jaiminīya Ārṣeya Brāhmaṇa | Not acquired | Not acquired | 0 |
-| Kāṭhaka Brāhmaṇa, remnants | Not acquired | Not acquired | 0 |
+| Vaṃśa Brāhmaṇa | Present, extent qualified | Not acquired | 0 |
+| Jaiminīya Ārṣeya Brāhmaṇa | Present, extent qualified | Not acquired | 0 |
+| Kāṭhaka Brāhmaṇa, remnants | Present, extent qualified | Not acquired | 0 |
 | Kāṭhaka Āraṇyaka | Not acquired | Not acquired | 0 |
 | Nārāyaṇa Sūkta | Present, extent qualified | Not acquired | 0 |
 
@@ -523,6 +523,13 @@ These are the current catalogue identities, including separately catalogued frag
 - Printed 226 begins the separate NOTES section. The subsequent notes, indexes and final corrections through printed 260 are ancillary and outside translation-body counts.
 - The article title, opening body, final body, notes boundary, final corrections and rights notice were visually checked. Exact printed labels were cross-checked against the captured JSTOR article XML.
 - No automatic Sanskrit-English verse alignment is asserted. This source does not add Sanskrit normalized passages or project readings.
+
+### Śāṅkhāyana Āraṇyaka, Keith (1908)
+
+[Source](https://archive.org/details/sankhayanaaranya00keitrich). Reader records: 72.
+
+- Printed pp. 1–72, translation including footnotes. OCR objects 20–91 correspond to leaves 21–92. The separate Mahāvrata appendix begins on printed p. 73. Recensional extent remains unverified.
+- Uncorrected historical OCR includes commentary and footnotes. The title, opening, selected pages and transition to the appendix have been checked against images. Verse alignment remains open.
 
 ## What remains
 

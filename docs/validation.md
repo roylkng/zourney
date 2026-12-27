@@ -1,10 +1,14 @@
 # Collection verification
 
-Validation records for 14 December 2026. Run `python scripts/build.py` and `python scripts/validate.py` against the current archive. The latest full machine-readable gate result is in [validation-results.json](validation-results.json). Source-specific historical checks below retain the scope of their original run.
+The [corrective workflow](reading-quality.md) separates packet inventory from first-pass work. The current [coverage](coverage.md) is regenerated from the archive. The JSON snapshots below are historical. Run the build and validation commands for live results.
+
+## Historical validation records for 14 December 2026
+
+Run `python3 scripts/build.py` and `python3 scripts/validate.py` against the current archive. The historical machine-readable gate result is in [validation-results.json](validation-results.json). Source-specific historical checks below retain the scope of their original run.
 
 ## Latest Vedic prose and English acquisition gate
 
-The normal build and complete integrity validator passed after the additional Sanskrit prose, Jaiminīya Upaniṣad Brāhmaṇa and historical English acquisitions. The complete current machine-readable result is [validation-results.json](validation-results.json).
+The normal build and complete integrity validator passed after the additional Sanskrit prose, Jaiminīya Upaniṣad Brāhmaṇa and historical English acquisitions. The machine-readable result from that run is [validation-results.json](validation-results.json).
 
 | Check | Current verified result |
 |---|---|

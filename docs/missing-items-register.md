@@ -1,49 +1,31 @@
 # Missing-items register
 
-Gathered 22 December 2026. This register collects **every missing item** across the four gap categories, with evidence-based acquirability status. It gathers the gaps; it does not acquire, complete, or certify any of them. The structured source of truth is [`data/missing-items-register.json`](../data/missing-items-register.json).
+This is a diagnostic register. Use the [generated plan](source-plan.md) for all active identities, current coverage and dispatch. [Detailed evidence](../data/missing-items-register.json) includes the original searches and 18 defect records in different states. A closed parser defect stays in the audit history.
 
-## Counting rules
+## A. English Upaniṣads
 
-- **Generic archive.org hit counts are a weak signal, not witness certification.** A hit count only shows the title string appears somewhere in some text; it does not establish that the actual Upaniṣad wording, a named translator, an edition, or usable rights are present.
-- **Zero hits means no located witness**, not that no witness can exist.
-- **Rights-blocked and lost/fragmentary items cannot be completed by acquisition alone.** The project's own reviews already decided two Saṃhitā targets are candidate-only.
-- This register adds no acquired passages, no reading records, and no independent reviews.
+As of 27 December, 47 named members lack captured English files. The [targeted search](source-acquisition-2026-12-27.md) found [per-title compilation leads](../data/english-upanishad-leads.json) for all 47, including the 13 previously without generic hits. The original edition, wording and reuse evidence require verification. The four existing partial captures retain their gaps.
 
-## Summary
+## B. Sanskrit prose
 
-| Category | Missing | Witness located | Notes |
-|---|---:|---:|---|
-| English Upaniṣads | 47 | 0 certified | 34 have generic hits needing verification; 13 have zero located witness |
-| Sanskrit prose (Brāhmaṇa/Āraṇyaka) | 10 | 2 (5 now acquired) | Ārṣeya, Ṣaḍviṃśa, Chāndogya, Kāṭhaka remnants, Vaṃśa **acquired 2026-12-22/23** as source views |
-| Saṃhitā | 2 | 0 | Both rights-blocked per project review |
-| Source defects | 13 | — | Bounded repair work via images; four added 2026-12-25 by the durable GRETIL audit |
-
-## A. English Upaniṣads (47 missing)
-
-None has a certified clean witness yet. The 34 with generic hits require per-text verification of actual wording, translator, edition and rights. The 13 with zero located hits have no witness found in this search.
-
-**Zero located witness (13):** Āruṇeya, Nṛsiṃhatāpanī, Kṣurikā, Śukarahasya, Rāmarahasya, Mudgala, Mahat, Ekākṣara, Akṣi, Pāśupatabrahma, Parabrahma, Śāṭyāyanī, Bahvṛca.
-
-**Generic hits, highest count first (need verification):** Sītā, Nirvāṇa, Tripādvibhūti-mahānārāyaṇa, Sūrya, Ātmā, Avadhūta, Devī, Tripurā, Gaṇapati, Mahāvākya, Yājñavalkya, Dattātreya (8 each); Darśana (7); Gāruḍa, Sarasvatīrahasya (6); Brahmavidyā, Bhāvanā (5); Saṃnyāsa, Saubhāgyalakṣmī (4); Rāmatāpanī, Sāvitrī, Hayagrīva (3); Advayatāraka, Turīyātītāvadhūta, Annapūrṇā, Kuṇḍikā, Tripurātāpinī (2); Triśikhi-brāhmaṇa, Yogaśikhā, Paramahaṃsaparivrājaka, Akṣamālikā, Avyakta, Kaṭharudra, Prāṇāgnihotra (1 each).
-
-The only multi-text compilation found ("Upanishads [110]", a 921-page user upload carrying Theosophical Publishing House translations) is modern, CC BY-NC-ND, with uncertain underlying-publication status — weak provenance for this project's standards.
-
-## B. Sanskrit prose (10 missing)
+Seven of ten previously tracked identities now have registered captures of varying extent. Two more have specific scan candidates. Kāṭhaka Āraṇyaka has a preliminary catalogue lead. Compare the [initial audit](samaveda-prose-candidates.md) and the [later imports](source-acquisition-2026-12-27.md).
 
 | Work | Witness found | Acquirability |
 |---|---|---|
 | Ārṣeya Brāhmaṇa, Kauthuma | **ACQUIRED 2026-12-22** — archive.org Tirupati 1967 edition (ed. Bellikoth Ramachandra Sharma, with Śāyaṇa's Vedārthaprakāśa), CC0-marked | 5 exact files preserved (scan PDF, djvu.xml, scandata, page predictions, metadata), checksums verified. Body OBJECTs 24–291 → 268 whole-source views. Commentary intermixed; OCR uncorrected; extent unverified |
 | Chāndogya Brāhmaṇa | **ACQUIRED 2026-12-23** — archive.org item `shadvimsha_brahmana` (Public Domain Mark 1.0), Chāndogya Brāhmaṇa (Samaveda), historical print (undated) | 4 exact files preserved + item metadata, checksums verified. Body OBJECTs 0–37 → 38 whole-source views. **Partial extent** (scan far shorter than catalog ten-chapter description); no legible colophon; identity from internal title only; OCR uncorrected |
 | Ṣaḍviṃśa Brāhmaṇa | **ACQUIRED 2026-12-22** — archive.org item `shadvimsha_brahmana` (Public Domain Mark 1.0), Ṣaḍviṃśa Brāhmaṇa (Samaveda) with Śāyaṇa's Vedaprakāśa, historical print (undated) | 4 exact files preserved + item metadata, checksums verified. Body OBJECTs 0–224 → 225 whole-source views. Commentary intermixed; OCR uncorrected; edition undated, editor unstated; extent unverified |
-| Sāmavidhāna Brāhmaṇa | 4 generic hits | Weak; verify (Ranade edition may exist) |
+| Sāmavidhāna Brāhmaṇa | Burnell 1873 volume I acquired | 102 scan views. Devanagari text, Roman commentary and severe OCR defects |
 | Kāṭhaka Brāhmaṇa, remnants | **ACQUIRED 2026-12-23** — archive.org item `shadvimsha_brahmana` (PD Mark 1.0), 10 source views | **Fragmentary**; identity from noisy internal title (कटठकनब्राह्यणम्); opening matches Kāṭhaka tradition; no colophon; second title uninterpretable |
 | Vaṃśa Brāhmaṇa | **ACQUIRED 2026-12-23** — archive.org item `shadvimsha_brahmana` (PD Mark 1.0), 2 source views | **Tiny fragment**; identity from noisy internal title (वजब्राह्यण → वंशब्राह्मणम्); lineage content consistent; no colophon |
-| Jaiminīya Ārṣeya Brāhmaṇa | 4 generic hits | Weak; likely fragmentary |
-| Devatādhyāya Brāhmaṇa | 1 weak hit | Likely lost/fragmentary |
-| Saṃhitopaniṣad Brāhmaṇa | none | No witness located |
-| Kāṭhaka Āraṇyaka | none | No witness located; likely lost |
+| Jaiminīya Ārṣeya Brāhmaṇa | Burnell 1878 acquired | 30 scan views including appendix. Keep the 1967 lead separate |
+| Devatādhyāya Brāhmaṇa | Sharma 1983 scan, PDF index 47, and Pandey electronic text | Reuse terms unresolved |
+| Saṃhitopaniṣad Brāhmaṇa | Burnell commentary archived. Sharma scan and five electronic sections located | Continuous primary coverage unresolved |
+| Kāṭhaka Āraṇyaka | GRETIL KathAr and TITUS KATHARBR | Restricted preliminary sections. Verify access and extent |
 
-## C. Saṃhitā (2 missing) — rights-blocked
+## C. Two missing minimum Saṃhitā targets
+
+The additional Āśvalāyana recension also remains in the active sourcing plan.
 
 Both are already decided candidate-only in [`docs/remaining-samhita-source-review.md`](remaining-samhita-source-review.md). They cannot be acquired without a source-specific redistribution grant.
 
@@ -104,16 +86,12 @@ These are resolved through scan images and independent witnesses, not new acquis
 
 10. **GRETIL Padapāṭha RV 9.97 mislabelled** — `rvpp_09u.htm` carries 1,108 verse markers but only 1,107 distinct identifiers. Two different verses are both labelled `RV_9,97.36` and none carries `RV_9,97.35`. The unaccented Saṃhitā reference settles which side is defective: it places `somaṃ gāvo dhenavo vāvaśānāḥ …` at 9.97.35 and `evā naḥ soma pariṣicyamāna …` at 9.97.36. **RV 9.97 must never be aligned by line number or by label alone.** Vendor bytes are preserved unmodified.
 
-11. **GRETIL unaccented Saṃhitā reference incomplete** — the family cited by every existing packet is missing **61 verses in Mandala 1** (1,945 labelled verses against the pinned witness's 2,006) and **29 in Mandala 7** (812 against 841), the latter being the whole of RV 7.17 plus RV 7.32.3 and RV 7.34.1–21. The eight remaining mandalas match exactly. The reference is a study aid, not an authoritative recension, and packets for the absent verses must state that no comparison line exists.
+11. **GRETIL Saṃhitā label parsing resolved.** All 90 unsuffixed references are present. See the [corrected audit](gretil-rigveda-witnesses.md).
 
-12. **GRETIL Padapāṭha run-together and doubled-hyphen units** — the earlier merged-pada entry (item 8) recorded four instances. The durable audit counts **703 run-together units**, where an attached `iti` gloss is fused with a following pada word (for example `virūpeitivi-rūpe` at RV 5.1.4), and **421 doubled-hyphen units** where a single compound hyphen is expected (for example `go--bhiḥ` at RV 5.1.3, `dame--dame` at RV 5.1.5). All are preserved verbatim and never split, because splitting would be a transcription correction rather than a source reading.
+12. **Padapāṭha boundaries.** Review 441 possible joined units involving *iti* and 421 doubled hyphens against the source.
 
-**Also closed on 2026-12-25:** the exact 246 MB Ārṣeya scan PDF was re-acquired from Internet Archive and verified against its recorded sha256 `d78a49694275307c…`. The build and validation gates run again. The Git LFS decision remains open: a fresh clone still cannot verify that source.
+The original Ārṣeya scan is tracked in Git LFS.
 
 ## What this means for completion
 
-- **Genuinely completable now:** the 6 source defects (bounded, image-based), and verification-driven acquisition of any English/Sanskrit witness that survives per-text checking. The Ārṣeya Brāhmaṇa was acquired on 2026-12-22 as 268 whole-source views (extent unverified, reading unstarted).
-- **Requires rights clearance:** the 2 Saṃhitās and the Ārṣeya/Chāndogya witnesses.
-- **Likely not completable by acquisition:** the lost/fragmentary prose works and the 13 zero-witness English Upaniṣads — these should remain recorded gaps, per the project's own scope limits.
-
-No item here is marked acquired, read, or complete.
+Follow the [live schedule](source-plan.md). Original image checks can resolve page labels and clarify damaged OCR. A missing translation needs its own source. For all 47 Muktikā candidates check permissions, attribution and text identity. Search results alone cannot support a claim that a work is lost.

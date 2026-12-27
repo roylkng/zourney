@@ -36,7 +36,7 @@ The first four layers exist in the repository. The later-text and research-evide
 
 A whole-source view makes a previously hidden witness inspectable. It does not certify that its primary text has been separated from commentary, completely segmented, understood or reviewed. Every such record explicitly opts out of passage and reading counts.
 
-The older data/knowledge-graph.json is a generated map of catalogue relationships. The new data/knowledge/ directory contains assertion-level evidence. A catalogue edge and a philosophical inference are different records.
+`data/knowledge-graph.json` is a generated map of catalogue relationships and provisional annotations, including drafts. Use it to locate candidates. `data/knowledge/` contains scoped assertion evidence. [Research questions](research-cases.md) use these assertions and keep rival explanations, tests and revisions outside the study counts. See the [synthesis protocol](research-programme.md).
 
 ## The identity problem comes before correlation
 
@@ -107,7 +107,7 @@ This prevents the presence of the same lemma from turning into an unsupported cl
 4. **Study in context.** Produce a rendering and word analysis with alternatives. Attribute each traditional or scholarly interpretation to its own source. A later interpretation does not change the earlier passage.
 5. **Add claims and comparisons.** Cite exact supporting and challenging evidence. State the relation type, scope and reasoning. A contradiction needs comparable meanings, referents and contexts before it is classified as a contradiction.
 6. **Revise explicitly.** Create a new assertion when its meaning changes, link the earlier assertion through supersession, and explain the reason. Source revisions trigger evidence rechecking. Earlier statements and their provenance remain recoverable through version control.
-7. **Rebuild and validate.** Regenerate derived records and the search index, run the integrity gates, and review material differences. Publish the coherent snapshot with an auditable Git commit.
+7. **Rebuild and validate.** Regenerate derived records and the search index, run the integrity gates, and review material differences. Leave the snapshot local for supervisor review. Commit or publish only when authorized.
 
 For observations and scientific research, extend the source registry with the paper or dataset, measurement protocol, date, participant or setting scope, analysis method, uncertainty and relevant replication. The empirical-observation assertion type already requires measurement provenance. A general external-evidence adapter is future work. Current assertions cite corpus passages, and no scientific finding is inferred from them.
 

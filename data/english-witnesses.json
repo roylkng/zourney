@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-27",
   "ocr_witnesses": [
     {
       "source_id": "ia-aiyar-thirty-minor-1914",
@@ -4589,6 +4589,55 @@
         "The183 scan objects contain a modern JSTOR rights cover, the complete182-page historical article printed79–260, and no additional pages. The145 translation-bearing body pages are printed81–225.",
         "Opening body page81 begins I.1.1. The terminal body page225 contains IV.28 and the final repeated sentence. NOTES starts226. These boundaries were visually checked.",
         "This is the Jaiminīya/Talavakāra Upaniṣad Brāhmaṇa, distinct from both the Jaiminīya Saṃhitā and the Jaiminīya Brāhmaṇa proper."
+      ]
+    },
+    {
+      "source_id": "ia-keith-sankhayana-aranyaka-1908",
+      "archive_id": "sankhayanaaranya00keitrich",
+      "source_url": "https://archive.org/details/sankhayanaaranya00keitrich",
+      "xml_path": "corpus/vendor/internet-archive/sankhayanaaranya00keitrich/source_djvu.xml",
+      "xml_sha256": "e90d5581d6bc0924883302d61c4852337330fb2d9b74c885b2b84a7bad5f61c9",
+      "expected_pages": 112,
+      "translator": "Arthur Berriedale Keith",
+      "translator_short": "Keith",
+      "edition_title": "The Śāṅkhāyana Āraṇyaka with an Appendix on the Mahāvrata",
+      "publication_year": 1908,
+      "page_groups": [
+        {
+          "work_id": "sankhayana-aranyaka",
+          "title": "Śāṅkhāyana Āraṇyaka",
+          "start_page": 20,
+          "end_page_exclusive": 92,
+          "first_printed_page": 1,
+          "opening_text": "Prajapati  is  the  year",
+          "closing_text": "Brahman(n.)  is  self-existent.",
+          "source_notes": [
+            "Printed pp. 1–72, translation including footnotes. OCR objects 20–91 correspond to leaves 21–92. The separate Mahāvrata appendix begins on printed p. 73. Recensional extent remains unverified."
+          ]
+        }
+      ],
+      "ancillary_ranges": [
+        {
+          "start_page": 0,
+          "end_page_exclusive": 20,
+          "classification": "front_matter_and_introduction"
+        },
+        {
+          "start_page": 92,
+          "end_page_exclusive": 105,
+          "classification": "mahavrata_appendix"
+        },
+        {
+          "start_page": 105,
+          "end_page_exclusive": 112,
+          "classification": "end_leaves"
+        }
+      ],
+      "source_warnings": [
+        "Uncorrected historical OCR includes commentary and footnotes. The title, opening, selected pages and transition to the appendix have been checked against images. Verse alignment remains open."
+      ],
+      "extent_notes": [
+        "Printed pp. 1–72, translation including footnotes. OCR objects 20–91 correspond to leaves 21–92. The separate Mahāvrata appendix begins on printed p. 73. Recensional extent remains unverified."
       ]
     }
   ]

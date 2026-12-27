@@ -1,0 +1,117 @@
+# Working research questions
+
+Generated from [research questions](../data/research/questions.json), [claims and exact offsets](../data/knowledge/assertions.jsonl) and [relations](../data/knowledge/relations.jsonl). See [research protocol](research-programme.md).
+
+These are project proposals. Each quoted span inherits its source and claim limits. Several claims can use the same words. Count the underlying passages once. A challenge or a rejected hypothesis cannot serve as positive support. The proposed tests have no recorded result here.
+
+## Does ordinary dreamless sleep suffice to identify the fourth in Māṇḍūkya?
+
+`quarters-1` · AI supervisor · 2026-12-27
+
+The third receives a description that the fourth explicitly excludes. Simple equivalence loses that contrast. Distinguishing the descriptions leaves open how they relate to a single self.
+
+- `assertion.mu05.deep-sleep-third` · textual statement · **text attested**
+  - supports · `mandukya.gretil.05` · `gretil-mandukya-samuels` · `ev.mu05.third` · *suṣuptasthāna ekībhūtaḥ prajñānaghana evānandamayo hyānandabhukcetomukhaḥ prājñastṛtīyaḥ pādah*
+- `assertion.mu07.mass-excluded` · textual statement · **text attested**
+  - supports · `mandukya.gretil.07` · `gretil-mandukya-samuels` · `ev.mu07.negation` · *na prajñānaghanaṃ*
+  - supports · `mandukya.gretil.07` · `gretil-mandukya-samuels` · `ev.mu07.fourth` · *caturthaṃ manyante sa ātmā sa vijñeyaḥ*
+- `assertion.mu06.universal-predicates` · textual statement · **text attested**
+  - supports · `mandukya.gretil.06` · `gretil-mandukya-samuels` · `ev.mu06.predicates` · *eṣa sarveśvara eṣa sarvajña eṣo 'ntaryāmyeṣa yoniḥ sarvasya prabhavāpyayau hi bhūtānām*
+- `assertion.mu.third-fourth-distinction` · interpretation · **provisional**
+  - supports · `mandukya.gretil.05` · `gretil-mandukya-samuels` · `ev.mu-distinction.5` · *prajñānaghana*
+  - supports · `mandukya.gretil.07` · `gretil-mandukya-samuels` · `ev.mu-distinction.7` · *na prajñānaghanaṃ*
+- `assertion.mu.blankness-equality` · project hypothesis · **rejected**
+  - context · `mandukya.gretil.05` · `gretil-mandukya-samuels` · `ev.mu-blankness.5` · *tatsuṣuptam*
+  - challenges · `mandukya.gretil.07` · `gretil-mandukya-samuels` · `ev.mu-blankness.7` · *na prajñānaghanaṃ*
+- `assertion.mu.third-fourth-distinction` supported by `assertion.mu05.deep-sleep-third` (provisional)
+- `assertion.mu.third-fourth-distinction` supported by `assertion.mu07.mass-excluded` (provisional)
+- `assertion.mu.third-fourth-distinction` contradicts `assertion.mu.blankness-equality` (provisional)
+- `assertion.mu06.universal-predicates` qualifies `assertion.mu05.deep-sleep-third` (provisional)
+
+**Rival explanation**
+
+A reader could take the same underlying subject to be described under different conditions. This would allow continuity without making mere blankness sufficient.
+
+**What complicates it**
+
+The repeated demonstrative in 6 introduces lordship, knowing and sourcehood between the two descriptions. A theory built solely on what one remembers after sleep must explain that shift.
+
+**What could change the answer**
+
+Parse the scope of na in 7 and the referent of eṣa in 6 independently. Reopen the conclusion if a verified variant or better construction removes the denial of the same predicate. A common referent alone would leave the contrast intact.
+
+**Next test**
+
+Have another reader classify the third and fourth from 11–12 without seeing the answer. Ask whether the sound mapping separates descriptions, entails different subjects, or leaves that question open. Record the exact words and compare with 2, 5–7.
+
+**Limits**
+
+One selected witness. No measurement of sleep, proof of a metaphysical doctrine or claim about every commentary.
+
+## Do RV 1.3.5 and Māṇḍūkya 2 establish a history of one meaning of brahman?
+
+`brahman-1` · AI supervisor · 2026-12-27
+
+Open. The proposed plural ritual sense and a predication about self give two contexts for comparison. Two endpoints cannot establish intermediate senses or direction of change.
+
+- `assertion.rv01305.brahmani` · interpretation · **provisional**
+  - supports · `rv.01.003.05` · `vedaweb-rigveda` · `ev.brahman.rv` · no credited RV first pass · *úpa bráhmāṇi vāghátaḥ*
+- `assertion.mu02.self-brahman` · textual statement · **text attested**
+  - supports · `mandukya.gretil.02` · `gretil-mandukya-samuels` · `ev.mu02.identity` · *sarvaṃ hyetad brahmāyamātmā brahma so 'yamātmā catuṣpāt ||*
+- `assertion.brahman.semantic-equivalence-open` · project hypothesis · **under review**
+  - context · `rv.01.003.05` · `vedaweb-rigveda` · `ev.brahman-compare.rv` · no credited RV first pass · *bráhmāṇi*
+  - context · `mandukya.gretil.02` · `gretil-mandukya-samuels` · `ev.brahman-compare.mu` · *brahmāyamātmā brahma*
+- `assertion.rv01305.brahmani` compares with `assertion.mu02.self-brahman` (provisional)
+- `assertion.brahman.semantic-equivalence-open` derived from `assertion.rv01305.brahmani` (provisional)
+
+**Rival explanation**
+
+Several senses could coexist across genres. A shared English gloss or an imposed later reading may create a misleading appearance of continuity.
+
+**What complicates it**
+
+RV 1.3.5 is a draft at this checkpoint. Neither its interpretation nor an ordering of the passages can serve as a settled premise.
+
+**What could change the answer**
+
+First recheck the entire hymn and the form, accent, number, construction and addressee. Then sample all relevant forms within predeclared, bounded sections of hymn, ritual prose and Upaniṣad. Log rejected matches and ambiguous contexts. Seek independently justified chronology and recurring bridge uses. Overlapping incompatible senses weaken a single linear account.
+
+**Next test**
+
+After the passage repair, have a second reader classify unseen occurrences without the hypothesis. Compare sense boundaries, report disagreement, and rerun without the most ambiguous examples. Keep direction open if dating or bridges fail.
+
+**Limits**
+
+No equivalence edge, chronology or borrowing claim. A failed search in incomplete coverage is inconclusive.
+
+## How much does the Agni parallel establish across the selected Rigveda and Kauthuma texts?
+
+`agni-1` · AI supervisor · 2026-12-27
+
+A verbal parallel is supported across the quoted segments after the declared pitch and transliteration comparison. The two passage identities and their uses remain separate.
+
+- `assertion.rv-sv.agni-parallel` · textual relationship · **text attested**
+  - supports · `rv.06.016.10` · `vedaweb-rigveda` · `ev.parallel.rv-a` · no credited RV first pass · *ágna ā́ yāhi vītáye gr̥ṇānó havyádātaye*
+  - supports · `rv.06.016.10` · `vedaweb-rigveda` · `ev.parallel.rv-c` · no credited RV first pass · *ní hótā satsi barhíṣi*
+  - supports · `svk.01.01.01.01.01a.occ01` · `gretil-samaveda-kauthuma` · `ev.parallel.sv-a` · *agna ā yāhi vītaye gṛṇāno havyadātaye*
+  - supports · `svk.01.01.01.01.01c.occ01` · `gretil-samaveda-kauthuma` · `ev.parallel.sv-c` · *ni hotā satsi barhiṣi*
+
+**Rival explanation**
+
+Direct reuse and inheritance from a shared repertoire can both produce the observed match.
+
+**What complicates it**
+
+Line division, accent display and different ritual placement can disappear when text is reduced to a search key. A second digital rendering may also depend on the first.
+
+**What could change the answer**
+
+Replay the comparison with original labels and pitches visible and list each transformation. A substantive lexical mismatch would narrow the parallel. To argue direction, require independent ordering evidence and a distinctive innovation that the shared-repertoire account fails to explain.
+
+**Next test**
+
+Preselect the adjacent Kauthuma unit. Locate possible parallels by wording, inspect both contexts and include one rejected near-match if found. Record all search limits before generalizing.
+
+**Limits**
+
+A wording comparison only. The Rigveda packet status does not supply a checked translation. Melody, chronology, dependence and shared theology remain open.

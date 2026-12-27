@@ -1,7 +1,7 @@
 {
   "id": "rv.01.002",
   "title": "Rigveda 1.2: Vāyu, the divine pairs, and the Soma invitation",
-  "status": "first_pass",
+  "status": "partial_first_pass",
   "source_refs": [
     {
       "label": "GRETIL: Rigveda, Mandala 1, unaccented Aufrecht-based reference transcription, RV 1.2.1–9. Credits name van Nooten, Holland and Eichler.",
@@ -44,7 +44,7 @@
       "url": "https://sanskrit.uohyd.ac.in/SKT/MW/169.html"
     },
     {
-      "label": "Monier-Williams 1899, dhena/dhenā. Records speech or voice for RV 1.2.3 with uncertainty and attributes that reading to Sāyaṇa. The commentary passage has not been directly verified in this project.",
+      "label": "Monier-Williams 1899, dhena/dhenā. Records speech or voice for RV 1.2.3 with uncertainty and attributes that reading to Sāyaṇa.",
       "url": "https://sanskrit.uohyd.ac.in/SKT/MW/130.html"
     },
     {
@@ -78,19 +78,38 @@
     {
       "label": "Acquired base: VedaWeb Sanskrit witnesses, pinned revision d3eb8af7324338161520d2d35eae8f7e985a19a5. Exact text remains in corpus/vendor and corpus/normalized.",
       "url": "https://github.com/VedaWebProject/vedaweb-data/tree/d3eb8af7324338161520d2d35eae8f7e985a19a5/rigveda/versions"
+    },
+    {
+      "label": "Sāyaṇa on RV 1.2.1, Sanskrit text on Pramāṇa, especially teṣām and pāhi.",
+      "url": "https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.2.1"
+    },
+    {
+      "label": "Sāyaṇa on RV 1.2.2, Sanskrit excerpt indexed from Pramāṇa, on jarante and aharvidaḥ. Full page retrieval pending.",
+      "url": "https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.2.2"
+    },
+    {
+      "label": "Sāyaṇa on RV 1.2.3, Sanskrit text on Pramāṇa, especially dhenā, prapṛñcatī and the datives.",
+      "url": "https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.2.3"
+    },
+    {
+      "label": "A. A. Macdonell, Vedic Grammar (1910), verb accent, example teṣām pāhi and śrudhi havam.",
+      "url": "https://pure.mpg.de/rest/items/item_406956_5/component/file_406955/content#page=114"
+    },
+    {
+      "label": "Karen Thomson (2001), discussion of jarante in RV 8.2.16 and 1.2.2, p. 323.",
+      "url": "https://www.rigveda.co.uk/gravan.pdf#page=29"
     }
   ],
   "open_questions": [
     "The study must retain the uncertainty of dhenā in RV 1.2.3 rather than turning stream, voice or a mouth image into a falsely settled definition.",
     "The semantic relations among ṛta, dhī, kratu and dakṣa require occurrence-by-occurrence comparison. This hymn does not establish that they equal later Vedāntic categories or modern scientific concepts.",
     "The lexical scope of aharvid and vājinīvasu, the syntax of itthā dhiyā, and the referent of niṣkṛtam remain open.",
-    "Direct inspection of named Sanskrit commentaries and specialist review of every morphology entry are still needed. Reports in Müller are indirect reports.",
-    "First-pass preparation is complete for these nine verses. No learner reading, recall, mastery or independent human review is claimed."
+    "Check the cited digital Sāyaṇa passages against a printed edition. Which other commentators support a different image in verse 3? Independent review of the linguistic analyses remains open."
   ],
-  "review_note": "AI-prepared provisional study material. Zero independent human reviews. All English renderings and grammar explanations are newly composed. The grammatical analysis is the project’s first pass over the cited Sanskrit, with targeted dictionary and Whitney checks. A word source_url identifies its text or a specifically consulted lexical reference, not a claim that every supplied parse was printed there. Empty alternatives arrays mean no further alternative has been recorded in this pass. No modern copyrighted translation is reproduced.",
+  "review_note": "RV 1.2.1–3 have provisional project readings with evidence. Verses 4–9 remain drafts. No independent human review. Source URLs may identify a text rather than the basis of each grammatical analysis.",
   "tokenization_note": "This cited Padapāṭha has 85 separator-delimited units across nine verses, mapped to 85 teaching entries. The unit counts are 11, 8, 8, 11, 11, 12, 9, 7 and 8. Added iti, including joined spellings such as indravāyūiti and āśātheiti, belongs to Padapāṭha metalinguistic apparatus and is explained within its unit. The repetition in vājinīvasūitivājinī-vasū exposes a compound and does not add a second hymn occurrence. Compounds are analyzed within entries. These counts are not a universal number of Sanskrit words or morphemes.",
   "text_policy": "The exact unaccented GRETIL reference lines and their Padapāṭha spelling are retained as a separate teaching layer. The repository’s acquired accented Aufrecht and Eichler witnesses are unchanged. Ancient Sanskrit wording and nineteenth-century scholarship are distinguished from the rights of digital editions. The existing source-specific CC BY-NC-SA 4.0 restrictions on the acquired VedaWeb texts continue to apply. No blanket reuse licence is asserted for other reference sites or modern scholarship. The University of Texas restored form is not substituted into the retained text.",
-  "morphology_review": "Assistant first-pass audit of all 85 entries. Targeted rechecks cover aorist imperative pāhi and śrudhi, dual imperative gatam versus participial gata, perfect dual āśāthe, present dual dadhāte, genitive singular sunvataḥ, plural possessive sutasomāḥ, dual sādhantā, and apásam agreeing with dakṣam. Lexical disputes and elliptical constructions remain explicit. This is not independent or specialist certification.",
+  "morphology_review": "The corrective pass covers the 27 entries in verses 1–3. The remaining 58 entries await rechecking.",
   "counts": {
     "verses": 9,
     "source_pada_units": 85,
@@ -224,11 +243,12 @@
           "alternatives": [
             "Visible or conspicuous is another lexical possibility. Beautiful is a contextual rendering, not proof that the wind is literally visible."
           ],
-          "status": "provisional",
+          "status": "uncertain",
           "source_url": "https://sacred-texts.com/hin/sbe32/sbe3260.htm",
           "position": 4,
           "source_pada_unit_position": 4,
-          "source_pada_unit": "darśata"
+          "source_pada_unit": "darśata",
+          "uncertainty_reason": "The address supports a quality that attracts attention. It leaves open how far darśata implies beauty or literal visibility."
         },
         {
           "surface": "ime",
@@ -357,11 +377,19 @@
           "GRETIL and Aufrecht write teṣām pāhi with final m, while Eichler writes तेषां पाहि with anusvara before p. This local nasal convention is recorded separately from the araṅkṛtāḥ spelling."
         ],
         "accent_validation": "not_claimed_from_unaccented_reference"
+      },
+      "first_pass_evidence": {
+        "syntax": "Vāyo and darśata address one god. Ā yāhi, pāhi and śrudhi are three singular commands. Ime somāḥ and araṃkṛtāḥ agree in the nominative plural, with an understood copula. Teṣām refers back to the portions available to drink. Havam is the accusative object of hearing.",
+        "context": "The speaker offers Vāyu pressed Soma and asks him to hear the call. Verse 2 identifies the people voicing the praise. The Padapāṭha adds iti after vāyo as a marker.",
+        "grammar_reference": "Macdonell, Vedic Grammar (1910), accent of successive verbs, example teṣām pāhi, śrudhi havam. Sāyaṇa on RV 1.2.1, alternatives under teṣām, including an understood portion.",
+        "translation_id": "translation.griffith-wikisource.01.002",
+        "quote": "Drink of them, hearken to our call.",
+        "comparison": "The partitive reading agrees with Griffith and with Sāyaṇa’s explanation of an understood share. I keep “the call” because havam is unqualified. Griffith supplies the speakers as possessors. The Soma context favors drinking over the homonymous command to protect."
       }
     },
     {
       "id": "rv.01.002.02",
-      "translation": "Vāyu, the singers praise you with recitations, directing them towards you. They have pressed Soma and know the appointed days.",
+      "translation": "Vāyu, the singers who have pressed Soma and know the days sing your praises with their hymns.",
       "status": "first_pass",
       "words": [
         {
@@ -400,11 +428,12 @@
           "alternatives": [
             "They sing to or celebrate you. Lexica differ in organizing jar- forms under gṝ or jṛ. This entry records the praise sense and leaves detailed root history open."
           ],
-          "status": "provisional",
-          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rvpp_01u.htm",
+          "status": "uncertain",
+          "source_url": "https://www.rigveda.co.uk/gravan.pdf#page=29",
           "position": 3,
           "source_pada_unit_position": 3,
-          "source_pada_unit": "jarante"
+          "source_pada_unit": "jarante",
+          "uncertainty_reason": "The singers and their hymns favor praise. An interpretation involving awakening would add a result for Vāyu that this clause leaves implicit."
         },
         {
           "surface": "tvām",
@@ -462,20 +491,21 @@
           "surface": "aharvidaḥ",
           "lemma": "aharvid",
           "grammar": "Compound adjective, masculine nominative plural, agreeing with jaritāraḥ. ahan, day, plus vid.",
-          "gloss": "knowing the appointed days",
+          "gloss": "knowing the days",
           "alternatives": [
             "Day-knowers is the close compound sense. Müller favors knowledge of ritual timing here and also discusses day-finders in other contexts. The ritual qualification is an interpretation."
           ],
-          "status": "provisional",
+          "status": "uncertain",
           "source_url": "https://sacred-texts.com/hin/sbe32/sbe3260.htm",
           "position": 8,
           "source_pada_unit_position": 8,
-          "source_pada_unit": "ahaḥ-vidaḥ"
+          "source_pada_unit": "ahaḥ-vidaḥ",
+          "uncertainty_reason": "The ritual context suggests knowledge of the right days. The compound itself leaves the timing unspecified. Compare the dual aharvidā applied to the Aśvins in RV 8.5.9 and 8.5.21."
         }
       ],
       "notes": [
         "jaritāraḥ, sutasomāḥ and aharvidaḥ describe the same plural group. tvām identifies the addressed object, Vāyu.",
-        "The translation expands the directional force of accha as directing the recitations towards you. This is an explanatory English clause, not a second finite verb in Sanskrit."
+        "Tvām accha directs the praise toward Vāyu. “Sing your praises” expresses that direction once. In RV 8.2.16 the Kaṇvas likewise address a god, there Indra, with the same ukthebhir jarante."
       ],
       "open_questions": [
         "Does aharvid here emphasize knowledge of ritual days or participation in bringing the daylight?",
@@ -502,11 +532,19 @@
           "GRETIL acchā and Eichler त्वामच्छा॑ correspond to Aufrecht áchā. Only this local cch/ch difference is allowed in the segmental comparison."
         ],
         "accent_validation": "not_claimed_from_unaccented_reference"
+      },
+      "first_pass_evidence": {
+        "syntax": "Jaritāraḥ is the plural subject of jarante, the sole finite verb. Sutasomāḥ and aharvidaḥ qualify those singers. Ukthebhiḥ is instrumental plural. Tvām with accha gives the singular addressee toward whom they sing.",
+        "context": "The hymn moves from an appeal to hear to a description of the singers. The same combination of instrument and verb appears in RV 8.2.16. The participle suta inside the compound describes the state of their Soma.",
+        "grammar_reference": "Thomson (2001), p. 323, on RV 8.2.16 and 1.2.2. Sāyaṇa on RV 1.2.2, jarante stuvanti and the gloss on aharvidaḥ.",
+        "translation_id": "translation.griffith-wikisource.01.002",
+        "quote": "Knowing the days, with Soma juice poured forth",
+        "comparison": "I follow Griffith on the days. The earlier “appointed” made the ritual explanation sound explicit. I render suta as pressed, linking the singers to preparation of Soma. The combination of singers, hymns and directed address supports praise over awakening."
       }
     },
     {
       "id": "rv.01.002.03",
-      "translation": "Vāyu, your reaching stream moves towards the giver, spreading wide for the drinking of Soma.",
+      "translation": "Vāyu, your voice carries far, reaching out to the giver of offerings for the drinking of Soma.",
       "status": "first_pass",
       "words": [
         {
@@ -543,27 +581,29 @@
           "alternatives": [
             "Penetrating or filling is possible depending on the interpretation of dhenā. Monier-Williams gives contact for pra-pṛc. Do not silently identify it with the different root pṝ, fill."
           ],
-          "status": "provisional",
+          "status": "uncertain",
           "source_url": "https://sanskrit.uohyd.ac.in/SKT/MW/169.html",
           "position": 3,
           "source_pada_unit_position": 3,
-          "source_pada_unit": "pra-pṛñcatī"
+          "source_pada_unit": "pra-pṛñcatī",
+          "uncertainty_reason": "Pra-pṛc suggests contact. The verse leaves its precise object implicit. Sāyaṇa connects it with Soma and takes it as praise of Soma’s qualities."
         },
         {
           "surface": "dhenā",
           "lemma": "dhenā",
           "grammar": "Noun, feminine nominative singular. Subject of jigāti.",
-          "gloss": "stream, provisionally",
+          "gloss": "voice (provisional)",
           "alternatives": [
             "This is the main unresolved word of the verse. Müller discusses a stream and lip or tongue imagery while explicitly acknowledging uncertainty.",
-            "Monier-Williams 1899, s.v. dhena/dhenā, records speech or voice for this verse with a question mark and attributes that reading to Sāyaṇa. This project has not directly verified the commentary passage.",
-            "The reports of traditional explanations in Müller and Monier-Williams are indirect evidence. The working stream reading remains provisional."
+            "In the Sanskrit commentary on RV 1.2.3 Sāyaṇa glosses dhenā as vāk, speech. RV 10.104.10 supplies a parallel where singular dhenā performs an act of praise.",
+            "Griffith’s stream is plausible in a Soma hymn. Compare RV 4.58.6, where the separated form is plural dhenāḥ and the verse explicitly evokes rivers and flowing. Here the singular and the verb of going permit either image."
           ],
-          "status": "provisional",
-          "source_url": "https://sacred-texts.com/hin/sbe32/sbe3260.htm",
+          "status": "uncertain",
+          "source_url": "https://indike.org/pramana/in.veda.samhita.rg%21sayana.1.2.3",
           "position": 4,
           "source_pada_unit_position": 4,
-          "source_pada_unit": "dhenā"
+          "source_pada_unit": "dhenā",
+          "uncertainty_reason": "Speech fits the preceding act of praise and Sāyaṇa’s reading. A stream or an image of the mouth fits the drinking context. The feminine singular agreement alone cannot decide."
         },
         {
           "surface": "jigāti",
@@ -624,7 +664,7 @@
       ],
       "notes": [
         "dhenā, prapṛñcatī and urūcī are feminine singular. jigāti supplies a singular action. tava attaches the described dhenā to Vāyu.",
-        "The working English selects stream while retaining speech and bodily imagery as alternatives. This is a visibly unresolved translation, not a settled account of a fluid or a physical force."
+        "Here “voice” follows Sāyaṇa’s gloss vāk. In his interpretation Vāyu tells the patron he will drink the offered Soma. That reply is the commentator’s expansion. The verse itself contains no quoted reply."
       ],
       "open_questions": [
         "What does dhenā denote in this occurrence: a stream, speech, a lip or tongue image, or another contextually supported sense?",
@@ -649,6 +689,14 @@
         ],
         "differences": [],
         "accent_validation": "not_claimed_from_unaccented_reference"
+      },
+      "first_pass_evidence": {
+        "syntax": "Tava connects dhenā with Vāyu. The feminine nominative singular participle prapṛñcatī and adjective urūcī qualify that subject. Jigāti is third person singular. I take dāśuṣe as the person reached and somapītaye as purpose. Neither dative supplies the grammatical subject.",
+        "context": "In verse 2 the singers address Vāyu. Here something of Vāyu’s goes to the giver. Reading it as voice makes the movement reciprocal. This interpretation remains provisional. Verse 4 turns to two gods.",
+        "grammar_reference": "Sāyaṇa on RV 1.2.3, dhenā vāk and his explanations of dāśuṣe and somapītaye. Monier-Williams (1899), s.v. pra-pṛc. Compare RV 10.104.10 and 4.58.6.",
+        "translation_id": "translation.griffith-wikisource.01.002",
+        "quote": "thy penetrating stream goes forth unto the worshipper",
+        "comparison": "Griffith chooses a stream. I provisionally choose voice because Sāyaṇa explicitly reads speech and in RV 10.104.10 dhenā praises. RV 4.58.6 has a flowing image with a plural form. Neither parallel settles this instance. “Carries far” combines jigāti and urūcī, while “reaching out” renders prapṛñcatī."
       }
     },
     {

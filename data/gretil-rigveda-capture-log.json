@@ -191,7 +191,14 @@
    "retrieval_url": "https://web.archive.org/web/20260223095702id_/https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn01u.htm",
    "transfer_coding_gzip": true,
    "findings": {
-    "missing_against_pinned_witness": [
+    "line_label_sequence_counts": {
+     "a->b": 1,
+     "a->c": 1853,
+     "a->d": 2,
+     "a->d->f": 89,
+     "whole": 61
+    },
+    "verses_written_on_a_single_line": [
      "065.01",
      "065.02",
      "065.03",
@@ -253,15 +260,9 @@
      "070.09",
      "070.10",
      "070.11"
-    ],
-    "line_label_sequence_counts": {
-     "a->-->>->b": 1,
-     "a->-->>->c": 1853,
-     "a->-->>->d": 2,
-     "a->-->>->d->-->>->f": 89
-    }
+    ]
    },
-   "content_validation": "1945 distinct labelled verses of 2006 in the pinned witness; 61 absent",
+   "content_validation": "2006 distinct labelled verses of 2006 in the pinned witness",
    "bytes": 341324,
    "sha256": "d1e3b555b006d196ddb4f1010c5f82f2408d8578f925c9b499dd5db3e60e5c64",
    "vendor_path": "corpus/vendor/gretil/rigveda/rv_hn01u.htm"
@@ -283,9 +284,9 @@
    "transfer_coding_gzip": false,
    "findings": {
     "line_label_sequence_counts": {
-     "a->-->>->c": 425,
-     "a->-->>->c->-->>->e": 1,
-     "a->-->>->e": 3
+     "a->c": 425,
+     "a->c->e": 1,
+     "a->e": 3
     }
    },
    "content_validation": "429 distinct labelled verses of 429 in the pinned witness",
@@ -311,7 +312,7 @@
    "transfer_coding_gzip": true,
    "findings": {
     "line_label_sequence_counts": {
-     "a->-->>->c": 617
+     "a->c": 617
     }
    },
    "content_validation": "617 distinct labelled verses of 617 in the pinned witness",
@@ -337,9 +338,9 @@
    "findings": {
     "line_label_sequence_counts": {
      "a": 1,
-     "a->-->>->b": 4,
-     "a->-->>->c": 583,
-     "a->-->>->c->-->>->d": 1
+     "a->b": 4,
+     "a->c": 583,
+     "a->c->d": 1
     },
     "verses_written_on_a_single_line": [
      "017.15"
@@ -370,8 +371,8 @@
    "findings": {
     "line_label_sequence_counts": {
      "a": 7,
-     "a->-->>->b": 16,
-     "a->-->>->c": 704
+     "a->b": 16,
+     "a->c": 704
     },
     "verses_written_on_a_single_line": [
      "024.01",
@@ -407,8 +408,8 @@
    "findings": {
     "line_label_sequence_counts": {
      "a": 4,
-     "a->-->>->b": 2,
-     "a->-->>->c": 759
+     "a->b": 2,
+     "a->c": 759
     },
     "verses_written_on_a_single_line": [
      "010.07",
@@ -440,7 +441,13 @@
    "retrieval_url": "https://web.archive.org/web/20260113034148id_/https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn07u.htm",
    "transfer_coding_gzip": false,
    "findings": {
-    "missing_against_pinned_witness": [
+    "line_label_sequence_counts": {
+     "a": 11,
+     "a->b": 1,
+     "a->c": 800,
+     "whole": 29
+    },
+    "verses_written_on_a_single_line": [
      "017.01",
      "017.02",
      "017.03",
@@ -469,14 +476,7 @@
      "034.18",
      "034.19",
      "034.20",
-     "034.21"
-    ],
-    "line_label_sequence_counts": {
-     "a": 11,
-     "a->-->>->b": 1,
-     "a->-->>->c": 800
-    },
-    "verses_written_on_a_single_line": [
+     "034.21",
      "056.01",
      "056.02",
      "056.03",
@@ -490,7 +490,7 @@
      "056.11"
     ]
    },
-   "content_validation": "812 distinct labelled verses of 841 in the pinned witness; 29 absent",
+   "content_validation": "841 distinct labelled verses of 841 in the pinned witness",
    "bytes": 149186,
    "sha256": "63c89a403f90be04f98d4e33982c0b855f346787bd10b6ff7977a4433824939f",
    "vendor_path": "corpus/vendor/gretil/rigveda/rv_hn07u.htm"
@@ -513,8 +513,8 @@
    "findings": {
     "line_label_sequence_counts": {
      "a": 13,
-     "a->-->>->c": 1689,
-     "a->-->>->d": 14
+     "a->c": 1689,
+     "a->d": 14
     },
     "verses_written_on_a_single_line": [
      "019.27",
@@ -556,8 +556,8 @@
    "findings": {
     "line_label_sequence_counts": {
      "a": 27,
-     "a->-->>->c": 1078,
-     "a->-->>->d->-->>->f": 3
+     "a->c": 1078,
+     "a->d->f": 3
     },
     "verses_written_on_a_single_line": [
      "067.16",
@@ -614,9 +614,9 @@
    "findings": {
     "line_label_sequence_counts": {
      "a": 10,
-     "a->-->>->b": 1,
-     "a->-->>->c": 1742,
-     "a->-->>->d": 1
+     "a->b": 1,
+     "a->c": 1742,
+     "a->d": 1
     },
     "verses_written_on_a_single_line": [
      "020.01",

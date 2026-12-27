@@ -20,7 +20,7 @@ Narrative studies are stored separately in `data/narrative-readings/`. They can 
 
 ## Current priority and the meaning of all
 
-Complete the Vedic and Upaniṣadic study before broadening into later literature. The active scope includes Saṃhitās, Brāhmaṇas, Āraṇyakas and Upaniṣads, with recension and school identities retained. The five representative Saṃhitā witnesses cover four traditions and both Yajurveda branches, but do not exhaust those traditions. Other identified recensions remain explicit work ahead.
+Complete the Vedic and Upaniṣadic study before broadening into later literature. The active scope includes Saṃhitās, Brāhmaṇas, Āraṇyakas and Upaniṣads, with recension and school identities retained. The [current scope](../data/study-scope.json) sets twelve minimum Saṃhitā targets. Use the [source evaluation](source-evaluation.md) for present limits and the [research programme](research-programme.md) for whole-text interpretation and testing. Other identified recensions remain explicit work ahead.
 
 The 108-name Muktikā register is a named collection with a source-based membership record. Its traditional Veda affiliations are stored separately from historical school affiliations. The catalogue remains extensible beyond that list. A page title or navigation link alone is insufficient evidence that the linked Sanskrit is the requested work.
 

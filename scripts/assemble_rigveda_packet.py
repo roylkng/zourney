@@ -1,28 +1,11 @@
 #!/usr/bin/env python3
 """Assemble a Rigveda reading packet from preserved source bytes plus authored analysis.
 
-The mechanical layer (Padapatha units, counts, Samhita comparison line, segmental
-comparison against both VedaWeb editions) is derived here from the preserved
-sources. The linguistic layer (rendering, lemma, grammar, gloss, alternatives,
-open questions) must be supplied by an author file. This script refuses to write
-a packet when any authored field is missing, so no unit can be silently padded
-with invented content.
-
-Usage:
-  python3 scripts/assemble_rigveda_packet.py \
-      --mandala 5 --hymn 1 --authored authored/rv-05-001.authored.json
-
-The authored file is a JSON object keyed by verse suffix ("01", "02", ...) with:
-  translation   provisional English rendering of the verse
-  notes         one-line summary of what the verse does
-  words         list, one per Padapatha unit, in source order, each with
-                lemma, grammar, gloss and optionally alternatives and status
-The optional hymn-level keys are open_questions, reading_structure and
-interpretive_findings.
+Requires the verse IDs, positional word mappings and evidence in docs/reading-quality.md.
+Use work/authored for incomplete drafts. Never overwrite canonical work from a partial input.
 """
 import argparse
 import difflib
-import hashlib
 import json
 import sys
 from pathlib import Path
@@ -30,6 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
+from reading_quality import check_evidence, reference_text, source_for
 from rigveda_packet_scaffold import PADAPATHA_URL, SAMHITA_URL, read_editions  # noqa: E402
 from collate_reading_sources import continuous, from_deva  # noqa: E402
 import importlib.util  # noqa: E402
@@ -38,12 +22,6 @@ REVIEW_NOTE = ("AI-prepared first-pass study material. Zero independent human re
                "Original provisional English renderings and grammatical explanations "
                "accompany separately cited ancient Sanskrit. This is neither a record of "
                "learner mastery nor an expert-certified edition.")
-
-UNRESOLVED_EXPLANATION = (
-    "A segmental difference between the GRETIL reference and this acquired edition that "
-    "has not been assigned to a documented orthographic convention. It is recorded as an "
-    "open question; neither source byte is changed to hide it.")
-
 
 def stray_scripts(text):
     """Return characters from writing systems this project does not author in.
@@ -165,44 +143,51 @@ def main():
     if not verses:
         raise SystemExit(f"rv.{args.mandala:02d}.{args.hymn:03d}: no verses in the source")
 
+    if set(verses) != {key for key in samhita if key.startswith(prefix)}:
+        raise SystemExit("Witness identifiers differ. Resolve missing or duplicate verse labels before assembly.")
     rows, problems = [], []
     for verse_key in verses:
         suffix = verse_key.split(".", 1)[1]
         vid = f"rv.{args.mandala:02d}.{verse_key}"
-        units = [entry["unit"] for entry in pada[verse_key]]
+        units, source_lines = source_for(vid)
         entry_authored = authored.get("verses", {}).get(suffix) or authored.get(suffix)
         if entry_authored is None:
             problems.append(f"{vid}: no authored content")
+            continue
+        if entry_authored.get("id") != vid:
+            problems.append(f"{vid}: supply the exact verse ID")
             continue
         words_spec = entry_authored.get("words")
         if words_spec is None or len(words_spec) != len(units):
             problems.append(f"{vid}: authored words {len(words_spec or [])} != "
                             f"{len(units)} pada units")
             continue
-        reference = ' '.join(item["text"].rstrip('|').strip()
-                             for item in samhita.get(verse_key, []))
-        samhita_absent = not reference
+        reference = reference_text(source_lines)
         words = []
         for position, (unit, spec) in enumerate(zip(units, words_spec), 1):
+            if (spec.get("surface") != unit or spec.get("source_pada_unit_position") != position
+                    or spec.get("source_pada_unit", unit) != unit or spec.get("position", position) != position):
+                problems.append(f"{vid}: authored unit {position} must be {unit!r} at this position")
             for field in ("lemma", "grammar", "gloss"):
                 if not spec.get(field):
                     problems.append(f"{vid} unit {position} ({unit}): missing {field}")
             words.append({
                 "source_pada_unit_position": position,
                 "surface": unit,
-                "lemma": spec["lemma"],
-                "grammar": spec["grammar"],
-                "gloss": spec["gloss"],
+                "lemma": spec.get("lemma", ""),
+                "grammar": spec.get("grammar", ""),
+                "gloss": spec.get("gloss", ""),
                 "alternatives": spec.get("alternatives", []),
                 "status": spec.get("status", "provisional"),
-                "source_url": PADAPATHA_URL.format(mandala=args.mandala),
+                **({"uncertainty_reason": spec["uncertainty_reason"]} if "uncertainty_reason" in spec else {}),
+                "source_url": spec.get("source_url") or PADAPATHA_URL.format(mandala=args.mandala),
                 "position": position,
                 "source_pada_unit": unit,
             })
         comparison = {"type": "assistant_segmental_text_comparison",
                       "witness_names": ["aufrecht", "eichler"],
                       "checked_storage_segments": [item["label"]
-                                                   for item in samhita.get(suffix, [])],
+                                                   for item in source_lines],
                       "comparisons": [], "declared_differences": [],
                       "accent_validation": "not_claimed_from_unaccented_reference"}
         for name in ("aufrecht", "eichler"):
@@ -220,26 +205,19 @@ def main():
                 comparison["declared_differences"].extend(
                     declared_differences(left, right, name))
         declared = comparison["declared_differences"]
-        if samhita_absent:
-            comparison["status"] = "witness_absent_declared"
-        elif not declared:
+        if not declared:
             comparison["status"] = "aligned"
         else:
             comparison["status"] = "differences_declared_by_position_pending_verification"
         rows.append({
             "id": vid,
-            "translation": entry_authored["translation"],
+            "translation": entry_authored.get("translation", ""),
+            "first_pass_evidence": entry_authored.get("first_pass_evidence"),
             "status": "first_pass",
             "words": words,
             "notes": entry_authored.get("notes", ""),
             "open_questions": entry_authored.get("open_questions", ""),
             "samhita_unaccented_reference": reference,
-            **({"samhita_reference_absent": True,
-                "samhita_reference_note":
-                    "This verse is absent from all three acquired Saṃhitā witnesses "
-                    "(GRETIL Saṃhitā, vedaweb aufrecht, vedaweb eichler). No comparison "
-                    "line exists; the absence is declared here and in the packet's open questions."}
-               if samhita_absent else {}),
             "samhita_reference_url": SAMHITA_URL.format(mandala=args.mandala),
             "padapatha_reference": ' | '.join(units),
             "padapatha_reference_url": PADAPATHA_URL.format(mandala=args.mandala),
@@ -248,6 +226,11 @@ def main():
             "witness_comparison": comparison,
         })
 
+        try:
+            check_evidence(rows[-1])
+        except ValueError as exc:
+            problems.append(str(exc))
+
     if problems:
         print(json.dumps({"status": "not_written", "problems": problems},
                          ensure_ascii=False, indent=1))
@@ -255,7 +238,7 @@ def main():
 
     packet = {
         "id": f"rv.{args.mandala:02d}.{args.hymn:03d}",
-        "title": authored.get("title", f"\u1e5aṛgveda {args.mandala}.{args.hymn:03d}"),
+        "title": authored.get("title", f"Ṛgveda {args.mandala}.{args.hymn:03d}"),
         "status": "first_pass",
         "source_refs": [
             {"label": (f"GRETIL/Sansknet, Rigveda Padapāṭha Mandala {args.mandala}. Exact "
@@ -292,9 +275,8 @@ def main():
             "coverage_entries": sum(len(row["words"]) for row in rows),
             "targeted_checks": [
                 "Verified that every Padapatha unit of every verse carries an authored analysis.",
-                "Verified that no unit was padded with invented content.",
-                "Verified that the declared witness adjustments are replayed by "
-                "scripts/collate_reading_sources.py.",
+                "Checked source forms, positions, evidence fields and the published excerpt.",
+                "Run scripts/collate_reading_sources.py separately to verify witness differences.",
             ]},
         "witness_comparison": {
             "type": "assistant_segmental_text_comparison",
@@ -307,7 +289,11 @@ def main():
                           for name in ("aufrecht", "eichler")]},
     }
     target = args.out / f"rv-{args.mandala:02d}-{args.hymn:03d}.json"
-    target.write_text(json.dumps(packet, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    try:
+        with target.open("x", encoding="utf-8") as stream:
+            stream.write(json.dumps(packet, ensure_ascii=False, indent=1) + "\n")
+    except FileExistsError:
+        raise SystemExit(f"{target} already exists. Assemble to a new staging directory and review the diff.")
     shown = target
     try:
         shown = target.relative_to(ROOT)

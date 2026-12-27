@@ -1,17 +1,19 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-27",
   "purpose": "Consolidated register gathering every missing item across English Upaniṣads, Sanskrit prose, Saṃhitās and source defects, with evidence-based acquirability status. This gathers the gaps; it does not acquire or complete them.",
-  "counting_note": "Generic archive.org hit counts are a weak signal, not witness certification. Zero hits means no located witness. Rights-blocked and lost/fragmentary items cannot be completed by acquisition alone.",
+  "counting_note": "Historical Archive hit counts precede the targeted search. All 47 English gaps now have compilation leads in english-upanishad-leads.json. Seven of ten prose targets have registered primary captures of varying extent. Two of the three pending titles have scan evidence. The third has a preliminary catalogue pointer. See the live source plan for all active identities.",
   "summary": {
     "english_upanishads_missing": 47,
     "english_zero_witness": 13,
     "english_generic_hits": 34,
-    "sanskrit_prose_missing": 10,
+    "sanskrit_prose_missing": 3,
     "sanskrit_prose_witness_located": 2,
     "samhita_missing": 2,
     "source_defects": 18,
-    "sanskrit_prose_acquired": 5
+    "sanskrit_prose_acquired": 7,
+    "sanskrit_prose_tracked": 10,
+    "english_compilation_candidates": 47
   },
   "english_upanishads": [
     {
@@ -21,8 +23,12 @@
       "muktika_no": 16,
       "traditional_veda": null,
       "archive_org_generic_hits": 0,
-      "acquirability": "no_witness_located",
-      "note": "No archive.org witness located for this title."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/aruneya-upanishad",
+      "historical_search": {
+        "acquirability": "no_witness_located",
+        "note": "No archive.org witness located for this title."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -31,8 +37,12 @@
       "muktika_no": 27,
       "traditional_veda": null,
       "archive_org_generic_hits": 0,
-      "acquirability": "no_witness_located",
-      "note": "No archive.org witness located for this title."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/nrsimhatapani-upanishad",
+      "historical_search": {
+        "acquirability": "no_witness_located",
+        "note": "No archive.org witness located for this title."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -41,8 +51,12 @@
       "muktika_no": 31,
       "traditional_veda": null,
       "archive_org_generic_hits": 0,
-      "acquirability": "no_witness_located",
-      "note": "No archive.org witness located for this title."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/ksurika-upanishad",
+      "historical_search": {
+        "acquirability": "no_witness_located",
+        "note": "No archive.org witness located for this title."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -51,8 +65,12 @@
       "muktika_no": 35,
       "traditional_veda": null,
       "archive_org_generic_hits": 0,
-      "acquirability": "no_witness_located",
-      "note": "No archive.org witness located for this title."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/sukarahasya-upanishad",
+      "historical_search": {
+        "acquirability": "no_witness_located",
+        "note": "No archive.org witness located for this title."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -61,8 +79,12 @@
       "muktika_no": 40,
       "traditional_veda": null,
       "archive_org_generic_hits": 5,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/brahmavidya-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -71,8 +93,12 @@
       "muktika_no": 44,
       "traditional_veda": null,
       "archive_org_generic_hits": 1,
-      "acquirability": "weak_single_hit",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/trisikhibrahmana-upanishad",
+      "historical_search": {
+        "acquirability": "weak_single_hit",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -81,8 +107,12 @@
       "muktika_no": 45,
       "traditional_veda": null,
       "archive_org_generic_hits": 8,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/sita-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -91,8 +121,12 @@
       "muktika_no": 47,
       "traditional_veda": null,
       "archive_org_generic_hits": 8,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/nirvana-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -101,8 +135,12 @@
       "muktika_no": 52,
       "traditional_veda": null,
       "archive_org_generic_hits": 8,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/tripadvibhuti-mahanarayana-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -111,8 +149,12 @@
       "muktika_no": 53,
       "traditional_veda": null,
       "archive_org_generic_hits": 2,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/advayataraka-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -121,8 +163,12 @@
       "muktika_no": 54,
       "traditional_veda": null,
       "archive_org_generic_hits": 0,
-      "acquirability": "no_witness_located",
-      "note": "No archive.org witness located for this title."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/ramarahasya-upanishad",
+      "historical_search": {
+        "acquirability": "no_witness_located",
+        "note": "No archive.org witness located for this title."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -131,8 +177,12 @@
       "muktika_no": 55,
       "traditional_veda": null,
       "archive_org_generic_hits": 3,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/ramatapani-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -141,8 +191,12 @@
       "muktika_no": 57,
       "traditional_veda": null,
       "archive_org_generic_hits": 0,
-      "acquirability": "no_witness_located",
-      "note": "No archive.org witness located for this title."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/mudgala-upanishad",
+      "historical_search": {
+        "acquirability": "no_witness_located",
+        "note": "No archive.org witness located for this title."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -151,8 +205,12 @@
       "muktika_no": 61,
       "traditional_veda": null,
       "archive_org_generic_hits": 0,
-      "acquirability": "no_witness_located",
-      "note": "No archive.org witness located for this title."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/mahat-upanishad",
+      "historical_search": {
+        "acquirability": "no_witness_located",
+        "note": "No archive.org witness located for this title."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -161,8 +219,12 @@
       "muktika_no": 63,
       "traditional_veda": null,
       "archive_org_generic_hits": 1,
-      "acquirability": "weak_single_hit",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/yogasikha-upanishad",
+      "historical_search": {
+        "acquirability": "weak_single_hit",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -171,8 +233,12 @@
       "muktika_no": 64,
       "traditional_veda": null,
       "archive_org_generic_hits": 2,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/turiyatitavadhuta-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -181,8 +247,12 @@
       "muktika_no": 65,
       "traditional_veda": null,
       "archive_org_generic_hits": 4,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/sannyasa-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -191,8 +261,12 @@
       "muktika_no": 66,
       "traditional_veda": null,
       "archive_org_generic_hits": 1,
-      "acquirability": "weak_single_hit",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/paramahamsaparivrajaka-upanishad",
+      "historical_search": {
+        "acquirability": "weak_single_hit",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -201,8 +275,12 @@
       "muktika_no": 67,
       "traditional_veda": null,
       "archive_org_generic_hits": 1,
-      "acquirability": "weak_single_hit",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/aksamalika-upanishad",
+      "historical_search": {
+        "acquirability": "weak_single_hit",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -211,8 +289,12 @@
       "muktika_no": 68,
       "traditional_veda": null,
       "archive_org_generic_hits": 1,
-      "acquirability": "weak_single_hit",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/avyakta-upanishad",
+      "historical_search": {
+        "acquirability": "weak_single_hit",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -221,8 +303,12 @@
       "muktika_no": 69,
       "traditional_veda": null,
       "archive_org_generic_hits": 0,
-      "acquirability": "no_witness_located",
-      "note": "No archive.org witness located for this title."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/ekaksara-upanishad",
+      "historical_search": {
+        "acquirability": "no_witness_located",
+        "note": "No archive.org witness located for this title."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -231,8 +317,12 @@
       "muktika_no": 70,
       "traditional_veda": null,
       "archive_org_generic_hits": 2,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/annapurna-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -241,8 +331,12 @@
       "muktika_no": 71,
       "traditional_veda": null,
       "archive_org_generic_hits": 8,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/surya-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -251,8 +345,12 @@
       "muktika_no": 72,
       "traditional_veda": null,
       "archive_org_generic_hits": 0,
-      "acquirability": "no_witness_located",
-      "note": "No archive.org witness located for this title."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/aksi-upanishad",
+      "historical_search": {
+        "acquirability": "no_witness_located",
+        "note": "No archive.org witness located for this title."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -261,8 +359,12 @@
       "muktika_no": 74,
       "traditional_veda": null,
       "archive_org_generic_hits": 2,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/kundika-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -271,8 +373,12 @@
       "muktika_no": 75,
       "traditional_veda": null,
       "archive_org_generic_hits": 3,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/savitri-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -281,8 +387,12 @@
       "muktika_no": 76,
       "traditional_veda": null,
       "archive_org_generic_hits": 8,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/atma-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -291,8 +401,12 @@
       "muktika_no": 77,
       "traditional_veda": null,
       "archive_org_generic_hits": 0,
-      "acquirability": "no_witness_located",
-      "note": "No archive.org witness located for this title."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/pasupatabrahma-upanishad",
+      "historical_search": {
+        "acquirability": "no_witness_located",
+        "note": "No archive.org witness located for this title."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -301,8 +415,12 @@
       "muktika_no": 78,
       "traditional_veda": null,
       "archive_org_generic_hits": 0,
-      "acquirability": "no_witness_located",
-      "note": "No archive.org witness located for this title."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/parabrahma-upanishad",
+      "historical_search": {
+        "acquirability": "no_witness_located",
+        "note": "No archive.org witness located for this title."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -311,8 +429,12 @@
       "muktika_no": 79,
       "traditional_veda": null,
       "archive_org_generic_hits": 8,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/avadhuta-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -321,8 +443,12 @@
       "muktika_no": 80,
       "traditional_veda": null,
       "archive_org_generic_hits": 2,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/tripuratapini-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -331,8 +457,12 @@
       "muktika_no": 81,
       "traditional_veda": null,
       "archive_org_generic_hits": 8,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/devi-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -341,8 +471,12 @@
       "muktika_no": 82,
       "traditional_veda": null,
       "archive_org_generic_hits": 8,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/tripura-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -351,8 +485,12 @@
       "muktika_no": 83,
       "traditional_veda": null,
       "archive_org_generic_hits": 1,
-      "acquirability": "weak_single_hit",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/katharudra-upanishad",
+      "historical_search": {
+        "acquirability": "weak_single_hit",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -361,8 +499,12 @@
       "muktika_no": 84,
       "traditional_veda": null,
       "archive_org_generic_hits": 5,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/bhavana-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -371,8 +513,12 @@
       "muktika_no": 89,
       "traditional_veda": null,
       "archive_org_generic_hits": 8,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/ganapati-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -381,8 +527,12 @@
       "muktika_no": 90,
       "traditional_veda": null,
       "archive_org_generic_hits": 7,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/darsana-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -391,8 +541,12 @@
       "muktika_no": 92,
       "traditional_veda": null,
       "archive_org_generic_hits": 8,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/mahavakya-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -401,8 +555,12 @@
       "muktika_no": 94,
       "traditional_veda": null,
       "archive_org_generic_hits": 1,
-      "acquirability": "weak_single_hit",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/pranagnihotra-upanishad",
+      "historical_search": {
+        "acquirability": "weak_single_hit",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -411,8 +569,12 @@
       "muktika_no": 97,
       "traditional_veda": null,
       "archive_org_generic_hits": 8,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/yajnavalkya-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -421,8 +583,12 @@
       "muktika_no": 99,
       "traditional_veda": null,
       "archive_org_generic_hits": 0,
-      "acquirability": "no_witness_located",
-      "note": "No archive.org witness located for this title."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/satyayani-upanishad",
+      "historical_search": {
+        "acquirability": "no_witness_located",
+        "note": "No archive.org witness located for this title."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -431,8 +597,12 @@
       "muktika_no": 100,
       "traditional_veda": null,
       "archive_org_generic_hits": 3,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/hayagriva-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -441,8 +611,12 @@
       "muktika_no": 101,
       "traditional_veda": null,
       "archive_org_generic_hits": 8,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/dattatreya-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -451,8 +625,12 @@
       "muktika_no": 102,
       "traditional_veda": null,
       "archive_org_generic_hits": 6,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/garuda-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -461,8 +639,12 @@
       "muktika_no": 105,
       "traditional_veda": null,
       "archive_org_generic_hits": 4,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/saubhagyalaksmi-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -471,8 +653,12 @@
       "muktika_no": 106,
       "traditional_veda": null,
       "archive_org_generic_hits": 6,
-      "acquirability": "generic_hits_need_verification",
-      "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/sarasvatirahasya-upanishad",
+      "historical_search": {
+        "acquirability": "generic_hits_need_verification",
+        "note": "Generic full-text matches; a real witness requires per-text verification of actual Upaniṣad wording, translator, edition and rights. Zero-hit items have no located witness."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     },
     {
       "category": "english_upanishad",
@@ -481,8 +667,12 @@
       "muktika_no": 107,
       "traditional_veda": null,
       "archive_org_generic_hits": 0,
-      "acquirability": "no_witness_located",
-      "note": "No archive.org witness located for this title."
+      "candidate_pointer": "english-upanishad-leads.json#/leads/bahvrca-upanishad",
+      "historical_search": {
+        "acquirability": "no_witness_located",
+        "note": "No archive.org witness located for this title."
+      },
+      "acquirability": "compilation_located_reuse_and_identity_unresolved"
     }
   ],
   "sanskrit_prose": [
@@ -510,30 +700,31 @@
     {
       "category": "sanskrit_prose",
       "work_id": "samavidhana-brahmana",
-      "witness": "4 generic archive.org hits; no direct Wikisource witness",
-      "acquirability": "weak_needs_verification",
-      "action": "Verify hit content; Ranade edition may exist."
+      "witness": "Burnell I (1873), ia-burnell-samavidhana-1873. OCR objects 42–143.",
+      "acquirability": "acquired_source_view_extent_unverified",
+      "action": "Check primary/annotation boundaries, errata and script against images. Volume I gives no English translation credit."
     },
     {
       "category": "sanskrit_prose",
       "work_id": "devatadhyaya-brahmana",
-      "witness": "1 weak archive.org hit",
-      "acquirability": "weak_single_hit",
-      "action": "Likely lost/fragmentary; verify the single hit."
+      "witness": "Sharma 1983 PDF index 47 and four electronic sections attributed to Pandey and TITUS.",
+      "acquirability": "candidate_rights_unresolved",
+      "action": "Check edition permissions separately from the digitizer mark. Keep commentary separate."
     },
     {
       "category": "sanskrit_prose",
       "work_id": "vamsa-brahmana",
       "witness": "ACQUIRED 2026-12-23: archive.org item shadvimsha_brahmana (PD Mark 1.0), Vaṃśa Brāhmaṇa (Kauthuma Samaveda), 2 source views. Tiny fragment; identity from noisy internal title; no colophon.",
       "acquirability": "acquired_fragment_uncertain",
-      "action": "Verify against printed editions; lineage content consistent with वंश."
+      "action": "Verify against printed editions; lineage content consistent with वंश.",
+      "additional_candidate": "Burnell 1873 captured as commentary reference only. Sharma reprint index 225 is separate and has unresolved rights."
     },
     {
       "category": "sanskrit_prose",
       "work_id": "jaiminiya-arseya-brahmana",
-      "witness": "4 generic archive.org hits",
-      "acquirability": "weak_needs_verification",
-      "action": "Verify; likely fragmentary."
+      "witness": "Burnell (1878), ia-burnell-jaiminiya-arseya-1878. Objects 26–55 including appendix.",
+      "acquirability": "acquired_source_view_extent_unverified",
+      "action": "Check the appendix boundary, errata, and local enumeration against the scan. Retain the 1967 lead separately."
     },
     {
       "category": "sanskrit_prose",
@@ -545,16 +736,16 @@
     {
       "category": "sanskrit_prose",
       "work_id": "samhitopanishad-brahmana",
-      "witness": "no archive.org or Wikisource witness",
-      "acquirability": "no_witness_located",
-      "action": "No witness located."
+      "witness": "Burnell 1877 scan archived as ia-burnell-samhitopanishad-1877, commentary only for accounting. Sharma reprint PDF index 107 and five electronic sections also located.",
+      "acquirability": "candidate_rights_unresolved",
+      "action": "Compare quoted wording with the five-section edition. Seek continuous primary text and a verified reuse route."
     },
     {
       "category": "sanskrit_prose",
       "work_id": "kathaka-aranyaka",
-      "witness": "no archive.org or Wikisource witness",
-      "acquirability": "no_witness_located",
-      "action": "No witness located; likely lost."
+      "witness": "GRETIL KathAr points to TITUS. TITUS KATHARBR lists preliminary Brāhmaṇa sections only.",
+      "acquirability": "catalogue_lead_only",
+      "action": "Establish what text is available and reusable. Distinguish it from the Kāṭhaka Saṃhitā and Kaṭha Upaniṣad."
     }
   ],
   "samhitas": [
@@ -652,11 +843,11 @@
     {
       "category": "source_defect",
       "id": "gretil-rv-hn-samhita-reference-incomplete",
-      "description": "The unaccented Saṃhitā reference family cited by every existing reading packet is incomplete in two mandalas. Mandala 1 is missing 61 verses and Mandala 7 is missing 29: the whole of RV 7.17 (7 verses), RV 7.32.3, and RV 7.34.1-21.",
-      "evidence": "rv_hn01u.htm carries 1945 distinct labelled verses against the pinned witness's 2006. rv_hn07u.htm carries 812 against 841. The comparison against corpus/normalized/rigveda.jsonl lists the exact absent identifiers; the eight remaining mandalas match exactly.",
-      "action": "The reference is a study aid, not an authoritative recension, and it is now recorded as such in the source register. Packets for RV 1.x and RV 7.17/7.32/7.34 must state that no Saṃhitā comparison line exists for the absent verses.",
-      "status": "found_and_measured",
-      "discovered_by": "scripts/acquire_gretil_rigveda.py and scripts/audit_gretil_rigveda_witnesses.py"
+      "status": "resolved_parser_error",
+      "description": "All 10,552 Saṃhitā identifiers occur. The old parser skipped 61 whole lines in book 1 and 29 in book 7.",
+      "evidence": "data/gretil-rigveda-witness-audit.json",
+      "action": "Keep the suffix optional. Compare actual vendor lines by passage ID.",
+      "counts_as_acquired_primary": false
     },
     {
       "category": "source_defect",
@@ -665,7 +856,8 @@
       "evidence": "The witness audit counts 703 run-together units and 421 doubled-hyphen units across the ten mandalas, with a per-mandala breakdown in data/gretil-rigveda-witness-audit.json.",
       "action": "Preserve verbatim in every packet and record the affected verse in its open questions. The pre-existing defect gretil-rvpp-merged-pada-units stays open: this is a wider class than the four instances it recorded.",
       "status": "found_and_measured",
-      "discovered_by": "scripts/audit_gretil_rigveda_witnesses.py"
+      "discovered_by": "scripts/audit_gretil_rigveda_witnesses.py",
+      "superseded_by": "See current heuristic counts in data/gretil-rigveda-witness-audit.json. Historical substring counts include lexical iti."
     },
     {
       "category": "source_defect",
@@ -674,7 +866,8 @@
       "evidence": "The ten-mandala audit counts 3,355 internal-space units in total, of which 2,680 carry an attached iti gloss and are normal padapatha practice. 675 carry no gloss and destroy a unit boundary. A declared heuristic on the presence of a compound hyphen splits those 675 into 165 likely two-fused-words cases such as 'yajñam naḥ' at RV 1.13.8, and 510 likely space-inside-one-word cases such as 'naki ḥ' at RV 1.48.6. The heuristic is a review aid, not a determination.",
       "action": "Preserve every such unit verbatim and never split it, because splitting would be a transcription correction rather than a source reading. Record the affected verse in the packet's open questions. The unit count drives the per-verse consistency gate, so a fused unit collapses two words into one word entry; that is recorded, not reconciled.",
       "status": "found_and_measured",
-      "discovered_by": "scripts/audit_gretil_rigveda_witnesses.py, extended while building RV 5.5.8"
+      "discovered_by": "scripts/audit_gretil_rigveda_witnesses.py, extended while building RV 5.5.8",
+      "superseded_by": "See current heuristic counts in data/gretil-rigveda-witness-audit.json. Historical substring counts include lexical iti."
     },
     {
       "category": "source_defect",
@@ -713,5 +906,125 @@
       "relation_to_other_defects": "Distinct from gretil-rvpp-verse-half-pada-separation-lost (RV 5.42.14), which lost pada separation but kept internal spaces, and from gretil-rvpp-non-gloss-multiword-runs, which counts units that still carry spaces.",
       "counts_as_acquired_primary": false
     }
-  ]
+  ],
+  "sama_candidate_audit": {
+    "as_of": "2026-12-27",
+    "scope": "Historical lead audit before the Burnell imports. Label counts are markup only. Use the current source register and docs/source-plan.md for capture status.",
+    "revision": "2c8f4d54ac050be01b9e8217b90d5b4ab43d78a9",
+    "candidates": [
+      {
+        "work_id": "jaiminiya-arseya-brahmana",
+        "source_index": "https://github.com/vishvAsa/vedAH_sAma/blob/2c8f4d54ac050be01b9e8217b90d5b4ab43d78a9/jaiminIyam/brAhmaNam/jaiminIya-ArSheya-brAhmaNam/sarva-prastutiH/_index.md",
+        "source_index_blob": "1cfa087c0a964188aeb9ca92d37cbcf37604f4de",
+        "checked_files": [
+          {
+            "path": "jaiminIyam/brAhmaNam/jaiminIya-ArSheya-brAhmaNam/sarva-prastutiH/01.md",
+            "git_blob": "03b0eeeca66cf11f66d28862e11d3a6c50adf97a",
+            "primary_label_count": 350
+          },
+          {
+            "path": "jaiminIyam/brAhmaNam/jaiminIya-ArSheya-brAhmaNam/sarva-prastutiH/02.md",
+            "git_blob": "8ee45bf56daa92e7abe81fc7847ad853ccfeab2d",
+            "primary_label_count": 350
+          },
+          {
+            "path": "jaiminIyam/brAhmaNam/jaiminIya-ArSheya-brAhmaNam/sarva-prastutiH/03.md",
+            "git_blob": "f22fb5cbab0b90a0e7966092ec569c54373d4cb8",
+            "primary_label_count": 346
+          }
+        ],
+        "internet_archive_candidate": "ftfz_jaiminiyarseya-jaiminiyopanishad-brahmanas-edited-by-bellikoth-ramachandra-sharm",
+        "archive_pdf_sha1_in_metadata": "39d2fbe3d68af623d24a00bbf47adf32aa04d7d5",
+        "archive_item_license_field": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "archive_metadata_url": "https://archive.org/metadata/ftfz_jaiminiyarseya-jaiminiyopanishad-brahmanas-edited-by-bellikoth-ramachandra-sharm",
+        "archive_check": "metadata_only"
+      },
+      {
+        "work_id": "samhitopanishad-brahmana",
+        "source_index": "https://github.com/vishvAsa/vedAH_sAma/blob/2c8f4d54ac050be01b9e8217b90d5b4ab43d78a9/tANDyam/aShTa-brAhmaNAni/saMhitopaniShad-brAhmaNam/sarva-prastutiH/_index.md",
+        "source_index_blob": "8e5a1682bee2305acb5aac3acfc5dfb1bebd88d5",
+        "checked_files": [
+          {
+            "path": "tANDyam/aShTa-brAhmaNAni/saMhitopaniShad-brAhmaNam/sarva-prastutiH/01.md",
+            "git_blob": "4dfe9ae2d467fd2237a7046316ff7621c1e82649",
+            "primary_label_count": 21
+          },
+          {
+            "path": "tANDyam/aShTa-brAhmaNAni/saMhitopaniShad-brAhmaNam/sarva-prastutiH/02.md",
+            "git_blob": "106495799c385c54098146457ff378adef457dfd",
+            "primary_label_count": 24
+          },
+          {
+            "path": "tANDyam/aShTa-brAhmaNAni/saMhitopaniShad-brAhmaNam/sarva-prastutiH/03.md",
+            "git_blob": "9328ef5fb23d3c72301b3f494b2174b4e83f5cfe",
+            "primary_label_count": 28
+          },
+          {
+            "path": "tANDyam/aShTa-brAhmaNAni/saMhitopaniShad-brAhmaNam/sarva-prastutiH/04.md",
+            "git_blob": "7c093a5101d0867b5150aec185d467be491c5bfe",
+            "primary_label_count": 14
+          },
+          {
+            "path": "tANDyam/aShTa-brAhmaNAni/saMhitopaniShad-brAhmaNam/sarva-prastutiH/05.md",
+            "git_blob": "83a2d2fa540b7d21e930c94ea34a630686d6a77c",
+            "primary_label_count": 14
+          }
+        ],
+        "internet_archive_candidate": "jotq_devatadhyaya-samhitopanisad-vamsa-brahmanas-with-english-commentaries-ed-by-beli",
+        "archive_pdf_sha1_in_metadata": "e873b599c9ac9a3be94008951a48d14350ca77ae",
+        "archive_item_license_field": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "archive_metadata_url": "https://archive.org/metadata/jotq_devatadhyaya-samhitopanisad-vamsa-brahmanas-with-english-commentaries-ed-by-beli",
+        "archive_check": "pdf_hash_and_sample_pages_verified_conflicting_rights_not_imported"
+      },
+      {
+        "work_id": "samavidhana-brahmana",
+        "source_index": "https://github.com/vishvAsa/vedAH_sAma/blob/2c8f4d54ac050be01b9e8217b90d5b4ab43d78a9/tANDyam/aShTa-brAhmaNAni/sAmavidhAna-brAhmaNam/sarva-prastutiH/_index.md",
+        "source_index_blob": "64b2e1e3a42e7e73aaf943a1e546675c2a792e78",
+        "checked_files": [
+          {
+            "path": "tANDyam/aShTa-brAhmaNAni/sAmavidhAna-brAhmaNam/sarva-prastutiH/01.md",
+            "git_blob": "981480d7ad4135bde03f006dbf416b8c5b76b5f6",
+            "primary_label_count": 278
+          }
+        ],
+        "internet_archive_candidate": "ardv_samavidhana-brahmana-commentary-vedartha-prakash-commentator-sayana-transla",
+        "archive_pdf_sha1_in_metadata": "dc8ede58c505fde108231fde0db174128e16f1bc",
+        "archive_item_license_field": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "archive_metadata_url": "https://archive.org/metadata/ardv_samavidhana-brahmana-commentary-vedartha-prakash-commentator-sayana-transla",
+        "archive_check": "metadata_only"
+      },
+      {
+        "work_id": "devatadhyaya-brahmana",
+        "source_index": "https://github.com/vishvAsa/vedAH_sAma/blob/2c8f4d54ac050be01b9e8217b90d5b4ab43d78a9/tANDyam/aShTa-brAhmaNAni/daivata-brAhmaNam/sarva-prastutiH/_index.md",
+        "source_index_blob": "fb2f2c9d63c692330d247c24f8b457ac2c03d3d0",
+        "checked_files": [
+          {
+            "path": "tANDyam/aShTa-brAhmaNAni/daivata-brAhmaNam/sarva-prastutiH/01.md",
+            "git_blob": "68b83f61686169ba6897121496ce6bf064b97855",
+            "primary_label_count": 30
+          },
+          {
+            "path": "tANDyam/aShTa-brAhmaNAni/daivata-brAhmaNam/sarva-prastutiH/02.md",
+            "git_blob": "a6c246399385af315c2a3288689aaafa1a2df700",
+            "primary_label_count": 19
+          },
+          {
+            "path": "tANDyam/aShTa-brAhmaNAni/daivata-brAhmaNam/sarva-prastutiH/03.md",
+            "git_blob": "577edfb5aa8eabebcfba4e0960db075ce182989b",
+            "primary_label_count": 32
+          },
+          {
+            "path": "tANDyam/aShTa-brAhmaNAni/daivata-brAhmaNam/sarva-prastutiH/04.md",
+            "git_blob": "e466d79d47fb0a247f0a1f89127ffece1482db23",
+            "primary_label_count": 25
+          }
+        ],
+        "internet_archive_candidate": "jotq_devatadhyaya-samhitopanisad-vamsa-brahmanas-with-english-commentaries-ed-by-beli",
+        "archive_pdf_sha1_in_metadata": "e873b599c9ac9a3be94008951a48d14350ca77ae",
+        "archive_item_license_field": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "archive_metadata_url": "https://archive.org/metadata/jotq_devatadhyaya-samhitopanisad-vamsa-brahmanas-with-english-commentaries-ed-by-beli",
+        "archive_check": "pdf_hash_and_sample_pages_verified_conflicting_rights_not_imported"
+      }
+    ]
+  }
 }

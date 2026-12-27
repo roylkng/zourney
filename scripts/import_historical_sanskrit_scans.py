@@ -59,7 +59,7 @@ def main():
                     "work_id": witness["work_id"],
                     "source_id": witness["source_id"],
                     "reference": f"{witness['short_title']} · scan page {index + 1} · uncorrected OCR",
-                    "script": "Devanagari",
+                    "script": witness.get("script", "Devanagari"),
                     "text": projected,
                     "source_text": projected,
                     "source_span": {"start": 0, "end": len(projected), "coordinate_system": "decoded_djvu_object_word_projection"},

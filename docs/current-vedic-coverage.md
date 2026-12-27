@@ -34,12 +34,12 @@ Generated from registered source bytes, normalized records and separate source v
 | Ṛgveda Khilāni | Selected witness structured | 604 | 0 |
 | Ṛgveda Saṃhitā, Āśvalāyana | Acquisition pending | 0 | 0 |
 | Ṣaḍviṃśa Brāhmaṇa | Source pages captured, extent unverified | 0 | 225 |
-| Sāmavidhāna Brāhmaṇa | Acquisition pending | 0 | 0 |
+| Sāmavidhāna Brāhmaṇa | Source pages captured, extent unverified | 0 | 102 |
 | Ārṣeya Brāhmaṇa, Kauthuma | Source pages captured, extent unverified | 0 | 268 |
 | Devatādhyāya Brāhmaṇa | Acquisition pending | 0 | 0 |
 | Saṃhitopaniṣad Brāhmaṇa | Acquisition pending | 0 | 0 |
 | Vaṃśa Brāhmaṇa | Source pages captured, extent unverified | 0 | 2 |
-| Jaiminīya Ārṣeya Brāhmaṇa | Acquisition pending | 0 | 0 |
+| Jaiminīya Ārṣeya Brāhmaṇa | Source pages captured, extent unverified | 0 | 30 |
 | Kāṭhaka Brāhmaṇa, remnants | Source pages captured, extent unverified | 0 | 10 |
 | Kāṭhaka Āraṇyaka | Acquisition pending | 0 | 0 |
 | Nārāyaṇa Sūkta | Embedded hymn captured | 0 | 1 |

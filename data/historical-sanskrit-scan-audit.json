@@ -1,14 +1,16 @@
 {
   "schema_version": 1,
   "manifest_path": "data/historical-sanskrit-scan-witnesses.json",
-  "manifest_sha256": "0e73452ad4c97686d2897422740df12297214d2ff759a1dcd65300cd4fd3676a",
+  "manifest_sha256": "5f40bb0975326b3c4e6e1b114ce0fa2db00569d512a03a90e45c23dc31dea340",
   "audit_scope": "Every DjVu OBJECT and WORD is inventoried. The exact original files remain the authority. OCR page presence is not verse completeness or Sanskrit accuracy.",
-  "source_witnesses": 10,
-  "separate_source_views": 1564,
+  "source_witnesses": 14,
+  "separate_source_views": 1696,
   "structured_passages_added": 0,
   "reading_records_added": 0,
   "reference_only_sources": [
-    "ia-caland-jaiminiya-abbreviated-1907"
+    "ia-caland-jaiminiya-abbreviated-1907",
+    "ia-burnell-samhitopanishad-1877",
+    "ia-burnell-vamsa-1873"
   ],
   "sources": [
     {
@@ -23628,6 +23630,3888 @@
           "projection_sha256": "68f85febd38657a75b51698d8d9b98bdf2b9bc4f216c543eccb4a45cb439d4d2",
           "has_word_text": true,
           "view_id": "sourceview.taittiriya-2014.scan.0329"
+        }
+      ]
+    },
+    {
+      "source_id": "ia-burnell-samavidhana-1873",
+      "work_id": "samavidhana-brahmana",
+      "ocr_path": "corpus/vendor/internet-archive/india.history.resource.85715/source_djvu.xml",
+      "ocr_sha256": "cca2d983a6442af1324ca0c936610419584cfff36bc0afc0776d4886ff022fe2",
+      "scan_path": "corpus/vendor/internet-archive/india.history.resource.85715/source.pdf",
+      "scan_sha256": "c89c2c26e20363d4aa1e2991354c445039757957650348c0e62ed81e2f9951ae",
+      "source_ocr_objects": 148,
+      "body_ocr_objects": 102,
+      "nonempty_body_objects": 102,
+      "empty_body_object_indices": [],
+      "separate_source_views": 102,
+      "captured_word_elements": 32892,
+      "reader_word_elements": 22103,
+      "classification_counts": {
+        "ancillary_outside_selected_body": 46,
+        "selected_primary_scan_body": 102
+      },
+      "pages": [
+        {
+          "object_index": 0,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 9,
+          "word_count": 29,
+          "projection_chars": 130,
+          "projection_sha256": "56d9d4e1a5243899c47e7add2046fdea8101c6aeb9470c75cf3bef32cfcb21e2",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 1,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 11,
+          "word_count": 38,
+          "projection_chars": 198,
+          "projection_sha256": "e606ad3329ee818c9c7f77a608908c161d064c1e9769e1ad5706ba3c553d34bd",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 2,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 0,
+          "word_count": 0,
+          "projection_chars": 0,
+          "projection_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "has_word_text": false,
+          "view_id": null
+        },
+        {
+          "object_index": 3,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 0,
+          "word_count": 0,
+          "projection_chars": 0,
+          "projection_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "has_word_text": false,
+          "view_id": null
+        },
+        {
+          "object_index": 4,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 20,
+          "word_count": 60,
+          "projection_chars": 334,
+          "projection_sha256": "bb39e6a2d4c91c8b5daea9b810fed87950267182a2fb7dc07f9158bdeb8a1a30",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 5,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 4,
+          "word_count": 9,
+          "projection_chars": 56,
+          "projection_sha256": "0aa5e8480ddd97d8326c6f48cc724b7cae9afdfdb9749da72445b2c314c592f5",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 6,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 5,
+          "word_count": 14,
+          "projection_chars": 94,
+          "projection_sha256": "a2046e5deb2cde27971882502ebd1f3792ded3afbd1bcf62f633d1e670a1a682",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 7,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 0,
+          "word_count": 0,
+          "projection_chars": 0,
+          "projection_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "has_word_text": false,
+          "view_id": null
+        },
+        {
+          "object_index": 8,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 27,
+          "word_count": 231,
+          "projection_chars": 1366,
+          "projection_sha256": "eacca351fe7517039ef52e930fd8a381d96f7103f8282b01a0a133b6b4466412",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 9,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 38,
+          "word_count": 430,
+          "projection_chars": 2434,
+          "projection_sha256": "ba424cf3f1c1252b7169b7bf4da48800b8d2ef5c2b61edc4efeb77fd2ed6166c",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 10,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 35,
+          "word_count": 322,
+          "projection_chars": 1999,
+          "projection_sha256": "9e6d2a90ef9275657f06791bf6dc35263318ecc66a4a111c607f3c7b368012c5",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 11,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 35,
+          "word_count": 335,
+          "projection_chars": 1923,
+          "projection_sha256": "655d8d232e1bd1678d6d14cf8c329fd6cb1b535dae810381ccac54757c2922e4",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 12,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 35,
+          "word_count": 347,
+          "projection_chars": 2112,
+          "projection_sha256": "9eb8585c4c308ad16e248f6c8e3cdc82b43cbbf7723e9ba6c888945f1a8d3597",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 13,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 31,
+          "word_count": 278,
+          "projection_chars": 1625,
+          "projection_sha256": "518e593f73d4db4475c86b586450012fd94b0f4b9059e733c5aa6d917f41f908",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 14,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 31,
+          "word_count": 298,
+          "projection_chars": 1676,
+          "projection_sha256": "89dab53cc318946f49e81fc740391e077d280c1c92798a0a174cffefbc3e4a97",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 15,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 34,
+          "word_count": 376,
+          "projection_chars": 2116,
+          "projection_sha256": "c925730302c511801706bea6951080344f62ab5ed5064f9bf2d2068310f8eb02",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 16,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 32,
+          "word_count": 268,
+          "projection_chars": 1613,
+          "projection_sha256": "c7f9d295b13d741b66ffb57280fafb6b5f2968c0d00f405e70abe5d4d137536b",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 17,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 31,
+          "word_count": 282,
+          "projection_chars": 1678,
+          "projection_sha256": "7d707ce82cf29446f36c7902b6b0da97e2233c675f067670bae7f90e65e68518",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 18,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 33,
+          "word_count": 313,
+          "projection_chars": 1759,
+          "projection_sha256": "116d141e6953a47ee0d3ac4c11db5f9aa6af3b79018612c8f598300a4823280f",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 19,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 33,
+          "word_count": 326,
+          "projection_chars": 1772,
+          "projection_sha256": "3389c7b77241bfbf87f7d9bf6dfc0715e4e07bef2c5a2f38ffc5b024e7e5ef16",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 20,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 31,
+          "word_count": 286,
+          "projection_chars": 1621,
+          "projection_sha256": "8f47691b9a67df224b49b429fe1f2e724001321776fb76738c3ce40d6526a797",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 21,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 32,
+          "word_count": 290,
+          "projection_chars": 1763,
+          "projection_sha256": "7e50c0539bb9ab3f1fdbb155a5e76be4e17ceda6798bf1d902b274af7afbaa59",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 22,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 31,
+          "word_count": 274,
+          "projection_chars": 1600,
+          "projection_sha256": "f7a4e5c177672daf6b01d1144b77581481cbb7939e69db71ddc9d52ce5f1e6fc",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 23,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 32,
+          "word_count": 295,
+          "projection_chars": 1835,
+          "projection_sha256": "e6c7fd009a242bd27dfe38e7fc3e2a0a303acb851a1be0846746d5362274e463",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 24,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 31,
+          "word_count": 289,
+          "projection_chars": 1669,
+          "projection_sha256": "dc5adaa132944b723455539cf03503f2e3db2f7372063d0917aa4634cd642c85",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 25,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 31,
+          "word_count": 261,
+          "projection_chars": 1616,
+          "projection_sha256": "0adf91ab86abc9d1100f4f4cb8be6e09326a9ed8b6780f8c834c7a9229fa160a",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 26,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 33,
+          "word_count": 321,
+          "projection_chars": 1881,
+          "projection_sha256": "4242cbe6824661991b6c4a44b7e123ec11ea53b0691988c792184b9e45554cff",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 27,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 33,
+          "word_count": 307,
+          "projection_chars": 1760,
+          "projection_sha256": "01f1fd7a3e6e3945819ed7f50534553818511a2f240e334c83c66dfc5802b9e9",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 28,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 31,
+          "word_count": 291,
+          "projection_chars": 1667,
+          "projection_sha256": "e57ae01ecfc88a5c4b292c3fbbf0e26271ea03c8bcc8a6d02959fff3cac38235",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 29,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 31,
+          "word_count": 277,
+          "projection_chars": 1612,
+          "projection_sha256": "8988298562d5043cc197c9b118f31d189053a98c541f2a1475a71b6c38bc54ec",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 30,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 33,
+          "word_count": 340,
+          "projection_chars": 1937,
+          "projection_sha256": "5f8396ca8411c985125d6b7d678475d19a2621110e6cb51b759d4d6fd52d5ff0",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 31,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 32,
+          "word_count": 285,
+          "projection_chars": 1641,
+          "projection_sha256": "ea9f20f9e30f7c776c0bfc2e7af2cf13766e7c0db1fa210760eb60927275df15",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 32,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 32,
+          "word_count": 255,
+          "projection_chars": 1641,
+          "projection_sha256": "f564e24550e4f686f3bd2dfb955f0b415d539a565bfeda995fbd90709f0bdb09",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 33,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 30,
+          "word_count": 262,
+          "projection_chars": 1518,
+          "projection_sha256": "9f2843eb1cfbaba94e546a22171c3ac09f891e63f4caad4c501e8ff2a211df2a",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 34,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 32,
+          "word_count": 287,
+          "projection_chars": 1619,
+          "projection_sha256": "0aa8f44e87da692de3d0c1e3fcfb034d93f83d9a7790ecadfb8ca3dff1693024",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 35,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 33,
+          "word_count": 327,
+          "projection_chars": 1795,
+          "projection_sha256": "1300b83f8a5114fbbe399ceb2db938072c1aadf362cdb8c0791b0c4b109ed262",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 36,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 33,
+          "word_count": 334,
+          "projection_chars": 1906,
+          "projection_sha256": "9ac59b41a211d7dd81d8cd38a0fb0d467efc694c7e9708abbee411e4ee5376ab",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 37,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 9,
+          "word_count": 76,
+          "projection_chars": 441,
+          "projection_sha256": "93ffe7f523df599a5c84cd876e3f0c5c3f2c1f7f10bd45abc86369bb1c8d022a",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 38,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 27,
+          "word_count": 258,
+          "projection_chars": 1451,
+          "projection_sha256": "924c896c8c6776017ca87ed34b5b830c5b47efb4f1ec0ee378df4f45576fb110",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 39,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 38,
+          "word_count": 394,
+          "projection_chars": 2167,
+          "projection_sha256": "b50bf5d4b5ab052881ce93d516f9b904e903915942717fab1113628f65733382",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 40,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 38,
+          "word_count": 324,
+          "projection_chars": 1662,
+          "projection_sha256": "ab7710d8bf276f982b1fd629bd35b12653ce54aecb30261b0ab7cc89e22ada41",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 41,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 34,
+          "word_count": 276,
+          "projection_chars": 1632,
+          "projection_sha256": "ae9085fff2734047797e704c9406a097fa3982f6892ef4f5236e3f2727987c47",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 42,
+          "classification": "selected_primary_scan_body",
+          "line_count": 25,
+          "word_count": 148,
+          "projection_chars": 1186,
+          "projection_sha256": "f4fbd7108fb30695cb5cee764cb5b0666f82079399d560f9800c7899aaf7a61b",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0042"
+        },
+        {
+          "object_index": 43,
+          "classification": "selected_primary_scan_body",
+          "line_count": 34,
+          "word_count": 210,
+          "projection_chars": 1814,
+          "projection_sha256": "49d0edae3454ee4047c8b08e643ad2ed4eeb59a393f4331f011eb0606c1dc6aa",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0043"
+        },
+        {
+          "object_index": 44,
+          "classification": "selected_primary_scan_body",
+          "line_count": 34,
+          "word_count": 217,
+          "projection_chars": 1864,
+          "projection_sha256": "fd4aa93faaa2b76a03f3a114f70a311d33f1f2d1c97f8e214fb68e22459c63de",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0044"
+        },
+        {
+          "object_index": 45,
+          "classification": "selected_primary_scan_body",
+          "line_count": 32,
+          "word_count": 228,
+          "projection_chars": 1601,
+          "projection_sha256": "715e355648b4e1a139e53e6c8190d252dad93f9ffec13f04fdbc77c2219a1e24",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0045"
+        },
+        {
+          "object_index": 46,
+          "classification": "selected_primary_scan_body",
+          "line_count": 34,
+          "word_count": 245,
+          "projection_chars": 1882,
+          "projection_sha256": "60375e41807c3f491195b5c23a507332c1092b8090877089d393b431c365b557",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0046"
+        },
+        {
+          "object_index": 47,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 257,
+          "projection_chars": 1741,
+          "projection_sha256": "c73356f1235e935023d94ce8d7eea22fe6cbb7f71175573fb9b8ff60c0f57fcb",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0047"
+        },
+        {
+          "object_index": 48,
+          "classification": "selected_primary_scan_body",
+          "line_count": 32,
+          "word_count": 269,
+          "projection_chars": 1827,
+          "projection_sha256": "51184892e640d0871847972d0f05c23dc3a9bd3d61bb7cbe88471e51a0496fc7",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0048"
+        },
+        {
+          "object_index": 49,
+          "classification": "selected_primary_scan_body",
+          "line_count": 32,
+          "word_count": 205,
+          "projection_chars": 1543,
+          "projection_sha256": "e149e4a6b041b08f9fa96a2df114e47d73f222fd6cc35f1f5cc6f5eabf32dda6",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0049"
+        },
+        {
+          "object_index": 50,
+          "classification": "selected_primary_scan_body",
+          "line_count": 31,
+          "word_count": 202,
+          "projection_chars": 1585,
+          "projection_sha256": "c5b53318f5bda193536d1472c58f3acb3c95b87165d353a94ee8c9b48e5f2cff",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0050"
+        },
+        {
+          "object_index": 51,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 233,
+          "projection_chars": 1833,
+          "projection_sha256": "a55364a74ea712e14ddf38ed558740440eefcc1a6cf892ec499460167c635bba",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0051"
+        },
+        {
+          "object_index": 52,
+          "classification": "selected_primary_scan_body",
+          "line_count": 31,
+          "word_count": 213,
+          "projection_chars": 1569,
+          "projection_sha256": "51b7e7ca966bda1a06bbdeabb3474cb0f43fb51bb6de895e14a90c3a943014e2",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0052"
+        },
+        {
+          "object_index": 53,
+          "classification": "selected_primary_scan_body",
+          "line_count": 36,
+          "word_count": 275,
+          "projection_chars": 2007,
+          "projection_sha256": "5d0cdcca058c15dc8f54a805acced0b0610470694e5a46ce7eca1e068089972f",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0053"
+        },
+        {
+          "object_index": 54,
+          "classification": "selected_primary_scan_body",
+          "line_count": 37,
+          "word_count": 255,
+          "projection_chars": 2131,
+          "projection_sha256": "f5cb258f0fd2992425f4d2dae0dc40c12764720087bda44beea4e9b448f5c856",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0054"
+        },
+        {
+          "object_index": 55,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 200,
+          "projection_chars": 1791,
+          "projection_sha256": "a0fd2f8654458997544c4584c4b05e8173d6ee59fb384bf9610d68f5584eb96d",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0055"
+        },
+        {
+          "object_index": 56,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 202,
+          "projection_chars": 1592,
+          "projection_sha256": "158be7e4293c2ec8151243547cf244a945eb16cd828abc1164ff73e3391aa293",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0056"
+        },
+        {
+          "object_index": 57,
+          "classification": "selected_primary_scan_body",
+          "line_count": 36,
+          "word_count": 234,
+          "projection_chars": 1926,
+          "projection_sha256": "f7df9843551c55808d31c96d8a1ead869f0da917df46a88341b8e255862feba2",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0057"
+        },
+        {
+          "object_index": 58,
+          "classification": "selected_primary_scan_body",
+          "line_count": 36,
+          "word_count": 206,
+          "projection_chars": 1857,
+          "projection_sha256": "4973345a3fbce4ac030d840880bb117cd96ef9ab1cb6813c45c715494f30c812",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0058"
+        },
+        {
+          "object_index": 59,
+          "classification": "selected_primary_scan_body",
+          "line_count": 34,
+          "word_count": 220,
+          "projection_chars": 1627,
+          "projection_sha256": "39f0ca10eb3f98b3a77785dd571d42ce4e2b60cac1ecb755a2c325a3c4c4ee45",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0059"
+        },
+        {
+          "object_index": 60,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 224,
+          "projection_chars": 1787,
+          "projection_sha256": "c87e9d031ebc8ce4c8d659b400c1756d1254aac548d16f8719c6b529acc99ee6",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0060"
+        },
+        {
+          "object_index": 61,
+          "classification": "selected_primary_scan_body",
+          "line_count": 34,
+          "word_count": 218,
+          "projection_chars": 1908,
+          "projection_sha256": "4ea477f511b9db8f1b024fbe186c96ad4e600015ef00bb780f7376add2b4e992",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0061"
+        },
+        {
+          "object_index": 62,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 226,
+          "projection_chars": 1746,
+          "projection_sha256": "0644938fb8c784fdf7d519548f3f1f4d6b08c58d621247bc15ab0e3ade78fad9",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0062"
+        },
+        {
+          "object_index": 63,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 224,
+          "projection_chars": 1714,
+          "projection_sha256": "5f13d6ac3482d0b96f56b37372ad72a456cd5b8bcf59f7ddd922b4ddcb3c7935",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0063"
+        },
+        {
+          "object_index": 64,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 247,
+          "projection_chars": 1661,
+          "projection_sha256": "6572c1bb52cf4c892f1a30721f7ba0baa72f5fb03672b7bd86804c24eb5bae92",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0064"
+        },
+        {
+          "object_index": 65,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 231,
+          "projection_chars": 1587,
+          "projection_sha256": "219bb90b931c6857ac9d5d8a02be3d2d7ce27024f92946088b84f2233620395e",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0065"
+        },
+        {
+          "object_index": 66,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 192,
+          "projection_chars": 1662,
+          "projection_sha256": "2b6dc59935ca512e6510de8e02add2a3b1b3d6d290af95033a8b259d38ea1019",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0066"
+        },
+        {
+          "object_index": 67,
+          "classification": "selected_primary_scan_body",
+          "line_count": 34,
+          "word_count": 194,
+          "projection_chars": 1822,
+          "projection_sha256": "0552f35588e5c52976b16dc83fe878cd26bca8a64c476aa16adf239581cf103a",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0067"
+        },
+        {
+          "object_index": 68,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 273,
+          "projection_chars": 1633,
+          "projection_sha256": "47b370de89578dc3507c8c125697299e090a3c31f2daac0377038ce6f952ed3f",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0068"
+        },
+        {
+          "object_index": 69,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 296,
+          "projection_chars": 1588,
+          "projection_sha256": "b8f67ef3dac8fa5cfbe854e854a28ec2f5f1f7516c2f2ce4c2431f1d7832cbba",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0069"
+        },
+        {
+          "object_index": 70,
+          "classification": "selected_primary_scan_body",
+          "line_count": 32,
+          "word_count": 192,
+          "projection_chars": 1554,
+          "projection_sha256": "9bb1ba654ff1a62ba53fbddd2bd40792a2c8dde66c495484256e1d85005a9012",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0070"
+        },
+        {
+          "object_index": 71,
+          "classification": "selected_primary_scan_body",
+          "line_count": 34,
+          "word_count": 234,
+          "projection_chars": 1741,
+          "projection_sha256": "ae83cc5ae57ebcea66490a1ebe3faaa4622be94b04a5ad4a9898896d303a1bb3",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0071"
+        },
+        {
+          "object_index": 72,
+          "classification": "selected_primary_scan_body",
+          "line_count": 35,
+          "word_count": 213,
+          "projection_chars": 1695,
+          "projection_sha256": "42284e4747d7c0be608cd59aaf57239421826c3857b61ce2f5d0bc40d02a1937",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0072"
+        },
+        {
+          "object_index": 73,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 221,
+          "projection_chars": 1647,
+          "projection_sha256": "f06c6acaa378c1a67439286bd6db6752ec3a80deacfbb771267e481df853cb6f",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0073"
+        },
+        {
+          "object_index": 74,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 226,
+          "projection_chars": 1497,
+          "projection_sha256": "de5b4d6be8c73c89b1d14fc6586262651ca230aaca5949435f1d3f2ab64d3068",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0074"
+        },
+        {
+          "object_index": 75,
+          "classification": "selected_primary_scan_body",
+          "line_count": 35,
+          "word_count": 233,
+          "projection_chars": 1992,
+          "projection_sha256": "7044366d47d12407ad295cabc19f80395b09cabcf72f73bd7cdf618e69d648b2",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0075"
+        },
+        {
+          "object_index": 76,
+          "classification": "selected_primary_scan_body",
+          "line_count": 35,
+          "word_count": 257,
+          "projection_chars": 1884,
+          "projection_sha256": "a833cd58a7422e0477cc74cc59b1cc20d9bce2ea129197f4b02b35fdaf81d58a",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0076"
+        },
+        {
+          "object_index": 77,
+          "classification": "selected_primary_scan_body",
+          "line_count": 32,
+          "word_count": 228,
+          "projection_chars": 1759,
+          "projection_sha256": "197a02f7dd16cfc9c2c90ded1a7f004eb96fee9244e7dad40957c8e452b94b1b",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0077"
+        },
+        {
+          "object_index": 78,
+          "classification": "selected_primary_scan_body",
+          "line_count": 31,
+          "word_count": 190,
+          "projection_chars": 1488,
+          "projection_sha256": "38f2e5eaeeae4059f622f72669e7b9bb2707984bc6540e970658bf1ea7f917bb",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0078"
+        },
+        {
+          "object_index": 79,
+          "classification": "selected_primary_scan_body",
+          "line_count": 30,
+          "word_count": 207,
+          "projection_chars": 1468,
+          "projection_sha256": "6b7952b99f6b5510aa4987563f8938572e202cb089a307268ea37b9b155507ff",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0079"
+        },
+        {
+          "object_index": 80,
+          "classification": "selected_primary_scan_body",
+          "line_count": 31,
+          "word_count": 219,
+          "projection_chars": 1501,
+          "projection_sha256": "a297ad4f8be20bde41a6d53969a2fff5cf4f84a67151e9e8280aab24e57d252d",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0080"
+        },
+        {
+          "object_index": 81,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 251,
+          "projection_chars": 1561,
+          "projection_sha256": "d5c6ad9d3d48f30c72e54a82ecb9935b4cb594abe7e6661dbecb5566e4744e8a",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0081"
+        },
+        {
+          "object_index": 82,
+          "classification": "selected_primary_scan_body",
+          "line_count": 32,
+          "word_count": 227,
+          "projection_chars": 1492,
+          "projection_sha256": "f713251ea6d1158ba7c272da2664c94b916783f06f965a6a832c7995183f6af0",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0082"
+        },
+        {
+          "object_index": 83,
+          "classification": "selected_primary_scan_body",
+          "line_count": 32,
+          "word_count": 196,
+          "projection_chars": 1544,
+          "projection_sha256": "3376e3c476cecdf40b0e240d3a12ae7585001ccc64b164528bb65b678057c45b",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0083"
+        },
+        {
+          "object_index": 84,
+          "classification": "selected_primary_scan_body",
+          "line_count": 30,
+          "word_count": 211,
+          "projection_chars": 1467,
+          "projection_sha256": "8d1399e954a6c25a04d5d9fc4be43db00af91cd75d308eb8402261e606479596",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0084"
+        },
+        {
+          "object_index": 85,
+          "classification": "selected_primary_scan_body",
+          "line_count": 31,
+          "word_count": 187,
+          "projection_chars": 1401,
+          "projection_sha256": "119c1b0c6b5376622287e97999e269458264569bcf63edb3407a7017edae2dc7",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0085"
+        },
+        {
+          "object_index": 86,
+          "classification": "selected_primary_scan_body",
+          "line_count": 32,
+          "word_count": 239,
+          "projection_chars": 1614,
+          "projection_sha256": "83f3bddc80bc1b5b63c5ee1784481162034f4e826bca0ba4721b64b57fa079a4",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0086"
+        },
+        {
+          "object_index": 87,
+          "classification": "selected_primary_scan_body",
+          "line_count": 31,
+          "word_count": 142,
+          "projection_chars": 1306,
+          "projection_sha256": "683d864d619e153c3722c7f09290ed97dcc7335eda3883fee3157d90d95d6c8c",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0087"
+        },
+        {
+          "object_index": 88,
+          "classification": "selected_primary_scan_body",
+          "line_count": 34,
+          "word_count": 286,
+          "projection_chars": 1624,
+          "projection_sha256": "ad23fb366e2bc01d180e28c055e83c3cdf7953663d9a03f943df3595b22d4ae6",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0088"
+        },
+        {
+          "object_index": 89,
+          "classification": "selected_primary_scan_body",
+          "line_count": 35,
+          "word_count": 217,
+          "projection_chars": 1774,
+          "projection_sha256": "b7ba4af102297e1ab300fcc6dae6b208435fe4bbc3918b77cc2029c96f26ce9c",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0089"
+        },
+        {
+          "object_index": 90,
+          "classification": "selected_primary_scan_body",
+          "line_count": 29,
+          "word_count": 180,
+          "projection_chars": 1203,
+          "projection_sha256": "d9174dea5010227c18826081d736e129ca554c7aabd45360e11afe92b0ccbaef",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0090"
+        },
+        {
+          "object_index": 91,
+          "classification": "selected_primary_scan_body",
+          "line_count": 34,
+          "word_count": 238,
+          "projection_chars": 1839,
+          "projection_sha256": "56194caf6c6a38492e48a12f7a0d0a5fb7641f124388bd1c685e3f39e90d3031",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0091"
+        },
+        {
+          "object_index": 92,
+          "classification": "selected_primary_scan_body",
+          "line_count": 31,
+          "word_count": 224,
+          "projection_chars": 1655,
+          "projection_sha256": "e3bfe9449848952253756450e9d37701244b551387dbd31135eacad0d966f907",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0092"
+        },
+        {
+          "object_index": 93,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 235,
+          "projection_chars": 1697,
+          "projection_sha256": "396e1e248bf0b8f6b85ec4a083d60bf192c0bf8878fa48de91980522151936a3",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0093"
+        },
+        {
+          "object_index": 94,
+          "classification": "selected_primary_scan_body",
+          "line_count": 32,
+          "word_count": 247,
+          "projection_chars": 1482,
+          "projection_sha256": "a380892a148aae58c1559905130086f130595504e7fd0293fa75c1bee390dcdd",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0094"
+        },
+        {
+          "object_index": 95,
+          "classification": "selected_primary_scan_body",
+          "line_count": 32,
+          "word_count": 216,
+          "projection_chars": 1477,
+          "projection_sha256": "9f5ef28ee6294fb34a794bce6c42f7396082b60d4fa2ccbac5d6cf4acffcbb2b",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0095"
+        },
+        {
+          "object_index": 96,
+          "classification": "selected_primary_scan_body",
+          "line_count": 34,
+          "word_count": 223,
+          "projection_chars": 1679,
+          "projection_sha256": "e1c9d0c56140b20dcccd24852df7123843278f22165f797d5f62c439f1edd692",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0096"
+        },
+        {
+          "object_index": 97,
+          "classification": "selected_primary_scan_body",
+          "line_count": 31,
+          "word_count": 214,
+          "projection_chars": 1511,
+          "projection_sha256": "899865e5c380b17a3d7f3a909f2517b00139e5abbee9eaa38ea96e99f4b9c774",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0097"
+        },
+        {
+          "object_index": 98,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 187,
+          "projection_chars": 1594,
+          "projection_sha256": "ea89f334e0bd86b1f73b9b5df72ba3f18c8797897dc9ec04ba1b06b5d8f442c8",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0098"
+        },
+        {
+          "object_index": 99,
+          "classification": "selected_primary_scan_body",
+          "line_count": 31,
+          "word_count": 213,
+          "projection_chars": 1555,
+          "projection_sha256": "1bd4a73ff406ebf61ab8f2aef7077e84e5da3c26750da4d06a66fb4ecb1651fe",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0099"
+        },
+        {
+          "object_index": 100,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 242,
+          "projection_chars": 1883,
+          "projection_sha256": "895a17f517fdb672a0c927c98978fc000b7e2df30fa59880c2096f198889537d",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0100"
+        },
+        {
+          "object_index": 101,
+          "classification": "selected_primary_scan_body",
+          "line_count": 30,
+          "word_count": 183,
+          "projection_chars": 1453,
+          "projection_sha256": "534148b0e25ee240cc04cf5b738572a41c4a389a29e113d691aacec786cc6794",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0101"
+        },
+        {
+          "object_index": 102,
+          "classification": "selected_primary_scan_body",
+          "line_count": 34,
+          "word_count": 248,
+          "projection_chars": 1692,
+          "projection_sha256": "b551473bb9b3ce041df18caacc6569cb19adeeea7c83f67cbedd9a29dab371d0",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0102"
+        },
+        {
+          "object_index": 103,
+          "classification": "selected_primary_scan_body",
+          "line_count": 32,
+          "word_count": 244,
+          "projection_chars": 1592,
+          "projection_sha256": "d0cd6702dd8a8d2efc4b9fcb9dfed18fc2fb4543505736b4bdd991c6a202e278",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0103"
+        },
+        {
+          "object_index": 104,
+          "classification": "selected_primary_scan_body",
+          "line_count": 35,
+          "word_count": 267,
+          "projection_chars": 2064,
+          "projection_sha256": "0d84545a8b17e65bbf894dab6aae9998917e5e4b1876f53eb4bf23ce5b1f317a",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0104"
+        },
+        {
+          "object_index": 105,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 210,
+          "projection_chars": 1732,
+          "projection_sha256": "47c1b296a4b0b1aa8a31ed3558e0a07909631c4283a44ceb663385a2468d4583",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0105"
+        },
+        {
+          "object_index": 106,
+          "classification": "selected_primary_scan_body",
+          "line_count": 32,
+          "word_count": 213,
+          "projection_chars": 1611,
+          "projection_sha256": "f327ebf15020ec4085b124b525c67cebecdd0e1f1702a1ec1d1968322f009398",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0106"
+        },
+        {
+          "object_index": 107,
+          "classification": "selected_primary_scan_body",
+          "line_count": 32,
+          "word_count": 206,
+          "projection_chars": 1473,
+          "projection_sha256": "2881eb63498ac46a7f90d4188302e72578984d17dc40bc2e87fa7a2fb52a7bb0",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0107"
+        },
+        {
+          "object_index": 108,
+          "classification": "selected_primary_scan_body",
+          "line_count": 30,
+          "word_count": 219,
+          "projection_chars": 1411,
+          "projection_sha256": "4a5d398ffdbfded54a2d1ad0c67efe9276076de5943cfc840ba9e68653babfee",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0108"
+        },
+        {
+          "object_index": 109,
+          "classification": "selected_primary_scan_body",
+          "line_count": 32,
+          "word_count": 212,
+          "projection_chars": 1533,
+          "projection_sha256": "e35a06d744e56770c463229c54f21c52a2a17738d7f2a5fd6c54c546adc188cc",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0109"
+        },
+        {
+          "object_index": 110,
+          "classification": "selected_primary_scan_body",
+          "line_count": 34,
+          "word_count": 226,
+          "projection_chars": 1736,
+          "projection_sha256": "011de89d2809673ad55caabdb2a5be3ab648b73e4cde346cd5c2d72b3f06d24e",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0110"
+        },
+        {
+          "object_index": 111,
+          "classification": "selected_primary_scan_body",
+          "line_count": 34,
+          "word_count": 254,
+          "projection_chars": 1784,
+          "projection_sha256": "6aa4035a5a50097d418f6c4ebea38d5017e032439f6b3a52ac9d2fc2c13b88c5",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0111"
+        },
+        {
+          "object_index": 112,
+          "classification": "selected_primary_scan_body",
+          "line_count": 30,
+          "word_count": 192,
+          "projection_chars": 1360,
+          "projection_sha256": "85119108f00fe5cd58008f81887c8bc44db57e1c2c2090997a93553b917a1d1e",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0112"
+        },
+        {
+          "object_index": 113,
+          "classification": "selected_primary_scan_body",
+          "line_count": 31,
+          "word_count": 179,
+          "projection_chars": 1469,
+          "projection_sha256": "50b557fa56577c292ae2e625717dd3538edfd4a9751067624a9202bb12ab48cd",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0113"
+        },
+        {
+          "object_index": 114,
+          "classification": "selected_primary_scan_body",
+          "line_count": 34,
+          "word_count": 238,
+          "projection_chars": 1805,
+          "projection_sha256": "8861447f9f3bb44ea5866078d8984e6cfdf0e17904e34104e115ceb5c3e52257",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0114"
+        },
+        {
+          "object_index": 115,
+          "classification": "selected_primary_scan_body",
+          "line_count": 31,
+          "word_count": 250,
+          "projection_chars": 1636,
+          "projection_sha256": "aae0f4579dd4987880c87f8be0da8fa2f23824ba75ebdaee6782d32dd2f6e61a",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0115"
+        },
+        {
+          "object_index": 116,
+          "classification": "selected_primary_scan_body",
+          "line_count": 31,
+          "word_count": 192,
+          "projection_chars": 1306,
+          "projection_sha256": "00dd9a1b8c0f78ac84a4e95ffde61edf6ca55a29a8136b8131247e77b39c005e",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0116"
+        },
+        {
+          "object_index": 117,
+          "classification": "selected_primary_scan_body",
+          "line_count": 29,
+          "word_count": 181,
+          "projection_chars": 1366,
+          "projection_sha256": "59dd1d866f4095667a1bef6cdc81536f665916c06d3063d2f79f99660313ae34",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0117"
+        },
+        {
+          "object_index": 118,
+          "classification": "selected_primary_scan_body",
+          "line_count": 30,
+          "word_count": 199,
+          "projection_chars": 1340,
+          "projection_sha256": "dd9ac8516a06c782284becb6860f03835cd4c7d275c3525de97e3d0a768085d2",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0118"
+        },
+        {
+          "object_index": 119,
+          "classification": "selected_primary_scan_body",
+          "line_count": 30,
+          "word_count": 184,
+          "projection_chars": 1411,
+          "projection_sha256": "2d68690f9fecf234486b4363fcfd04f76d051e84db8322bad43d6edd65235e5d",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0119"
+        },
+        {
+          "object_index": 120,
+          "classification": "selected_primary_scan_body",
+          "line_count": 31,
+          "word_count": 200,
+          "projection_chars": 1408,
+          "projection_sha256": "72cbb3defe1d442fbdeb7c11d0c768b1bab62534b2fc55d976df15ba17433125",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0120"
+        },
+        {
+          "object_index": 121,
+          "classification": "selected_primary_scan_body",
+          "line_count": 31,
+          "word_count": 203,
+          "projection_chars": 1526,
+          "projection_sha256": "e906a97d64a6514916e14e364e527eb119d9cbaf6e34567f9a8b754f892a6926",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0121"
+        },
+        {
+          "object_index": 122,
+          "classification": "selected_primary_scan_body",
+          "line_count": 36,
+          "word_count": 223,
+          "projection_chars": 1800,
+          "projection_sha256": "89336c55eaf89e34c3aa4188e6166ffde7897321512518d98ea629f424eb36e7",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0122"
+        },
+        {
+          "object_index": 123,
+          "classification": "selected_primary_scan_body",
+          "line_count": 32,
+          "word_count": 189,
+          "projection_chars": 1649,
+          "projection_sha256": "57aada295775e775c692ac9b6a3aeb47081eff65d7d6895a0c3ac34e1fe0568b",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0123"
+        },
+        {
+          "object_index": 124,
+          "classification": "selected_primary_scan_body",
+          "line_count": 31,
+          "word_count": 218,
+          "projection_chars": 1514,
+          "projection_sha256": "7c79f6e843ca8595e4c60cd635347288f50a0f1d0ff5ee4444165e9e05d0b007",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0124"
+        },
+        {
+          "object_index": 125,
+          "classification": "selected_primary_scan_body",
+          "line_count": 34,
+          "word_count": 216,
+          "projection_chars": 1712,
+          "projection_sha256": "a4d804bb90343c42fc0485f477588d7caaa95cb755d08d1b20d5649d19a1b839",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0125"
+        },
+        {
+          "object_index": 126,
+          "classification": "selected_primary_scan_body",
+          "line_count": 32,
+          "word_count": 200,
+          "projection_chars": 1565,
+          "projection_sha256": "af5f23c011238acc141ebf4e79a5b832274afb6c8085bf9b77ba3f635f229506",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0126"
+        },
+        {
+          "object_index": 127,
+          "classification": "selected_primary_scan_body",
+          "line_count": 32,
+          "word_count": 199,
+          "projection_chars": 1732,
+          "projection_sha256": "d21c2440187adfd5e2e2b7a4ef027c1e2b3ee3412bd464c662231fb4281e9d8d",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0127"
+        },
+        {
+          "object_index": 128,
+          "classification": "selected_primary_scan_body",
+          "line_count": 36,
+          "word_count": 261,
+          "projection_chars": 1914,
+          "projection_sha256": "41d64ff62790d8665d2766a66e6bc5b6af3e7822dcfb4da450c376048575e572",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0128"
+        },
+        {
+          "object_index": 129,
+          "classification": "selected_primary_scan_body",
+          "line_count": 30,
+          "word_count": 200,
+          "projection_chars": 1413,
+          "projection_sha256": "4b00f3e26835410c367aba97434be987230ab46fec557b57f0386cf42d70ea64",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0129"
+        },
+        {
+          "object_index": 130,
+          "classification": "selected_primary_scan_body",
+          "line_count": 31,
+          "word_count": 218,
+          "projection_chars": 1331,
+          "projection_sha256": "0a2e36f6ccc8a7ca69344edbef4ae24adecd8f480e2716340a3a1cdb6f23be2a",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0130"
+        },
+        {
+          "object_index": 131,
+          "classification": "selected_primary_scan_body",
+          "line_count": 31,
+          "word_count": 234,
+          "projection_chars": 1504,
+          "projection_sha256": "21a05a9d873a2518f4a29e569365521b9c6f3b7bd63a071d5b0644dbe7c3fb20",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0131"
+        },
+        {
+          "object_index": 132,
+          "classification": "selected_primary_scan_body",
+          "line_count": 34,
+          "word_count": 248,
+          "projection_chars": 1737,
+          "projection_sha256": "1251ff278713fb1b92d0c619a831ec6c9919dc086469a6d616cf8719cd023784",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0132"
+        },
+        {
+          "object_index": 133,
+          "classification": "selected_primary_scan_body",
+          "line_count": 31,
+          "word_count": 199,
+          "projection_chars": 1560,
+          "projection_sha256": "87d23a94f279b1554a447545fd9a1757a7cabaf0c2f1e66354a8731ac9234d7f",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0133"
+        },
+        {
+          "object_index": 134,
+          "classification": "selected_primary_scan_body",
+          "line_count": 29,
+          "word_count": 195,
+          "projection_chars": 1389,
+          "projection_sha256": "89b17fc6d2b3252b199a4cb8fd5701e56ef2455461218168fddd0e9677669b88",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0134"
+        },
+        {
+          "object_index": 135,
+          "classification": "selected_primary_scan_body",
+          "line_count": 32,
+          "word_count": 215,
+          "projection_chars": 1551,
+          "projection_sha256": "9e61b1b0cf091e3def6606fdb8711bd9d035e794a6e6b842e1dc05005cf8132d",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0135"
+        },
+        {
+          "object_index": 136,
+          "classification": "selected_primary_scan_body",
+          "line_count": 35,
+          "word_count": 222,
+          "projection_chars": 1803,
+          "projection_sha256": "4d6b6debeea1377cbb792aa4ff279fd854afa14f7db1f0fb51596858b8187624",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0136"
+        },
+        {
+          "object_index": 137,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 221,
+          "projection_chars": 1738,
+          "projection_sha256": "07a7cc365d652ec8e89feb5588bec750b9294dd79f55e73f7ebabc9e0d815758",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0137"
+        },
+        {
+          "object_index": 138,
+          "classification": "selected_primary_scan_body",
+          "line_count": 32,
+          "word_count": 199,
+          "projection_chars": 1502,
+          "projection_sha256": "e10b14d9dbe01e4ab57f2feca00e56b0e12f8b26879d715635cbab7d03b727fc",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0138"
+        },
+        {
+          "object_index": 139,
+          "classification": "selected_primary_scan_body",
+          "line_count": 32,
+          "word_count": 215,
+          "projection_chars": 1581,
+          "projection_sha256": "e1eac3585aaecb58b422bbf3a6d14c2044a7b55849da4d889d638d59d539ea74",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0139"
+        },
+        {
+          "object_index": 140,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 185,
+          "projection_chars": 1562,
+          "projection_sha256": "519225d70f7716c9f33bb7f2c1621f0fff2ec1ae25e3f16ae7f31e73276f0380",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0140"
+        },
+        {
+          "object_index": 141,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 196,
+          "projection_chars": 1554,
+          "projection_sha256": "412cd7b6b5bb12929f703229f32841e2ca5aa2fc59428ba8971f19285c24df88",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0141"
+        },
+        {
+          "object_index": 142,
+          "classification": "selected_primary_scan_body",
+          "line_count": 32,
+          "word_count": 188,
+          "projection_chars": 1546,
+          "projection_sha256": "221abe6498f2c3d211e90a98156de07dee75d2d1cbcd74cb6d16c9a2d1e8f11d",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0142"
+        },
+        {
+          "object_index": 143,
+          "classification": "selected_primary_scan_body",
+          "line_count": 6,
+          "word_count": 23,
+          "projection_chars": 264,
+          "projection_sha256": "e2a3af8153cb12e334a8a83862e9abbd174d716ed19342ae303238bea55e2127",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-samavidhana-1873.scan.0143"
+        },
+        {
+          "object_index": 144,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 30,
+          "word_count": 230,
+          "projection_chars": 1047,
+          "projection_sha256": "cc9382ad5a58fb8acd5909a7696eff55b512bdf7a0118bc1f10763c9cd92fb15",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 145,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 54,
+          "word_count": 280,
+          "projection_chars": 1417,
+          "projection_sha256": "1d0a794b69b7aa26fe75d51be3ddb4b3b39a667b7c8e38c44d234d0fb9b801c5",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 146,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 4,
+          "word_count": 14,
+          "projection_chars": 96,
+          "projection_sha256": "10987343ed6731990c59433ed20f22193f14a778daf7a19270a1cdf38e64ae1b",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 147,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 0,
+          "word_count": 0,
+          "projection_chars": 0,
+          "projection_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "has_word_text": false,
+          "view_id": null
+        }
+      ]
+    },
+    {
+      "source_id": "ia-burnell-jaiminiya-arseya-1878",
+      "work_id": "jaiminiya-arseya-brahmana",
+      "ocr_path": "corpus/vendor/internet-archive/india.history.resource.85681/source_djvu.xml",
+      "ocr_sha256": "10c1f7af6a369ad434b9b7e2269d58ab91c225f1da95c219849d8817c3cbce28",
+      "scan_path": "corpus/vendor/internet-archive/india.history.resource.85681/source.pdf",
+      "scan_sha256": "4986f3e80430b1199a46decd0cce715f338f67cfae812a009c69c2fe917c8452",
+      "source_ocr_objects": 62,
+      "body_ocr_objects": 30,
+      "nonempty_body_objects": 30,
+      "empty_body_object_indices": [],
+      "separate_source_views": 30,
+      "captured_word_elements": 10852,
+      "reader_word_elements": 4999,
+      "classification_counts": {
+        "ancillary_outside_selected_body": 32,
+        "selected_primary_scan_body": 30
+      },
+      "pages": [
+        {
+          "object_index": 0,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 10,
+          "word_count": 29,
+          "projection_chars": 126,
+          "projection_sha256": "652d52574e01322d601ae3e5fc50f7ee665390d536177d9e33b87451c4e5242b",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 1,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 11,
+          "word_count": 44,
+          "projection_chars": 228,
+          "projection_sha256": "49b003e978405543b3c236bb439559bf5a562f8e262ec7a743e75b8044fbc383",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 2,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 0,
+          "word_count": 0,
+          "projection_chars": 0,
+          "projection_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "has_word_text": false,
+          "view_id": null
+        },
+        {
+          "object_index": 3,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 0,
+          "word_count": 0,
+          "projection_chars": 0,
+          "projection_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "has_word_text": false,
+          "view_id": null
+        },
+        {
+          "object_index": 4,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 14,
+          "word_count": 46,
+          "projection_chars": 293,
+          "projection_sha256": "f47cf5104bb43369e5b975b422f5b30417d09a90b283423b5a279d64ec1a2b25",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 5,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 1,
+          "word_count": 1,
+          "projection_chars": 8,
+          "projection_sha256": "91f8ce3d967c4ecafc94ad8a754fe5265895a5a8a047cdd64963086f70952681",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 6,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 11,
+          "word_count": 30,
+          "projection_chars": 190,
+          "projection_sha256": "0a57ffbeb055de3f63bacdc315b8712b5d7466ebad32c4bce0c2fe49a9056737",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 7,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 0,
+          "word_count": 0,
+          "projection_chars": 0,
+          "projection_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "has_word_text": false,
+          "view_id": null
+        },
+        {
+          "object_index": 8,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 24,
+          "word_count": 225,
+          "projection_chars": 1179,
+          "projection_sha256": "18397570774b51303a805cb30b06c77a85a6a342b219ebfe653d58d885b16a28",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 9,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 34,
+          "word_count": 333,
+          "projection_chars": 1865,
+          "projection_sha256": "f51072c628b920945a137986dddb4891fc957bac277ce3493faad7b0b1e2da09",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 10,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 32,
+          "word_count": 282,
+          "projection_chars": 1699,
+          "projection_sha256": "2de5be5da72eabfb245ace02c8238f1c71382da64d96b4cb1f58ce0367b1e289",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 11,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 34,
+          "word_count": 276,
+          "projection_chars": 1599,
+          "projection_sha256": "1c8925765dc88a2269458a81e5a7e7fb0d93e73c900fb4487ef99f5e5b27bef9",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 12,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 33,
+          "word_count": 314,
+          "projection_chars": 1815,
+          "projection_sha256": "b3f1557b06d7289e3fc2b4dddd8018840113e1fe0ab1a41f9a51ee5c60bf946d",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 13,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 31,
+          "word_count": 325,
+          "projection_chars": 1764,
+          "projection_sha256": "d05c9fe6b748241a2dafb6dec2872fd8d7208e0650360c63f06d494813fe44eb",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 14,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 33,
+          "word_count": 304,
+          "projection_chars": 1680,
+          "projection_sha256": "1b84f58adcf79af1c5539c8dd5457b4a9dd4e3d45e357c19da3720b14b918bdf",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 15,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 34,
+          "word_count": 295,
+          "projection_chars": 1606,
+          "projection_sha256": "3ad76214d686252ec04643e618759086b30d4e713e08d3b996457cd35bf60101",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 16,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 35,
+          "word_count": 275,
+          "projection_chars": 1332,
+          "projection_sha256": "5bbd2675985f058a3ab85f7a21c4434abbf8de30f735b9b959fb245c1ba80a65",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 17,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 33,
+          "word_count": 317,
+          "projection_chars": 1699,
+          "projection_sha256": "59f73617a04ea102f065e6680003e846d5b89475f46f03c89614d8051cf3ee93",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 18,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 27,
+          "word_count": 209,
+          "projection_chars": 1345,
+          "projection_sha256": "b478b2c08d0365fa29e1a288931b1612e3750b8e85c0fa00f7c5a367a35bf2f5",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 19,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 33,
+          "word_count": 310,
+          "projection_chars": 1839,
+          "projection_sha256": "c69a2bd024012771ed75ee97554fe0b6951205c00d0361eeef8f2739065ad230",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 20,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 39,
+          "word_count": 422,
+          "projection_chars": 2568,
+          "projection_sha256": "9b6971468f4b413de7dda43befc6707e2239bdd5f9f898e6a91bb0df0b523dd6",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 21,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 34,
+          "word_count": 292,
+          "projection_chars": 1786,
+          "projection_sha256": "a65f3f8b83403f787cbf6d0365fef62b663dc8fed56bbc59abca238e31126664",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 22,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 35,
+          "word_count": 320,
+          "projection_chars": 1943,
+          "projection_sha256": "f27c2ef7abbfc5c5d2657f0861c7ccba232de2596951398c2fc6de8f34ed34c6",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 23,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 33,
+          "word_count": 326,
+          "projection_chars": 1876,
+          "projection_sha256": "5f43bf046d6168788249af174e825f8c1031b6a0e4fa230d7f5157712c589754",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 24,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 13,
+          "word_count": 122,
+          "projection_chars": 706,
+          "projection_sha256": "19b8fd41ebe773185807d77ef55a36ea4d36b3b7afbd161d199f383b0529394e",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 25,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 0,
+          "word_count": 0,
+          "projection_chars": 0,
+          "projection_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "has_word_text": false,
+          "view_id": null
+        },
+        {
+          "object_index": 26,
+          "classification": "selected_primary_scan_body",
+          "line_count": 24,
+          "word_count": 182,
+          "projection_chars": 1143,
+          "projection_sha256": "109abcfe6ad5ad564f0c98517c5efbda9bdc964951e515deee558e98b67bd5bb",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0026"
+        },
+        {
+          "object_index": 27,
+          "classification": "selected_primary_scan_body",
+          "line_count": 35,
+          "word_count": 149,
+          "projection_chars": 884,
+          "projection_sha256": "d35c246cf6e1f96a39d9ce70f9068f49fe5a99391c40eb43a027aa6c21da4350",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0027"
+        },
+        {
+          "object_index": 28,
+          "classification": "selected_primary_scan_body",
+          "line_count": 35,
+          "word_count": 152,
+          "projection_chars": 895,
+          "projection_sha256": "d3995ec6c4cc07f2d444b17deffadcef67a1c22224d5a3894481b86dd75acc7e",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0028"
+        },
+        {
+          "object_index": 29,
+          "classification": "selected_primary_scan_body",
+          "line_count": 63,
+          "word_count": 156,
+          "projection_chars": 819,
+          "projection_sha256": "210ec4f4ba8dabd633927d23be95d8c1af0b6c9e531b1967ca83de77ab1603b7",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0029"
+        },
+        {
+          "object_index": 30,
+          "classification": "selected_primary_scan_body",
+          "line_count": 62,
+          "word_count": 166,
+          "projection_chars": 959,
+          "projection_sha256": "baab768d9c2d2d695f799d093b9a7544ee6c13b59bc65b1f68508290f468f07d",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0030"
+        },
+        {
+          "object_index": 31,
+          "classification": "selected_primary_scan_body",
+          "line_count": 50,
+          "word_count": 150,
+          "projection_chars": 902,
+          "projection_sha256": "523c21ae58fdb115a622636941117e27cff08e493a77a5f3659709bfcad8b381",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0031"
+        },
+        {
+          "object_index": 32,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 139,
+          "projection_chars": 840,
+          "projection_sha256": "5e69f580c7538826384771d5d3698196c8864548babca1c9b8c57d7404e2d14b",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0032"
+        },
+        {
+          "object_index": 33,
+          "classification": "selected_primary_scan_body",
+          "line_count": 34,
+          "word_count": 180,
+          "projection_chars": 1062,
+          "projection_sha256": "479a196582718fec28fcc1b693923431c9c7911b5f012465ea4b4915d3605229",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0033"
+        },
+        {
+          "object_index": 34,
+          "classification": "selected_primary_scan_body",
+          "line_count": 63,
+          "word_count": 158,
+          "projection_chars": 830,
+          "projection_sha256": "3a3768d940c0ea31f5ecb6c45b2dc05a08cb3a938eab2314bb2a85ab54f1eac4",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0034"
+        },
+        {
+          "object_index": 35,
+          "classification": "selected_primary_scan_body",
+          "line_count": 44,
+          "word_count": 165,
+          "projection_chars": 1009,
+          "projection_sha256": "597543673f4f7ce1a24b5e3fec338d007662435858ad296f06b09ae3b8598890",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0035"
+        },
+        {
+          "object_index": 36,
+          "classification": "selected_primary_scan_body",
+          "line_count": 35,
+          "word_count": 184,
+          "projection_chars": 1071,
+          "projection_sha256": "429cb63cf724d2e37db34f2e49d60f4b88202d61175da6961115abbc604a4d24",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0036"
+        },
+        {
+          "object_index": 37,
+          "classification": "selected_primary_scan_body",
+          "line_count": 65,
+          "word_count": 170,
+          "projection_chars": 895,
+          "projection_sha256": "adf8c0394e462f7a7fdcc472f85c8854411d5529811b99a513db24ab46fadc6c",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0037"
+        },
+        {
+          "object_index": 38,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 169,
+          "projection_chars": 964,
+          "projection_sha256": "8cb4550f96c1a7f922a853283b2450b11011aeae882aa63bab9751912e6f2a40",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0038"
+        },
+        {
+          "object_index": 39,
+          "classification": "selected_primary_scan_body",
+          "line_count": 34,
+          "word_count": 149,
+          "projection_chars": 940,
+          "projection_sha256": "1a6241cae47c2ce9bc78793e13836082943ea5e88fde03090739c8a5353fb2a9",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0039"
+        },
+        {
+          "object_index": 40,
+          "classification": "selected_primary_scan_body",
+          "line_count": 34,
+          "word_count": 173,
+          "projection_chars": 1005,
+          "projection_sha256": "a644d5e1e2b3cdc49be3dd22c6d00349195628a464f38a6159285857208eb48e",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0040"
+        },
+        {
+          "object_index": 41,
+          "classification": "selected_primary_scan_body",
+          "line_count": 62,
+          "word_count": 176,
+          "projection_chars": 1031,
+          "projection_sha256": "2d6c8dfc5d3c7cbac751a96b32c5a554800587177fee751cd8948c4814655739",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0041"
+        },
+        {
+          "object_index": 42,
+          "classification": "selected_primary_scan_body",
+          "line_count": 60,
+          "word_count": 187,
+          "projection_chars": 1105,
+          "projection_sha256": "1bcefed694d0b6247e01c6008eab66d9bfed93cfde27fd4b3aa7bdfa76165653",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0042"
+        },
+        {
+          "object_index": 43,
+          "classification": "selected_primary_scan_body",
+          "line_count": 47,
+          "word_count": 167,
+          "projection_chars": 1017,
+          "projection_sha256": "0bca1af59fd7df83e147b15ee9bd607c50964b844f015b2ddb83022690f940ab",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0043"
+        },
+        {
+          "object_index": 44,
+          "classification": "selected_primary_scan_body",
+          "line_count": 34,
+          "word_count": 174,
+          "projection_chars": 1039,
+          "projection_sha256": "928fb73787e974d9050d645a3a770696efd46506e34a8e2451a3256e70f02696",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0044"
+        },
+        {
+          "object_index": 45,
+          "classification": "selected_primary_scan_body",
+          "line_count": 53,
+          "word_count": 177,
+          "projection_chars": 1118,
+          "projection_sha256": "cf13d33857fd23288cf368fcc1e5ff663ebec5602391cb8a51aadcf79f4f7460",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0045"
+        },
+        {
+          "object_index": 46,
+          "classification": "selected_primary_scan_body",
+          "line_count": 50,
+          "word_count": 174,
+          "projection_chars": 1083,
+          "projection_sha256": "d44435451866dfb4713b240fc83147deab649649d09bbd4201a7818fdecf735c",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0046"
+        },
+        {
+          "object_index": 47,
+          "classification": "selected_primary_scan_body",
+          "line_count": 39,
+          "word_count": 164,
+          "projection_chars": 1064,
+          "projection_sha256": "0f1e62b241c18abf54db3e84bb67f5542f6678a9cc530d5c0c1fb1323e9dc55a",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0047"
+        },
+        {
+          "object_index": 48,
+          "classification": "selected_primary_scan_body",
+          "line_count": 46,
+          "word_count": 159,
+          "projection_chars": 975,
+          "projection_sha256": "dd3f86ab5da5ca394176f885bd26d6a2163d6a237678590f4d8b85a4bfb41484",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0048"
+        },
+        {
+          "object_index": 49,
+          "classification": "selected_primary_scan_body",
+          "line_count": 34,
+          "word_count": 233,
+          "projection_chars": 1164,
+          "projection_sha256": "c6849dac03175d4db3fe3a0f1c86287a8490e42887b70cc7a75f0e4554f543af",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0049"
+        },
+        {
+          "object_index": 50,
+          "classification": "selected_primary_scan_body",
+          "line_count": 30,
+          "word_count": 184,
+          "projection_chars": 988,
+          "projection_sha256": "2aa40d2d2267ea165405f9ceeba9369d17e6f8183f0b4679bc2a8e908887b150",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0050"
+        },
+        {
+          "object_index": 51,
+          "classification": "selected_primary_scan_body",
+          "line_count": 46,
+          "word_count": 192,
+          "projection_chars": 955,
+          "projection_sha256": "eedea6041b6752f13e942a81c1d8be45574251bd5e07f33647279c65a26e87d6",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0051"
+        },
+        {
+          "object_index": 52,
+          "classification": "selected_primary_scan_body",
+          "line_count": 33,
+          "word_count": 185,
+          "projection_chars": 988,
+          "projection_sha256": "c62e806721183a49bf426060192267be557c87604bad211495082960a078978f",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0052"
+        },
+        {
+          "object_index": 53,
+          "classification": "selected_primary_scan_body",
+          "line_count": 30,
+          "word_count": 172,
+          "projection_chars": 967,
+          "projection_sha256": "6714ccf409ea3d7d6e95a8981c7f365837ca4354047c6eea8e1dea51832c9a8f",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0053"
+        },
+        {
+          "object_index": 54,
+          "classification": "selected_primary_scan_body",
+          "line_count": 44,
+          "word_count": 149,
+          "projection_chars": 876,
+          "projection_sha256": "7b1383e71fb4d70a0c7721184ea9862e563355186b2f9eb557e0ce5be13f9976",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0054"
+        },
+        {
+          "object_index": 55,
+          "classification": "selected_primary_scan_body",
+          "line_count": 12,
+          "word_count": 64,
+          "projection_chars": 388,
+          "projection_sha256": "3ef5d9c1b1139bab1b97601e6c7553dc95b9dd34dfdfc79381e053e1a5df7918",
+          "has_word_text": true,
+          "view_id": "sourceview.burnell-jaiminiya-arseya-1878.scan.0055"
+        },
+        {
+          "object_index": 56,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 25,
+          "word_count": 111,
+          "projection_chars": 538,
+          "projection_sha256": "644b15391579f5b5f0f0a0ad3e458d666ebb0a590dae5101db136744f3be52bc",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 57,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 46,
+          "word_count": 338,
+          "projection_chars": 2001,
+          "projection_sha256": "7a79ea0ca832bb005e8c321f01dea2b935599c64f6ac77a265a6e060bd08d470",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 58,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 37,
+          "word_count": 300,
+          "projection_chars": 1835,
+          "projection_sha256": "45c9d8ebc38b5ca601eda5eedcc35b100025f329385ed5af65bd03b059ac5303",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 59,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 1,
+          "word_count": 1,
+          "projection_chars": 8,
+          "projection_sha256": "91f8ce3d967c4ecafc94ad8a754fe5265895a5a8a047cdd64963086f70952681",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 60,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 1,
+          "word_count": 6,
+          "projection_chars": 28,
+          "projection_sha256": "3373cdd3f55a3148a362d20da668e973cb5753047235d2e0c82827d803a8cc90",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 61,
+          "classification": "ancillary_outside_selected_body",
+          "line_count": 0,
+          "word_count": 0,
+          "projection_chars": 0,
+          "projection_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "has_word_text": false,
+          "view_id": null
+        }
+      ]
+    },
+    {
+      "source_id": "ia-burnell-samhitopanishad-1877",
+      "work_id": "samhitopanishad-brahmana",
+      "ocr_path": "corpus/vendor/internet-archive/india.history.resource.85682/source_djvu.xml",
+      "ocr_sha256": "092378f50891074a9fede806375da04e09ccdd717c03b052b7f6eaa70c745eba",
+      "scan_path": "corpus/vendor/internet-archive/india.history.resource.85682/source.pdf",
+      "scan_sha256": "694f2eb5be1f6ca8db0f4ea751d3edd9d093446d8f3e76a98fdf128f519281db",
+      "source_ocr_objects": 86,
+      "body_ocr_objects": 0,
+      "nonempty_body_objects": 0,
+      "empty_body_object_indices": [],
+      "separate_source_views": 0,
+      "captured_word_elements": 17240,
+      "reader_word_elements": 0,
+      "classification_counts": {
+        "reference_only_edition": 86
+      },
+      "pages": [
+        {
+          "object_index": 0,
+          "classification": "reference_only_edition",
+          "line_count": 16,
+          "word_count": 41,
+          "projection_chars": 226,
+          "projection_sha256": "1d59fcf3c346f255559d099bf351b9fd45142a3d242d1b9a56732de9ec6750e5",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 1,
+          "classification": "reference_only_edition",
+          "line_count": 4,
+          "word_count": 14,
+          "projection_chars": 96,
+          "projection_sha256": "43e8d86eaec537b5a107ac1dbdf58587f3935b944a3c42bca14d20c55c6fddd7",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 2,
+          "classification": "reference_only_edition",
+          "line_count": 35,
+          "word_count": 324,
+          "projection_chars": 1853,
+          "projection_sha256": "a9287610bfdead286a941485bfa0b0d128ca475e09ea1dc8e39b297c9aef5c70",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 3,
+          "classification": "reference_only_edition",
+          "line_count": 33,
+          "word_count": 304,
+          "projection_chars": 1779,
+          "projection_sha256": "d6b41f6890bac1a3328b8a2d9ec6f0bbb809975b43b5499b87d3fcc89ec925dd",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 4,
+          "classification": "reference_only_edition",
+          "line_count": 36,
+          "word_count": 227,
+          "projection_chars": 1420,
+          "projection_sha256": "45c32e3260e2ea2dbcfdd00899a347b5280f37123780f071b4f1850a331cfe49",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 5,
+          "classification": "reference_only_edition",
+          "line_count": 34,
+          "word_count": 297,
+          "projection_chars": 2000,
+          "projection_sha256": "83b1782e7f8c0561d8d6af31b9c330f13ef19484d1b4e17dd372885051c69241",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 6,
+          "classification": "reference_only_edition",
+          "line_count": 36,
+          "word_count": 384,
+          "projection_chars": 2177,
+          "projection_sha256": "1b4830978ef28c0638893756c44e96238e5906da1f32c687b7652d63407fed31",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 7,
+          "classification": "reference_only_edition",
+          "line_count": 33,
+          "word_count": 337,
+          "projection_chars": 1867,
+          "projection_sha256": "9dc5740d37b2d3414ddf578b8629eff54d1039b005a13e854b002b77823c5429",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 8,
+          "classification": "reference_only_edition",
+          "line_count": 37,
+          "word_count": 329,
+          "projection_chars": 1967,
+          "projection_sha256": "fb3c50fcc2b4168c55302b250715b62993d59e15a3d2fcf717e5178a048ab16f",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 9,
+          "classification": "reference_only_edition",
+          "line_count": 40,
+          "word_count": 323,
+          "projection_chars": 1782,
+          "projection_sha256": "66d0487720898460ec8013721ad72dbe0f9cc0db249ef5bd01e60a2e60be476c",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 10,
+          "classification": "reference_only_edition",
+          "line_count": 28,
+          "word_count": 271,
+          "projection_chars": 1542,
+          "projection_sha256": "708496747012b909c70a3b3f256c0b53c6160e4b067bfd3123fc50cce12e833a",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 11,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 278,
+          "projection_chars": 1631,
+          "projection_sha256": "fb0bb95e4a9d7f50f4142d1d8c92d00e0d9c01ac9549ff46dfdc330fce5eb974",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 12,
+          "classification": "reference_only_edition",
+          "line_count": 33,
+          "word_count": 251,
+          "projection_chars": 1540,
+          "projection_sha256": "2a065f6400e4120f7bb6c4e165076caf0d840c261d81631246e81e2ff4ad9be8",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 13,
+          "classification": "reference_only_edition",
+          "line_count": 31,
+          "word_count": 268,
+          "projection_chars": 1625,
+          "projection_sha256": "21693dfbd3a458cbd197b1c9a31f8d3edf26137c29b60162a2fdfba00ac3e3f1",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 14,
+          "classification": "reference_only_edition",
+          "line_count": 34,
+          "word_count": 286,
+          "projection_chars": 1685,
+          "projection_sha256": "00ca5c62557133d8ef5479a11c6ce17d7f7602d9515a53bf9cf6831de42ce5af",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 15,
+          "classification": "reference_only_edition",
+          "line_count": 33,
+          "word_count": 336,
+          "projection_chars": 1897,
+          "projection_sha256": "98885fdb3d70f7f6a4febfe2ea33fd95627e8b1d80f9b02b4cfbd819aa0075de",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 16,
+          "classification": "reference_only_edition",
+          "line_count": 34,
+          "word_count": 313,
+          "projection_chars": 1845,
+          "projection_sha256": "834396af0de28d4faf3eb1f036bda3deea946f576eed69d1f433d4472fe94bbf",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 17,
+          "classification": "reference_only_edition",
+          "line_count": 16,
+          "word_count": 148,
+          "projection_chars": 818,
+          "projection_sha256": "d3b2cacb9985b1297099d09806d51bbf679dba251d15bc89c572ba48c66309ec",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 18,
+          "classification": "reference_only_edition",
+          "line_count": 36,
+          "word_count": 273,
+          "projection_chars": 1372,
+          "projection_sha256": "ce88331177836db662d2e2061969478ef4370390c41e1c7b7d701eccc0a37f4f",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 19,
+          "classification": "reference_only_edition",
+          "line_count": 0,
+          "word_count": 0,
+          "projection_chars": 0,
+          "projection_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "has_word_text": false,
+          "view_id": null
+        },
+        {
+          "object_index": 20,
+          "classification": "reference_only_edition",
+          "line_count": 27,
+          "word_count": 146,
+          "projection_chars": 1381,
+          "projection_sha256": "d13e293bd29cfe11d7e61ad36444142185a2efa697ce0df8273042ee04874751",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 21,
+          "classification": "reference_only_edition",
+          "line_count": 33,
+          "word_count": 241,
+          "projection_chars": 1909,
+          "projection_sha256": "e58d7ed91fa66dc468239ac56ddbaf59f5b1677b00092b3639615058fa317e13",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 22,
+          "classification": "reference_only_edition",
+          "line_count": 34,
+          "word_count": 128,
+          "projection_chars": 1885,
+          "projection_sha256": "fca759eb9857b30b98d487c1e3ee76b60ff0ff70f2f093a153f5cfcfb2aa536a",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 23,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 158,
+          "projection_chars": 1839,
+          "projection_sha256": "654a1e363e414a197095f9c40e9bbdf1b61c2bd1324045740584d0c1df8724bf",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 24,
+          "classification": "reference_only_edition",
+          "line_count": 33,
+          "word_count": 216,
+          "projection_chars": 1944,
+          "projection_sha256": "1d5f9a522ecc2f747641175f1e7d61b170bf1141f300dfe92fdd894cd8d028cc",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 25,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 210,
+          "projection_chars": 1678,
+          "projection_sha256": "08f5fd557b0866aa145dc526d613a72375615bca3c53565052d558fa4ff93944",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 26,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 251,
+          "projection_chars": 1820,
+          "projection_sha256": "d5572d54226f2a47d192e27996211f715aaa206df3b12aae29ec6f47f79f6809",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 27,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 261,
+          "projection_chars": 1830,
+          "projection_sha256": "f1141c34e5a27e8fc99c1e4261da2752d1fda1a96967ac21ae9cdfb63dc9d0fa",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 28,
+          "classification": "reference_only_edition",
+          "line_count": 33,
+          "word_count": 250,
+          "projection_chars": 1848,
+          "projection_sha256": "d79b955cb7bd030a0ab0bc33bdcc58dc2c4093643110b88080129c70bf7a02eb",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 29,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 239,
+          "projection_chars": 1873,
+          "projection_sha256": "df747578381a7f9d70285d6fb4a0f91c2d4aa9f30f440781d24e60b3e8acb9d3",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 30,
+          "classification": "reference_only_edition",
+          "line_count": 33,
+          "word_count": 205,
+          "projection_chars": 1831,
+          "projection_sha256": "9740d20f0f723c7e3df031caf49f78c0622ad92c6df8040c94a77689980e3b99",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 31,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 240,
+          "projection_chars": 1757,
+          "projection_sha256": "84e762b94cf8448bd4fe34eabf385c98de284f26f6f7333ea35bd8bf29261a6f",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 32,
+          "classification": "reference_only_edition",
+          "line_count": 33,
+          "word_count": 231,
+          "projection_chars": 1921,
+          "projection_sha256": "59281fb8d4bbb972af8cedb1943aefada0e517901b99f0d452ae45b43c7ab9c8",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 33,
+          "classification": "reference_only_edition",
+          "line_count": 25,
+          "word_count": 170,
+          "projection_chars": 1340,
+          "projection_sha256": "5986ffaa7ae97ec9b59fa097d7b82751baf31b66e1d752cf29f3063d0a6b0846",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 34,
+          "classification": "reference_only_edition",
+          "line_count": 29,
+          "word_count": 221,
+          "projection_chars": 1640,
+          "projection_sha256": "bc267f3bfe97edeb6eb3e14ffd062222cb946c6b3e74979e7af50b726c4c7df2",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 35,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 239,
+          "projection_chars": 1864,
+          "projection_sha256": "7220ff2115af87ac5b1ab02bf506ea71496f4ff8e3d6212f97a1651bbf5b13ca",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 36,
+          "classification": "reference_only_edition",
+          "line_count": 33,
+          "word_count": 234,
+          "projection_chars": 1909,
+          "projection_sha256": "f45e6a74d601f46aef356af55273bf6e2227246b791047fdfe0fa579059e5a80",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 37,
+          "classification": "reference_only_edition",
+          "line_count": 31,
+          "word_count": 235,
+          "projection_chars": 1759,
+          "projection_sha256": "b344f0a9d0a04523d490c872189b321d3ac5c3a21863e9f1b0ca66f865e86f5b",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 38,
+          "classification": "reference_only_edition",
+          "line_count": 34,
+          "word_count": 243,
+          "projection_chars": 1912,
+          "projection_sha256": "f3369053880a4bf4f5a88cf41071e182960f6823f6963d71ce0c2b52b794db1e",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 39,
+          "classification": "reference_only_edition",
+          "line_count": 33,
+          "word_count": 262,
+          "projection_chars": 1955,
+          "projection_sha256": "c1186651c3136e3a733ebebdf79c4267d34302b4fbd510806dfaf9fbcb4a84ad",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 40,
+          "classification": "reference_only_edition",
+          "line_count": 33,
+          "word_count": 277,
+          "projection_chars": 1955,
+          "projection_sha256": "fa988f24d4395a92c3ab688a0129f3562a7505b3e69dc98092ee8c8c0bda594b",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 41,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 228,
+          "projection_chars": 1864,
+          "projection_sha256": "b632b02ee63f877723a1c84ed768625b04bcd90a838dc02679c2d62c2fe6099e",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 42,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 233,
+          "projection_chars": 1856,
+          "projection_sha256": "18342b81660f5d5ec8763a87c5d17469c0b9e92791297a50f6df27dcd021e824",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 43,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 226,
+          "projection_chars": 1874,
+          "projection_sha256": "2071682e9ef407e49350e64cdd6e43576fa7ed4c9e42d74abe380cbb9cb43667",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 44,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 219,
+          "projection_chars": 1803,
+          "projection_sha256": "2cdfda97b839534c4aec2a39c11c288b4625c0fc2dc950bfcadb8f94188855b1",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 45,
+          "classification": "reference_only_edition",
+          "line_count": 14,
+          "word_count": 88,
+          "projection_chars": 679,
+          "projection_sha256": "2968fd6a5e577fc612a74c8d62f86ee48ba8443626f1509960b94509cbef6cd6",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 46,
+          "classification": "reference_only_edition",
+          "line_count": 33,
+          "word_count": 205,
+          "projection_chars": 1813,
+          "projection_sha256": "fbb27c356db794bc1a6b7e511b2b5f91ce1ceab1393fb314dea0ad46fbe40f4f",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 47,
+          "classification": "reference_only_edition",
+          "line_count": 33,
+          "word_count": 236,
+          "projection_chars": 1901,
+          "projection_sha256": "d3b00bbfe349b9500f77b2aa91508ad4cd17cc2237dac99fd5d359a0cf228db7",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 48,
+          "classification": "reference_only_edition",
+          "line_count": 31,
+          "word_count": 245,
+          "projection_chars": 1789,
+          "projection_sha256": "41fe69c08657fb8e32ec2c692643765c58bdb553203cb4ccf9dc84da00198f78",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 49,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 228,
+          "projection_chars": 1816,
+          "projection_sha256": "f9b6b94d8008f79140c44de0ffd95e831059ce51c1eb1b875c3fae9018d5bb18",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 50,
+          "classification": "reference_only_edition",
+          "line_count": 35,
+          "word_count": 246,
+          "projection_chars": 1899,
+          "projection_sha256": "18a83e10830ad3ab45b59aabcfb10635f6c2f333414bea56b19647afa590b685",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 51,
+          "classification": "reference_only_edition",
+          "line_count": 34,
+          "word_count": 239,
+          "projection_chars": 1846,
+          "projection_sha256": "eeb704e8efc0be2e873d7a0e71d614c3dbd7631d5925b07144315f9332fbdede",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 52,
+          "classification": "reference_only_edition",
+          "line_count": 34,
+          "word_count": 250,
+          "projection_chars": 1915,
+          "projection_sha256": "1845a87aef112b0de14223e2e949e180b38c364772f73051146eadf4a06b472d",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 53,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 215,
+          "projection_chars": 1617,
+          "projection_sha256": "f133c9d66dd3023a4bf73258a566fa6d6c28c0ead6a07aeff81598a872aa9a2f",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 54,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 236,
+          "projection_chars": 1692,
+          "projection_sha256": "0c46c66988ae73bd015b19f20163757fff1b1c4bb44ad743626904b757d97b90",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 55,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 230,
+          "projection_chars": 1654,
+          "projection_sha256": "bb0fea37c03888147dd26ef247dfd18fcb3898302cf36713fdac0c0f3262395e",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 56,
+          "classification": "reference_only_edition",
+          "line_count": 33,
+          "word_count": 248,
+          "projection_chars": 1918,
+          "projection_sha256": "a578e2cb817a5609743816e79147b21ba72870c3559d4cad470401986242843d",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 57,
+          "classification": "reference_only_edition",
+          "line_count": 30,
+          "word_count": 217,
+          "projection_chars": 1506,
+          "projection_sha256": "5df4090814b606d7e52ec301d97dfd6d1ea80f8e5b21c11655e2348c192773cf",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 58,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 231,
+          "projection_chars": 1837,
+          "projection_sha256": "f930238a0f950efc87ff194b60306993bdceeb4b732c11cebc4c0ba395c4da16",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 59,
+          "classification": "reference_only_edition",
+          "line_count": 27,
+          "word_count": 168,
+          "projection_chars": 1422,
+          "projection_sha256": "3e7470b9c4da3b944a2c4bd3f2fde0cd61577a9635ed199888121c619d641000",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 60,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 213,
+          "projection_chars": 1789,
+          "projection_sha256": "d4c7e3404dbf7087808b106467008a479ad7d68186fd48dc99f93848cf502335",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 61,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 228,
+          "projection_chars": 1757,
+          "projection_sha256": "f08a3440bddf6fb9bec2d679680be026ebda5853b2ef4a64363e9536074f2508",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 62,
+          "classification": "reference_only_edition",
+          "line_count": 26,
+          "word_count": 144,
+          "projection_chars": 1433,
+          "projection_sha256": "570607524318aab59737465a9424a4136602ea008cfc0e4a15d2945d92eb4d4e",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 63,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 221,
+          "projection_chars": 1816,
+          "projection_sha256": "fa592bdb9d1b3c3f589b30b022b332937af21011cce8b9e499e24e8c94710596",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 64,
+          "classification": "reference_only_edition",
+          "line_count": 33,
+          "word_count": 223,
+          "projection_chars": 1933,
+          "projection_sha256": "ed68729aac0ff31d1dd7e262ee8c039ded93dfee8462fab9e212ffa30323d730",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 65,
+          "classification": "reference_only_edition",
+          "line_count": 31,
+          "word_count": 236,
+          "projection_chars": 1752,
+          "projection_sha256": "25b2476689643e69fb15d695c20526e733425ebc3ef2a1e1ab3aa79b2082dc54",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 66,
+          "classification": "reference_only_edition",
+          "line_count": 29,
+          "word_count": 220,
+          "projection_chars": 1628,
+          "projection_sha256": "3f511aefba6b1645034401f310111ff4d3eea8448c87f091223513588607ca5a",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 67,
+          "classification": "reference_only_edition",
+          "line_count": 30,
+          "word_count": 180,
+          "projection_chars": 1439,
+          "projection_sha256": "4a3b88fe677dd2f20c972527958092f6a0d9aa53511972114478cb9c4bd9b7f5",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 68,
+          "classification": "reference_only_edition",
+          "line_count": 14,
+          "word_count": 69,
+          "projection_chars": 628,
+          "projection_sha256": "28b817761014616efba654766b676076aa6fb38a3a6a9d30ac0a2120c4ecceb4",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 69,
+          "classification": "reference_only_edition",
+          "line_count": 28,
+          "word_count": 78,
+          "projection_chars": 420,
+          "projection_sha256": "54957126be8a9335f9183265d620179cdf72597bb694790c618880e893b4001a",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 70,
+          "classification": "reference_only_edition",
+          "line_count": 45,
+          "word_count": 90,
+          "projection_chars": 493,
+          "projection_sha256": "ec3f425e05eb9123f8fa01892871423b0f408c06bf65f422db41ecf58cc1834e",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 71,
+          "classification": "reference_only_edition",
+          "line_count": 31,
+          "word_count": 78,
+          "projection_chars": 363,
+          "projection_sha256": "2f790881364743d8754fbad954251e689a15ea442d58732f3d12479bbd79a5c2",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 72,
+          "classification": "reference_only_edition",
+          "line_count": 35,
+          "word_count": 86,
+          "projection_chars": 432,
+          "projection_sha256": "68d58bd44769d5efa4a64f7a49dabc70175765032844e4a6a7fe41b8e87bcd59",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 73,
+          "classification": "reference_only_edition",
+          "line_count": 37,
+          "word_count": 82,
+          "projection_chars": 408,
+          "projection_sha256": "e6ca283a91f11ee7e139cc416f8ef3b0b3cf214a9db51b4407f1925f4343435f",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 74,
+          "classification": "reference_only_edition",
+          "line_count": 38,
+          "word_count": 86,
+          "projection_chars": 397,
+          "projection_sha256": "220870b09f19304e9715caf736353359626607c2b67fb28cfd6945c23f43b115",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 75,
+          "classification": "reference_only_edition",
+          "line_count": 35,
+          "word_count": 71,
+          "projection_chars": 398,
+          "projection_sha256": "06546af9819b28a2d4337ce1429d28fd1e1f42858aca7c39ceafc8f812d90875",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 76,
+          "classification": "reference_only_edition",
+          "line_count": 40,
+          "word_count": 90,
+          "projection_chars": 556,
+          "projection_sha256": "ed7aedf9a399267bfd17fc444ddc299e034e5c6b4227ff490c01648f5c3c7f4a",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 77,
+          "classification": "reference_only_edition",
+          "line_count": 38,
+          "word_count": 86,
+          "projection_chars": 429,
+          "projection_sha256": "c7a8e2f484a1a043019a6ecd6d7c697d4d37589bde77a47288860cb050180d50",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 78,
+          "classification": "reference_only_edition",
+          "line_count": 38,
+          "word_count": 86,
+          "projection_chars": 399,
+          "projection_sha256": "94ebc3f0b721ad2380426aa08ba1d52abfd75c7ba26c4744ec4403858394b118",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 79,
+          "classification": "reference_only_edition",
+          "line_count": 35,
+          "word_count": 78,
+          "projection_chars": 412,
+          "projection_sha256": "0a526087def6672e25585b89c4d4ff3d2ae3aad67c4c945d28b21de19ebbe36c",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 80,
+          "classification": "reference_only_edition",
+          "line_count": 42,
+          "word_count": 94,
+          "projection_chars": 556,
+          "projection_sha256": "2602ca7ec8bf03fc52b94ca6a343875a5a0b4cd879360aa0471f33f1860772b4",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 81,
+          "classification": "reference_only_edition",
+          "line_count": 15,
+          "word_count": 34,
+          "projection_chars": 169,
+          "projection_sha256": "563c1e796ed19671816b56fc37e2edf84eddc16214434c1d83d0d8091c965cb5",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 82,
+          "classification": "reference_only_edition",
+          "line_count": 40,
+          "word_count": 345,
+          "projection_chars": 2022,
+          "projection_sha256": "112c1aed4370cf13d9d6508cbb676910f52fe422260f9f4e31585b0b26548d09",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 83,
+          "classification": "reference_only_edition",
+          "line_count": 33,
+          "word_count": 259,
+          "projection_chars": 1605,
+          "projection_sha256": "26e8c27b7628af028bbbf19411a776cb922cfa0feb1c1a10aa0ad8024ae83d03",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 84,
+          "classification": "reference_only_edition",
+          "line_count": 4,
+          "word_count": 14,
+          "projection_chars": 96,
+          "projection_sha256": "43e8d86eaec537b5a107ac1dbdf58587f3935b944a3c42bca14d20c55c6fddd7",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 85,
+          "classification": "reference_only_edition",
+          "line_count": 0,
+          "word_count": 0,
+          "projection_chars": 0,
+          "projection_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "has_word_text": false,
+          "view_id": null
+        }
+      ]
+    },
+    {
+      "source_id": "ia-burnell-vamsa-1873",
+      "work_id": "vamsa-brahmana",
+      "ocr_path": "corpus/vendor/internet-archive/the-vamsabrahmana/source_djvu.xml",
+      "ocr_sha256": "a53257a1ec1f6b10bb121d98214a4e1dcc783e99a305d764ae1cf348c8d8fc95",
+      "scan_path": "corpus/vendor/internet-archive/the-vamsabrahmana/source.pdf",
+      "scan_sha256": "dc243bf0952463fc128e72d61e52898726e84f07f8d9542d5215f36843db1350",
+      "source_ocr_objects": 84,
+      "body_ocr_objects": 0,
+      "nonempty_body_objects": 0,
+      "empty_body_object_indices": [],
+      "separate_source_views": 0,
+      "captured_word_elements": 21362,
+      "reader_word_elements": 0,
+      "classification_counts": {
+        "reference_only_edition": 84
+      },
+      "pages": [
+        {
+          "object_index": 0,
+          "classification": "reference_only_edition",
+          "line_count": 0,
+          "word_count": 0,
+          "projection_chars": 0,
+          "projection_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "has_word_text": false,
+          "view_id": null
+        },
+        {
+          "object_index": 1,
+          "classification": "reference_only_edition",
+          "line_count": 4,
+          "word_count": 28,
+          "projection_chars": 74,
+          "projection_sha256": "94c2089fedb9c62ffd3131171bb81a610968a15021944c75bf1410f159b0fb5c",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 2,
+          "classification": "reference_only_edition",
+          "line_count": 3,
+          "word_count": 3,
+          "projection_chars": 7,
+          "projection_sha256": "015a09340b76e143bac1f07b90b8b6a263775eeab5d4498f92b1fd12d44389d4",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 3,
+          "classification": "reference_only_edition",
+          "line_count": 0,
+          "word_count": 0,
+          "projection_chars": 0,
+          "projection_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "has_word_text": false,
+          "view_id": null
+        },
+        {
+          "object_index": 4,
+          "classification": "reference_only_edition",
+          "line_count": 18,
+          "word_count": 80,
+          "projection_chars": 290,
+          "projection_sha256": "3e9a6fec53fee75a729510ef2b13c64d5d6baf58a6e9cb5ccd88cdf13459f565",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 5,
+          "classification": "reference_only_edition",
+          "line_count": 0,
+          "word_count": 0,
+          "projection_chars": 0,
+          "projection_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "has_word_text": false,
+          "view_id": null
+        },
+        {
+          "object_index": 6,
+          "classification": "reference_only_edition",
+          "line_count": 10,
+          "word_count": 46,
+          "projection_chars": 166,
+          "projection_sha256": "4b3912e3b3089a74a23751dc8315405968573c28302b77a72d71cab32b2ba8f7",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 7,
+          "classification": "reference_only_edition",
+          "line_count": 0,
+          "word_count": 0,
+          "projection_chars": 0,
+          "projection_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "has_word_text": false,
+          "view_id": null
+        },
+        {
+          "object_index": 8,
+          "classification": "reference_only_edition",
+          "line_count": 12,
+          "word_count": 49,
+          "projection_chars": 204,
+          "projection_sha256": "75fec1e2c83775efb7c943c61e812c98823caa692cdef2554c42db9143e5a7f9",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 9,
+          "classification": "reference_only_edition",
+          "line_count": 6,
+          "word_count": 24,
+          "projection_chars": 107,
+          "projection_sha256": "541fa7e6022296dd17b2247311b4d3f5f9789e7ea48ecfa6fb28f6162c411bdb",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 10,
+          "classification": "reference_only_edition",
+          "line_count": 27,
+          "word_count": 288,
+          "projection_chars": 1350,
+          "projection_sha256": "33db4d6286a06f456bcfc376b9df43bab7d2c48aeb2ca5e6c3b67be7a517bc54",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 11,
+          "classification": "reference_only_edition",
+          "line_count": 34,
+          "word_count": 384,
+          "projection_chars": 1869,
+          "projection_sha256": "64adcd3b12e3b905c1704c856585b2d9e2d5a11c7d6cdb1ddc818bf051c66dca",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 12,
+          "classification": "reference_only_edition",
+          "line_count": 36,
+          "word_count": 419,
+          "projection_chars": 2063,
+          "projection_sha256": "42c744a13303561ad88e16e0c7905dc5911e7df77690e7a9e23cd6bf4c8ffa73",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 13,
+          "classification": "reference_only_edition",
+          "line_count": 37,
+          "word_count": 371,
+          "projection_chars": 1811,
+          "projection_sha256": "dfb68f7afec99671ccc35c5e89af7fb729a2976d22d5be627d1f7efe1f519fcc",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 14,
+          "classification": "reference_only_edition",
+          "line_count": 45,
+          "word_count": 535,
+          "projection_chars": 2607,
+          "projection_sha256": "6eea55fad632a39c163b979cf8520348e8b4fa8cdba5b6d79ba06d6b346fdf64",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 15,
+          "classification": "reference_only_edition",
+          "line_count": 40,
+          "word_count": 502,
+          "projection_chars": 2402,
+          "projection_sha256": "054403a59a9a614f6bd290b40dfdfd6e8e4d358836723de5f7bf4abe47a7aa0e",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 16,
+          "classification": "reference_only_edition",
+          "line_count": 41,
+          "word_count": 475,
+          "projection_chars": 2272,
+          "projection_sha256": "a7038a3a02b1556af59d821ea1f8439aa49bcdbfd51965bc1c6b7ed20b935aa2",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 17,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 353,
+          "projection_chars": 1777,
+          "projection_sha256": "9c3a2ff833924c73a8cdd3dadda9b1e7fa3c39026d952b7904936bed53d113e3",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 18,
+          "classification": "reference_only_edition",
+          "line_count": 19,
+          "word_count": 173,
+          "projection_chars": 535,
+          "projection_sha256": "0e3c25b4333fcf40fe6f8521f9f7ee7dfc46590a3671254487f6a8fee87f86e6",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 19,
+          "classification": "reference_only_edition",
+          "line_count": 1,
+          "word_count": 2,
+          "projection_chars": 9,
+          "projection_sha256": "5cbaaabbde6038f1d8a097c1796334e3572044fe4bd92197fc6a75b41cc95f34",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 20,
+          "classification": "reference_only_edition",
+          "line_count": 34,
+          "word_count": 403,
+          "projection_chars": 1951,
+          "projection_sha256": "32fe05aab6271f0bd03e7a2851624693281657a784d7f1773a3645441ac97f8f",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 21,
+          "classification": "reference_only_edition",
+          "line_count": 37,
+          "word_count": 425,
+          "projection_chars": 2025,
+          "projection_sha256": "dbcc9c4f3f7e763648978e5598bffa24239776d2075a3d49d5ef69c271ef192c",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 22,
+          "classification": "reference_only_edition",
+          "line_count": 36,
+          "word_count": 445,
+          "projection_chars": 2021,
+          "projection_sha256": "ffccccd395f105bf069c76cd867e2f8c889a177b54aac9e30b0537596af1cd8e",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 23,
+          "classification": "reference_only_edition",
+          "line_count": 37,
+          "word_count": 329,
+          "projection_chars": 1730,
+          "projection_sha256": "493a27af7198dbc48fb9ef62813ad5ba89124abb3b39c8bf5b41a8ba2ac48976",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 24,
+          "classification": "reference_only_edition",
+          "line_count": 37,
+          "word_count": 390,
+          "projection_chars": 1874,
+          "projection_sha256": "dd8f41d568f219f28a27b6b389ce562eddb1433f120c06275f7c6ceaabb8a67d",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 25,
+          "classification": "reference_only_edition",
+          "line_count": 37,
+          "word_count": 423,
+          "projection_chars": 1947,
+          "projection_sha256": "0169580c3eeaafd55e326d78f6f72ec0824386ec920b0ef7c0913c149bd31bcb",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 26,
+          "classification": "reference_only_edition",
+          "line_count": 37,
+          "word_count": 392,
+          "projection_chars": 1852,
+          "projection_sha256": "4d7ca81bbdfca1c735a789376465fc3e53f699b48808229b822d83b66cb7bc7d",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 27,
+          "classification": "reference_only_edition",
+          "line_count": 34,
+          "word_count": 357,
+          "projection_chars": 1760,
+          "projection_sha256": "46e5ae4c1bcffa915e6eb44779acf13a6e08816721d09d5a88ad90a807d1393a",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 28,
+          "classification": "reference_only_edition",
+          "line_count": 33,
+          "word_count": 383,
+          "projection_chars": 1764,
+          "projection_sha256": "74c28077b93fd1953a1b3c7b880880bebe325997dcd0c2a3461725078ce87bb6",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 29,
+          "classification": "reference_only_edition",
+          "line_count": 38,
+          "word_count": 437,
+          "projection_chars": 2128,
+          "projection_sha256": "699e6eca1e17ea69f8c4a0cf1de9791296eb597c4430b037b36dfd504a6d2e55",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 30,
+          "classification": "reference_only_edition",
+          "line_count": 30,
+          "word_count": 336,
+          "projection_chars": 1612,
+          "projection_sha256": "2ea717ac1ebfcda88424ee3f476731b680960f690e87bf469a5748720ce012ce",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 31,
+          "classification": "reference_only_edition",
+          "line_count": 40,
+          "word_count": 472,
+          "projection_chars": 2245,
+          "projection_sha256": "0743eb13295d320ddb43e5226ad2668eb15f7aa8e669cde77809b32383911615",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 32,
+          "classification": "reference_only_edition",
+          "line_count": 34,
+          "word_count": 367,
+          "projection_chars": 1784,
+          "projection_sha256": "02f864e95a0b8e5c4534c45edb8f10b2d9e397d16f23866d3faeccc850ee51db",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 33,
+          "classification": "reference_only_edition",
+          "line_count": 35,
+          "word_count": 370,
+          "projection_chars": 1773,
+          "projection_sha256": "f02b16da8c34a64a8196e2268f7acae763024a173251304d8dba7128c18fb2f2",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 34,
+          "classification": "reference_only_edition",
+          "line_count": 36,
+          "word_count": 407,
+          "projection_chars": 1984,
+          "projection_sha256": "6c3458d2bc1c514691ebfc4b4a40a71f6032088590d916593eb0315101b64066",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 35,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 333,
+          "projection_chars": 1583,
+          "projection_sha256": "175bf6a9dc13f45e9179f8fe4aa37493926085cb2a9cc547ed07411303a44c75",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 36,
+          "classification": "reference_only_edition",
+          "line_count": 35,
+          "word_count": 392,
+          "projection_chars": 1952,
+          "projection_sha256": "ec029c7325feaaedccc5a5eee3ba9e2649e321822398374ac9cd0137a6339498",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 37,
+          "classification": "reference_only_edition",
+          "line_count": 36,
+          "word_count": 330,
+          "projection_chars": 1666,
+          "projection_sha256": "ef2a2bb6cda875d50947eb26ed14d713baea0d3e87f6e43cddfbd59ec675a13b",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 38,
+          "classification": "reference_only_edition",
+          "line_count": 31,
+          "word_count": 269,
+          "projection_chars": 1556,
+          "projection_sha256": "cd7ff04f41bfe03f1287b1ec60aaf2a312f2efce0a700d7bf0585b399ff7908b",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 39,
+          "classification": "reference_only_edition",
+          "line_count": 31,
+          "word_count": 268,
+          "projection_chars": 1742,
+          "projection_sha256": "08caabff153dcca53f8955bd8a8d2c49234c4526491e556078ea452cd7a9dd29",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 40,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 310,
+          "projection_chars": 1769,
+          "projection_sha256": "bf00a5533a42c6d4e14b0813820a70be0e68c2095e05cac02b1a1df4cccb6563",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 41,
+          "classification": "reference_only_edition",
+          "line_count": 31,
+          "word_count": 333,
+          "projection_chars": 1630,
+          "projection_sha256": "8fc70ef86847023e99b423f03585a06db8ba7e2e65bcb7d84bd063fe93cd0383",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 42,
+          "classification": "reference_only_edition",
+          "line_count": 34,
+          "word_count": 338,
+          "projection_chars": 1658,
+          "projection_sha256": "fc03944bb350070fd1bcc68607aeb94b2aed77e469821b13a0bfce0bd312cfb0",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 43,
+          "classification": "reference_only_edition",
+          "line_count": 33,
+          "word_count": 363,
+          "projection_chars": 1828,
+          "projection_sha256": "b3ba4899b7b5b9d3d0e1e24520b0decfd2c871cfde3535bc063ab81706a056ac",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 44,
+          "classification": "reference_only_edition",
+          "line_count": 35,
+          "word_count": 422,
+          "projection_chars": 2026,
+          "projection_sha256": "e31fb5d3c9e6f63ea225acaca02020a068612d2d88e909c79ae4c9bee275363c",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 45,
+          "classification": "reference_only_edition",
+          "line_count": 38,
+          "word_count": 433,
+          "projection_chars": 2053,
+          "projection_sha256": "c9302e0daa7096a6404d17bc9063d60ff14a97b7e7b06fb6e91d6f0337e9b27e",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 46,
+          "classification": "reference_only_edition",
+          "line_count": 2,
+          "word_count": 6,
+          "projection_chars": 32,
+          "projection_sha256": "d014975c665ab4a6f824acb8d2ccf5f8812472c6bb51c92aa7538481e4692bbb",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 47,
+          "classification": "reference_only_edition",
+          "line_count": 1,
+          "word_count": 2,
+          "projection_chars": 5,
+          "projection_sha256": "db236355bef22dfe1d0ce5025adfb2011ebe01521ac2ba92747878bd6be3779c",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 48,
+          "classification": "reference_only_edition",
+          "line_count": 36,
+          "word_count": 438,
+          "projection_chars": 2077,
+          "projection_sha256": "949d82869f6291d83499303aa6c83ec1d1e62bc1627126a74938d08f4c4e2301",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 49,
+          "classification": "reference_only_edition",
+          "line_count": 36,
+          "word_count": 386,
+          "projection_chars": 1864,
+          "projection_sha256": "49d65f8ecda91637b6ff7a7a3306b828020956fead285a792590f2033b39132e",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 50,
+          "classification": "reference_only_edition",
+          "line_count": 34,
+          "word_count": 409,
+          "projection_chars": 1893,
+          "projection_sha256": "6cd57ffcd73f435992ded332fd6eb53a40a66d716e0af48487cea38d05a284c4",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 51,
+          "classification": "reference_only_edition",
+          "line_count": 31,
+          "word_count": 358,
+          "projection_chars": 1673,
+          "projection_sha256": "073af057c4046c2aea244960122b0f30eed509aee342742bedde0c9d84cd0e39",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 52,
+          "classification": "reference_only_edition",
+          "line_count": 18,
+          "word_count": 169,
+          "projection_chars": 694,
+          "projection_sha256": "1f9832f4b22b3f025f03ded7bc4d027bda708b17cac3fe60802acd21733aa523",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 53,
+          "classification": "reference_only_edition",
+          "line_count": 0,
+          "word_count": 0,
+          "projection_chars": 0,
+          "projection_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "has_word_text": false,
+          "view_id": null
+        },
+        {
+          "object_index": 54,
+          "classification": "reference_only_edition",
+          "line_count": 28,
+          "word_count": 238,
+          "projection_chars": 1361,
+          "projection_sha256": "f38e25f757e2bc450000a7802271dc543a16f9c263d5045b07f5f6e19ac9206e",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 55,
+          "classification": "reference_only_edition",
+          "line_count": 35,
+          "word_count": 291,
+          "projection_chars": 1706,
+          "projection_sha256": "13fc5f70ce74ec84a8d491e4c07bc5340069927cb51b0458192c6396f4d68cf8",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 56,
+          "classification": "reference_only_edition",
+          "line_count": 35,
+          "word_count": 355,
+          "projection_chars": 1834,
+          "projection_sha256": "3070ab6976a763b273014af05a2cc0e22c66cf7831976666fe793d40fa1d0dbe",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 57,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 300,
+          "projection_chars": 1760,
+          "projection_sha256": "9d7ebcd5c20be69d8c763d4fb26eb9231faf594afbe4e19112002b1bed1c14af",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 58,
+          "classification": "reference_only_edition",
+          "line_count": 34,
+          "word_count": 311,
+          "projection_chars": 1771,
+          "projection_sha256": "8b7b61c6f1b46f192eb169217f8a6486fd379e40315a8ba47a1166c97bf2bea8",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 59,
+          "classification": "reference_only_edition",
+          "line_count": 33,
+          "word_count": 305,
+          "projection_chars": 1655,
+          "projection_sha256": "f6470597584eb2592a0cea260c03c1a8662b9213cfdd15724a61d20e6c19aab4",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 60,
+          "classification": "reference_only_edition",
+          "line_count": 32,
+          "word_count": 285,
+          "projection_chars": 1540,
+          "projection_sha256": "9f1fcc923c4aee6c5fc5f9289f2197929b9628f8a45b081d3539bff891df5768",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 61,
+          "classification": "reference_only_edition",
+          "line_count": 33,
+          "word_count": 317,
+          "projection_chars": 1765,
+          "projection_sha256": "6fd4d636aae04167b8160a399d9750adc45721e4b765ec3f881aa3a6c81f1db3",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 62,
+          "classification": "reference_only_edition",
+          "line_count": 34,
+          "word_count": 266,
+          "projection_chars": 1578,
+          "projection_sha256": "f41136c085dec187d88a400559e66e1f344ce4673f914bdf0b2670d4603bef01",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 63,
+          "classification": "reference_only_edition",
+          "line_count": 34,
+          "word_count": 328,
+          "projection_chars": 1637,
+          "projection_sha256": "b7c9782f04ea1eb91b86f132e83fcc937580e384f1cd33cfffb9c638e365daca",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 64,
+          "classification": "reference_only_edition",
+          "line_count": 34,
+          "word_count": 336,
+          "projection_chars": 1892,
+          "projection_sha256": "1e2065ce2d7c5fe4cd5b29baa508ae2749d28cec30b7b14e4fd7543111011bb7",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 65,
+          "classification": "reference_only_edition",
+          "line_count": 35,
+          "word_count": 301,
+          "projection_chars": 1893,
+          "projection_sha256": "b805bc4c3520db5438a8318c06983bca3e17c3dbceb2aeef2d0b8567a5c60bda",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 66,
+          "classification": "reference_only_edition",
+          "line_count": 30,
+          "word_count": 123,
+          "projection_chars": 604,
+          "projection_sha256": "5f77ce80bd548536cea561362029ba1a5d212ee4bed134dcb86679a6b2a94ab8",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 67,
+          "classification": "reference_only_edition",
+          "line_count": 35,
+          "word_count": 100,
+          "projection_chars": 502,
+          "projection_sha256": "7d715484f9592909fc3cc0219ad310ab14ccda70182b57f4f3354688b9603e51",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 68,
+          "classification": "reference_only_edition",
+          "line_count": 36,
+          "word_count": 106,
+          "projection_chars": 560,
+          "projection_sha256": "925e144a13dc1c8c1aba85a008afcef72bfd367c1f863d86f9858947e5c3cb76",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 69,
+          "classification": "reference_only_edition",
+          "line_count": 36,
+          "word_count": 102,
+          "projection_chars": 579,
+          "projection_sha256": "5f6f52035c21395c763ea0913ed4a5108675a08953d0adf01b791d539e70002d",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 70,
+          "classification": "reference_only_edition",
+          "line_count": 34,
+          "word_count": 97,
+          "projection_chars": 521,
+          "projection_sha256": "05d364c172a222b2fec1887e803499e18e8824b70eec6085c5f632c324383e25",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 71,
+          "classification": "reference_only_edition",
+          "line_count": 36,
+          "word_count": 110,
+          "projection_chars": 614,
+          "projection_sha256": "3226275851a5728889ad0579b5e41f322375ba7865ce5de4d5357054a48fbc47",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 72,
+          "classification": "reference_only_edition",
+          "line_count": 33,
+          "word_count": 105,
+          "projection_chars": 609,
+          "projection_sha256": "be87b75435da3b87b5e52b23311d15ec168973dbead7aef81b93e2fd3c641894",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 73,
+          "classification": "reference_only_edition",
+          "line_count": 35,
+          "word_count": 244,
+          "projection_chars": 1203,
+          "projection_sha256": "41c48d6750fe183e804ac1d68bf4476dac488fd66c40a3681e9b16a1d8f83db4",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 74,
+          "classification": "reference_only_edition",
+          "line_count": 33,
+          "word_count": 196,
+          "projection_chars": 999,
+          "projection_sha256": "4816c4f1d7cda4054192aca8fa88d7503bbf9a05bef447034a853829957b0970",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 75,
+          "classification": "reference_only_edition",
+          "line_count": 35,
+          "word_count": 228,
+          "projection_chars": 1126,
+          "projection_sha256": "ab736c3454c17b6c93eeae9749c8e57ed5ad1ce7270d84384893015c32a99b09",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 76,
+          "classification": "reference_only_edition",
+          "line_count": 35,
+          "word_count": 202,
+          "projection_chars": 974,
+          "projection_sha256": "d0d8994b0404cd32a3e44cd1a4e0fcfb0354a761f200041ceb4bfca6dc03d2fe",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 77,
+          "classification": "reference_only_edition",
+          "line_count": 34,
+          "word_count": 229,
+          "projection_chars": 1114,
+          "projection_sha256": "8033b8bb8c2f09b9931773b16fe4fd552131569139e73ac8b6e5064e00850e2a",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 78,
+          "classification": "reference_only_edition",
+          "line_count": 0,
+          "word_count": 0,
+          "projection_chars": 0,
+          "projection_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "has_word_text": false,
+          "view_id": null
+        },
+        {
+          "object_index": 79,
+          "classification": "reference_only_edition",
+          "line_count": 65,
+          "word_count": 551,
+          "projection_chars": 2631,
+          "projection_sha256": "42c1fe77c310587cd91e6b4110a60aa1106637370cd25d64e8b37a1fa9417dcf",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 80,
+          "classification": "reference_only_edition",
+          "line_count": 1,
+          "word_count": 3,
+          "projection_chars": 17,
+          "projection_sha256": "f650c6a8ec8e5abbb3f38a12beb899a8e92fc12fd6b579adb41e0a75bd6425f9",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 81,
+          "classification": "reference_only_edition",
+          "line_count": 0,
+          "word_count": 0,
+          "projection_chars": 0,
+          "projection_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "has_word_text": false,
+          "view_id": null
+        },
+        {
+          "object_index": 82,
+          "classification": "reference_only_edition",
+          "line_count": 20,
+          "word_count": 106,
+          "projection_chars": 489,
+          "projection_sha256": "b6131e6a4e61fb927e3038bb22c13371666d63cbc09e57ca87c43bbb8711d733",
+          "has_word_text": true,
+          "view_id": null
+        },
+        {
+          "object_index": 83,
+          "classification": "reference_only_edition",
+          "line_count": 0,
+          "word_count": 0,
+          "projection_chars": 0,
+          "projection_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "has_word_text": false,
+          "view_id": null
         }
       ]
     }

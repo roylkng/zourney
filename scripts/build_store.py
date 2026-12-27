@@ -12,6 +12,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+from reading_quality import reading_status
 import re
 import sqlite3
 import tempfile
@@ -41,9 +42,11 @@ def input_files(root=ROOT):
     root = Path(root)
     names = ["data/text-catalogue.json", "data/source-register.json", "data/collection-config.json"]
     names += ["data/knowledge/entities.json", "data/knowledge/assertions.jsonl", "data/knowledge/relations.jsonl"]
+    names += ["scripts/reading_quality.py", "scripts/audit_reading_quality.py", "scripts/audit_gretil_rigveda_witnesses.py"]
     paths = [root / name for name in names if (root / name).is_file()]
     for pattern in ("corpus/normalized/*.jsonl", "corpus/source-views/*.jsonl", "corpus/translations/*.jsonl", "data/readings/*.json", "data/narrative-readings/*.json", "data/word-ledgers/*.json"):
         paths.extend(root.glob(pattern))
+    paths.extend(root.glob("corpus/vendor/gretil/rigveda/*.htm"))
     return sorted(set(paths))
 
 
@@ -290,8 +293,10 @@ def build_store(root=ROOT, destination=None, *, enable_fts=True):
                     for record in document[field]:
                         reviewed = bool(record.get("independently_reviewed", document.get("independently_reviewed", False)))
                         if kind == "word":
+                            status = reading_status(record)
+                            reviewed = status == "independently_reviewed"
                             connection.execute("INSERT INTO readings VALUES(?,?,?,?,?,?,?,?)", (
-                                record["id"], document_id, record.get("status", document.get("status", "provisional")),
+                                record["id"], document_id, status,
                                 record.get("translation", ""), len(record.get("words", [])), record.get("source_pada_unit_count", 0),
                                 reviewed, encoded(record)))
                         else:
@@ -347,7 +352,7 @@ def build_store(root=ROOT, destination=None, *, enable_fts=True):
                             and source.get("coverage", {}).get("counts_as_acquired_primary") is not False}
             for work in catalogue:
                 work_id = work["id"]
-                read_count = connection.execute("SELECT count(*) FROM readings r JOIN passages p ON p.id=r.passage_id WHERE p.work_id=?", (work_id,)).fetchone()[0]
+                read_count = connection.execute("SELECT count(*) FROM readings r JOIN passages p ON p.id=r.passage_id WHERE p.work_id=? AND r.status!='draft'", (work_id,)).fetchone()[0]
                 narrative_count = connection.execute("SELECT count(*) FROM narrative_readings n JOIN passages p ON p.id=n.passage_id WHERE p.work_id=?", (work_id,)).fetchone()[0]
                 token_ledger_count = connection.execute("SELECT count(*) FROM word_ledgers l JOIN passages p ON p.id=l.passage_id WHERE p.work_id=?", (work_id,)).fetchone()[0]
                 source_count = sum(source_id in acquired_ids for target, source_id in associations if target == work_id)
@@ -366,7 +371,8 @@ def build_store(root=ROOT, destination=None, *, enable_fts=True):
             counts = {"works": len(catalogue), "sources": len(sources), "structured_passages": sum(order.values()),
                       "structured_works": len(order), "source_views": sum(view_order.values()),
                       "translation_records": sum(translation_order.values()), "translation_works": sum(value > 0 for value in translation_order.values()),
-                      "word_studies": connection.execute("SELECT count(*) FROM readings").fetchone()[0],
+                      "word_studies": connection.execute("SELECT count(*) FROM readings WHERE status!='draft'").fetchone()[0],
+                      "word_drafts": connection.execute("SELECT count(*) FROM readings WHERE status='draft'").fetchone()[0],
                       "word_entries": connection.execute("SELECT coalesce(sum(word_count),0) FROM readings").fetchone()[0],
                       "source_pada_units": connection.execute("SELECT coalesce(sum(source_unit_count),0) FROM readings").fetchone()[0],
                       "narrative_studies": connection.execute("SELECT count(*) FROM narrative_readings").fetchone()[0],

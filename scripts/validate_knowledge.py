@@ -61,6 +61,22 @@ def validate_evidence_source(record, item, source, root, source_rows):
                 'Evidence raw source revision differs from normalized record')
 
 
+def validate_relation(relation, assertions):
+    endpoints = (relation['from_id'], relation['to_id'])
+    require(all(a in assertions for a in endpoints), 'Relation target missing')
+    require(endpoints[0] != endpoints[1], 'Self-relation is not an evidence link')
+    require(relation['relation'] in RELATIONS and relation['rationale'], 'Relation lacks type or justification')
+    relevant = {e['id'] for a in endpoints for e in assertions[a]['evidence']}
+    require(relation['evidence_ids'] and set(relation['evidence_ids']) <= relevant,
+            'Relation needs evidence from its endpoints')
+    if relation['relation'] == 'supported_by' and relation.get('status') not in {'rejected', 'superseded'}:
+        target = assertions[endpoints[1]]
+        require(target['status'] not in {'rejected', 'superseded'},
+                'Cannot use a rejected or superseded claim as current support')
+        require(any(e['id'] in relation['evidence_ids'] and e['relationship'] == 'supports'
+                    for e in target['evidence']), 'Support needs positive evidence on the cited claim')
+
+
 def validate_knowledge(root=ROOT):
     root = Path(root).resolve()
     read = lambda p: json.loads((root/p).read_text(encoding='utf-8'))
@@ -131,10 +147,7 @@ def validate_knowledge(root=ROOT):
             require(previous in assertions and previous != assertion['id'], 'Invalid superseded assertion')
             require(assertions[previous]['entity_id'] == assertion['entity_id'], 'Revision switches entity')
     for relation in relations:
-        require(relation['from_id'] in assertions and relation['to_id'] in assertions, 'Relation target missing')
-        require(relation['relation'] in RELATIONS and relation['rationale'], 'Relation lacks type or justification')
-        require(set(relation['evidence_ids']) <= set(evidence), 'Relation evidence missing')
-        require(relation['from_id'] != relation['to_id'], 'Self-relation is not an evidence link')
+        validate_relation(relation, assertions)
     for start in assertions:
         seen = set()
         current = start

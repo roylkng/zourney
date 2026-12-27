@@ -32,11 +32,9 @@ VENDOR = ROOT / "corpus/vendor/gretil/rigveda"
 OUT = ROOT / "data/gretil-rigveda-witness-audit.json"
 
 PADAPATHA_MARKER = re.compile(r"//\s*RV_(\d+),(\d+)\.(\d+)\s*//")
-SAMHITA_LABEL = re.compile(r"RV_(\d+),(\d{3})\.(\d{2})([a-z])\b")
-# "iti" is the Padapatha's own attached gloss marker. It may sit inside a unit
-# that has run together with a neighbouring pada word, so it is looked for
-# anywhere rather than only at token boundaries.
-ITI = re.compile(r"iti")
+SAMHITA_LABEL = re.compile(r"RV_(\d+),(\d{3})\.(\d{2})([a-z]?)\b")
+# Fold only separated markers, preserving lexical sequences such as aditiḥ.
+ITI = re.compile(r"(?<!\S)iti(?=\s|$)")
 
 # Below this similarity the two GRETIL files are taken to disagree about more
 # than orthography, so the verse is queued for explicit human inspection before
@@ -70,12 +68,13 @@ def strip_pitch(text):
     return unicodedata.normalize("NFC", normalized)
 
 
-def fold(text):
+def fold(text, *, padapatha=False):
     """Comparable form: no pitch, no separators, no Padapatha 'iti' glosses."""
     text = strip_pitch(text)
+    if padapatha:
+        text = ITI.sub("", text)
     text = re.sub(r"[\s|.,;:()\[\]{}\"'’‘-]", "", text)
     text = text.replace("ṁ", "ṃ").replace("॥", "").replace("।", "")
-    text = ITI.sub("", text)
     return text
 
 
@@ -153,6 +152,7 @@ def read_padapatha(mandala):
                     if "<hr>" in line.lower())
     verses, line_map = {}, {}
     rejected = []
+    duplicates = set()
     pending, pending_lines = [], []
     for number, line in enumerate(source_lines, 1):
         if number <= last_rule + 1:
@@ -175,6 +175,12 @@ def read_padapatha(mandala):
         chunks = pending + ([body] if body else [])
         sources = pending_lines + ([number] if body else [])
         verse = f"{int(match.group(2)):03d}.{int(match.group(3)):02d}"
+        if verse in verses:
+            # Keep both source spans, prevent a combined pseudo-verse entering packets.
+            duplicates.add(verse)
+            line_map[verse].extend(sources)
+            pending, pending_lines = [], []
+            continue
         for chunk, source_line in zip(chunks, sources):
             for unit in chunk.split("|"):
                 unit = unit.strip()
@@ -183,6 +189,8 @@ def read_padapatha(mandala):
                         {"unit": unit, "source_line": source_line})
         line_map[verse] = sorted(set(sources))
         pending, pending_lines = [], []
+    for key in duplicates:
+        verses[key] = []  # reserved ID, no usable text until explicitly aligned
     return verses, line_map, rejected
 
 
@@ -198,7 +206,7 @@ def read_samhita(mandala):
         text = re.sub(r"<BR>", "", line[match.end():]).strip()
         text = re.sub(r"\s*\|\|\s*$", "", text).strip()
         verses.setdefault(verse, []).append(
-            {"label": match.group(4), "text": text, "source_line": number})
+            {"label": match.group(4) or "whole", "text": text, "source_line": number})
     return verses
 
 
@@ -224,6 +232,8 @@ def scan(mandala, pinned):
                  "verse_split_over_multiple_source_lines": []}
     unit_total = 0
     for verse, units in pada.items():
+        if not units:
+            continue
         if len(pada_lines[verse]) > 1:
             anomalies["verse_split_over_multiple_source_lines"].append(
                 {"passage": f"rv.{mandala:02d}.{verse}", "source_lines": pada_lines[verse]})
@@ -254,7 +264,7 @@ def scan(mandala, pinned):
                      "sub_class_heuristic": (
                          "likely_two_fused_words" if "-" in unit else
                          "likely_space_inside_one_word")})
-            if "iti" in unit:
+            if re.search(r"(?:^|\s)iti|iti(?=[^ ]*-)", unit):
                 anomalies["attached_iti_units"].append({"passage": locator, "unit": unit,
                                                         "source_line": entry["source_line"]})
                 remainder = unit.split("iti", 1)[1]
@@ -270,11 +280,14 @@ def scan(mandala, pinned):
     # verses differ orthographically. Sequence comparison, not positional
     # comparison, is used so that one inserted character does not shift the whole
     # verse into apparent disagreement.
-    comparable, divergent = 0, []
+    comparable, exact, divergent = 0, 0, []
     for verse in sorted(pada_ids & samhita_ids):
-        left = fold("".join(entry["unit"] for entry in pada[verse]))
-        right = fold("".join(entry["text"] for entry in samhita[verse]))
+        if not pada[verse]:
+            continue
+        left = fold(" ".join(entry["unit"] for entry in pada[verse]), padapatha=True)
+        right = fold(" ".join(entry["text"] for entry in samhita[verse]))
         comparable += 1
+        exact += int(left == right)
         ratio = SequenceMatcher(None, left, right, autojunk=False).ratio()
         if ratio < DIVERGENCE_THRESHOLD:
             divergent.append({"passage": f"rv.{mandala:02d}.{verse}",
@@ -297,6 +310,7 @@ def scan(mandala, pinned):
         "pinned_witness": {"verses": len(expected),
                            "hymns": len({v.split(".")[0] for v in expected})},
         "coverage": {
+            "ambiguous_padapatha_labels": {k: pada_lines[k] for k in sorted(pada) if not pada[k]},
             "padapatha_missing_against_pinned": sorted(expected - pada_ids),
             "padapatha_extra_against_pinned": sorted(pada_ids - expected),
             "samhita_missing_against_pinned": sorted(expected - samhita_ids),
@@ -311,7 +325,8 @@ def scan(mandala, pinned):
                              == "UNCLASSIFIED_POTENTIAL_LOST_TEXT"],
             "examples": rejected[:5]},
         "cross_witness": {"verses_compared": comparable,
-                          "exact_matches": comparable - len(divergent),
+                          "exact_matches": exact,
+                          "above_or_at_threshold": comparable - len(divergent),
                           "residual_present": len(divergent),
                           "worst": divergent[:10],
                           "all_divergent_passages": [row["passage"] for row in divergent]},
@@ -330,7 +345,7 @@ def main():
             "samhita_verse_identifier": "the leading RV_m,hhh.vv label of each source line",
             "pinned_witness": "corpus/normalized/rigveda.jsonl source_ref values",
             "cross_witness_folding": ("pitch removed, whitespace and punctuation removed, "
-                                      "compound hyphens removed, Padapatha 'iti' glosses removed"),
+                                      "compound hyphens removed, standalone Padapatha 'iti' markers removed"),
             "limits": ("Character comparison detects a verse whose two witnesses disagree. It "
                        "does not certify morphology, recension identity or translation."),
         },

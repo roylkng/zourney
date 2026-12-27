@@ -5,10 +5,8 @@ Run from any directory. Optional positional arguments select reading JSON files.
 The default checks every rv-*.json packet. JSON evidence goes to stdout. Exit 1
 means an unresolved mismatch or a declared adjustment that no longer applies.
 
-Verses flagged "samhita_reference_absent" in their packet are recorded under
-"declared_samhita_gaps": the absence is a declared source fact, not an
-unresolved mismatch, and does not fail the run. Every other missing reference
-still fails.
+Read GRETIL directly by identifier. Report actual differences separately from
+the verification of historical declarations. A missing reference is an error.
 
 This does not establish pitch-accent equivalence, manuscript independence, or
 grammatical correctness. No source or reading file is modified. Accents are
@@ -25,6 +23,7 @@ import re
 import sys
 import unicodedata
 from pathlib import Path
+from reading_quality import source_for, reference_text, reading_status
 
 ROOT = Path(__file__).resolve().parents[1]
 VOWELS = dict(zip('अआइईउऊऋॠऌएऐओऔ', ['a','ā','i','ī','u','ū','ṛ','ṝ','ḷ','e','ai','o','au']))
@@ -133,22 +132,33 @@ def main():
         raise AssertionError(checks)
     versions, metadata = read_sources()
     paths = args.readings or sorted((ROOT / 'data/readings').glob('rv-*.json'))
-    evidence, errors, declared_gaps = [], [], []
+    evidence, errors, legacy = [], [], []
     for path in paths:
         packet = json.loads(path.read_text())
         for verse in packet.get('verses', []):
-            reference = verse.get('samhita_unaccented_reference')
-            if not reference:
-                if verse.get('samhita_reference_absent'):
-                    declared_gaps.append(verse['id'])
-                    continue
-                errors.append({'passage':verse['id'],'error':'missing Saṃhitā comparison reference'})
-                continue
+            vid = verse["id"]
+            units, lines = source_for(vid)
+            if units != [u.strip() for u in verse.get("padapatha_reference", "").split("|")]:
+                errors.append({"passage": vid, "error": "Padapāṭha differs from vendor"})
+            reference = reference_text(lines)
+            stored = verse.get("samhita_unaccented_reference", "")
+            historical = ("rv.01.007.01" <= vid < "rv.05." and reading_status(verse) == "draft"
+                          and stored == " ".join(s["text"] for s in versions["aufrecht"][vid]))
+            if historical:
+                legacy.append(vid)
+            elif (not reference or not stored or verse.get("samhita_reference_absent")
+                  or continuous(stored) != continuous(reference)):
+                errors.append({"passage": vid, "error": "Saṃhitā differs from GRETIL"})
             for name in ('aufrecht','eichler'):
                 segments = versions[name].get(verse['id'], [])
                 raw = ' '.join(s['text'] for s in segments)
                 text = from_deva(raw) if name == 'eichler' else raw
                 left, right = continuous(text), continuous(reference)
+                # Preserve the direct comparison even when the old packet compared
+                # a VedaWeb transcription to itself. Verify its declarations separately.
+                direct_match = bool(segments) and left == right
+                if historical:
+                    right = continuous(stored)
                 adjustments = list(LEGACY.get((verse['id'],name), []))
                 for difference in verse.get('witness_comparison',{}).get('differences',[]):
                     if isinstance(difference,dict) and difference.get('witness') == name and 'comparison_from' in difference:
@@ -188,7 +198,12 @@ def main():
                 match = bool(segments) and (left == right or
                                             (bool(declared) and verified))
                 row={'passage':verse['id'],'witness':name,'source_lines':[s['source_line'] for s in segments],
-                     'segment_labels':[s['label'] for s in segments],'match_after_declared_adjustments':match,'local_adjustments':applied,
+                     'segment_labels':[s['label'] for s in segments],
+                     'gretil_source_lines':[s['source_line'] for s in lines],
+                     'gretil_labels':[s['label'] for s in lines],
+                     'direct_gretil_match':direct_match,
+                     'packet_reference_basis':'historical_aufrecht' if historical else 'gretil',
+                     'packet_declarations_consistent':match,'local_adjustments':applied,
                      'declared_differences_verified':verified,
                      'declared_difference_count':len(declared)}
                 if not match:
@@ -197,9 +212,10 @@ def main():
                 evidence.append(row)
     report={'status':'passed' if not errors else 'differences_require_review','normalization_checks':checks,
             'reading_packets':len(paths),'verses':len(evidence)//2,'witness_comparisons':len(evidence),
-            'declared_samhita_gaps':declared_gaps,
+            'historical_aufrecht_references':len(legacy),
+            'direct_gretil_differences':sum(not row['direct_gretil_match'] for row in evidence),
             'source_metadata':metadata,'comparisons':evidence,'unresolved':errors,
-            'limits':'Segmental comparison only. Pitch equivalence, recitation, morphology and independent human review are not certified. Original source bytes are read without modification.'}
+            'limits':'Pass verifies packet consistency. Direct GRETIL differences remain visible even for legacy packets. Segmental comparison only. Pitch equivalence, recitation, morphology and independent human review are not certified. Original source bytes are read without modification.'}
     print(json.dumps(report,ensure_ascii=False,indent=2))
     return 1 if errors else 0
 

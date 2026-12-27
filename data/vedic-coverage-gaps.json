@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-27",
   "scope": "Evidence-based survival distinctions and project coverage gaps for Vedic Saṃhitās, Brāhmaṇas and Āraṇyakas. This is an extensible audit, not a closed historical inventory.",
   "repository_evidence": {
     "git_head_at_audit": "e34a5b22daf057fca02c2178bfca0c33ca8bb800",
@@ -34,8 +34,8 @@
     },
     "project_status_counts": {
       "normalized_selected_witness": 14,
-      "captured_source_views_extent_unverified": 14,
-      "catalogued_no_registered_whole_work_witness": 8,
+      "captured_source_views_extent_unverified": 16,
+      "catalogued_no_registered_whole_work_witness": 6,
       "captured_embedded_hymn_extent_needs_review": 1
     },
     "normalized_vedic_source_records": 51400,
@@ -49,7 +49,7 @@
     "normalized_non_embedded_work_identities": 14,
     "captured_embedded_hymn_identities": 1,
     "counting_note": "Catalogue identities overlap and include embedded hymns. Structured witnesses and chapter-scale views are distinct. A captured witness does not establish critical completeness or recover its entire transmission history.",
-    "captured_source_view_work_identities": 14,
+    "captured_source_view_work_identities": 16,
     "core_samhita_named_targets": 12,
     "core_samhita_source_present": 10
   },
@@ -458,7 +458,8 @@
       "normalized_source_records": 0,
       "normalized_paths": [],
       "registered_source_ids": [
-        "wikisource-aitareya-brahmana-prose"
+        "wikisource-aitareya-brahmana-prose",
+        "ia-aitareya-brahmana-shadvimsha-2014"
       ],
       "catalogue_source_links": [
         {
@@ -598,7 +599,8 @@
       "normalized_source_records": 0,
       "normalized_paths": [],
       "registered_source_ids": [
-        "wikisource-taittiriya-brahmana-unaccented"
+        "wikisource-taittiriya-brahmana-unaccented",
+        "ia-taittiriya-brahmana-shadvimsha-2014"
       ],
       "catalogue_source_links": [
         {
@@ -661,7 +663,9 @@
       "project_status": "captured_source_views_extent_unverified",
       "normalized_source_records": 0,
       "normalized_paths": [],
-      "registered_source_ids": [],
+      "registered_source_ids": [
+        "ia-chandogya-brahmana-shadvimsha-2014"
+      ],
       "catalogue_source_links": [
         {
           "url": "https://vedicheritage.gov.in/brahmanas/chandogyopanishad-brahmana/",
@@ -932,7 +936,9 @@
       "project_status": "captured_source_views_extent_unverified",
       "normalized_source_records": 0,
       "normalized_paths": [],
-      "registered_source_ids": [],
+      "registered_source_ids": [
+        "ia-sadvimsa-brahmana-shulba-2014"
+      ],
       "catalogue_source_links": [
         {
           "url": "https://vedicheritage.gov.in/brahmanas/shadavimsa-brahmana/",
@@ -954,10 +960,12 @@
         "Samaveda"
       ],
       "kind": "brahmana",
-      "project_status": "catalogued_no_registered_whole_work_witness",
+      "project_status": "captured_source_views_extent_unverified",
       "normalized_source_records": 0,
       "normalized_paths": [],
-      "registered_source_ids": [],
+      "registered_source_ids": [
+        "ia-burnell-samavidhana-1873"
+      ],
       "catalogue_source_links": [
         {
           "url": "https://vedicheritage.gov.in/brahmanas/samavidhana-brahmana/",
@@ -969,7 +977,7 @@
       "retrieved_overview_evidence_ids": [
         "ignca_brahmanas"
       ],
-      "separate_source_views": 0
+      "separate_source_views": 102
     },
     {
       "work_id": "arseya-brahmana-kauthuma",
@@ -982,7 +990,9 @@
       "project_status": "captured_source_views_extent_unverified",
       "normalized_source_records": 0,
       "normalized_paths": [],
-      "registered_source_ids": [],
+      "registered_source_ids": [
+        "ia-arseya-brahmana-tirupati-1967"
+      ],
       "catalogue_source_links": [
         {
           "url": "https://vedicheritage.gov.in/brahmanas/aarsheya-brahmana/",
@@ -1057,7 +1067,9 @@
       "project_status": "captured_source_views_extent_unverified",
       "normalized_source_records": 0,
       "normalized_paths": [],
-      "registered_source_ids": [],
+      "registered_source_ids": [
+        "ia-vamsa-brahmana-shadvimsha-2014"
+      ],
       "catalogue_source_links": [
         {
           "url": "https://vedicheritage.gov.in/brahmanas/vansha-brahmana/",
@@ -1079,10 +1091,12 @@
         "Samaveda"
       ],
       "kind": "brahmana",
-      "project_status": "catalogued_no_registered_whole_work_witness",
+      "project_status": "captured_source_views_extent_unverified",
       "normalized_source_records": 0,
       "normalized_paths": [],
-      "registered_source_ids": [],
+      "registered_source_ids": [
+        "ia-burnell-jaiminiya-arseya-1878"
+      ],
       "catalogue_source_links": [
         {
           "url": "https://vedicheritage.gov.in/Upanishads/",
@@ -1094,7 +1108,7 @@
       "retrieved_overview_evidence_ids": [
         "ignca_brahmanas"
       ],
-      "separate_source_views": 0
+      "separate_source_views": 30
     },
     {
       "work_id": "kathaka-brahmana-remnants",
@@ -1107,7 +1121,9 @@
       "project_status": "captured_source_views_extent_unverified",
       "normalized_source_records": 0,
       "normalized_paths": [],
-      "registered_source_ids": [],
+      "registered_source_ids": [
+        "ia-kathaka-brahmana-remnants-shadvimsha-2014"
+      ],
       "catalogue_source_links": [
         {
           "url": "https://gretil.sub.uni-goettingen.de/gretil.html#KathBr",
@@ -1481,7 +1497,7 @@
     },
     {
       "path": "data/source-register.json",
-      "sha256": "5f33ed970b8b11db20d4bf0a0ee268b28b48d7a0f5a41641296250e3acb52898"
+      "sha256": "428ab7dadd60f8084f8941b731f1d296e3847af16e27700f5502cab1e6569116"
     },
     {
       "path": "data/study-scope.json",
@@ -1489,7 +1505,7 @@
     },
     {
       "path": "data/reading-checkpoint.json",
-      "sha256": "dc39225542a8a4fa161c60f5e8b6e1adf7b3c5ed5b749bcdef76d7350d2ea803"
+      "sha256": "98fab83f0a211ecf0479727266138caf162e1e9e7d7e4d82d7811f06f1d98c08"
     }
   ]
 }
