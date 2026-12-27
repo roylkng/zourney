@@ -51,7 +51,7 @@ the Aufrecht and Eichler witnesses.
 ### Next actions
 
 - [ ] **Mandala 7** — RV 7.1–7.63 are done (Mandala 7 opened). Continue from
-      `rv.07.063.01`. The source is already acquired and the extraction is already gated, so
+      `rv.07.064.01`. The source is already acquired and the extraction is already gated, so
       the remaining work is purely authored analysis. See the collapsed-unit register for
       RV 7.9, 38.10, 46.1, 47.4, 79.5 and the multiword-run register for RV 121.10, 61.10,
       73.9, 93.16, 97.8, 177.1, 184.3, 164.49 before building those packets. Note the known

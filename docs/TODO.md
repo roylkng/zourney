@@ -30,7 +30,7 @@ the Aufrecht and Eichler witnesses.
 ### Next actions
 
 - [ ] **Mandala 7** — RV 7.1–7.63 are done (Mandala 7 opened). Continue from
-      `rv.07.063.01`. The source is already acquired and the extraction is already gated, so
+      `rv.07.064.01`. The source is already acquired and the extraction is already gated, so
       the remaining work is purely authored analysis.
 - [x] ~~**Scan Mandala 5 for the multi-line verse defect.**~~ Done for **all ten mandalas**
       by `scripts/audit_gretil_rigveda_witnesses.py`. Mandala 5 has **4** wrapped verses and
