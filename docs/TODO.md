@@ -1,6 +1,6 @@
 # Active TODO
 
-**Last updated:** 2026-12-25 · **Checkpoint:** `rv.07.074.01` · **First-pass passages:** 5,745
+**Last updated:** 2026-12-25 · **Checkpoint:** `rv.07.075.01` · **First-pass passages:** 5,751
 
 This page is the live work list. It is kept current as work lands; completed items are
 struck through rather than deleted, so the history of what was actually done stays visible.
@@ -21,16 +21,16 @@ the Aufrecht and Eichler witnesses.
 | 4 | 58 | 589 | ✅ **COMPLETE** — 58 of 58 done (`rv.04.001`–`rv.04.058`) |
 | 5 | 87 | 727 | ✅ **COMPLETE** — 87 of 87 done (`rv.05.001`–`rv.05.087`) |
 | 6 | 75 | 765 | ✅ **COMPLETE** — 75 of 75 done (`rv.06.001`–`rv.06.075`) |
-| 7 | 104 | 841 | 🔶 **73 of 104 done** (`rv.07.001`–`rv.07.073`); **next** (`rv.07.074`) |
+| 7 | 104 | 841 | 🔶 **74 of 104 done** (`rv.07.001`–`rv.07.074`); **next** (`rv.07.075`) |
 | 8 | 103 | 1,716 | ⬜ pending |
 | 9 | 114 | 1,108 | ⬜ pending |
 | 10 | 191 | 1,754 | ⬜ pending |
-| **Total** | **1,028** | **10,552** | **589 done / 439 remaining (54.4%)** |
+| **Total** | **1,028** | **10,552** | **590 done / 438 remaining (54.5%)** |
 
 ### Next actions
 
-- [ ] **Mandala 7** — RV 7.1–7.73 are done (Mandala 7 opened). Continue from
-      `rv.07.074.01`. The source is already acquired and the extraction is already gated, so
+- [ ] **Mandala 7** — RV 7.1–7.74 are done (Mandala 7 opened). Continue from
+      `rv.07.075.01`. The source is already acquired and the extraction is already gated, so
       the remaining work is purely authored analysis.
 - [x] ~~**Scan Mandala 5 for the multi-line verse defect.**~~ Done for **all ten mandalas**
       by `scripts/audit_gretil_rigveda_witnesses.py`. Mandala 5 has **4** wrapped verses and
