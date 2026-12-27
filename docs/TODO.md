@@ -26,7 +26,9 @@ Follow [the supervision guide](pi-supervision.md) and [the generated plan](sourc
 
 [Study 5 · What can the seed and salt tell us about ourselves?](../notes/research/005-seed-and-salt.md) distinguishes what Śvetaketu can check from his father’s claim about the self. The note records a proposed reading at 6.13.2 and two translations of the refrain. The archived spelling is intact.
 
-**Next supervisor study · When should we trust a teacher?** Read [Chāndogya 6.14–16](../corpus/normalized/chandogya-upanishad.jsonl#L507-L515). Compare the guide who gives directions, the relatives asking for recognition and the narrator’s account of a truth ordeal. Which conclusions can a student check independently? Treat the ordeal as a textual claim. Consider the accused person’s perspective and the cost of a mistaken judgment. Compare the narrator’s final report of understanding with [6.7.6](../corpus/normalized/chandogya-upanishad.jsonl#L483). Ask whether the text tells us what convinced the student. Keep reading and acquisition credit separate.
+[Study 6 · When should we trust a teacher?](../notes/research/006-trusting-a-teacher.md) considers Chāndogya 6.14–16. The bedside question recurs in 8.6.4, and the closing formula also ends 6.7. Neither tells us which argument persuaded the student. The interpretation of release in the commentary has a distinct role from the primary dialogue.
+
+**Next supervisor study · What does learning leave unresolved?** Read [Chāndogya 7.1–4](../corpus/normalized/chandogya-upanishad.jsonl#L516-L527). Compare the narrator’s assessment of Śvetaketu with Nārada’s own report of learning and grief. Examine the move from name to speech, mind and intention. What can the learner already do, what is he asking for, and what would count as an answer? Test whether the teacher dismisses learning or gives it a limited scope. Apply the same questions to our archive without treating a report of grief as a diagnosis or promising a cure.
 
 ## Supervisor review
 

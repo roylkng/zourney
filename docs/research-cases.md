@@ -388,3 +388,63 @@ Read 6.14–16 in full. Compare a guide’s directions, loss of recognition and 
 **Limits**
 
 One received Sanskrit text, with an irregularity at 6.13.2. No reconstructed source, experimental result, observed learner outcome or independent review.
+
+## Which parts of a teacher’s guidance can a learner check?
+
+`guidance-1` · AI supervisor · 2026-12-28
+
+The traveller can check whether he gets home. The closing scenes give the student less opportunity to check the father’s account of release. The narrator’s report of understanding leaves the decisive reason open.
+
+- `assertion.guidance.traveller` · textual statement · **text attested**
+  - supports · `chandogya.06.14.01` · `gretil-chandogya` · `ev.guidance.traveller.1` · *puruṣaṃ gandhārebhyo 'bhinaddhākṣam ānīya*
+  - supports · `chandogya.06.14.02` · `gretil-chandogya` · `ev.guidance.traveller.2` · *pramucya prabrūyād etāṃ diśaṃ gandhārā etāṃ diśaṃ vrajeti*
+  - supports · `chandogya.06.14.02` · `gretil-chandogya` · `ev.guidance.traveller.3` · *sa grāmād grāmaṃ pṛcchan paṇḍito medhāvī gandhārān evopasaṃpadyeta*
+  - supports · `chandogya.06.14.02` · `gretil-chandogya` · `ev.guidance.traveller.4` · *evam evehācāryavān puruṣo veda*
+  - context · `chandogya.06.14.02` · `gretil-chandogya` · `ev.guidance.traveller.5` · *yāvan na vimokṣye 'tha saṃpatsya iti*
+- `assertion.guidance.recognition` · textual relationship · **text attested**
+  - supports · `chandogya.06.15.01` · `gretil-chandogya` · `ev.guidance.recognition.1` · *jñātayaḥ paryupāsate jānāsi māṃ jānāsi mām iti*
+  - supports · `chandogya.06.15.02` · `gretil-chandogya` · `ev.guidance.recognition.2` · *vāṅ manasi saṃpadyate manaḥ prāṇe prāṇas tejasi tejaḥ parasyāṃ devatāyām atha na jānāti*
+  - supports · `chandogya.08.06.04` · `gretil-chandogya` · `ev.guidance.recognition.3` · *tam abhita āsīnā āhur jānāsi māṃ jānāsi mām iti*
+  - supports · `chandogya.08.06.04` · `gretil-chandogya` · `ev.guidance.recognition.4` · *sa yāvad asmāc charīrād anutkrānto bhavati | tāvaj jānāti*
+  - supports · `chandogya.08.06.05` · `gretil-chandogya` · `ev.guidance.recognition.5` · *atha yatraitad asmāc charīrād utkrāmati | athaitair eva raśmibhir ūrdhvam ākramate*
+  - context · `chandogya.06.08.06` · `gretil-chandogya` · `ev.guidance.recognition.6` · *manaḥ prāṇe prāṇas tejasi tejaḥ parasyāṃ devatāyām*
+- `assertion.guidance.ordeal` · textual statement · **text attested**
+  - supports · `chandogya.06.16.01` · `gretil-chandogya` · `ev.guidance.ordeal.1` · *sa yadi tasya kartā bhavati tata evānṛtam ātmānaṃ kurute*
+  - supports · `chandogya.06.16.01` · `gretil-chandogya` · `ev.guidance.ordeal.2` · *sa dahyate | atha hanyate*
+  - supports · `chandogya.06.16.02` · `gretil-chandogya` · `ev.guidance.ordeal.3` · *atha yadi tasyākartā bhavati | tata eva satyam ātmānaṃ kurute*
+  - supports · `chandogya.06.16.02` · `gretil-chandogya` · `ev.guidance.ordeal.4` · *sa na dahyate | atha mucyate*
+  - supports · `chandogya.06.16.03` · `gretil-chandogya` · `ev.guidance.ordeal.5` · *sa yathā tatra nādāhyeta | etad ātmyam idaṃ sarvam | tat satyam | sa ātmā*
+- `assertion.guidance.closure` · textual relationship · **text attested**
+  - supports · `chandogya.06.07.06` · `gretil-chandogya` · `ev.guidance.closure.1` · *annamayaṃ hi somya manaḥ | āpomayaḥ prāṇaḥ | tejomayī vāg iti | tad dhāsya vijajñāv iti vijajñāv iti*
+  - supports · `chandogya.06.16.03` · `gretil-chandogya` · `ev.guidance.closure.2` · *tat tvam asi śvetaketo iti | tad dhāsya vijajñāv iti vijajñāv iti*
+  - context · `chandogya.06.15.03` · `gretil-chandogya` · `ev.guidance.closure.3` · *bhūya eva mā bhagavān vijñāpayatv iti*
+- `assertion.guidance.limits` · interpretation · **provisional**
+  - supports · `chandogya.06.14.02` · `gretil-chandogya` · `ev.guidance.limits.1` · *grāmād grāmaṃ pṛcchan*
+  - challenges · `chandogya.06.14.02` · `gretil-chandogya` · `ev.guidance.limits.2` · *evam evehācāryavān puruṣo veda*
+  - context · `chandogya.06.15.01` · `gretil-chandogya` · `ev.guidance.limits.3` · *jānāsi māṃ jānāsi mām iti*
+  - context · `chandogya.06.16.02` · `gretil-chandogya` · `ev.guidance.limits.4` · *sa na dahyate | atha mucyate*
+  - qualifies · `chandogya.06.16.03` · `gretil-chandogya` · `ev.guidance.limits.5` · *tad dhāsya vijajñāv iti vijajñāv iti*
+- `assertion.guidance.limits` supported by `assertion.guidance.traveller` (provisional)
+- `assertion.guidance.recognition` qualifies `assertion.guidance.limits` (provisional)
+- `assertion.guidance.ordeal` compares with `assertion.guidance.traveller` (provisional)
+- `assertion.guidance.limits` supported by `assertion.guidance.closure` (provisional)
+
+**Rival explanation**
+
+The three comparisons may teach how knowledge leads to release, why death looks similar for different people and why truth matters. They need not be independent tests.
+
+**What complicates it**
+
+The father explicitly values having a teacher. Asking directions can be part of following instruction. The ill person and the accused never explain their experience.
+
+**What could change the answer**
+
+Separate details a participant can check from outcomes supplied by the storyteller. Compare the same bedside question in 8.6.4 and the same closing words in 6.7.6. Which reading requires the final example to have caused understanding?
+
+**Next test**
+
+Contrast what the narrator says about Śvetaketu with what Nārada reports about his own learning and grief at the opening of chapter 7.
+
+**Limits**
+
+Provisional reading of a received text. No empirical evidence about death, no endorsement of an ordeal, no independent review and no measured learning outcome.

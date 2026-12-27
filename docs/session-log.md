@@ -113,3 +113,11 @@ The map grew from eight entities, 22 claims, 77 cited spans and 17 relations to 
 An exact search of 628 records found nine addresses using *tat tvam asi śvetaketo iti*. The first eight are followed by requests for more instruction. The ninth closes with the narrator’s report of understanding. The anomalous spelling at 6.13.2 occurs in the GRETIL XML at line 10818. Published comparisons support a provisional reading with *aṅga*. No source bytes or normalized text were changed.
 
 The archive now has 10 entities, 32 claims, 123 evidence spans and 27 relations. The standalone build, full validation including 501 vendor files, wrong-edition regression, 17 tests, source plan and evaluation, research cases and local link checks passed. Reading credit and independent review remain unchanged. The [next study](TODO.md#active-study-in-parallel-with-sourcing) asks how a learner can check a teacher’s claims in 6.14–16.
+
+## 2026-12-28 · Trust in a teacher
+
+[Study 6](../notes/research/006-trusting-a-teacher.md) reads Chāndogya 6.14–16 with Hume’s pp. 249–250, selected English renderings by Lokeswarananda and the separate GRETIL commentary. The traveller continues asking his way. The bedside question also appears at 8.6.4 in a different account of departure. The ordeal assigns guilt or innocence before its outcome. Its role as a comparison about release gives no warrant for using it to decide guilt.
+
+The same doubled closing expression occurs at 6.7.6 and 6.16.3. The narrator reports understanding without identifying which part persuaded Śvetaketu. The [next inquiry](TODO.md#active-study-in-parallel-with-sourcing) compares Nārada’s own account of knowledge and grief.
+
+Added five claims, 24 evidence spans and five relations, bringing the totals to 37, 147 and 32. The standalone build, full validation including 501 vendor files, wrong-edition check, 17 tests, source plan and evaluation, research cases and local references passed. No acquisition, reading or independent review credit changed.
