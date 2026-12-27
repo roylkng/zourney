@@ -269,3 +269,66 @@ Ask a reader to reconstruct a positive answer to the hymn from verses 2–5, the
 **Limits**
 
 Interpretive comparison of related readings within each work. No independent review, experimental evidence, reading credit or proposed common metaphysics.
+
+## Does asat here mean that absolutely nothing existed?
+
+`beginning-1` · AI supervisor · 2026-12-28
+
+The passages disagree over how to describe the beginning. They leave open whether anyone here asserts that absolutely nothing existed. An absence of distinct forms is plausible in context.
+
+- `assertion.beginning.chandogya` · textual relationship · **text attested**
+  - supports · `chandogya.03.19.01` · `gretil-chandogya` · `ev.beginning.chandogya.1` · *ādityo brahmety ādeśaḥ | tasyopavyākhyānam | asad evedam agra āsīt | tat sad āsīt*
+  - context · `chandogya.06.01.02` · `gretil-chandogya` · `ev.beginning.chandogya.2` · *taṃ ha pitovāca*
+  - supports · `chandogya.06.02.01` · `gretil-chandogya` · `ev.beginning.chandogya.3` · *tad dhaika āhur asad evedam agra āsīd ekam evādvitīyam | tasmād asataḥ saj jāyata*
+  - supports · `chandogya.06.02.02` · `gretil-chandogya` · `ev.beginning.chandogya.4` · *katham asataḥ saj jāyeta | sat tv eva somyedam agra āsīd ekam evādvitīyam*
+- `assertion.beginning.taittiriya` · textual statement · **text attested**
+  - supports · `taittiriya.02.06.01` · `gretil-taittiriya` · `ev.beginning.taittiriya.1` · *so 'kāmayata / bahu syāṃ prajāyeyeti*
+  - supports · `taittiriya.02.06.01` · `gretil-taittiriya` · `ev.beginning.taittiriya.2` · *idaṃ sarvamasṛjata / yadidaṃ kiñca / tatsṛṣṭvā / tadevānuprāviśat*
+  - supports · `taittiriya.02.06.01` · `gretil-taittiriya` · `ev.beginning.taittiriya.3` · *tadapyeṣa śloko bhavati*
+  - supports · `taittiriya.02.07.01` · `gretil-taittiriya` · `ev.beginning.taittiriya.4` · *asadvā idamagra āsīt / tato vai sadajāyata / tadātmānaṃ svayamakuruta*
+  - context · `taittiriya.02.07.01` · `gretil-taittiriya` · `ev.beginning.taittiriya.5` · *raso vai saḥ*
+- `assertion.beginning.many` · textual relationship · **text attested**
+  - supports · `chandogya.06.02.03` · `gretil-chandogya` · `ev.beginning.many.1` · *tad aikṣata | bahu syāṃ prajāyeyeti*
+  - supports · `chandogya.06.02.03` · `gretil-chandogya` · `ev.beginning.many.2` · *tat teja aikṣata | bahu syāṃ prajāyeyeti*
+  - supports · `taittiriya.02.06.01` · `gretil-taittiriya` · `ev.beginning.many.3` · *so 'kāmayata / bahu syāṃ prajāyeyeti*
+- `assertion.beginning.rigveda` · textual statement · **text attested**
+  - supports · `rv.10.129.01` · `vedaweb-rigveda` · `ev.beginning.rigveda.1` · no credited RV first pass · *nā́sad āsīn nó sád āsīt tadā́nīṁ nā́sīd rájo nó vyòmā paró yát*
+  - supports · `rv.10.129.04` · `vedaweb-rigveda` · `ev.beginning.rigveda.2` · no credited RV first pass · *sató bándhum ásati nír avindan hr̥dí pratī́ṣyā kaváyo manīṣā́*
+- `assertion.beginning.absence` · interpretation · **provisional**
+  - supports · `chandogya.06.01.04` · `gretil-chandogya` · `ev.beginning.absence.1` · *vācārambhaṇaṃ vikāro nāmadheyaṃ mṛttikety eva satyam*
+  - supports · `chandogya.06.03.02` · `gretil-chandogya` · `ev.beginning.absence.2` · *nāmarūpe vyākaravāṇīti*
+  - supports · `taittiriya.02.06.01` · `gretil-taittiriya` · `ev.beginning.absence.3` · *niruktaṃ cāniruktaṃ ca*
+  - challenges · `taittiriya.02.07.01` · `gretil-taittiriya` · `ev.beginning.absence.4` · *asadvā idamagra āsīt / tato vai sadajāyata*
+  - qualifies · `chandogya.06.02.02` · `gretil-chandogya` · `ev.beginning.absence.5` · *katham asataḥ saj jāyeta*
+  - challenges · `chandogya.03.19.01` · `gretil-chandogya` · `ev.beginning.absence.6` · *asad evedam agra āsīt | tat sad āsīt*
+- `assertion.beginning.birth` · textual statement · **text attested**
+  - context · `rv.10.072.01` · `vedaweb-rigveda` · `ev.beginning.birth.1` · no credited RV first pass · *devā́nāṁ nú vayáṁ jā́nā prá vocāma vipanyáyā*
+  - supports · `rv.10.072.02` · `vedaweb-rigveda` · `ev.beginning.birth.2` · no credited RV first pass · *devā́nām pūrvyé yugé 'sataḥ sád ajāyata*
+  - supports · `rv.10.072.03` · `vedaweb-rigveda` · `ev.beginning.birth.3` · no credited RV first pass · *devā́nāṁ yugé prathamé 'sataḥ sád ajāyata*
+  - context · `rv.10.072.04` · `vedaweb-rigveda` · `ev.beginning.birth.4` · no credited RV first pass · *áditer dákṣo ajāyata dákṣād v áditiḥ pári*
+- `assertion.beginning.chandogya` compares with `assertion.beginning.taittiriya` (provisional)
+- `assertion.beginning.absence` supported by `assertion.beginning.many` (provisional)
+- `assertion.beginning.taittiriya` qualifies `assertion.beginning.absence` (provisional)
+- `assertion.beginning.rigveda` compares with `assertion.beginning.chandogya` (provisional)
+- `assertion.beginning.birth` compares with `assertion.beginning.taittiriya` (provisional)
+- `assertion.beginning.birth` qualifies `assertion.beginning.rigveda` (provisional)
+
+**Rival explanation**
+
+The quoted verse in Taittirīya 2.7 may preserve exactly the account rejected by the father in Chāndogya 6.2. Even the same collection can preserve incompatible teachings.
+
+**What complicates it**
+
+An account of the sun in Chāndogya 3.19 also begins with asat. Both main passages describe a wish to become many. Neither feature settles how much the respective speakers share.
+
+**What could change the answer**
+
+Read 2.7 first in isolation and then after 2.6. Identify which words in the verse itself would distinguish absolute absence from an undifferentiated beginning. State what the preceding prose adds.
+
+**Next test**
+
+Compare the examples of the seed and dissolved salt in Chāndogya 6.12–13. Identify what evidence licenses inferring something present when it cannot be seen, then test whether the same reasoning works for a cosmic origin.
+
+**Limits**
+
+A provisional comparison of received passages and two interpretive approaches. No attribution of direct borrowing, independent review, credited Rigveda reading or cosmological result.

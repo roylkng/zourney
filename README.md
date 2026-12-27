@@ -12,6 +12,8 @@ Our [questions](docs/research-programme.md#scope-of-inquiry) concern how we know
 
 - **[Study 3 · What can we honestly say we know?](notes/research/003-what-can-we-know.md)** The poets find something, then ask who knows. Compare the creation hymn with the Kena and see how a disputed word can change a conversation.
 
+- **[Study 4 · Can something come from nothing?](notes/research/004-being-and-nonbeing.md)** Follow a disagreement about the beginning through the Chāndogya, the Taittirīya and two Ṛgveda hymns. What can a lump of clay tell us about existence?
+
 - **[Source evaluation](docs/source-evaluation.md)** covers each registration and pending acquisition route. The [research programme](docs/research-programme.md) prioritizes future materials and explains how to compare whole works, test our own ideas and measure learning. See [worked research questions](docs/research-cases.md).
 
 - **[Pi supervision and assignments](docs/pi-supervision.md)**. Run `/zourney-status` for a read-only briefing or `/zourney` for one [sourcing assignment](docs/source-plan.md). [The 27 December source report](docs/source-acquisition-2026-12-27.md) records the latest imports and limits.
