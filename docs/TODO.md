@@ -14,9 +14,17 @@ Follow [the supervision guide](pi-supervision.md) and [the generated plan](sourc
 - Use [the English candidate locators](../data/english-upanishad-leads.json) and [research routes](../data/source-routes.json). Check each lead against the actual Sanskrit and published edition. Reassess the [Sāmaveda leads](samaveda-prose-candidates.md) in light of the Burnell imports.
 - Record outcomes in [the attempt log](../data/source-attempts.jsonl) with [evidence](source-checks/template.md). Check the supervisor review list before repeating a search.
 
-## Supervisor review and later research
+## Active study in parallel with sourcing
 
-Use the [source evaluation](source-evaluation.md) for current limitations. Track the Mahānārāyaṇa reader gap, unresolved scan terms and the need for independent controls in the [research programme](research-programme.md). When synthesis is explicitly authorized, begin with [the Māṇḍūkya question](research-cases.md). No change to sourcing priority.
+[Study 1](../notes/research/001-after-stillness.md) and [the sleep comparison](sleep-and-self-inquiry.md) are ready to read. The working interpretation and the strongest objection are in [the cases](research-cases.md). The seven-day reflection is optional and private. No observations have been collected.
+
+[Study 2 · What do we owe someone who is hungry?](../notes/research/002-hunger-and-friendship.md) compares Ṛgveda 10.117 and Taittirīya 1.11, 2.2 and 3.6–10. Revisit the identity of the second giver in 10.117.4 when an independent rendering and a Vedic lexicon are available. The shift from making a friend to denying the name survives both English readings. The promise of prosperity occurs four times, which weakens its force as evidence for a distinctive consequence of bliss.
+
+**Next supervisor study · What can we honestly say we know?** Read all seven verses of [Ṛgveda 10.129](../corpus/normalized/rigveda.jsonl#L10240-L10246) before interpreting its final questions. Mark each speaker, what is asserted, what is asked and who could know. Compare [Kena 2.1–3](../corpus/normalized/kena-upanishad.jsonl#L10-L12) in the context of the whole dialogue. Test the strongest objection to treating both as simple declarations of ignorance. Check the Sanskrit against named renderings, preserve meaningful disagreements and give an example where suspending judgment would be a mistake. Keep the reading checkpoint and acquisition queue separate.
+
+## Supervisor review
+
+Use the [source evaluation](source-evaluation.md) for current limitations. Track the Mahānārāyaṇa reader gap, unresolved scan terms and the need for independent controls in the [research programme](research-programme.md). The supervisor leads synthesis. Pi continues one source assignment per invocation unless explicitly assigned a study.
 
 ## Reading backlog
 

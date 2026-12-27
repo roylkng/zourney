@@ -115,3 +115,100 @@ Preselect the adjacent Kauthuma unit. Locate possible parallels by wording, insp
 **Limits**
 
 A wording comparison only. The Rigveda packet status does not supply a checked translation. Melody, chronology, dependence and shared theology remain open.
+
+## Why does the Bhṛguvallī return to food after bliss?
+
+`food-1` · AI supervisor · 2026-12-27
+
+Food first enters as a possible answer to what sustains life. Later the reader has to decide how to treat food and the person who needs it. The closing song gives the speaker both positions, food and eater.
+
+- `assertion.bhrigu.sequence` · textual statement · **text attested**
+  - supports · `taittiriya.03.02.01` · `gretil-taittiriya` · `ev.bhrigu.sequence.1` · *annaṃ brahmeti vyajānāt*
+  - supports · `taittiriya.03.03.01` · `gretil-taittiriya` · `ev.bhrigu.sequence.2` · *prāṇo brahmeti vyajānāt*
+  - supports · `taittiriya.03.04.01` · `gretil-taittiriya` · `ev.bhrigu.sequence.3` · *mano brahmeti vyajānāt*
+  - supports · `taittiriya.03.05.01` · `gretil-taittiriya` · `ev.bhrigu.sequence.4` · *vijñānaṃ brahmeti vyajānāt*
+  - supports · `taittiriya.03.06.01` · `gretil-taittiriya` · `ev.bhrigu.sequence.5` · *ānando brahmeti vyajānāt*
+  - supports · `taittiriya.03.07.01` · `gretil-taittiriya` · `ev.bhrigu.sequence.6` · *annaṃ na nindyāt*
+  - supports · `taittiriya.03.08.01` · `gretil-taittiriya` · `ev.bhrigu.sequence.7` · *annaṃ na paricakṣīta*
+  - supports · `taittiriya.03.09.01` · `gretil-taittiriya` · `ev.bhrigu.sequence.8` · *annaṃ bahu kurvīta*
+  - supports · `taittiriya.03.10.01` · `gretil-taittiriya` · `ev.bhrigu.sequence.9` · *na kañcana vasatau pratyācakṣīta*
+- `assertion.bhrigu.song` · textual statement · **text attested**
+  - context · `taittiriya.03.10.05` · `gretil-taittiriya` · `ev.bhrigu.song.1` · *etat sāma gāyannāste*
+  - supports · `taittiriya.03.10.06` · `gretil-taittiriya` · `ev.bhrigu.song.2` · *ahamannamahamannamahamannam / ahamannādo3 'hamannādo3 'hamannādaḥ*
+- `assertion.bhrigu.return` · interpretation · **provisional**
+  - supports · `taittiriya.03.06.01` · `gretil-taittiriya` · `ev.bhrigu.return.1` · *ānando brahmeti vyajānāt*
+  - supports · `taittiriya.03.10.01` · `gretil-taittiriya` · `ev.bhrigu.return.2` · *na kañcana vasatau pratyācakṣīta*
+  - supports · `taittiriya.03.10.06` · `gretil-taittiriya` · `ev.bhrigu.return.3` · *ahamannamahamannamahamannam / ahamannādo3 'hamannādo3 'hamannādaḥ*
+  - qualifies · `taittiriya.03.06.01` · `gretil-taittiriya` · `ev.bhrigu.return.4` · *mahānbhavati prajayā paśubhirbrahmavarcasena / mahān kīrtyā*
+  - challenges · `taittiriya.03.10.04` · `gretil-taittiriya` · `ev.bhrigu.return.5` · *paryeṇaṃ mriyante dviṣantaḥ sapatnāḥ*
+- `assertion.bhrigu.return` supported by `assertion.bhrigu.sequence` (provisional)
+- `assertion.bhrigu.return` supported by `assertion.bhrigu.song` (provisional)
+
+**Rival explanation**
+
+The chapter may preserve several teachings on prosperity, hospitality and recitation. A thematic connection does not require one original plan.
+
+**What complicates it**
+
+Prosperity and the defeat of rivals also appear. A purely ethical reading leaves them unexplained.
+
+**What could change the answer**
+
+Compare how the repeated language about food and eating works in 2.2 and 3.6–10. If the repetition belongs to a standard formula wherever prosperity is promised, reduce the weight assigned to it as evidence of a deliberate return.
+
+**Next test**
+
+Before reading the proposed answer, ask a reader to mark each change of speaker and grammatical mood in 3.1–10 and explain the closing song. Record alternative divisions and inspect the edition’s boundaries.
+
+**Limits**
+
+A proposal about the received text. No inference about the author’s biography, a reader’s attainment or the effect of a particular practice.
+
+## When someone asks for food, whose friendship is being tested?
+
+`giving-1` · AI supervisor · 2026-12-27
+
+Giving can make a friend. Refusal can disqualify someone already called a friend. The person asking is advised to look elsewhere. The Taittirīya addresses the host directly, and its recurrent prosperity formula weakens a claim that generosity follows uniquely from bliss.
+
+- `assertion.giving.friend` · textual statement · **text attested**
+  - supports · `rv.10.117.03` · `vedaweb-rigveda` · `ev.giving.friend.1` · no credited RV first pass · *sá íd bhojó yó gr̥háve dádāty ánnakāmāya cárate kr̥śā́ya*
+  - supports · `rv.10.117.03` · `vedaweb-rigveda` · `ev.giving.friend.2` · no credited RV first pass · *áram asmai bhavati yā́mahūtā utā́parī́ṣu kr̥ṇute sákhāyam*
+  - supports · `rv.10.117.04` · `vedaweb-rigveda` · `ev.giving.friend.3` · no credited RV first pass · *ná sá sákhā yó ná dádāti sákhye sacābhúve sácamānāya pitváḥ*
+- `assertion.giving.departure` · interpretation · **provisional**
+  - supports · `rv.10.117.04` · `vedaweb-rigveda` · `ev.giving.departure.1` · no credited RV first pass · *ná sá sákhā yó ná dádāti sákhye sacābhúve sácamānāya pitváḥ*
+  - supports · `rv.10.117.04` · `vedaweb-rigveda` · `ev.giving.departure.2` · no credited RV first pass · *ápāsmāt préyān ná tád óko asti pr̥ṇántam anyám áraṇaṁ cid ichet*
+  - context · `rv.10.117.05` · `vedaweb-rigveda` · `ev.giving.departure.3` · no credited RV first pass · *pr̥ṇīyā́d ín nā́dhamānāya távyān drā́ghīyāṁsam ánu paśyeta pánthām*
+  - qualifies · `rv.10.117.03` · `vedaweb-rigveda` · `ev.giving.departure.4` · no credited RV first pass · *áram asmai bhavati yā́mahūtā utā́parī́ṣu kr̥ṇute sákhāyam*
+- `assertion.giving.fortune` · textual statement · **text attested**
+  - supports · `rv.10.117.05` · `vedaweb-rigveda` · `ev.giving.fortune.1` · no credited RV first pass · *pr̥ṇīyā́d ín nā́dhamānāya távyān drā́ghīyāṁsam ánu paśyeta pánthām*
+  - supports · `rv.10.117.05` · `vedaweb-rigveda` · `ev.giving.fortune.2` · no credited RV first pass · *ó hí vártante ráthyeva cakrā́nyám anyam úpa tiṣṭhanta rā́yaḥ*
+  - qualifies · `rv.10.117.01` · `vedaweb-rigveda` · `ev.giving.fortune.3` · no credited RV first pass · *utó rayíḥ pr̥ṇató nópa dasyaty utā́pr̥ṇan marḍitā́raṁ ná vindate*
+- `assertion.bhrigu.refrain` · textual relationship · **text attested**
+  - supports · `taittiriya.03.06.01` · `gretil-taittiriya` · `ev.bhrigu.refrain.1` · *annavānannādo bhavati / mahānbhavati prajayā paśubhirbrahmavarcasena*
+  - supports · `taittiriya.03.07.01` · `gretil-taittiriya` · `ev.bhrigu.refrain.2` · *annavānannādo bhavati / mahānbhavati prajayā paśubhirbrahmavarcasena*
+  - supports · `taittiriya.03.08.01` · `gretil-taittiriya` · `ev.bhrigu.refrain.3` · *annavānannādo bhavati / mahānbhavati prajayā paśubhirbrahmavarcasena*
+  - supports · `taittiriya.03.09.01` · `gretil-taittiriya` · `ev.bhrigu.refrain.4` · *annavānannādo bhavati / mahānbhavati prajayā paśubhirbrahmavarcasena*
+  - context · `taittiriya.03.08.01` · `gretil-taittiriya` · `ev.bhrigu.refrain.5` · *āpo vā annam / jyotirannādam*
+  - context · `taittiriya.03.09.01` · `gretil-taittiriya` · `ev.bhrigu.refrain.6` · *pṛthivī vā annam / ākāśo 'nnādaḥ*
+- `assertion.giving.departure` supported by `assertion.giving.friend` (provisional)
+- `assertion.giving.fortune` qualifies `assertion.giving.departure` (provisional)
+
+**Rival explanation**
+
+Mutual aid and patronage may explain the appeal. A giver could gain an ally and someone refused food could seek a more reliable patron.
+
+**What complicates it**
+
+The recipient never speaks directly. Griffith’s stranger and the lord in the rendering attributed to Wilson suggest different social settings. The wheel in verse 5 gives a strong prudential reason to help.
+
+**What could change the answer**
+
+Remove the disputed identity of the second giver. The advice to leave and seek another survives. An unrestricted duty to every stranger does not follow from that advice.
+
+**Next test**
+
+Check áraṇaṁ with a Vedic lexicon and other occurrences, then compare the syntax of verse 4 with an independently edited rendering. Test whether the implicit subject changes after the refusal.
+
+**Limits**
+
+Interpretation of selected Sanskrit passages. No credited Rigveda first pass here, independent review, observed behaviour or demonstrated historical influence.

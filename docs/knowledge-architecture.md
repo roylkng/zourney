@@ -119,7 +119,7 @@ The Muktikā 108 is one named collection. The extended register tracks further a
 
 Completion of a named witness requires accounted-for source material, contextual translation, word or segmentation-unit analysis, explicit unresolved entries, relevant comparisons and separately tracked review. A parser succeeding, a source-view page appearing, or another AI pass running does not satisfy all those requirements.
 
-Current human-review count remains zero. The current seed contains four entities, nine assertions, sixteen exact evidence spans and six assertion relations. It demonstrates the method on actual passages. It is not a comprehensive semantic map of the acquired corpus.
+Current human-review count remains zero. The map includes the [sleep and food comparisons](../notes/research/001-after-stillness.md) and [a follow-up on friendship](../notes/research/002-hunger-and-friendship.md). Run `python3 scripts/validate_knowledge.py` for current entity, claim, span and relation totals. It demonstrates the method on actual passages. It is not a comprehensive semantic map of the acquired corpus.
 
 ## Standards informing the design
 

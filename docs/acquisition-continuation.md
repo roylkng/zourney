@@ -1,6 +1,6 @@
 # Acquisition continuation
 
-Checkpoint date: 14 December 2026.
+Historical checkpoint of 14 December 2026. For the current parallel study and source assignments see [active work](TODO.md).
 
 The immediate objective is to preserve the available Sanskrit and English Vedic and Upaniṣadic source texts before expanding the cumulative knowledge map. The generated [English coverage register](english-coverage.md) and [Vedic coverage report](current-vedic-coverage.md) identify the actual gaps. Acquisition, source segmentation, translation alignment and study completion remain distinct.
 
@@ -46,7 +46,7 @@ Reports: [latest Sanskrit prose](more-vedic-prose-acquisition.md), [Jaiminīya U
 
 Preserve each edition's identifiers and numbering. Griffith's Rigveda Book VIII sequence cannot be joined to the selected Sanskrit witness by equal hymn numbers. OCR page boundaries are not verse boundaries. A proposed correspondence must cite exact source spans on both sides and retain disagreements.
 
-The existing knowledge model contains four entities, nine assertions, sixteen evidence spans and six relations. Its scale is deliberately small while acquisition and source checks continue. A source-of-truth record consists of the exact witness, its attribution, a traceable claim and the history of corrections. It does not require reconciling every interpretation into one philosophical conclusion.
+The initial knowledge model contained four entities, nine assertions, sixteen evidence spans and six relations. See the [current inquiry](../notes/research/001-after-stillness.md) for subsequent additions. Its scale is deliberately small while acquisition and source checks continue. A source-of-truth record consists of the exact witness, its attribution, a traceable claim and the history of corrections. It does not require reconciling every interpretation into one philosophical conclusion.
 
 The next received-order study passage remains `rv.01.007.01`. Human philological review remains zero. Software checks and AI cross-review do not alter either fact.
 

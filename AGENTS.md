@@ -8,9 +8,17 @@ Follow the source-check template, append a task-specific evidence report and a s
 
 For each acquisition check the relevant source and route in `docs/source-evaluation.md`. Separate catalogue context from candidate links. Identify dependent editions, reprints, OCR and shared translations in the evidence report. Assess availability, textual reliability, independence and reuse individually.
 
-## Research only when assigned
+## Active study alongside acquisition
 
-For an explicit synthesis or theory assignment read `docs/research-programme.md`, `docs/research-cases.md` and `docs/knowledge-architecture.md`. Follow the final Pi checklist in the programme. Use one question, a bounded scope and a recorded rival. Preserve the user's actual words separately from AI restatements. Leave unperformed learning tests and independent reviews uncredited. Generated lexical matches, quotations reused across claims and repeated agent agreement cannot establish a theory. Never move a reading checkpoint or consume a sourcing task for synthesis alone.
+The user has authorized close study and synthesis now, alongside collection. Pi remains the source collector by default. The supervisor leads [the active inquiry](docs/TODO.md#active-study-in-parallel-with-sourcing). A study of a bounded passage does not have to wait for the whole archive. When explicitly assigned study, use the next research question in `docs/TODO.md`. Respect work in progress and coordinate before rebuilding the shared index. Do not run two writers on the archive simultaneously.
+
+Frame each study so people with different beliefs and life histories can examine the same question. Let the texts raise questions of their own. Do not use anyone’s biography as the basis for selecting sources, ordering the programme or deciding what is true. Include the strongest relevant disagreement and explain what would count against our reading. See [the scope of inquiry](docs/research-programme.md#scope-of-inquiry).
+
+The Bhagavad Gītā and Paramahansa Yogananda are optional comparative sources. Distinguish the verse, the translator, Yogananda’s commentary, memoir, tradition-specific practice, and our own inference. Public references are sufficient for comparison. Do not infer a personal initiation history, store private reflections, reconstruct initiation instruction or award acquisition credit for a reference.
+
+## Research procedure
+
+For an explicit synthesis or theory assignment read `docs/research-programme.md`, `docs/research-cases.md` and `docs/knowledge-architecture.md`. Follow the final Pi checklist in the programme. Use one question, a bounded scope and a recorded rival. Keep personal accounts out of shared files unless the contributor explicitly authorizes inclusion. Attribute any approved quotation separately from AI interpretation. Leave unperformed learning tests and independent reviews uncredited. Generated lexical matches, quotations reused across claims and repeated agent agreement cannot establish a theory. Never move a reading checkpoint or consume a sourcing task for synthesis alone.
 
 ## Corrective reading rules · only for explicitly assigned reading
 
@@ -26,9 +34,9 @@ These instructions supersede the old "finish the Rigveda" checklist and any cach
 
 Build a source-grounded, cumulative study of Hindu textual traditions, beginning with Vedic literature. Preserve the larger inventory while reading passages in their textual, linguistic, ritual, and interpretive contexts.
 
-The user's current priority is thorough coverage of the Vedas and Upaniṣads before expanding into other Hindu literature. Use `data/study-scope.json` and `data/upanishad-scope-108.json` for the named scope. Include Saṃhitās, Brāhmaṇas, Āraṇyakas and identified Upaniṣads, with recensions and partial witnesses explicit. The Muktikā list is a declared 108-member milestone, not a universal closed inventory. Keep later literature catalogued but defer its acquisition and reading during this milestone.
+The user's current priority is thorough coverage of the Vedas and Upaniṣads before expanding into other Hindu literature. Use `data/study-scope.json` and `data/upanishad-scope-108.json` for the named scope. Include Saṃhitās, Brāhmaṇas, Āraṇyakas and identified Upaniṣads, with recensions and partial witnesses explicit. The Muktikā list is a declared 108-member milestone, not a universal closed inventory. Keep the general acquisition of later literature deferred. The targeted comparisons above do not expand the source queue.
 
-The immediate phase prioritizes full available Sanskrit and English source collection and preserved dumps, then source-linked understanding and the knowledge map. Consult `data/english-coverage.json` for English gaps. Do not substitute more narrative studies for missing source acquisition. Historical OCR, published translations, project interpretations and independent review have separate completion states.
+Preserve full available Sanskrit and English sources while developing source-linked understanding and the knowledge map. Consult `data/english-coverage.json` for English gaps. Do not substitute more narrative studies for missing source acquisition. Historical OCR, published translations, project interpretations and independent review have separate completion states.
 
 ## Source integrity
 

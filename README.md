@@ -2,9 +2,15 @@
 
 A source-accountable study of the Vedas and Upaniṣads. Preserve the Sanskrit, examine every word, compare interpretations and keep unresolved questions visible.
 
+Our [questions](docs/research-programme.md#scope-of-inquiry) concern how we know, how we live together and what we can understand about reality. Readers can examine the arguments from different traditions or from a secular standpoint. No shared belief or spiritual practice is assumed.
+
 ## Start here
 
-- **[Source evaluation](docs/source-evaluation.md)** covers each registration and pending acquisition route. The [research programme](docs/research-programme.md) prioritizes future materials and explains how to compare whole works, test our own ideas and measure learning. See [three worked questions](docs/research-cases.md).
+- **[Study 1 · What changes when we get up from meditation?](notes/research/001-after-stillness.md)** Follow Bhṛgu from food to bliss and back to the person at the door. Compare the Gītā and Yogananda, then try one week of private observation. [Sleep and self-inquiry](docs/sleep-and-self-inquiry.md) gives the supporting comparison.
+
+- **[Study 2 · What do we owe someone who is hungry?](notes/research/002-hunger-and-friendship.md)** Read the exchange from the doorstep. Why does the Ṛgveda advise someone to leave? A repeated promise in the Taittirīya also changes how we read Study 1.
+
+- **[Source evaluation](docs/source-evaluation.md)** covers each registration and pending acquisition route. The [research programme](docs/research-programme.md) prioritizes future materials and explains how to compare whole works, test our own ideas and measure learning. See [worked research questions](docs/research-cases.md).
 
 - **[Pi supervision and assignments](docs/pi-supervision.md)**. Run `/zourney-status` for a read-only briefing or `/zourney` for one [sourcing assignment](docs/source-plan.md). [The 27 December source report](docs/source-acquisition-2026-12-27.md) records the latest imports and limits.
 
@@ -19,9 +25,9 @@ A source-accountable study of the Vedas and Upaniṣads. Preserve the Sanskrit, 
 
 ## Current priority
 
-Complete the Vedic and Upaniṣadic study before broadening into later Hindu literature. This includes Saṃhitās, Brāhmaṇas, Āraṇyakas and Upaniṣads, with school and recension identities preserved. Later literature remains visible in the catalogue but is deferred.
+Complete the Vedic and Upaniṣadic study before broadening into later Hindu literature. This includes Saṃhitās, Brāhmaṇas, Āraṇyakas and Upaniṣads, with school and recension identities preserved. Later literature remains catalogued for future acquisition. Selected Gītā passages and Yogananda’s public writings are comparative references for the current inquiry.
 
-The immediate phase prioritizes collecting the Sanskrit and English source texts and their complete available dumps before expanding the interpretation and knowledge map. Published translations remain distinct from project readings. Missing pages, untranslated passages, Latin appendices, uncorrected OCR and uncertain recension alignment are recorded as gaps. A plausible book title or a complete list of hymn links is insufficient evidence of complete text.
+Collection and close study now proceed together. Pi continues the Sanskrit and English sourcing queue while the supervisor develops small studies from the available material. Published translations remain distinct from project readings. Missing pages, untranslated passages, Latin appendices, uncorrected OCR and uncertain recension alignment are recorded as gaps. A plausible book title or a complete list of hymn links is insufficient evidence of complete text.
 
 The **108-member Muktikā register now has captured primary wording for every named member**. That closes the named-list source-presence gap. It does not establish that every captured witness is complete, accurately transcribed, critically edited or thoroughly studied. The list is also not an exhaustive inventory of every text called an Upaniṣad. See [the membership manifest](data/upanishad-scope-108.json) and [source acquisition findings](docs/upanishad-acquisition.md).
 

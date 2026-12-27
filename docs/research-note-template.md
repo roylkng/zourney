@@ -4,7 +4,9 @@ Record the ID, date, author, AI assistance, prior version, visibility and intend
 
 ## Before looking for supporting examples
 
-- Original question in the author's words and separately attributed working formulation
+- A question a reader can examine without sharing the author’s beliefs or experiences
+- A question that arises from the passage itself, including anything our framing overlooks
+- Whose perspective is represented, whose is missing and how that limits the conclusion
 - Kind of claim, scope, prior exposure, assumptions and baseline explanation
 - Strongest rival, expected difference, possible disconfirmation and what would remain undecided
 - Discovery corpus, search forms, exclusions, held-back material and who has already seen it
