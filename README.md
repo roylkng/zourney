@@ -18,6 +18,8 @@ Our [questions](docs/research-programme.md#scope-of-inquiry) concern how we know
 
 - **[Study 6 · When should we trust a teacher?](notes/research/006-trusting-a-teacher.md)** A traveller asks his way home. A family asks for recognition. An accused man faces an ordeal. Who can check the answers, and who bears the cost of a mistake?
 
+- **[Study 7 · What was missing from Nārada’s learning?](notes/research/007-what-narada-knew.md)** Nārada knows the teachings and still grieves. What does his teacher do with the list of everything he knows? What have our own studies changed?
+
 - **[Source evaluation](docs/source-evaluation.md)** covers each registration and pending acquisition route. The [research programme](docs/research-programme.md) prioritizes future materials and explains how to compare whole works, test our own ideas and measure learning. See [worked research questions](docs/research-cases.md).
 
 - **[Pi supervision and assignments](docs/pi-supervision.md)**. Run `/zourney-status` for a read-only briefing or `/zourney` for one [sourcing assignment](docs/source-plan.md). [The 27 December source report](docs/source-acquisition-2026-12-27.md) records the latest imports and limits.

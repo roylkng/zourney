@@ -448,3 +448,64 @@ Contrast what the narrator says about Śvetaketu with what Nārada reports about
 **Limits**
 
 Provisional reading of a received text. No empirical evidence about death, no endorsement of an ordeal, no independent review and no measured learning outcome.
+
+## What was missing from Nārada’s learning?
+
+`narada-1` · AI supervisor · 2026-12-29
+
+Nārada can state a teaching about the self and sorrow while admitting that he does not know the self. The teacher gives names a limited scope and eventually presents them as arising from the self.
+
+- `assertion.narada.request` · textual statement · **text attested**
+  - supports · `chandogya.07.01.01` · `gretil-chandogya` · `ev.narada.request.1` · *yad vettha tena mopasīda*
+  - supports · `chandogya.07.01.02` · `gretil-chandogya` · `ev.narada.request.2` · *ṛgvedaṃ bhagavo 'dhyemi yajurvedaṃ sāmavedam ātharvaṇaṃ caturtham*
+  - supports · `chandogya.07.01.03` · `gretil-chandogya` · `ev.narada.request.3` · *so 'haṃ bhagavo mantravid evāsmi nātmavit*
+  - supports · `chandogya.07.01.03` · `gretil-chandogya` · `ev.narada.request.4` · *śrutaṃ hy eva me bhagavaddṛśebhyas tarati śokam ātmavid iti*
+  - supports · `chandogya.07.01.03` · `gretil-chandogya` · `ev.narada.request.5` · *so 'haṃ bhagavaḥ śocāmi | taṃ mā bhagavāñ chokasya pāraṃ tārayatv iti*
+- `assertion.narada.name` · textual statement · **text attested**
+  - supports · `chandogya.07.01.03` · `gretil-chandogya` · `ev.narada.name.1` · *yad vai kiṃcaitad adhyagīṣṭhā nāmaivaitat*
+  - supports · `chandogya.07.01.04` · `gretil-chandogya` · `ev.narada.name.2` · *nāmaivaitat | nāmopāssveti*
+  - supports · `chandogya.07.01.05` · `gretil-chandogya` · `ev.narada.name.3` · *yāvan nāmno gataṃ tatrāsya yathākāmacāro bhavati*
+  - supports · `chandogya.07.02.01` · `gretil-chandogya` · `ev.narada.name.4` · *vāg vāva nāmno bhūyasī*
+  - supports · `chandogya.07.03.01` · `gretil-chandogya` · `ev.narada.name.5` · *mano vāva vāco bhūyaḥ*
+  - supports · `chandogya.07.04.01` · `gretil-chandogya` · `ev.narada.name.6` · *saṃkalpo vāva manaso bhūyān*
+  - supports · `chandogya.07.04.03` · `gretil-chandogya` · `ev.narada.name.7` · *asti bhagavaḥ saṃkalpād bhūya iti*
+- `assertion.narada.return` · textual relationship · **text attested**
+  - supports · `chandogya.07.04.01` · `gretil-chandogya` · `ev.narada.return.1` · *nāmni mantrā ekaṃ bhavanti | mantreṣu karmāṇi*
+  - context · `chandogya.07.07.01` · `gretil-chandogya` · `ev.narada.return.2` · *vijñānena vā ṛgvedaṃ vijānāti yajurvedaṃ sāmavedam*
+  - supports · `chandogya.07.25.02` · `gretil-chandogya` · `ev.narada.return.3` · *ātmaivedaṃ sarvam iti*
+  - supports · `chandogya.07.26.01` · `gretil-chandogya` · `ev.narada.return.4` · *ātmataḥ saṃkalpa ātmato mana ātmato vāg ātmato nāmātmato mantrā ātmataḥ karmāṇy ātmata evedaṃ sarvam iti*
+- `assertion.narada.shore` · textual relationship · **text attested**
+  - supports · `chandogya.07.01.03` · `gretil-chandogya` · `ev.narada.shore.1` · *taṃ mā bhagavāñ chokasya pāraṃ tārayatv iti*
+  - supports · `chandogya.07.26.02` · `gretil-chandogya` · `ev.narada.shore.2` · *tasmai mṛditakaṣāyāya tamasas pāraṃ darśayati bhagavān sanatkumāraḥ*
+  - qualifies · `chandogya.07.26.02` · `gretil-chandogya` · `ev.narada.shore.3` · *na paśyo mṛtyuṃ paśyati na rogaṃ nota duḥkhatām*
+- `assertion.narada.learning` · interpretation · **provisional**
+  - challenges · `chandogya.07.01.03` · `gretil-chandogya` · `ev.narada.learning.1` · *nāmaivaitat*
+  - supports · `chandogya.07.05.02` · `gretil-chandogya` · `ev.narada.learning.2` · *tasmād yady api bahuvid acitto bhavati*
+  - supports · `chandogya.07.05.02` · `gretil-chandogya` · `ev.narada.learning.3` · *atha yady alpavic cittavān bhavati tasmā evota śuśrūṣante*
+  - qualifies · `chandogya.07.23.01` · `gretil-chandogya` · `ev.narada.learning.4` · *yo vai bhūmā tat sukham | nālpe sukham asti*
+  - qualifies · `chandogya.07.24.01` · `gretil-chandogya` · `ev.narada.learning.5` · *yatra nānyat paśyati nānyac chṛṇoti nānyad vijānāti sa bhūmā*
+  - supports · `chandogya.07.26.01` · `gretil-chandogya` · `ev.narada.learning.6` · *ātmato vāg ātmato nāmātmato mantrā*
+- `assertion.narada.learning` supported by `assertion.narada.name` (provisional)
+- `assertion.narada.learning` supported by `assertion.narada.return` (provisional)
+- `assertion.narada.shore` compares with `assertion.narada.request` (provisional)
+- `assertion.narada.shore` qualifies `assertion.narada.learning` (provisional)
+
+**Rival explanation**
+
+The early teachings may be temporary aids to be left behind. The final aim is a different kind of knowing, so better use of an archive might have little bearing on it.
+
+**What complicates it**
+
+The text speaks of fullness and seeing no other. The narrator describes a successful instruction, but Nārada does not return to report what happened to his grief.
+
+**What could change the answer**
+
+Read the verdict about name beside the instruction to contemplate name and the list in 7.26.1. Does a complete dismissal of study explain all three? Then ask whether better scholarship alone would explain 7.24–25.
+
+**Next test**
+
+Compare the accounts of seeing no other in Chāndogya 7.24 and of seeing without a second object in Bṛhadāraṇyaka 4.3. Ask whether sleep could satisfy the description and what the context requires.
+
+**Limits**
+
+A provisional interpretation. No source credit, independent review, private testimony, clinical conclusion or measured change in a reader.

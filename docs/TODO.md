@@ -28,7 +28,9 @@ Follow [the supervision guide](pi-supervision.md) and [the generated plan](sourc
 
 [Study 6 · When should we trust a teacher?](../notes/research/006-trusting-a-teacher.md) considers Chāndogya 6.14–16. The bedside question recurs in 8.6.4, and the closing formula also ends 6.7. Neither tells us which argument persuaded the student. The interpretation of release in the commentary has a distinct role from the primary dialogue.
 
-**Next supervisor study · What does learning leave unresolved?** Read [Chāndogya 7.1–4](../corpus/normalized/chandogya-upanishad.jsonl#L516-L527). Compare the narrator’s assessment of Śvetaketu with Nārada’s own report of learning and grief. Examine the move from name to speech, mind and intention. What can the learner already do, what is he asking for, and what would count as an answer? Test whether the teacher dismisses learning or gives it a limited scope. Apply the same questions to our archive without treating a report of grief as a diagnosis or promising a cure.
+[Study 7 · What was missing from Nārada’s learning?](../notes/research/007-what-narada-knew.md) follows the request to cross sorrow in 7.1.3 to the closing description in 7.26.2. The study records a change in our interpretation of hospitality and offers a private reflection. We have no observation of a change in conduct.
+
+**Next supervisor study · How would we distinguish fullness from blankness?** Compare [Chāndogya 7.23–26](../corpus/normalized/chandogya-upanishad.jsonl#L560-L566) with [Indra’s objection in 8.11 and the reply in 8.12](../corpus/normalized/chandogya-upanishad.jsonl#L617-L624) and [Bṛhadāraṇyaka 4.3.23–30](../corpus/normalized/brihadaranyaka-upanishad.jsonl#L279-L286). Distinguish seeing nothing else, seeing nothing and remembering nothing. Revisit [the earlier sleep inquiry](sleep-and-self-inquiry.md). What positive content does each speaker require? State what would count against the comparison and how far an account of experience could settle it.
 
 ## Supervisor review
 

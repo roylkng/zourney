@@ -121,3 +121,11 @@ The archive now has 10 entities, 32 claims, 123 evidence spans and 27 relations.
 The same doubled closing expression occurs at 6.7.6 and 6.16.3. The narrator reports understanding without identifying which part persuaded Śvetaketu. The [next inquiry](TODO.md#active-study-in-parallel-with-sourcing) compares Nārada’s own account of knowledge and grief.
 
 Added five claims, 24 evidence spans and five relations, bringing the totals to 37, 147 and 32. The standalone build, full validation including 501 vendor files, wrong-edition check, 17 tests, source plan and evaluation, research cases and local references passed. No acquisition, reading or independent review credit changed.
+
+## 2026-12-29 · What Nārada knew
+
+[Study 7](../notes/research/007-what-narada-knew.md) compares the opening request of Chāndogya 7 with the closing words of the narrator. Nārada reports his grief and attributes the promise of crossing sorrow to what he has heard. The narrator describes Sanatkumāra showing the far shore of darkness. The two occurrences of *pāraṃ* frame the chapter. The closing return to names, mantras and actions complicates a dismissal of learning. At 7.4.1 the archive’s anomalous spelling also occurs at 7.5.1. A published alternative is documented in the note.
+
+The study distinguishes one documented revision in our reading of hospitality from a possible change in how we treat people. No personal responses or measured changes are recorded. The [next question](TODO.md#active-study-in-parallel-with-sourcing) returns to the relation between fullness and dreamless sleep.
+
+The map now has 12 entities, 42 claims, 172 cited spans and 37 relations. The standalone build, full validator including 501 vendor files, wrong-edition regression, 17 tests, research cases, local links, source plan and source evaluation passed. No acquisition, reading checkpoint or independent review credit changed.
