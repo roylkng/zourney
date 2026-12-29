@@ -1,5 +1,7 @@
 # Source check: GRETIL Padapāṭha RV 9.97 mislabel
 
+> **On hold.** Read the [supervisor’s corrections](2026-12-29-supervisor-review.md) before using this historical submission. Its findings have no approval.
+
 - **Date:** 2026-12-27
 - **Task ID:** `defect/gretil-rvpp-verse-9-97-mislabel`
 - **Work ID:** `rigveda-samhita-sakala`

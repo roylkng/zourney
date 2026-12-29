@@ -8,6 +8,8 @@ Next reading to check is `rv.01.002.04`. The first address without a packet is `
 
 ## Current assignment for Pi
 
+Read the [corrections to Pi’s batch](source-checks/2026-12-29-supervisor-review.md). Recheck only `extent/en/mandukya-upanishad` as specified there. Stop after the report for supervisor review. No other assignment is ready.
+
 Follow [the supervision guide](pi-supervision.md) and [the generated plan](source-plan.md). Run `python3 scripts/source_plan.py --next` from the project root. Complete one ready sourcing task per session. The reading address above is a checkpoint for explicitly assigned reading.
 
 - Keep unresolved rights and unavailable editions on the record. The [latest acquisitions](source-acquisition-2026-12-27.md) include two primary scan selections, two commentary references and one English translation.
@@ -30,7 +32,9 @@ Follow [the supervision guide](pi-supervision.md) and [the generated plan](sourc
 
 [Study 7 · What was missing from Nārada’s learning?](../notes/research/007-what-narada-knew.md) follows the request to cross sorrow in 7.1.3 to the closing description in 7.26.2. The study records a change in our interpretation of hospitality and offers a private reflection. We have no observation of a change in conduct.
 
-**Next supervisor study · How would we distinguish fullness from blankness?** Compare [Chāndogya 7.23–26](../corpus/normalized/chandogya-upanishad.jsonl#L560-L566) with [Indra’s objection in 8.11 and the reply in 8.12](../corpus/normalized/chandogya-upanishad.jsonl#L617-L624) and [Bṛhadāraṇyaka 4.3.23–30](../corpus/normalized/brihadaranyaka-upanishad.jsonl#L279-L286). Distinguish seeing nothing else, seeing nothing and remembering nothing. Revisit [the earlier sleep inquiry](sleep-and-self-inquiry.md). What positive content does each speaker require? State what would count against the comparison and how far an account of experience could settle it.
+[Study 8 · Why did Indra come back after the lesson on deep sleep?](../notes/research/008-indra-and-deep-sleep.md) separates recall, failure to recognize oneself, and the absence of a second object. Keep Gauḍapāda’s account of sleep in seed form distinct from Māṇḍūkya 5–7.
+
+**Next supervisor study · Can the knower be known?** Compare Bṛhadāraṇyaka 3.4.2 with 2.4.14 and 4.5.15 in context. What connects the difficulty of seeing the seer to Yājñavalkya’s claim in 4.3.23 that seeing cannot perish? Examine the language of dissolution and the objection from Maitreyī before inferring anything about death.
 
 ## Supervisor review
 

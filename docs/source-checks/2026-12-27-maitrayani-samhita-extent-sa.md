@@ -1,5 +1,7 @@
 # Source check: Maitrāyaṇī Saṃhitā — Sanskrit extent audit
 
+> **On hold.** Read the [supervisor’s corrections](2026-12-29-supervisor-review.md) before using this historical submission. Its findings have no approval.
+
 - **Date:** 2026-12-27
 - **Task ID:** `extent/sa/maitrayani-samhita`
 - **Work ID:** `maitrayani-samhita`

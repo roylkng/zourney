@@ -24,6 +24,8 @@ This is a way into three passages already in the archive. Start with the questio
 
 **Next test.** Read Bṛhadāraṇyaka 4.3.19–32, Chāndogya 8.7–12 and all twelve Māṇḍūkya passages separately. For each, identify who speaks, the precise description of sleep, the grounds given for any claim about self, and whether recognition changes the outcome. Only then compare the three accounts. If a passage explicitly equates ordinary unrecognized sleep with achieved understanding, revise the hypothesis. If the texts differ, retain the difference. The comparison is exploratory because these passages were selected after seeing their wording.
 
+[Study 8](../notes/research/008-indra-and-deep-sleep.md) follows this comparison through the final reply, the buried gold and the objection in Gauḍapāda’s Kārikā.
+
 ## A personal experiment in interpretation
 
 Take one ordinary moment when a thought faded, perhaps a worry that returned later. Write three short sentences privately.

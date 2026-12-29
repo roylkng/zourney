@@ -6491,3 +6491,11 @@ count (0) are unchanged. Build, source-plan check,
 source evaluation, research cases, validator and all 17
 tests passed; `git diff --check` clean. Changes left
 local for review.
+
+## 2026-12-29 · Indra, sleep and review of 11ddf4e
+
+[Study 8](../notes/research/008-indra-and-deep-sleep.md) follows Indra’s three returns, the qualification in 8.11.3 and the forgotten body in 8.12.3. The comparison includes Chāndogya 7, Bṛhadāraṇyaka 4.3 and Māṇḍūkya 5–7. Gauḍapāda’s answer is labelled separately. The evidence map adds one entity, five claims, 29 spans and five relations. No observation of a reader or independent review.
+
+[Supervisor review](source-checks/2026-12-29-supervisor-review.md) holds the 308 attempts from Pi. Inspected all six register changes and selected reports. Restored the previous register and its generated coverage, flagged disputed evidence, retained the historical log and reopened only `extent/en/mandukya-upanishad`. The queue now shows 1 ready, 219 awaiting review and 88 blocked. Source presence remains 142 Sanskrit and 72 English across 148 identities. Reading inventory remains 5,949 with 5,937 drafts, 12 first passes and zero independent reviews.
+
+Standalone build and validation passed including 501 vendor files. Plan, evaluation, cases, wrong-edition rejection and 22 unit tests passed. The five new tests cover Hume boundaries, Padapāṭha label placement, appendix and folio checks, Keith’s section opening and individual task links. These checks do not validate every report or interpretation.

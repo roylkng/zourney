@@ -1,5 +1,7 @@
 # Source check: Keith Part II, TS vii.4.19 (defect)
 
+> **On hold.** Read the [supervisor’s corrections](2026-12-29-supervisor-review.md) before using this historical submission. Its findings have no approval.
+
 - **Date:** 2026-12-27
 - **Task ID:** `defect/keith-ii-tsvii419`
 - **Work ID:** `taittiriya-samhita`

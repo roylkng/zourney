@@ -165,11 +165,16 @@ def render(rows, tasks):
               "Blocked and submitted tasks remain visible until a supervisor reviews them. "
               "Presence moves a search to an extent audit. A logged attempt cannot grant source credit.", ""]
     lines += [f"- Next assignment is `{pending[0]['id']}`." if pending else "- No ready tasks. Review outstanding evidence before assigning more work."]
+    if pending and pending[0].get("last_attempt", {}).get("outcome") == "retry":
+        retry = pending[0]["last_attempt"]
+        lines.append(f"- [Supervisor instructions](../{retry['evidence']}) · {retry['next_step']}")
+    lines.append("- Submitted evidence is unaccepted. See the [batch corrections](source-checks/2026-12-29-supervisor-review.md) before using earlier findings.")
     for state in ("blocked", "review"):
         for t in tasks:
             if t["queue"] == state:
                 e = t["last_attempt"]
-                lines.append(f"- {state.title()} · `{t['id']}` · [Evidence](../{e['evidence']}) · {e['next_step']}")
+                action = f" · {e['next_step']}" if state == "blocked" else ""
+                lines.append(f"- {state.title()} · `{t['id']}` · [Evidence](../{e['evidence']}){action}")
     lines += ["", "## Open acquisition and repair assignments", "",
               "| Task | Queue | First check |", "|---|---|---|"]
     for task in tasks:

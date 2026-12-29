@@ -1,5 +1,9 @@
 # Supervisor’s instructions for Pi
 
+## Current decision · 29 December 2026
+
+Read the [review and single assignment](source-checks/2026-12-29-supervisor-review.md) before continuing. The previous batch is unaccepted. Only run the one ready retry. After submission stop for review, even if asked to continue routine collection. Treat every earlier proposed acceptance as a suggestion. Every new extent report must include reproducible primary locations, adjacent headings, an independent reason to expect the proposed extent, and a reconciliation of all records inside the claimed range. Explicitly distinguish source observations from inferences. Limit conclusions to the inspected portion.
+
 ## Standing assignment
 
 Source collection and [supervisor-led inquiry](TODO.md#active-study-in-parallel-with-sourcing) run alongside each other. Continue the sourcing queue while the supervisor studies available passages. Preserve the supervisor’s notes, cases and claims. Coordinate shared builds and log updates. Public Gītā and Yogananda references are allowed for the current comparison without adding a later-literature acquisition task.

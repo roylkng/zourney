@@ -509,3 +509,69 @@ Compare the accounts of seeing no other in Chāndogya 7.24 and of seeing without
 **Limits**
 
 A provisional interpretation. No source credit, independent review, private testimony, clinical conclusion or measured change in a reader.
+
+## Why did Indra come back after the lesson on deep sleep?
+
+`indra-1` · AI supervisor · 2026-12-29
+
+A dreamless interval leaves Indra wondering who has gained freedom. Prajāpati returns to finding and understanding the self, and describes a form of enjoyment compatible with forgetting the body.
+
+- `assertion.indra.peace` · textual statement · **text attested**
+  - supports · `chandogya.08.08.03` · `gretil-chandogya` · `ev.indra.peace.1` · *tau ha śāntahṛdayau pravavrajatuḥ*
+  - supports · `chandogya.08.08.04` · `gretil-chandogya` · `ev.indra.peace.2` · *anupalabhyātmānam ananuvidya vrajato*
+  - supports · `chandogya.08.10.01` · `gretil-chandogya` · `ev.indra.peace.3` · *sa ha śāntahṛdayaḥ pravavrāja | sa hāprāpyaiva devān etad bhayaṃ dadarśa*
+  - supports · `chandogya.08.11.01` · `gretil-chandogya` · `ev.indra.peace.4` · *sa ha śāntahṛdayaḥ pravavrāja | sa hāprāpyaiva devān etad bhayaṃ dadarśa*
+- `assertion.indra.loss` · textual statement · **text attested**
+  - supports · `chandogya.08.09.01` · `gretil-chandogya` · `ev.indra.loss.1` · *asyaiva śarīrasya nāśam anv eṣa naśyati*
+  - supports · `chandogya.08.10.02` · `gretil-chandogya` · `ev.indra.loss.2` · *api roditīva*
+  - context · `chandogya.08.11.01` · `gretil-chandogya` · `ev.indra.loss.3` · *suptaḥ samastaḥ saṃprasannaḥ svapnaṃ na vijānātyeṣa*
+  - supports · `chandogya.08.11.02` · `gretil-chandogya` · `ev.indra.loss.4` · *nāha khalv ayaṃ bhagava evaṃ saṃpraty ātmānaṃ jānāty ayam aham asmīti | no evemāni bhūtāni | vināśam evāpīto bhavati*
+- `assertion.indra.reply` · textual statement · **text attested**
+  - context · `chandogya.08.07.01` · `gretil-chandogya` · `ev.indra.reply.1` · *yas tam ātmānam anuvidya vijānātīti*
+  - supports · `chandogya.08.11.03` · `gretil-chandogya` · `ev.indra.reply.2` · *etaṃ tv eva te bhūyo 'nuvyākhyāsyāmi | no evānyatraitasmāt*
+  - supports · `chandogya.08.12.01` · `gretil-chandogya` · `ev.indra.reply.3` · *tad asyāmṛtasyāśarīrasyātmano 'dhiṣṭhānam*
+  - supports · `chandogya.08.12.03` · `gretil-chandogya` · `ev.indra.reply.4` · *svena rūpeṇābhiniṣpadyate*
+  - supports · `chandogya.08.12.03` · `gretil-chandogya` · `ev.indra.reply.5` · *krīḍan ramamāṇaḥ strībhir vā yānair vā jñātibhir vā nopajanaṃ smarann idaṃ śarīram*
+  - supports · `chandogya.08.12.05` · `gretil-chandogya` · `ev.indra.reply.6` · *yo vededaṃ manvānīti sa ātmā | mano 'sya daivaṃ cakṣuḥ*
+  - supports · `chandogya.08.12.06` · `gretil-chandogya` · `ev.indra.reply.7` · *yas tam ātmānam anuvidya vijānāti*
+- `assertion.indra.gold` · textual relationship · **text attested**
+  - supports · `chandogya.08.03.02` · `gretil-chandogya` · `ev.indra.gold.1` · *hiraṇyanidhiṃ nihitam akṣetrajñā upary upari sañcaranto na vindeyuḥ*
+  - supports · `chandogya.08.03.02` · `gretil-chandogya` · `ev.indra.gold.2` · *ahar ahar gacchantya etaṃ brahmalokaṃ na vindanty anṛtena*
+  - supports · `chandogya.08.03.04` · `gretil-chandogya` · `ev.indra.gold.3` · *saṃprasādo 'smāc charīrāt samutthāya paraṃ jyotir upasaṃpadya*
+  - supports · `chandogya.08.12.03` · `gretil-chandogya` · `ev.indra.gold.4` · *saṃprasādo 'smāc charīrāt samutthāya paraṃ jyotir upasaṃpadya*
+- `assertion.indra.difference` · interpretation · **provisional**
+  - context · `chandogya.07.24.01` · `gretil-chandogya` · `ev.indra.difference.1` · *yatra nānyat paśyati nānyac chṛṇoti nānyad vijānāti*
+  - supports · `chandogya.07.25.02` · `gretil-chandogya` · `ev.indra.difference.2` · *evaṃ paśyann evaṃ manvāna evaṃ vijānann*
+  - supports · `chandogya.08.12.06` · `gretil-chandogya` · `ev.indra.difference.3` · *yas tam ātmānam anuvidya vijānāti*
+  - qualifies · `brihadaranyaka.04.03.23` · `gretil-brihadaranyaka-kanva` · `ev.indra.difference.4` · *na hi draṣṭur dṛṣṭer viparilopo vidyate 'vināśitvān*
+  - qualifies · `brihadaranyaka.04.03.30` · `gretil-brihadaranyaka-kanva` · `ev.indra.difference.5` · *na tu tad dvitīyam asti tato 'nyad vibhaktaṃ yad vijānīyāt*
+  - challenges · `brihadaranyaka.04.03.32` · `gretil-brihadaranyaka-kanva` · `ev.indra.difference.6` · *salila eko draṣṭādvaito bhavati*
+  - challenges · `brihadaranyaka.04.03.32` · `gretil-brihadaranyaka-kanva` · `ev.indra.difference.7` · *eṣo 'sya parama ānandaḥ*
+  - supports · `mandukya.gretil.05` · `gretil-mandukya-samuels` · `ev.indra.difference.8` · *prajñānaghana evānandamayo*
+  - supports · `mandukya.gretil.07` · `gretil-mandukya-samuels` · `ev.indra.difference.9` · *na prajñānaghanaṃ na prajñaṃ nāprajñam*
+  - supports · `mandukya.gretil.07` · `gretil-mandukya-samuels` · `ev.indra.difference.10` · *sa ātmā sa vijñeyaḥ*
+- `assertion.indra.peace` compares with `assertion.indra.loss` (provisional)
+- `assertion.indra.loss` compares with `assertion.indra.reply` (provisional)
+- `assertion.indra.gold` compares with `assertion.indra.reply` (provisional)
+- `assertion.indra.reply` compares with `assertion.indra.difference` (provisional)
+- `assertion.indra.difference` compares with `assertion.indra.loss` (provisional)
+
+**Rival explanation**
+
+The same self may already be present in sleep. Failure to report it could reflect the limits of recollection.
+
+**What complicates it**
+
+The nondual seer and supreme bliss of Bṛhadāraṇyaka 4.3.32 resist a purely negative account of sleep. The company and play in Chāndogya 8.12 complicate a simple equation of the two descriptions.
+
+**What could change the answer**
+
+Read the opening and closing promise around the sleep teaching. Would ordinary unrecognized sleep suffice to fulfil the condition? Explain the forgotten body, the return of thinking and the passage about passing over treasure.
+
+**Next test**
+
+Examine what supports the imperishability of seeing in Bṛhadāraṇyaka 4.3.23 alongside 3.4.2, 2.4.14 and 4.5.15.
+
+**Limits**
+
+Provisional reading of selected texts. No human review, participant report or determination of consciousness during sleep.
