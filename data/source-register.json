@@ -697,7 +697,8 @@
    },
    "notes": [
     "Exact source XML acquired. The named recension or edition is kept separate from other witnesses. No translation or reading completion is inferred.",
-    "The XML has 52 IDs with a TaittU_ prefix. One is an empty link element joining 3.3.1 through 3.5.1, not another primary passage. The 51 text-bearing primary nodes remain separate from commentary and links."
+    "The XML has 52 IDs with a TaittU_ prefix. One is an empty link element joining 3.3.1 through 3.5.1, not another primary passage. The 51 text-bearing primary nodes remain separate from commentary and links.",
+    "Extent audit 2026-12-27: TRUNCATED. The primary text ends at TaittU_3.10.6; sections 3.11-3.13 (including the Idadrā verse 3.13.14) are entirely absent from this witness. The Śaṃkara bhāṣya colophon ('taitirīyopaniṣadbhāṣyaṃ samāptam') is present, but the primary text it comments on is incomplete. Do not treat this witness as a complete Taittirīya Upaniṣad."
    ]
   },
   {
@@ -9180,7 +9181,8 @@
     "The TEI header reports silent corrections and IAST normalization by upstream editors. This is not a diplomatic manuscript transcription.",
     "The source retains resolved sandhi, marked by commas. This is an analytic digital transformation, not a transmitted Padapatha or a project word study.",
     "The official repository metadata pins the object revision and gives MD5/byte-length fixity. Both match the captured XML.",
-    "The source template refsDecl incorrectly mentions Bhairavastava. Actual source labels use MS_kāṇḍa,prapāṭhaka.anuvāka. The incorrect template is preserved, not used as a work identifier."
+    "The source template refsDecl incorrectly mentions Bhairavastava. Actual source labels use MS_kāṇḍa,prapāṭhaka.anuvāka. The incorrect template is preserved, not used as a work identifier.",
+    "Extent audit 2026-12-27: this witness covers only kāṇḍas 1-4, from MS_1,1.1 (iṣe tvā subhūtāya vāyavaḥ stha…) to MS_4,14.18 (656 MS_ refs, 654 distinct). Kāṇḍas 5-7 of the Maitrāyaṇī Saṃhitā are not present in this witness; it is a partial witness of Schroeder 1881-1886, not a complete Saṃhitā."
    ],
    "coverage": {
     "state": "source_spans_verified",
@@ -9250,7 +9252,8 @@
     "The TEI header reports silent corrections and IAST normalization by upstream editors. This is not a diplomatic manuscript transcription.",
     "The source describes mechanically restored sandhi for word search. This is a transformed parallel of the analytic witness, not an independent recension.",
     "The official repository metadata pins the object revision and gives MD5/byte-length fixity. Both match the captured XML.",
-    "The source template refsDecl incorrectly mentions Bhairavastava. Actual source labels use MS_kāṇḍa,prapāṭhaka.anuvāka. The incorrect template is preserved, not used as a work identifier."
+    "The source template refsDecl incorrectly mentions Bhairavastava. Actual source labels use MS_kāṇḍa,prapāṭhaka.anuvāka. The incorrect template is preserved, not used as a work identifier.",
+    "Extent audit 2026-12-27: this witness covers only kāṇḍas 1-4, from MS_1,1.1 (iṣe tvā subhūtāya vāyavaḥ stha…) to MS_4,14.18 (656 MS_ refs, 654 distinct). Kāṇḍas 5-7 of the Maitrāyaṇī Saṃhitā are not present in this witness; it is a partial witness of Schroeder 1881-1886, not a complete Saṃhitā."
    ],
    "coverage": {
     "state": "separate_parallel_source_view",
@@ -9543,7 +9546,7 @@
     "This page retains translation, running headers and translator commentary. These are distinct from the Sanskrit primary wording.",
     "Edition page capture does not establish verse-level alignment, an all-English rendering of every passage, or completed project study.",
     "OBJECT 5 identifies Harvard Oriental Series Volume Eighteen. OBJECT 7 title prints Part 1: Kandas I–III and 1914. OBJECT 8 explicitly identifies First edition, 1914.",
-    "Opening body at OBJECT 179 is Kāṇḍa I, Prapāṭhaka I, TS i.1.1, For food thee, for strength thee. End at OBJECT 466 contains the end of iii.5.11 and its footnotes.",
+    "Opening body at OBJECT 179 is Kāṇḍa I, Prapāṭhaka I, TS i.1.1, For food thee, for strength thee. End at OBJECT 466 (printed p. 288) contains the end of iii.6.11 and its footnotes; OBJECT 465 (p. 287) opens iii.6.11. Extent audit 2026-12-27 corrected the earlier note's 'iii.5.11' to iii.6.11.",
     "The introduction contents cover the complete work including Parts I and II. Do not mistake those contents headings for translation coverage in this volume.",
     "No separate Latin/omission appendix was found in this volume. References to omitted passages in source discussions generally concern Sanskrit editions, ritual ordering or other recensions, not automatically this translator’s omissions."
    ],
@@ -9899,7 +9902,7 @@
     "Uncorrected historical OCR. Spelling, Sanskrit transliteration, numerals, layout and scan completeness require comparison with the source images.",
     "This page retains translation, running headers and translator commentary. These are distinct from the Sanskrit primary wording.",
     "Edition page capture does not establish verse-level alignment, an all-English rendering of every passage, or completed project study.",
-    "RV 10.61.5–9, RV 10.106.5–8, RV 10.162, RV 10.163, RV 10.184: The appendix is materially required for edition coverage. Four RV10.61 stanzas remain Latin-only in this witness.",
+    "Extent audit 2026-12-27: the appendix (OBJECTs 617-619, the only text objects before the indexes) covers RV 10.61 (Latin stanzas 5-8 plus Wilson's English stanza 9) and RV 10.106 (Wilson's English stanzas 5-8) only. RV 10.162, 10.163 and 10.184 are NOT appendix items in this scan; the earlier note listing them as appendix-required was corrected. Four RV 10.61 stanzas remain Latin-only in this witness. Heading-level OCR grep could not confirm body presence of 10.162/163/184 (OCR heading noise); their body coverage remains at the prior bounded-audit level.",
     "Names index incomplete. This gap does not on present evidence remove translation-body pages.",
     "Griffith Book VIII ordering differs from the selected Śākala Sanskrit numbering. Equal hymn numbers must not be assumed equivalent.",
     "OBJECT 3 title prints Second Edition and 1897. Contents at OBJECT 5 list Books VII, VIII, Vālakhilya, IX, X and appendices.",
@@ -11513,8 +11516,8 @@
     "Main text has 336 nonempty OCR pages. Extent and metadata agreement do not certify every scan word or every Sanskrit-English equivalence.",
     "Wilson interprets the text through Sāyaṇa. His explanatory additions and inherited readings remain his translation choices, not project conclusions.",
     "The captured title image at leaf 5 reads H. H. Wilson, second Ashtaka, Wm. H. Allen and Co., London, 1854. Series-level Archive metadata gives 1854–1888 and Trübner, which is not the publisher/date of this volume.",
-    "OBJECT 34 starts printed page 1 at hymn CXXII (RV 1.122). OBJECT 369 ends printed page 336 at RV 3.6.11 with END OF THE SECOND ASHTAKA. The following objects are indexes and library matter.",
-    "All 335 supplied numeric scan page labels for the translation-body objects match the declared 1–336 sequence. Printed page 1 is inferred from its opening position and the following labelled page 2.",
+    "Extent audit 2026-12-27 (0-based OBJECT indices): OBJECT 34 is the first translation-body leaf, opening with Sukta II (hymn CXXII, RV 1.122). OBJECT 369 is the last body leaf, carrying the continuous Wilson printed folio 836 (body-relative page 336 of 336) and ending with 'END OF THE SECOND ASHTAKA.' The following objects are indexes and library matter. Printed folios run continuously through the Wilson volume (501-836 for this body), not 1-336; the earlier note calling OBJ[369] 'printed page 336' conflated the body-relative count with the printed folio.",
+    "Extent audit 2026-12-27: the upstream rigvedasanhitc02wils_page_numbers.json does NOT supply a clean 1-336 body sequence. It carries roman-numeral labels IX-XXIV for front matter (leaves 13-24) and 339 Arabic labels: leaves 34-40 are unlabelled, the first Arabic label is leaf 41 = '7', the body-relative sequence runs to leaf 379 = '341', then jumps to the trailing index folios (leaf 380 = '842' ... leaf 383 = '845'). The last body leaf (369) is labelled '331', not 336; the label '336' sits on leaf 374, an index page. The upstream numbering is an inference offset by four leaves from the body-relative count and extends into the indexes; use OBJECT indices and the printed folios 501-836 for extent statements, not this file's labels.",
     "The scan metadata lists 394 leaves, of which ten are excluded from access derivatives: six marked Delete (0, 42, 43, 52, 53, 389) and four colour/white calibration cards (390–393). The remaining 384 leaves exactly match the OCR OBJECT usemaps. Interior omitted leaves 42, 43, 52 and 53 do not imply four missing printed pages. No text was fabricated for excluded leaves.",
     "Printed pages 17–19 and 174–175 were visually compared with captured page images. RV 1.126.6–7 is English on page 18, and all six verses of RV 1.179 are English on pages 174–175. Eight selected scan transcriptions are kept in a separate evidence ledger, without changing the raw OCR or completed-study counts.",
     "All 384 OCR OBJECTs are accounted for. The 34 front-matter objects include title, introduction and errata. The 14 trailing objects include hymn/name indexes and library matter."
