@@ -641,3 +641,73 @@ Read 4.4.1–7 on what accompanies a departure, desire, return and becoming immo
 **Limits**
 
 Provisional comparison in one recension. No independent review, observation after death or resolution of the divergent Sanskrit verb.
+
+## What follows us when we die?
+
+`departure-1` · AI supervisor · 2027-01-01
+
+Yājñavalkya describes a self accompanied by knowledge, action and prior understanding. He connects desire to resolve and action, then distinguishes return under attachment from fulfillment. He makes no promise of access to an entire former biography.
+
+- `assertion.departure.companions` · textual statement · **text attested**
+  - context · `brihadaranyaka.04.04.02` · `gretil-brihadaranyaka-kanva` · `ev.departure.companions.1` · *ekībhavati na vijānātīty āhuḥ*
+  - supports · `brihadaranyaka.04.04.02` · `gretil-brihadaranyaka-kanva` · `ev.departure.companions.2` · *tena pradyotenaiṣa ātmā niṣkrāmati*
+  - supports · `brihadaranyaka.04.04.02` · `gretil-brihadaranyaka-kanva` · `ev.departure.companions.3` · *tam utkrāmantaṃ prāṇo 'nūtkrāmati*
+  - supports · `brihadaranyaka.04.04.02` · `gretil-brihadaranyaka-kanva` · `ev.departure.companions.4` · *prāṇam anūtkrāmantaṃ sarve prāṇā anūtkrāmanti*
+  - supports · `brihadaranyaka.04.04.02` · `gretil-brihadaranyaka-kanva` · `ev.departure.companions.5` · *taṃ vidyākarmaṇī samanvārabhete pūrvaprajñā ca*
+- `assertion.departure.form` · textual relationship · **text attested**
+  - supports · `brihadaranyaka.04.04.03` · `gretil-brihadaranyaka-kanva` · `ev.departure.form.1` · *tṛṇasyāntaṃ gatvānyam ākramam ākramyātmānam upasaṃharati*
+  - supports · `brihadaranyaka.04.04.04` · `gretil-brihadaranyaka-kanva` · `ev.departure.form.2` · *peśaskārī peśaso mātrām apādāyānyan navataraṃ kalyāṇataraṃ rūpaṃ tanute*
+  - supports · `brihadaranyaka.04.04.04` · `gretil-brihadaranyaka-kanva` · `ev.departure.form.3` · *pitryaṃ vā gāndharvaṃ vā daivaṃ vā*
+  - supports · `katha.05.07` · `gretil-katha` · `ev.departure.form.4` · *yonim anye prapadyante śarīratvāya dehinaḥ / sthāṇum anye 'nusaṃyanti yathākarma yathāśrutam*
+- `assertion.departure.action` · textual relationship · **text attested**
+  - context · `brihadaranyaka.03.02.13` · `gretil-brihadaranyaka-kanva` · `ev.departure.action.1` · *kvāyaṃ tadā puruṣo bhavatīti*
+  - supports · `brihadaranyaka.03.02.13` · `gretil-brihadaranyaka-kanva` · `ev.departure.action.2` · *tau ha yad ūcatuḥ karma haiva tad ūcatuḥ*
+  - supports · `brihadaranyaka.03.02.13` · `gretil-brihadaranyaka-kanva` · `ev.departure.action.3` · *puṇyo vai puṇyena karmaṇā bhavati pāpaḥ pāpeneti*
+  - supports · `brihadaranyaka.04.04.05` · `gretil-brihadaranyaka-kanva` · `ev.departure.action.4` · *yathākārī yathācārī tathā bhavati*
+  - supports · `brihadaranyaka.04.04.05` · `gretil-brihadaranyaka-kanva` · `ev.departure.action.5` · *sādhukārī sādhur bhavati | pāpakārī pāpo bhavati*
+  - supports · `brihadaranyaka.04.04.05` · `gretil-brihadaranyaka-kanva` · `ev.departure.action.6` · *atho khalv āhuḥ | kāmamaya evāyaṃ puruṣa iti*
+  - supports · `brihadaranyaka.04.04.05` · `gretil-brihadaranyaka-kanva` · `ev.departure.action.7` · *sa yathākāmo bhavati tatkratur bhavati | yatkratur bhavati tat karma kurute | yat karma kurute tad abhisaṃpadyate*
+  - context · `chandogya.03.14.01` · `gretil-chandogya` · `ev.departure.action.8` · *yathākratur asmiṃl loke puruṣo bhavati tathetaḥ pretya bhavati | sa kratuṃ kurvīta*
+- `assertion.departure.return` · textual statement · **text attested**
+  - supports · `brihadaranyaka.04.04.06` · `gretil-brihadaranyaka-kanva` · `ev.departure.return.1` · *tad eva saktaḥ saha karmaṇaiti liṅgaṃ mano yatra niṣaktam asya*
+  - supports · `brihadaranyaka.04.04.06` · `gretil-brihadaranyaka-kanva` · `ev.departure.return.2` · *tasmāl lokāt punar aity asmai lokāya karmaṇe | iti nu kāmayamānaḥ*
+  - supports · `brihadaranyaka.04.04.06` · `gretil-brihadaranyaka-kanva` · `ev.departure.return.3` · *athākāmayamāno yo 'kāmo niṣkāma āptakāma ātmakāmo na tasya prāṇā utkrāmanti*
+  - supports · `brihadaranyaka.04.04.06` · `gretil-brihadaranyaka-kanva` · `ev.departure.return.4` · *brahmaiva san brahmāpyeti*
+  - qualifies · `brihadaranyaka.04.04.08` · `gretil-brihadaranyaka-kanva` · `ev.departure.return.5` · *tena dhīrā apiyanti brahmavidaḥ svargaṃ lokam ita ūrdhvaṃ vimuktāḥ*
+- `assertion.departure.here` · textual relationship · **text attested**
+  - supports · `brihadaranyaka.04.04.07` · `gretil-brihadaranyaka-kanva` · `ev.departure.here.1` · *yadā sarve pramucyante kāmā ye 'sya hṛdi śritāḥ | atha martyo 'mṛto bhavaty atra brahma samaśnuta iti*
+  - supports · `katha.06.14` · `gretil-katha` · `ev.departure.here.2` · *yadā sarve pramucyante kāmā ye 'sya hṛdi śritāḥ / atha martyo 'mṛto bhavaty atra brahma samaśnute*
+  - supports · `mundaka.ws.03.02.02` · `wikisource-mundaka` · `ev.departure.here.3` · *कामान् यः कामयते मन्यमानः स कामभिर्जायते तत्र तत्र*
+  - supports · `mundaka.ws.03.02.02` · `wikisource-mundaka` · `ev.departure.here.4` · *इहैव सर्वे प्रविलीयन्ति कामाः*
+- `assertion.departure.identity` · interpretation · **provisional**
+  - context · `brihadaranyaka.04.04.02` · `gretil-brihadaranyaka-kanva` · `ev.departure.identity.1` · *taṃ vidyākarmaṇī samanvārabhete pūrvaprajñā ca*
+  - supports · `brihadaranyaka.04.04.06` · `gretil-brihadaranyaka-kanva` · `ev.departure.identity.2` · *iti nu kāmayamānaḥ | athākāmayamāno*
+  - challenges · `brihadaranyaka.02.04.12` · `gretil-brihadaranyaka-kanva` · `ev.departure.identity.3` · *na pretya saṃjñāstīty are bravīmi*
+  - challenges · `brihadaranyaka.04.05.13` · `gretil-brihadaranyaka-kanva` · `ev.departure.identity.4` · *na pretya saṃjñāstīty are bravīmi*
+  - qualifies · `brihadaranyaka.04.05.14` · `gretil-brihadaranyaka-kanva` · `ev.departure.identity.5` · *avināśī vā are 'yam ātmānucchittidharmā*
+- `assertion.departure.companions` compares with `assertion.departure.form` (provisional)
+- `assertion.departure.form` compares with `assertion.departure.action` (provisional)
+- `assertion.departure.action` compares with `assertion.departure.return` (provisional)
+- `assertion.departure.return` qualifies `assertion.departure.companions` (provisional)
+- `assertion.departure.here` compares with `assertion.departure.return` (provisional)
+- `assertion.departure.identity` compares with `assertion.departure.return` (provisional)
+
+**Rival explanation**
+
+One can read the passages as a coherent account of different outcomes, or as preserving tensions over what remains of knowing. Even continuity of causal effects need not imply a numerically identical consciousness.
+
+**What complicates it**
+
+The departure of the vital powers is affirmed and then denied for another case. The verse on immortality here is followed by a path upwards. The troubling denial in Maitreyī’s dialogue has no explicit condition of liberation.
+
+**What could change the answer**
+
+Remove the commentary’s reading of prior understanding as impressions. Which words still support passage of a subject? What would independently distinguish a memory of another life from information obtained in this one? Would a match say anything about the moral cause of birth?
+
+**Next test**
+
+Compare Kaṭha 1.20–29 and 2.1–4 with Chāndogya 3.14.1. Can a deliberate desire for freedom help end attachment?
+
+**Limits**
+
+Interpretations of selected texts only. External case reports are discussed in the study. No new participants, independent scholarly review or verified survival claim.

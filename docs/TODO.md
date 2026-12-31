@@ -36,7 +36,9 @@ Follow [the supervision guide](pi-supervision.md) and [the generated plan](sourc
 
 [Study 9 · Can the knower be known?](../notes/research/009-can-the-knower-be-known.md) compares Maitreyī’s two dialogues with Uṣasta’s challenge and the two reasons given for seeing without an object. Preserve the verb difference between Bṛhadāraṇyaka 2.4.12 and 4.5.13 pending an edition check.
 
-**Next supervisor study · What follows us when we die?** Read [Bṛhadāraṇyaka 4.4.1–7](../corpus/normalized/brihadaranyaka-upanishad.jsonl#L295-L301) alongside the two endings of Maitreyī’s dialogue. Which attributes are said to continue, what difference does desire make, and why does the teacher say a mortal becomes immortal *here*? Distinguish the promises of the text from what could establish personal continuity.
+[Study 10 · What follows us when we die?](../notes/research/010-what-follows-us.md) distinguishes the departing self, its companions and the different outcome for the person free of desire. Keep the commentary on prior impressions distinct from autobiographical memory. The external reports concern separate empirical questions.
+
+**Next supervisor study · Can the desire for freedom help end desire?** Compare [Kaṭha 1.20–29 and 2.1–4](../corpus/normalized/katha-upanishad.jsonl#L20-L33) with [Chāndogya 3.14.1](../corpus/normalized/chandogya-upanishad.jsonl#L246) and Bṛhadāraṇyaka 4.4.5–7. What separates disciplined resolve, the pursuit of pleasure, care for others and attachment? Test the reading on a case where refusing to act would abandon someone.
 
 ## Supervisor review
 

@@ -24,6 +24,8 @@ Our [questions](docs/research-programme.md#scope-of-inquiry) concern how we know
 
 - **[Study 9 · Can the knower be known?](notes/research/009-can-the-knower-be-known.md)** Maitreyī asks for immortality. What, exactly, would she keep? Compare the two tellings of her conversation and the different things one can learn from salt.
 
+- **[Study 10 · What follows us when we die?](notes/research/010-what-follows-us.md)** Read Yājñavalkya on action, desire and what goes with the self. Compare the promises of rebirth with the limits of memory reports.
+
 - **[Source evaluation](docs/source-evaluation.md)** covers each registration and pending acquisition route. The [research programme](docs/research-programme.md) prioritizes future materials and explains how to compare whole works, test our own ideas and measure learning. See [worked research questions](docs/research-cases.md).
 
 - **[Pi supervision and assignments](docs/pi-supervision.md)**. Run `/zourney-status` for a read-only briefing or `/zourney` for one [sourcing assignment](docs/source-plan.md). [The 27 December source report](docs/source-acquisition-2026-12-27.md) records the latest imports and limits.

@@ -6507,3 +6507,11 @@ Standalone build and validation passed including 501 vendor files. Plan, evaluat
 Source work remains separate. Pi’s Māṇḍūkya retry is open. The inventory remains 5,949 with 5,937 drafts, 12 first passes and zero independent reviews. No participant result or acquisition credit.
 
 Standalone build and validation passed, including 501 source files and the local reader. The plan, source evaluation, generated cases, wrong-edition check, all 22 tests and the diff check passed.
+
+## 2027-01-01 · Departure, karma and desire
+
+[Study 10](../notes/research/010-what-follows-us.md) compares the cases in Bṛhadāraṇyaka 4.4 with the two tellings of Maitreyī’s conversation and selected passages in Kaṭha, Chāndogya and Muṇḍaka. Added one entity, six claims, 31 spans and seven relations. The external evidence discussion distinguishes resuscitation from personal survival and an information match from a demonstration of karma. The reported prior-life example is sourced to a secondary account.
+
+No participant data or source imports. Pi’s separate retry remains open. The inventory remains 5,949 with 5,937 drafts, 12 first passes and zero independent reviews.
+
+Standalone build and validation passed, including 501 vendor files. All 22 tests, source evaluation, plan, research cases, wrong-edition check and diff checks passed. All 523 local file references in the changed documents resolved.
