@@ -6499,3 +6499,11 @@ local for review.
 [Supervisor review](source-checks/2026-12-29-supervisor-review.md) holds the 308 attempts from Pi. Inspected all six register changes and selected reports. Restored the previous register and its generated coverage, flagged disputed evidence, retained the historical log and reopened only `extent/en/mandukya-upanishad`. The queue now shows 1 ready, 219 awaiting review and 88 blocked. Source presence remains 142 Sanskrit and 72 English across 148 identities. Reading inventory remains 5,949 with 5,937 drafts, 12 first passes and zero independent reviews.
 
 Standalone build and validation passed including 501 vendor files. Plan, evaluation, cases, wrong-edition rejection and 22 unit tests passed. The five new tests cover Hume boundaries, Padapāṭha label placement, appendix and folio checks, Keith’s section opening and individual task links. These checks do not validate every report or interpretation.
+
+## 2027-01-01 · Maitreyī and the knower
+
+[Study 9](../notes/research/009-can-the-knower-be-known.md) compares Bṛhadāraṇyaka 2.4, 3.4, 4.3.23 and 30, and 4.5 in the Kāṇva witness. The Hume and Mādhavānanda readings of *na pretya saṃjñāsti* differ. The preceding verbs differ in the archived XML. No text or translation was silently changed. The new case adds one entity, five claims, 30 evidence spans and five relations. The passages on desire and departure in 4.4.1–7 supply the next test.
+
+Source work remains separate. Pi’s Māṇḍūkya retry is open. The inventory remains 5,949 with 5,937 drafts, 12 first passes and zero independent reviews. No participant result or acquisition credit.
+
+Standalone build and validation passed, including 501 source files and the local reader. The plan, source evaluation, generated cases, wrong-edition check, all 22 tests and the diff check passed.

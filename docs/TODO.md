@@ -34,7 +34,9 @@ Follow [the supervision guide](pi-supervision.md) and [the generated plan](sourc
 
 [Study 8 · Why did Indra come back after the lesson on deep sleep?](../notes/research/008-indra-and-deep-sleep.md) separates recall, failure to recognize oneself, and the absence of a second object. Keep Gauḍapāda’s account of sleep in seed form distinct from Māṇḍūkya 5–7.
 
-**Next supervisor study · Can the knower be known?** Compare Bṛhadāraṇyaka 3.4.2 with 2.4.14 and 4.5.15 in context. What connects the difficulty of seeing the seer to Yājñavalkya’s claim in 4.3.23 that seeing cannot perish? Examine the language of dissolution and the objection from Maitreyī before inferring anything about death.
+[Study 9 · Can the knower be known?](../notes/research/009-can-the-knower-be-known.md) compares Maitreyī’s two dialogues with Uṣasta’s challenge and the two reasons given for seeing without an object. Preserve the verb difference between Bṛhadāraṇyaka 2.4.12 and 4.5.13 pending an edition check.
+
+**Next supervisor study · What follows us when we die?** Read [Bṛhadāraṇyaka 4.4.1–7](../corpus/normalized/brihadaranyaka-upanishad.jsonl#L295-L301) alongside the two endings of Maitreyī’s dialogue. Which attributes are said to continue, what difference does desire make, and why does the teacher say a mortal becomes immortal *here*? Distinguish the promises of the text from what could establish personal continuity.
 
 ## Supervisor review
 

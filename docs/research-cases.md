@@ -575,3 +575,69 @@ Examine what supports the imperishability of seeing in Bṛhadāraṇyaka 4.3.23
 **Limits**
 
 Provisional reading of selected texts. No human review, participant report or determination of consciousness during sleep.
+
+## Can the knower be known?
+
+`knower-1` · AI supervisor · 2027-01-01
+
+We can understand an act of knowing without turning the subject into a second person inside us. The challenge to show the seer does not by itself explain what survives death.
+
+- `assertion.knower.seeing` · textual relationship · **text attested**
+  - supports · `brihadaranyaka.02.04.02` · `gretil-brihadaranyaka-kanva` · `ev.knower.seeing.1` · *kathaṃ tenāmṛtā syām iti*
+  - supports · `brihadaranyaka.02.04.02` · `gretil-brihadaranyaka-kanva` · `ev.knower.seeing.2` · *amṛtatvasya tu nāśāsti vitteneti*
+  - supports · `brihadaranyaka.02.04.05` · `gretil-brihadaranyaka-kanva` · `ev.knower.seeing.3` · *ātmā vā are draṣṭavyaḥ śrotavyo mantavyo nididhyāsitavyo maitreyi*
+  - supports · `brihadaranyaka.04.05.06` · `gretil-brihadaranyaka-kanva` · `ev.knower.seeing.4` · *ātmā vā are draṣṭavyaḥ śrotavyo mantavyo nididhyāsitavyo maitreyi*
+  - context · `brihadaranyaka.03.04.01` · `gretil-brihadaranyaka-kanva` · `ev.knower.seeing.5` · *yaḥ prāṇena prāṇiti sa ta ātmā sarvāntaraḥ*
+  - supports · `brihadaranyaka.03.04.02` · `gretil-brihadaranyaka-kanva` · `ev.knower.seeing.6` · *na dṛṣṭer draṣṭāraṃ paśyeḥ*
+  - supports · `brihadaranyaka.03.04.02` · `gretil-brihadaranyaka-kanva` · `ev.knower.seeing.7` · *na vijñāter vijñātāraṃ vijānīyāḥ*
+- `assertion.knower.salt` · textual relationship · **text attested**
+  - supports · `brihadaranyaka.02.04.12` · `gretil-brihadaranyaka-kanva` · `ev.knower.salt.1` · *saindhavakhilya udake prāsta udakam evānuvilīyeta*
+  - supports · `brihadaranyaka.02.04.12` · `gretil-brihadaranyaka-kanva` · `ev.knower.salt.2` · *yato-yatas tv ādadīta lavaṇam*
+  - supports · `brihadaranyaka.04.05.13` · `gretil-brihadaranyaka-kanva` · `ev.knower.salt.3` · *saindhavaghano 'nantaro 'bāhyaḥ kṛtsno rasaghana eva*
+  - supports · `brihadaranyaka.02.04.12` · `gretil-brihadaranyaka-kanva` · `ev.knower.salt.4` · *tāny evānuvinaśyati | na pretya saṃjñāstīty are bravīmi*
+  - supports · `brihadaranyaka.04.05.13` · `gretil-brihadaranyaka-kanva` · `ev.knower.salt.5` · *tāny evānuvinayati | na pretya saṃjñāstīty are bravīmi*
+- `assertion.knower.reply` · textual relationship · **text attested**
+  - supports · `brihadaranyaka.02.04.13` · `gretil-brihadaranyaka-kanva` · `ev.knower.reply.1` · *atraiva mā bhagavān amūmuhan na pretya saṃjñāstīti*
+  - supports · `brihadaranyaka.02.04.13` · `gretil-brihadaranyaka-kanva` · `ev.knower.reply.2` · *alaṃ vā ara idaṃ vijñānāya*
+  - supports · `brihadaranyaka.04.05.14` · `gretil-brihadaranyaka-kanva` · `ev.knower.reply.3` · *na vā aham imaṃ vijānāmīti*
+  - supports · `brihadaranyaka.04.05.14` · `gretil-brihadaranyaka-kanva` · `ev.knower.reply.4` · *avināśī vā are 'yam ātmānucchittidharmā*
+  - supports · `brihadaranyaka.02.04.14` · `gretil-brihadaranyaka-kanva` · `ev.knower.reply.5` · *vijñātāram are kena vijānīyād*
+  - supports · `brihadaranyaka.04.05.15` · `gretil-brihadaranyaka-kanva` · `ev.knower.reply.6` · *vijñātāram are kena vijānīyād*
+  - supports · `brihadaranyaka.04.05.15` · `gretil-brihadaranyaka-kanva` · `ev.knower.reply.7` · *etāvad are khalv amṛtatvam iti*
+- `assertion.knower.grounds` · textual statement · **text attested**
+  - supports · `brihadaranyaka.04.03.23` · `gretil-brihadaranyaka-kanva` · `ev.knower.grounds.1` · *na hi draṣṭur dṛṣṭer viparilopo vidyate 'vināśitvān*
+  - supports · `brihadaranyaka.04.03.23` · `gretil-brihadaranyaka-kanva` · `ev.knower.grounds.2` · *na tu tad dvitīyam asti tato 'nyad vibhaktaṃ yat paśyet*
+  - supports · `brihadaranyaka.04.03.30` · `gretil-brihadaranyaka-kanva` · `ev.knower.grounds.3` · *na hi vijñātur vijñāter viparilopo vidyate 'vināśitvāt*
+  - supports · `brihadaranyaka.04.03.30` · `gretil-brihadaranyaka-kanva` · `ev.knower.grounds.4` · *na tu tad dvitīyam asti tato 'nyad vibhaktaṃ yad vijānīyāt*
+- `assertion.knower.survival` · interpretation · **provisional**
+  - supports · `brihadaranyaka.03.04.02` · `gretil-brihadaranyaka-kanva` · `ev.knower.survival.1` · *na vijñāter vijñātāraṃ vijānīyāḥ*
+  - supports · `brihadaranyaka.02.04.14` · `gretil-brihadaranyaka-kanva` · `ev.knower.survival.2` · *yatra vāsya sarvam ātmaivābhūt*
+  - supports · `brihadaranyaka.04.05.15` · `gretil-brihadaranyaka-kanva` · `ev.knower.survival.3` · *yenedaṃ sarvaṃ vijānāti taṃ kena vijānīyāt*
+  - qualifies · `brihadaranyaka.04.05.14` · `gretil-brihadaranyaka-kanva` · `ev.knower.survival.4` · *avināśī vā are 'yam ātmānucchittidharmā*
+  - challenges · `brihadaranyaka.04.04.02` · `gretil-brihadaranyaka-kanva` · `ev.knower.survival.5` · *taṃ vidyākarmaṇī samanvārabhete pūrvaprajñā ca*
+  - qualifies · `brihadaranyaka.04.04.06` · `gretil-brihadaranyaka-kanva` · `ev.knower.survival.6` · *athākāmayamāno yo 'kāmo niṣkāma āptakāma ātmakāmo na tasya prāṇā utkrāmanti*
+  - qualifies · `brihadaranyaka.04.04.07` · `gretil-brihadaranyaka-kanva` · `ev.knower.survival.7` · *atha martyo 'mṛto bhavaty atra brahma samaśnuta iti*
+- `assertion.knower.seeing` compares with `assertion.knower.reply` (provisional)
+- `assertion.knower.salt` compares with `assertion.knower.reply` (provisional)
+- `assertion.knower.grounds` compares with `assertion.knower.survival` (provisional)
+- `assertion.knower.survival` compares with `assertion.knower.reply` (provisional)
+
+**Rival explanation**
+
+Knowing could belong to the self by its nature, with only differentiated recognition coming to an end. Another possibility is that mental processes can register each other without an imperishable witness.
+
+**What complicates it**
+
+The teacher asks Maitreyī to see the self and tells Uṣasta one cannot see the seer. One reply explicitly calls the self imperishable immediately after a disputed denial of saṃjñā.
+
+**What could change the answer**
+
+Remove the premise of imperishability from 4.3.23 and 30. Can a lack of a second object supply that premise? Separately, identify what would connect the knower to the history and relationships of this person.
+
+**Next test**
+
+Read 4.4.1–7 on what accompanies a departure, desire, return and becoming immortal here. Does one account apply to all cases?
+
+**Limits**
+
+Provisional comparison in one recension. No independent review, observation after death or resolution of the divergent Sanskrit verb.
