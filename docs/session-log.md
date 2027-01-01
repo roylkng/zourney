@@ -6515,3 +6515,11 @@ Standalone build and validation passed, including 501 source files and the local
 No participant data or source imports. Pi’s separate retry remains open. The inventory remains 5,949 with 5,937 drafts, 12 first passes and zero independent reviews.
 
 Standalone build and validation passed, including 501 vendor files. All 22 tests, source evaluation, plan, research cases, wrong-edition check and diff checks passed. All 523 local file references in the changed documents resolved.
+
+## 2027-01-02 · Nachiketa’s choice
+
+[Study 11](../notes/research/011-nachiketas-choice.md) compares the boy’s three requests and his refusal of substitutes with the distinction between the better and the pleasanter, the desire for immortality, and the release of desire. The reading of Kaṭha 4.1–2 as a progression is provisional. The question of who chooses in 2.23 remains open. Added one entity, six claims, 35 spans and six relations.
+
+Pi’s Māṇḍūkya retry stays open. No source imports, personal observations or reading credit. The inventory remains 5,949 with 5,937 drafts, 12 first passes and zero independent reviews.
+
+Standalone build and validation passed including 501 vendor files and the local reader. The plan, source evaluation, cases, wrong-edition check, 22 tests and diff checks passed. All 531 local file references in the changed documents resolved.

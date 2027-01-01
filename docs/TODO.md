@@ -38,7 +38,9 @@ Follow [the supervision guide](pi-supervision.md) and [the generated plan](sourc
 
 [Study 10 · What follows us when we die?](../notes/research/010-what-follows-us.md) distinguishes the departing self, its companions and the different outcome for the person free of desire. Keep the commentary on prior impressions distinct from autobiographical memory. The external reports concern separate empirical questions.
 
-**Next supervisor study · Can the desire for freedom help end desire?** Compare [Kaṭha 1.20–29 and 2.1–4](../corpus/normalized/katha-upanishad.jsonl#L20-L33) with [Chāndogya 3.14.1](../corpus/normalized/chandogya-upanishad.jsonl#L246) and Bṛhadāraṇyaka 4.4.5–7. What separates disciplined resolve, the pursuit of pleasure, care for others and attachment? Test the reading on a case where refusing to act would abandon someone.
+[Study 11 · Can the desire for freedom help end desire?](../notes/research/011-nachiketas-choice.md) tests the role of aspiration against Kaṭha 2.1–4, 4.1–2 and 6.14–18. The shift from wanting to knowing is a possible reading, with no claim that the same person appears in both verses.
+
+**Next supervisor study · Who chooses whom?** Compare [Kaṭha 2.23–24](../corpus/normalized/katha-upanishad.jsonl#L52-L53) with [Muṇḍaka 3.2.2–4](../corpus/normalized/mundaka-upanishad.jsonl#L55-L57). Trace the pronouns in *yam evaiṣa vṛṇute* and the following line before consulting the translations. State the strongest case for each direction of choice and explain what remains for the seeker to do. Keep editorial insertions, the commentator’s interpretation and the primary wording distinct.
 
 ## Supervisor review
 

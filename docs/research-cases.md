@@ -711,3 +711,76 @@ Compare Kaṭha 1.20–29 and 2.1–4 with Chāndogya 3.14.1. Can a deliberate d
 **Limits**
 
 Interpretations of selected texts only. External case reports are discussed in the study. No new participants, independent scholarly review or verified survival claim.
+
+## Can the desire for freedom help end desire?
+
+`aspiration-1` · AI supervisor · 2027-01-02
+
+Nachiketa’s eagerness helps keep a question open. Yama praises this quality. An aspiration can support inquiry even if it eventually falls away.
+
+- `assertion.aspiration.boons` · textual statement · **text attested**
+  - context · `katha.01.09` · `gretil-katha` · `ev.aspiration.boons.1` · *tasmāt prati trīn varān vṛṇīṣva*
+  - supports · `katha.01.10` · `gretil-katha` · `ev.aspiration.boons.2` · *vītamanyur gautamo mābhi mṛtyo / tvatprasṛṣṭaṃ mābhivadet pratīta*
+  - supports · `katha.01.11` · `gretil-katha` · `ev.aspiration.boons.3` · *sukhaṃ rātrīḥ śayitā vītamanyus*
+  - supports · `katha.01.13` · `gretil-katha` · `ev.aspiration.boons.4` · *sa tvam agniṃ svargyam adhyeṣi mṛtyo*
+  - supports · `katha.01.15` · `gretil-katha` · `ev.aspiration.boons.5` · *sa cāpi tat pratyavadad yathoktam*
+  - supports · `katha.01.20` · `gretil-katha` · `ev.aspiration.boons.6` · *yeyaṃ prete vicikitsā manuṣye astīty eke nāyam astīti caike*
+- `assertion.aspiration.bargain` · textual statement · **text attested**
+  - supports · `katha.01.22` · `gretil-katha` · `ev.aspiration.bargain.1` · *vaktā cāsya tvādṛg anyo na labhyo*
+  - supports · `katha.01.23` · `gretil-katha` · `ev.aspiration.bargain.2` · *śatāyuṣaḥ putrapautrān vṛṇīṣva*
+  - supports · `katha.01.23` · `gretil-katha` · `ev.aspiration.bargain.3` · *svayaṃ ca jīva śarado yāvad icchasi*
+  - supports · `katha.01.25` · `gretil-katha` · `ev.aspiration.bargain.4` · *naciketo maraṇaṃ mānuprākṣīḥ*
+  - supports · `katha.01.26` · `gretil-katha` · `ev.aspiration.bargain.5` · *api sarvaṃ jīvitam alpam eva*
+  - supports · `katha.01.29` · `gretil-katha` · `ev.aspiration.bargain.6` · *nānyaṃ tasmān naciketā vṛṇīte*
+- `assertion.aspiration.choice` · textual relationship · **text attested**
+  - supports · `katha.01.29` · `gretil-katha` · `ev.aspiration.choice.1` · *naciketā vṛṇīte*
+  - supports · `katha.02.01` · `gretil-katha` · `ev.aspiration.choice.2` · *te ubhe nānārthe puruṣaṃ sinītaḥ*
+  - supports · `katha.02.01` · `gretil-katha` · `ev.aspiration.choice.3` · *hīyate 'rthād ya u preyo vṛṇīte*
+  - supports · `katha.02.02` · `gretil-katha` · `ev.aspiration.choice.4` · *tau saṃparītya vivinakti dhīraḥ*
+  - supports · `katha.02.02` · `gretil-katha` · `ev.aspiration.choice.5` · *śreyo hi dhīro 'bhi preyaso vṛṇīte preyo mando yogakṣemād vṛṇīte*
+  - qualifies · `katha.02.13` · `gretil-katha` · `ev.aspiration.choice.6` · *sa modate modanīyaṃ hi labdhvā*
+- `assertion.aspiration.turn` · textual relationship · **text attested**
+  - supports · `katha.02.04` · `gretil-katha` · `ev.aspiration.turn.1` · *vidyābhīpsinaṃ naciketasaṃ manye na tvā kāmā bahavo 'lolupanta*
+  - supports · `katha.04.01` · `gretil-katha` · `ev.aspiration.turn.2` · *kaścid dhīraḥ pratyag ātmānam aikṣad āvṛttacakṣur amṛtatvam icchan*
+  - supports · `katha.04.02` · `gretil-katha` · `ev.aspiration.turn.3` · *atha dhīrā amṛtatvaṃ viditvā dhruvam adhruveṣv iha na prārthayante*
+- `assertion.aspiration.resolve` · textual relationship · **text attested**
+  - context · `chandogya.03.14.01` · `gretil-chandogya` · `ev.aspiration.resolve.1` · *śānta upāsīta*
+  - supports · `chandogya.03.14.01` · `gretil-chandogya` · `ev.aspiration.resolve.2` · *sa kratuṃ kurvīta*
+  - supports · `brihadaranyaka.04.04.05` · `gretil-brihadaranyaka-kanva` · `ev.aspiration.resolve.3` · *sa yathākāmo bhavati tatkratur bhavati | yatkratur bhavati tat karma kurute*
+  - supports · `brihadaranyaka.04.04.06` · `gretil-brihadaranyaka-kanva` · `ev.aspiration.resolve.4` · *tad eva saktaḥ saha karmaṇaiti liṅgaṃ mano yatra niṣaktam asya*
+  - supports · `brihadaranyaka.04.04.06` · `gretil-brihadaranyaka-kanva` · `ev.aspiration.resolve.5` · *athākāmayamāno yo 'kāmo niṣkāma āptakāma ātmakāmo*
+  - supports · `brihadaranyaka.04.04.07` · `gretil-brihadaranyaka-kanva` · `ev.aspiration.resolve.6` · *yadā sarve pramucyante kāmā ye 'sya hṛdi śritāḥ*
+  - supports · `katha.06.14` · `gretil-katha` · `ev.aspiration.resolve.7` · *yadā sarve pramucyante kāmā ye 'sya hṛdi śritāḥ*
+- `assertion.aspiration.limit` · interpretation · **provisional**
+  - supports · `katha.02.04` · `gretil-katha` · `ev.aspiration.limit.1` · *vidyābhīpsinaṃ naciketasaṃ manye*
+  - context · `katha.02.18` · `gretil-katha` · `ev.aspiration.limit.2` · *na hanyate hanyamāne śarīre*
+  - supports · `katha.02.23` · `gretil-katha` · `ev.aspiration.limit.3` · *nāyam ātmā pravacanena labhyo na medhayā na bahunā śrutena*
+  - challenges · `katha.02.23` · `gretil-katha` · `ev.aspiration.limit.4` · *yam evaiṣa vṛṇute tena labhyas*
+  - qualifies · `katha.02.24` · `gretil-katha` · `ev.aspiration.limit.5` · *nāvirato duścaritān nāśānto nāsamāhitaḥ*
+  - qualifies · `katha.06.14` · `gretil-katha` · `ev.aspiration.limit.6` · *yadā sarve pramucyante kāmā*
+  - supports · `katha.06.18` · `gretil-katha` · `ev.aspiration.limit.7` · *mṛtyuproktāṃ naciketo 'tha labdhvā vidyām etāṃ yogavidhiṃ ca kṛtsnam*
+- `assertion.aspiration.boons` compares with `assertion.aspiration.bargain` (provisional)
+- `assertion.aspiration.bargain` compares with `assertion.aspiration.choice` (provisional)
+- `assertion.aspiration.choice` compares with `assertion.aspiration.turn` (provisional)
+- `assertion.aspiration.turn` compares with `assertion.aspiration.resolve` (provisional)
+- `assertion.aspiration.limit` compares with `assertion.aspiration.turn` (provisional)
+
+**Rival explanation**
+
+Eagerness may only qualify a student to receive instruction. Knowledge, discipline or disclosure by the Self may account for the outcome.
+
+**What complicates it**
+
+The good and the pleasant both bind. The text praises seeking immortality and describes release of all desires in the heart. The neighbouring verses about seeking and knowing do not identify a single continuing subject.
+
+**What could change the answer**
+
+Remove the proposed sequence in 4.1–2. Do 2.4 and 6.18 still distinguish an eager learner from the conditions of attainment? As an application, ask whether giving up a desired reward requires abandoning a promise to someone else.
+
+**Next test**
+
+Compare the possible subjects of choosing in Kaṭha 2.23 and Muṇḍaka 3.2.3 in the light of their neighbouring verses on conduct and effort.
+
+**Limits**
+
+A provisional reading. No test of liberation, empirical result, new edition or independent human review.
